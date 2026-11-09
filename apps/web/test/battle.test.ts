@@ -1,0 +1,54 @@
+import assert from "node:assert";
+import type { Question, Subtes } from "../lib/types";
+import { buildResult } from "../lib/battle";
+
+function mkQ(id: string, subtes: Subtes, score: number): Question {
+  return {
+    id,
+    subtes,
+    topik: "t",
+    kesulitan: "Mudah",
+    hp: 10,
+    pertanyaan: `Q ${id}`,
+    opsi: [
+      { kunci: "A", teks: "benar", skor: score },
+      { kunci: "B", teks: "salah", skor: 0 },
+    ],
+    kunci_jawaban: "A",
+    pembahasan: "p",
+  };
+}
+
+function run(subtes: Subtes, scores: number[]) {
+  const questions = scores.map((s, i) => mkQ(`${subtes}-${i}`, subtes, s));
+  const answered = questions.map((q) => ({ q, chosen: "A", correct: true }));
+  return buildResult("boss", questions, answered);
+}
+
+// TWK: 13 benar x 5 = 65 -> lolos
+{
+  const r = run("TWK", Array(13).fill(5));
+  const s = r.subtes.find((x) => x.subtes === "TWK")!;
+  assert.equal(s.benar, 13);
+  assert.equal(s.skor, 65);
+  assert.equal(s.lolos, true);
+}
+
+// TIU: 16 benar x 5 = 80 -> lolos
+{
+  const r = run("TIU", Array(16).fill(5));
+  const s = r.subtes.find((x) => x.subtes === "TIU")!;
+  assert.equal(s.benar, 16);
+  assert.equal(s.skor, 80);
+  assert.equal(s.lolos, true);
+}
+
+// TKP: jumlah skor opsi terpilih = 166 -> lolos
+{
+  const r = run("TKP", [...Array(33).fill(5), 1]);
+  const s = r.subtes.find((x) => x.subtes === "TKP")!;
+  assert.equal(s.skor, 166);
+  assert.equal(s.lolos, true);
+}
+
+console.log("battle.test: ALL PASS");

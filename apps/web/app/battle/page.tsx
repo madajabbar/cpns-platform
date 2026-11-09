@@ -1,0 +1,20 @@
+import type { Mode, Subtes } from "../../lib/types";
+import BattleStart from "../../components/BattleStart";
+
+type SearchParams = Promise<Record<string, string | string[] | undefined>>;
+
+export default async function Page({
+  searchParams,
+}: {
+  searchParams: SearchParams;
+}) {
+  const sp = await searchParams;
+  const mode = (
+    Array.isArray(sp.mode) ? sp.mode[0] : sp.mode ?? "drill"
+  ) as Mode;
+  const subtes = (
+    Array.isArray(sp.subtes) ? sp.subtes[0] : sp.subtes ?? "TWK"
+  ) as Subtes;
+
+  return <BattleStart mode={mode} subtes={subtes} />;
+}
