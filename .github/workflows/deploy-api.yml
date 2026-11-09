@@ -1,0 +1,81 @@
+name: Deploy API
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'apps/api/**'
+      - 'worker/**'
+      - 'docker-compose.prod.yml'
+
+env:
+  COMPOSE_FILE: docker-compose.prod.yml
+  STATE_FILE: /home/mada/cpns-deploy.state
+
+jobs:
+  deploy:
+    runs-on: [self-hosted, hermes-prod]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Siapkan .env dari host
+        run: |
+          if [ -f /home/mada/projects/cpns-platform/.env ]; then
+            cp /home/mada/projects/cpns-platform/.env .env
+          else
+            echo "File .env host tidak ditemukan" >&2
+            exit 1
+          fi
+
+      - name: Image tag (SHA)
+        id: tag
+        run: echo "tag=${GITHUB_SHA::12}" >> "$GITHUB_OUTPUT"
+
+      - name: Build API image
+        run: |
+          cd "${{ github.workspace }}"
+          API_IMAGE_TAG=${{ steps.tag.outputs.tag }} docker compose build api
+
+      - name: Migrate (placeholder)
+        run: |
+          echo "TODO: jalankan migration DB setelah skema ada (lint: npx prisma migrate deploy)."
+          # placeholder — belum ada skema DB
+
+      - name: Deploy API
+        run: |
+          cd "${{ github.workspace }}"
+          API_IMAGE_TAG=${{ steps.tag.outputs.tag }} docker compose up -d api
+
+      - name: Wait for health
+        id: health
+        run: |
+          for i in $(seq 1 30); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' http://localhost:3001/health || true)
+            if [ "$code" = "200" ]; then
+              echo "health=ok" >> "$GITHUB_OUTPUT"
+              echo "API healthy after ${i}x1s"
+              exit 0
+            fi
+            sleep 1
+          done
+          echo "health=fail" >> "$GITHUB_OUTPUT"
+          echo "API tidak sehat dalam 30s" >&2
+          exit 1
+
+      - name: Record success tag
+        if: steps.health.outputs.health == 'ok'
+        run: echo "${{ steps.tag.outputs.tag }}" > "$STATE_FILE"
+
+      - name: Rollback (health gagal)
+        if: ${{ always() && steps.health.outputs.health != 'ok' }}
+        run: |
+          cd "${{ github.workspace }}"
+          if [ -f "$STATE_FILE" ]; then
+            OLD=$(cat "$STATE_FILE")
+            echo "Rollback ke tag $OLD"
+            API_IMAGE_TAG="$OLD" docker compose up -d api
+          else
+            echo "Tidak ada tag sukses sebelumnya; API dibiarkan down." >&2
+          fi
+          echo "rollback=done" >> "$GITHUB_OUTPUT"
