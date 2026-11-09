@@ -1,61 +1,34 @@
 export default function Nameplate({
   name,
+  meta,
   hp,
   maxHp,
   fill,
   compact = false,
 }: {
   name: string;
+  meta?: string;
   hp: number;
   maxHp: number;
   fill: "green" | "red";
   compact?: boolean;
 }) {
   const pct = maxHp > 0 ? Math.max(0, Math.round((hp / maxHp) * 100)) : 0;
-  const bg = fill === "green" ? "#4caf50" : "#e0524c";
+  const color = fill === "green" ? "#7fdc8f" : "#ff7d74";
   return (
-    <div
-      style={{
-        display: "flex",
-        flexDirection: "column",
-        gap: 2,
-        minWidth: compact ? 76 : 96,
-        maxWidth: 170,
-      }}
-    >
-      <div
-        style={{
-          fontSize: compact ? 10 : 12,
-          fontWeight: 700,
-          color: "#3b2f1e",
-          textAlign: "center",
-          whiteSpace: "nowrap",
-          overflow: "hidden",
-          textOverflow: "ellipsis",
-        }}
-      >
-        {name}
+    <div className={`np ${compact ? "np-compact" : ""}`} role="status">
+      <div className="np-head">
+        <span className="np-name">{name}</span>
+        {meta ? <span className="np-meta">{meta}</span> : null}
       </div>
-      <div
-        style={{
-          height: compact ? 7 : 9,
-          borderRadius: 99,
-          background: "#e5dcc8",
-          border: "1px solid #c9b892",
-          overflow: "hidden",
-        }}
-      >
+      <div className="np-hpbar" aria-hidden="true">
         <div
-          style={{
-            height: "100%",
-            width: `${pct}%`,
-            background: bg,
-            transition: "width .35s ease",
-          }}
+          className="np-hpfill"
+          style={{ width: `${pct}%`, background: color }}
         />
       </div>
-      <div style={{ fontSize: 9, color: "#7a6b4f", textAlign: "center" }}>
-        {hp}/{maxHp}
+      <div className="np-hpnum">
+        {Math.max(0, hp)}/{maxHp}
       </div>
     </div>
   );
