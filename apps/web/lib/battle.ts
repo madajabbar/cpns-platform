@@ -57,7 +57,7 @@ export function buildResult(
         if (!a) continue;
         if (a.correct) {
           benar++;
-          skor += st === "TKP" ? chosenScore(q, a.chosen) : 1;
+          skor += st === "TKP" ? chosenScore(q, a.chosen) : 5;
         } else {
           salah++;
           if (st === "TKP") skor += chosenScore(q, a.chosen);
