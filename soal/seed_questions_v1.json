@@ -7,13 +7,33 @@
     "hp": 10,
     "pertanyaan": "Yang dimaksud dengan nasionalisme dalam arti luas adalah...",
     "opsi": [
-      {"kunci": true, "teks": "sikap cinta tanah air dan merasa satu bangsa Indonesia", "skor": 5},
-      {"kunci": false, "teks": "sikap menonjolkan kepentingan daerah sendiri di atas bangsa", "skor": 0},
-      {"kunci": false, "teks": "penerimaan tanpa saringan terhadap seluruh budaya asing", "skor": 0},
-      {"kunci": false, "teks": "rasa bangga yang berlebihan terhadap suku sendiri", "skor": 0},
-      {"kunci": false, "teks": "sikap menolak segala pengaruh dari luar negeri", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "sikap cinta tanah air dan merasa satu bangsa Indonesia",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "sikap menonjolkan kepentingan daerah sendiri di atas bangsa",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "penerimaan tanpa saringan terhadap seluruh budaya asing",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "rasa bangga yang berlebihan terhadap suku sendiri",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "sikap menolak segala pengaruh dari luar negeri",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "sikap cinta tanah air dan merasa satu bangsa Indonesia",
+    "kunci_jawaban": "A",
     "pembahasan": "Nasionalisme adalah paham yang menempatkan kesetiaan tertinggi pada bangsa dan negara sendiri. Dalam arti luas, nasionalisme mencakup rasa cinta tanah air serta kesadaran merasa satu bangsa. Sikap yang menonjolkan suku atau daerah sendiri justru berlawanan dengan semangat nasionalisme."
   },
   {
@@ -24,13 +44,33 @@
     "hp": 20,
     "pertanyaan": "Semangat kebangsaan yang diikrarkan dalam Sumpah Pemuda 28 Oktober 1928 menegaskan...",
     "opsi": [
-      {"kunci": true, "teks": "satu tanah air Indonesia, satu bangsa Indonesia, dan satu bahasa Indonesia", "skor": 5},
-      {"kunci": false, "teks": "satu nusa, satu bangsa, dan satu budaya daerah", "skor": 0},
-      {"kunci": false, "teks": "persatuan antarsuku melalui satu bahasa daerah", "skor": 0},
-      {"kunci": false, "teks": "kesatuan wilayah dengan bahasa pengantar Belanda", "skor": 0},
-      {"kunci": false, "teks": "satu pemerintah dengan beragam bahasa resmi", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "satu tanah air Indonesia, satu bangsa Indonesia, dan satu bahasa Indonesia",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "satu nusa, satu bangsa, dan satu budaya daerah",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "persatuan antarsuku melalui satu bahasa daerah",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "kesatuan wilayah dengan bahasa pengantar Belanda",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "satu pemerintah dengan beragam bahasa resmi",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "satu tanah air Indonesia, satu bangsa Indonesia, dan satu bahasa Indonesia",
+    "kunci_jawaban": "A",
     "pembahasan": "Sumpah Pemuda 28 Oktober 1928 merumuskan tiga ikrar: satu tanah air Indonesia, satu bangsa Indonesia, dan satu bahasa Indonesia. Rumusan ini menjadi tonggak lahirnya identitas kebangsaan Indonesia. Bahasa yang dimaksud dalam ikrar tersebut adalah bahasa Indonesia sebagai bahasa persatuan."
   },
   {
@@ -41,13 +81,33 @@
     "hp": 10,
     "pertanyaan": "Integritas seorang Aparatur Sipil Negara (ASN) tercermin dari...",
     "opsi": [
-      {"kunci": true, "teks": "konsistensi antara perkataan dan perbuatan sesuai nilai dan norma", "skor": 5},
-      {"kunci": false, "teks": "kemampuan berbicara meyakinkan di depan umum", "skor": 0},
-      {"kunci": false, "teks": "kedisiplinan hanya ketika diawasi atasan", "skor": 0},
-      {"kunci": false, "teks": "kesetiaan kepada kepentingan golongan tertentu", "skor": 0},
-      {"kunci": false, "teks": "pencapaian target tanpa memperhatikan cara", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "konsistensi antara perkataan dan perbuatan sesuai nilai dan norma",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "kemampuan berbicara meyakinkan di depan umum",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "kedisiplinan hanya ketika diawasi atasan",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "kesetiaan kepada kepentingan golongan tertentu",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "pencapaian target tanpa memperhatikan cara",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "konsistensi antara perkataan dan perbuatan sesuai nilai dan norma",
+    "kunci_jawaban": "A",
     "pembahasan": "Integritas berarti keutuhan karakter, yaitu keselarasan antara apa yang dikatakan dan dilakukan sesuai nilai dan norma. ASN yang berintegritas jujur, dapat dipercaya, dan tidak menyimpang walau tidak diawasi. Fokus pada hasil tanpa memperhatikan cara bukanlah tanda integritas."
   },
   {
@@ -58,13 +118,33 @@
     "hp": 20,
     "pertanyaan": "Seorang pejabat yang berintegritas menerima barang titipan dari rekan kerja yang sedang mengurus perizinan. Sikap yang paling tepat adalah...",
     "opsi": [
-      {"kunci": true, "teks": "menolak dan melaporkannya sebagai gratifikasi sesuai aturan", "skor": 5},
-      {"kunci": false, "teks": "menerimanya karena itu hanya bentuk sopan santun", "skor": 0},
-      {"kunci": false, "teks": "menerimanya karena penyelenggaraan izin memang sudah selesai", "skor": 0},
-      {"kunci": false, "teks": "menerimanya diam-diam agar tidak menyinggung rekan", "skor": 0},
-      {"kunci": false, "teks": "meminta barang lain yang lebih bernilai sebagai ganti", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "menolak dan melaporkannya sebagai gratifikasi sesuai aturan",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "menerimanya karena itu hanya bentuk sopan santun",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "menerimanya karena penyelenggaraan izin memang sudah selesai",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "menerimanya diam-diam agar tidak menyinggung rekan",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "meminta barang lain yang lebih bernilai sebagai ganti",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "menolak dan melaporkannya sebagai gratifikasi sesuai aturan",
+    "kunci_jawaban": "A",
     "pembahasan": "Undang-Undang tentang Pemberantasan Tindak Pidana Korupsi menetapkan gratifikasi yang berhubungan dengan jabatan sebagai yang wajib dilaporkan. Pejabat berintegritas menolak pemberian yang berkaitan dengan tugas dan melaporkannya dalam waktu yang ditentukan. Menerima barang, sekecil apapun, dapat menimbulkan konflik kepentingan."
   },
   {
@@ -75,13 +155,33 @@
     "hp": 10,
     "pertanyaan": "Bentuk bela negara non-fisik yang dapat dilakukan setiap warga negara dalam kehidupan sehari-hari adalah...",
     "opsi": [
-      {"kunci": true, "teks": "belajar tekun dan berkontribusi pada pembangunan bangsa", "skor": 5},
-      {"kunci": false, "teks": "ikut angkat senjata di bawah komando militer", "skor": 0},
-      {"kunci": false, "teks": "mengangkat senjata untuk kelompok sendiri", "skor": 0},
-      {"kunci": false, "teks": "menjaga keamanan hanya di lingkungan sukunya", "skor": 0},
-      {"kunci": false, "teks": "membentuk pasukan keamanan swasta", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "belajar tekun dan berkontribusi pada pembangunan bangsa",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "ikut angkat senjata di bawah komando militer",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "mengangkat senjata untuk kelompok sendiri",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "menjaga keamanan hanya di lingkungan sukunya",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "membentuk pasukan keamanan swasta",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "belajar tekun dan berkontribusi pada pembangunan bangsa",
+    "kunci_jawaban": "A",
     "pembahasan": "Bela negara tidak melulu bersifat fisik seperti mengangkat senjata. Warga negara dapat membela negara dengan meningkatkan prestasi, bekerja profesional, dan berkontribusi pada pembangunan. Kesadaran bela negara non-fisik berlaku bagi seluruh warga tanpa kecuali."
   },
   {
@@ -92,13 +192,33 @@
     "hp": 20,
     "pertanyaan": "Ketentuan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara diatur dalam Undang-Undang Dasar NRI Tahun 1945 pada...",
     "opsi": [
-      {"kunci": true, "teks": "Pasal 27 Ayat (3)", "skor": 5},
-      {"kunci": false, "teks": "Pasal 28 Ayat (1)", "skor": 0},
-      {"kunci": false, "teks": "Pasal 30 Ayat (1)", "skor": 0},
-      {"kunci": false, "teks": "Pasal 31 Ayat (2)", "skor": 0},
-      {"kunci": false, "teks": "Pasal 33 Ayat (1)", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "Pasal 27 Ayat (3)",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "Pasal 28 Ayat (1)",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "Pasal 30 Ayat (1)",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "Pasal 31 Ayat (2)",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "Pasal 33 Ayat (1)",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "Pasal 27 Ayat (3)",
+    "kunci_jawaban": "A",
     "pembahasan": "Pasal 27 Ayat (3) UUD NRI Tahun 1945 menyatakan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Ketentuan ini merupakan hasil amandemen kedua UUD 1945. Pasal ini menegaskan hak sekaligus kewajiban bela negara bagi semua warga negara."
   },
   {
@@ -109,13 +229,33 @@
     "hp": 20,
     "pertanyaan": "Pancasila sebagai dasar negara berkedudukan pula sebagai...",
     "opsi": [
-      {"kunci": true, "teks": "sumber dari segala sumber hukum", "skor": 5},
-      {"kunci": false, "teks": "hukum tertinggi yang sama kedudukannya dengan UUD", "skor": 0},
-      {"kunci": false, "teks": "peraturan pemerintah tanpa kekuatan mengikat", "skor": 0},
-      {"kunci": false, "teks": "ideologi yang hanya berlaku bagi penyelenggara negara", "skor": 0},
-      {"kunci": false, "teks": "tata tertib yang berlaku di lingkungan eksekutif", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "sumber dari segala sumber hukum",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "hukum tertinggi yang sama kedudukannya dengan UUD",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "peraturan pemerintah tanpa kekuatan mengikat",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "ideologi yang hanya berlaku bagi penyelenggara negara",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "tata tertib yang berlaku di lingkungan eksekutif",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "sumber dari segala sumber hukum",
+    "kunci_jawaban": "A",
     "pembahasan": "Pancasila adalah sumber dari segala sumber hukum, artinya setiap peraturan perundang-undangan tidak boleh bertentangan dengan nilai-nilai Pancasila. Kedudukan ini tercermin dalam Undang-Undang Nomor 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan. Pancasila menjadi sumber nilai bagi seluruh hukum nasional."
   },
   {
@@ -126,13 +266,33 @@
     "hp": 35,
     "pertanyaan": "Makna semboyan Bhinneka Tunggal Ika sebagaimana dijadikan prinsip kehidupan berbangsa adalah...",
     "opsi": [
-      {"kunci": true, "teks": "berbeda-beda tetapi tetap satu jua", "skor": 5},
-      {"kunci": false, "teks": "keseragaman budaya demi persatuan", "skor": 0},
-      {"kunci": false, "teks": "perbedaan budaya harus dihilangkan", "skor": 0},
-      {"kunci": false, "teks": "suku mayoritas berhak menentukan corak budaya bangsa", "skor": 0},
-      {"kunci": false, "teks": "satu bahasa menghapus bahasa daerah", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "berbeda-beda tetapi tetap satu jua",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "keseragaman budaya demi persatuan",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "perbedaan budaya harus dihilangkan",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "suku mayoritas berhak menentukan corak budaya bangsa",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "satu bahasa menghapus bahasa daerah",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "berbeda-beda tetapi tetap satu jua",
+    "kunci_jawaban": "A",
     "pembahasan": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu jua. Semboyan ini menegaskan bahwa keberagaman suku, agama, ras, dan budaya justru menjadi kekayaan yang menyatu dalam satu kesatuan bangsa. Prinsip ini menolak upaya penyamarataan yang memaksa seluruh budaya menjadi sama."
   },
   {
@@ -143,13 +303,33 @@
     "hp": 20,
     "pertanyaan": "Kedudukan bahasa Indonesia sebagai bahasa negara diatur dalam UUD NRI Tahun 1945 pada...",
     "opsi": [
-      {"kunci": true, "teks": "Pasal 36", "skor": 5},
-      {"kunci": false, "teks": "Pasal 26", "skor": 0},
-      {"kunci": false, "teks": "Pasal 32", "skor": 0},
-      {"kunci": false, "teks": "Pasal 35", "skor": 0},
-      {"kunci": false, "teks": "Pasal 37", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "Pasal 36",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "Pasal 26",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "Pasal 32",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "Pasal 35",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "Pasal 37",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "Pasal 36",
+    "kunci_jawaban": "A",
     "pembahasan": "Pasal 36 UUD NRI Tahun 1945 menetapkan bahwa bahasa negara ialah bahasa Indonesia. Ketentuan ini memberikan dasar konstitusional bagi penggunaan bahasa Indonesia sebagai bahasa resmi kenegaraan. Hal ini berbeda dengan kedudukan sebagai bahasa persatuan yang berakar pada Sumpah Pemuda."
   },
   {
@@ -160,13 +340,33 @@
     "hp": 35,
     "pertanyaan": "Bahasa Indonesia sebagai alat pemersatu berbagai suku bangsa difungsikan dalam kedudukannya sebagai...",
     "opsi": [
-      {"kunci": true, "teks": "bahasa persatuan", "skor": 5},
-      {"kunci": false, "teks": "bahasa negara", "skor": 0},
-      {"kunci": false, "teks": "bahasa ibu", "skor": 0},
-      {"kunci": false, "teks": "bahasa resmi pemerintahan", "skor": 0},
-      {"kunci": false, "teks": "bahasa ilmu pengetahuan", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "bahasa persatuan",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "bahasa negara",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "bahasa ibu",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "bahasa resmi pemerintahan",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "bahasa ilmu pengetahuan",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "bahasa persatuan",
+    "kunci_jawaban": "A",
     "pembahasan": "Bahasa Indonesia berfungsi sebagai bahasa persatuan sejak diikrarkan dalam Sumpah Pemuda 1928, yang menyatukan berbagai suku. Adapun bahasa negara adalah kedudukan konstitusional sebagai bahasa resmi kenegaraan sebagaimana Pasal 36 UUD NRI 1945. Kedua kedudukan ini berbeda fungsi meski mengacu pada bahasa yang sama."
   },
   {
@@ -177,13 +377,33 @@
     "hp": 10,
     "pertanyaan": "Guru : Mengajar = Dokter : ...",
     "opsi": [
-      {"kunci": true, "teks": "Mengobati", "skor": 5},
-      {"kunci": false, "teks": "Rumah sakit", "skor": 0},
-      {"kunci": false, "teks": "Pasien", "skor": 0},
-      {"kunci": false, "teks": "Obat", "skor": 0},
-      {"kunci": false, "teks": "Stetoskop", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "Mengobati",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "Rumah sakit",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "Pasien",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "Obat",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "Stetoskop",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "Mengobati",
+    "kunci_jawaban": "A",
     "pembahasan": "Hubungan pada soal adalah profesi dengan kegiatan utamanya. Guru berkegiatan mengajar, sedangkan dokter berkegiatan mengobati. Pilihan lain (rumah sakit, pasien, obat, stetoskop) adalah hal yang berhubungan dengan dokter tetapi bukan kegiatan utama yang setara dengan mengajar."
   },
   {
@@ -194,13 +414,33 @@
     "hp": 20,
     "pertanyaan": "Provinsi : Gubernur = Kecamatan : ...",
     "opsi": [
-      {"kunci": true, "teks": "Camat", "skor": 5},
-      {"kunci": false, "teks": "Bupati", "skor": 0},
-      {"kunci": false, "teks": "Lurah", "skor": 0},
-      {"kunci": false, "teks": "Walikota", "skor": 0},
-      {"kunci": false, "teks": "Kepala Desa", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "Camat",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "Bupati",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "Lurah",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "Walikota",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "Kepala Desa",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "Camat",
+    "kunci_jawaban": "A",
     "pembahasan": "Hubungannya adalah wilayah administratif dengan kepala pemerintahannya. Provinsi dipimpin gubernur, sedangkan kecamatan dipimpin camat. Bupati memimpin kabupaten, walikota memimpin kota, lurah memimpin kelurahan, dan kepala desa memimpin desa."
   },
   {
@@ -211,13 +451,33 @@
     "hp": 10,
     "pertanyaan": "Diketahui: Tidak ada kucing yang dapat terbang. Semua burung dapat terbang. Kesimpulan yang sah adalah...",
     "opsi": [
-      {"kunci": true, "teks": "kucing bukan burung", "skor": 5},
-      {"kunci": false, "teks": "semua kucing adalah burung", "skor": 0},
-      {"kunci": false, "teks": "semua burung adalah kucing", "skor": 0},
-      {"kunci": false, "teks": "sebagian kucing dapat terbang", "skor": 0},
-      {"kunci": false, "teks": "sebagian burung tidak dapat terbang", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "kucing bukan burung",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "semua kucing adalah burung",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "semua burung adalah kucing",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "sebagian kucing dapat terbang",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "sebagian burung tidak dapat terbang",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "kucing bukan burung",
+    "kunci_jawaban": "A",
     "pembahasan": "Silogisme dengan premis 'tidak ada kucing yang dapat terbang' dan 'semua burung dapat terbang' menghasilkan kesimpulan bahwa kucing bukan burung. Jika kucing adalah burung, maka kucing pasti dapat terbang, yang bertentangan dengan premis pertama. Kesimpulan lain tidak didukung premis."
   },
   {
@@ -228,13 +488,33 @@
     "hp": 20,
     "pertanyaan": "Diketahui: Jika lulus ujian, maka diterima kerja. Andi tidak diterima kerja. Kesimpulan yang sah adalah...",
     "opsi": [
-      {"kunci": true, "teks": "Andi tidak lulus ujian", "skor": 5},
-      {"kunci": false, "teks": "Andi lulus ujian", "skor": 0},
-      {"kunci": false, "teks": "Andi diterima kerja", "skor": 0},
-      {"kunci": false, "teks": "Andi lulus ujian tetapi tidak diterima kerja", "skor": 0},
-      {"kunci": false, "teks": "Andi gagal karena tidak lulus ujian", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "Andi tidak lulus ujian",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "Andi lulus ujian",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "Andi diterima kerja",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "Andi lulus ujian tetapi tidak diterima kerja",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "Andi gagal karena tidak lulus ujian",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "Andi tidak lulus ujian",
+    "kunci_jawaban": "A",
     "pembahasan": "Pernyataan 'Jika P maka Q' dengan Q salah (tidak diterima kerja) menghasilkan kesimpulan P salah (tidak lulus ujian) melalui kaidah modus tollens. Ini adalah bentuk argumen yang sah. Opsi lain tidak selaras dengan kaidah logika tersebut."
   },
   {
@@ -245,13 +525,33 @@
     "hp": 20,
     "pertanyaan": "Empat orang P, Q, R, dan S berdiri dalam satu barisan menghadap ke depan. P berdiri di depan R. S berdiri di belakang Q. R berdiri tepat di depan Q. Siapa yang berdiri paling depan?",
     "opsi": [
-      {"kunci": true, "teks": "P", "skor": 5},
-      {"kunci": false, "teks": "Q", "skor": 0},
-      {"kunci": false, "teks": "R", "skor": 0},
-      {"kunci": false, "teks": "S", "skor": 0},
-      {"kunci": false, "teks": "Tidak dapat ditentukan", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "P",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "Q",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "R",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "S",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "Tidak dapat ditentukan",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "P",
+    "kunci_jawaban": "A",
     "pembahasan": "R berdiri tepat di depan Q, dan S berada di belakang Q, sehingga urutan dari depan ke belakang menjadi P, R, Q, S. Karena P berada di depan R, P adalah yang paling depan. Urutan ini memenuhi semua informasi yang diberikan."
   },
   {
@@ -262,13 +562,33 @@
     "hp": 10,
     "pertanyaan": "15% dari 240 adalah...",
     "opsi": [
-      {"kunci": true, "teks": "36", "skor": 5},
-      {"kunci": false, "teks": "40", "skor": 0},
-      {"kunci": false, "teks": "48", "skor": 0},
-      {"kunci": false, "teks": "32", "skor": 0},
-      {"kunci": false, "teks": "44", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "36",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "40",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "48",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "32",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "44",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "36",
+    "kunci_jawaban": "A",
     "pembahasan": "15% dari 240 dihitung dengan 15/100 dikali 240 = 0,15 × 240 = 36. Pilihan lain merupakan hasil dari perhitungan persentase yang berbeda. Operasi dasar ini menghasilkan 36."
   },
   {
@@ -279,13 +599,33 @@
     "hp": 20,
     "pertanyaan": "Lanjutkan deret: 2, 6, 12, 20, 30, ...",
     "opsi": [
-      {"kunci": true, "teks": "42", "skor": 5},
-      {"kunci": false, "teks": "39", "skor": 0},
-      {"kunci": false, "teks": "40", "skor": 0},
-      {"kunci": false, "teks": "44", "skor": 0},
-      {"kunci": false, "teks": "46", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "42",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "39",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "40",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "44",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "46",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "42",
+    "kunci_jawaban": "A",
     "pembahasan": "Selisih antar bilangan bertambah dua setiap langkah: 4, 6, 8, 10. Selisih berikutnya adalah 12, sehingga 30 + 12 = 42. Pola ini disebut deret dengan beda bertingkat."
   },
   {
@@ -296,13 +636,33 @@
     "hp": 20,
     "pertanyaan": "Perbandingan usia Andi dan Budi adalah 3 : 4. Jika jumlah usia mereka 35 tahun, maka usia Andi adalah...",
     "opsi": [
-      {"kunci": true, "teks": "15 tahun", "skor": 5},
-      {"kunci": false, "teks": "16 tahun", "skor": 0},
-      {"kunci": false, "teks": "18 tahun", "skor": 0},
-      {"kunci": false, "teks": "20 tahun", "skor": 0},
-      {"kunci": false, "teks": "21 tahun", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "15 tahun",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "16 tahun",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "18 tahun",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "20 tahun",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "21 tahun",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "15 tahun",
+    "kunci_jawaban": "A",
     "pembahasan": "Misalkan usia Andi 3x dan Budi 4x, maka 3x + 4x = 7x = 35, sehingga x = 5. Usia Andi adalah 3 × 5 = 15 tahun. Perbandingan menjaga proporsi berdasarkan jumlah total yang diberikan."
   },
   {
@@ -313,13 +673,33 @@
     "hp": 20,
     "pertanyaan": "Sebuah mobil menempuh 240 km dalam 3 jam. Jika kecepatannya ditambah 20 km/jam, berapa jarak yang ditempuh mobil tersebut dalam 2 jam?",
     "opsi": [
-      {"kunci": true, "teks": "200 km", "skor": 5},
-      {"kunci": false, "teks": "180 km", "skor": 0},
-      {"kunci": false, "teks": "220 km", "skor": 0},
-      {"kunci": false, "teks": "240 km", "skor": 0},
-      {"kunci": false, "teks": "160 km", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "200 km",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "180 km",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "220 km",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "240 km",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "160 km",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "200 km",
+    "kunci_jawaban": "A",
     "pembahasan": "Kecepatan awal = 240/3 = 80 km/jam. Setelah ditambah 20 menjadi 100 km/jam. Jarak dalam 2 jam = 100 × 2 = 200 km. Perhitungan memakai rumus jarak = kecepatan × waktu."
   },
   {
@@ -330,13 +710,33 @@
     "hp": 35,
     "pertanyaan": "Budi dapat menyelesaikan sebuah pekerjaan dalam 6 hari, sedangkan Candra dapat menyelesaikan pekerjaan yang sama dalam 12 hari. Jika mereka bekerja bersama, pekerjaan itu akan selesai dalam...",
     "opsi": [
-      {"kunci": true, "teks": "4 hari", "skor": 5},
-      {"kunci": false, "teks": "6 hari", "skor": 0},
-      {"kunci": false, "teks": "8 hari", "skor": 0},
-      {"kunci": false, "teks": "9 hari", "skor": 0},
-      {"kunci": false, "teks": "3 hari", "skor": 0}
+      {
+        "kunci": "A",
+        "teks": "4 hari",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "6 hari",
+        "skor": 0
+      },
+      {
+        "kunci": "C",
+        "teks": "8 hari",
+        "skor": 0
+      },
+      {
+        "kunci": "D",
+        "teks": "9 hari",
+        "skor": 0
+      },
+      {
+        "kunci": "E",
+        "teks": "3 hari",
+        "skor": 0
+      }
     ],
-    "kunci_jawaban": "4 hari",
+    "kunci_jawaban": "A",
     "pembahasan": "Kecepatan Budi = 1/6 pekerjaan per hari, dan Candra = 1/12 pekerjaan per hari. Kecepatan gabungan = 1/6 + 1/12 = 3/12 = 1/4 pekerjaan per hari. Dengan demikian waktu yang dibutuhkan = 1 ÷ (1/4) = 4 hari."
   },
   {
@@ -347,13 +747,33 @@
     "hp": 20,
     "pertanyaan": "Anda sedang melaksanakan tugas pelayanan saat jam istirahat. Seorang warga lanjut usia datang tampak lelah dan ingin mengurus dokumen yang mendesak. Sikap Anda adalah...",
     "opsi": [
-      {"kunci": false, "teks": "Menyuruh warga tersebut kembali lagi di jam kerja berikutnya", "skor": 1},
-      {"kunci": false, "teks": "Meminta warga menunggu di luar sampai jam kerja dimulai", "skor": 2},
-      {"kunci": false, "teks": "Melayani warga dengan baik meskipun sedang jam istirahat", "skor": 5},
-      {"kunci": false, "teks": "Menyuruh warga datang besok karena sudah di luar jam layanan", "skor": 1},
-      {"kunci": false, "teks": "Menyerahkan warga kepada rekan kerja lain tanpa bantuan", "skor": 3}
+      {
+        "kunci": "A",
+        "teks": "Menyuruh warga tersebut kembali lagi di jam kerja berikutnya",
+        "skor": 1
+      },
+      {
+        "kunci": "B",
+        "teks": "Meminta warga menunggu di luar sampai jam kerja dimulai",
+        "skor": 2
+      },
+      {
+        "kunci": "C",
+        "teks": "Melayani warga dengan baik meskipun sedang jam istirahat",
+        "skor": 5
+      },
+      {
+        "kunci": "D",
+        "teks": "Menyuruh warga datang besok karena sudah di luar jam layanan",
+        "skor": 1
+      },
+      {
+        "kunci": "E",
+        "teks": "Menyerahkan warga kepada rekan kerja lain tanpa bantuan",
+        "skor": 3
+      }
     ],
-    "kunci_jawaban": "Melayani warga dengan baik meskipun sedang jam istirahat",
+    "kunci_jawaban": "C",
     "pembahasan": "Melayani warga lanjut usia yang mendesak meski jam istirahat mencerminkan komitmen pelayanan publik dan empati. Penolakan atau penundaan yang tidak perlu tidak sesuai semangat melayani. Pilihan dengan skor 5 adalah yang paling mementingkan kepentingan warga."
   },
   {
@@ -364,13 +784,33 @@
     "hp": 35,
     "pertanyaan": "Seorang warga marah karena berkas pengajuannya tidak lengkap dan menyalahkan Anda. Sikap yang paling tepat adalah...",
     "opsi": [
-      {"kunci": false, "teks": "Menyalahkan warga karena tidak melengkapi berkas", "skor": 1},
-      {"kunci": false, "teks": "Diam saja dan menahan emosi tanpa menjelaskan apa pun", "skor": 2},
-      {"kunci": false, "teks": "Menjelaskan dengan sabar berkas yang kurang beserta solusinya", "skor": 5},
-      {"kunci": false, "teks": "Menolak melayani sampai berkas dinyatakan lengkap", "skor": 2},
-      {"kunci": false, "teks": "Meminta warga mengurus sendiri ke instansi lain", "skor": 1}
+      {
+        "kunci": "A",
+        "teks": "Menyalahkan warga karena tidak melengkapi berkas",
+        "skor": 1
+      },
+      {
+        "kunci": "B",
+        "teks": "Diam saja dan menahan emosi tanpa menjelaskan apa pun",
+        "skor": 2
+      },
+      {
+        "kunci": "C",
+        "teks": "Menjelaskan dengan sabar berkas yang kurang beserta solusinya",
+        "skor": 5
+      },
+      {
+        "kunci": "D",
+        "teks": "Menolak melayani sampai berkas dinyatakan lengkap",
+        "skor": 2
+      },
+      {
+        "kunci": "E",
+        "teks": "Meminta warga mengurus sendiri ke instansi lain",
+        "skor": 1
+      }
     ],
-    "kunci_jawaban": "Menjelaskan dengan sabar berkas yang kurang beserta solusinya",
+    "kunci_jawaban": "C",
     "pembahasan": "Menghadapi warga yang marah, penjelasan sabar dan solusi praktis adalah respon paling profesional. Menyalahkan atau menolak memperburuk situasi. Sikap menghindari konflik sambil tetap membantu adalah yang terbaik untuk pelayanan publik."
   },
   {
@@ -381,13 +821,33 @@
     "hp": 20,
     "pertanyaan": "Rekan Anda meminta bantuan menyelesaikan proyek bersama, sementara tugas Anda sendiri sedang menumpuk. Sikap yang paling tepat adalah...",
     "opsi": [
-      {"kunci": false, "teks": "Menolak total karena Anda terlalu sibuk", "skor": 1},
-      {"kunci": false, "teks": "Menerima tanpa memperhitungkan beban kerja Anda", "skor": 3},
-      {"kunci": false, "teks": "Berkoordinasi dengan atasan untuk mengatur prioritas agar keduanya terselesaikan", "skor": 5},
-      {"kunci": false, "teks": "Mengerjakan tugas rekan lebih dulu dan mengabaikan tugas sendiri", "skor": 2},
-      {"kunci": false, "teks": "Menyarankan rekan mencari bantuan orang lain", "skor": 2}
+      {
+        "kunci": "A",
+        "teks": "Menolak total karena Anda terlalu sibuk",
+        "skor": 1
+      },
+      {
+        "kunci": "B",
+        "teks": "Menerima tanpa memperhitungkan beban kerja Anda",
+        "skor": 3
+      },
+      {
+        "kunci": "C",
+        "teks": "Berkoordinasi dengan atasan untuk mengatur prioritas agar keduanya terselesaikan",
+        "skor": 5
+      },
+      {
+        "kunci": "D",
+        "teks": "Mengerjakan tugas rekan lebih dulu dan mengabaikan tugas sendiri",
+        "skor": 2
+      },
+      {
+        "kunci": "E",
+        "teks": "Menyarankan rekan mencari bantuan orang lain",
+        "skor": 2
+      }
     ],
-    "kunci_jawaban": "Berkoordinasi dengan atasan untuk mengatur prioritas agar keduanya terselesaikan",
+    "kunci_jawaban": "C",
     "pembahasan": "Berkoordinasi dengan atasan menunjukkan sikap profesional yang menyeimbangkan tanggung jawab sendiri dan gotong royong. Menolak atau mengabaikan tugas sendiri bukanlah jawaban terbaik. Kolaborasi yang terencana menjaga kualitas dan relasi kerja."
   },
   {
@@ -398,13 +858,33 @@
     "hp": 20,
     "pertanyaan": "Sebuah program lintas bagian memerlukan kerja sama Anda dengan bagian lain yang belum pernah berkomunikasi erat. Sikap Anda adalah...",
     "opsi": [
-      {"kunci": false, "teks": "Menolak bekerja sama karena bagian tersebut asing bagi Anda", "skor": 1},
-      {"kunci": false, "teks": "Bekerja sendiri tanpa berkomunikasi dengan bagian lain", "skor": 2},
-      {"kunci": false, "teks": "Menjalin komunikasi dan koordinasi antarbagian demi hasil terbaik", "skor": 5},
-      {"kunci": false, "teks": "Menunggu perintah tertulis sebelum menjalin komunikasi", "skor": 3},
-      {"kunci": false, "teks": "Menyerahkan seluruh pekerjaan kepada bagian lain", "skor": 2}
+      {
+        "kunci": "A",
+        "teks": "Menolak bekerja sama karena bagian tersebut asing bagi Anda",
+        "skor": 1
+      },
+      {
+        "kunci": "B",
+        "teks": "Bekerja sendiri tanpa berkomunikasi dengan bagian lain",
+        "skor": 2
+      },
+      {
+        "kunci": "C",
+        "teks": "Menjalin komunikasi dan koordinasi antarbagian demi hasil terbaik",
+        "skor": 5
+      },
+      {
+        "kunci": "D",
+        "teks": "Menunggu perintah tertulis sebelum menjalin komunikasi",
+        "skor": 3
+      },
+      {
+        "kunci": "E",
+        "teks": "Menyerahkan seluruh pekerjaan kepada bagian lain",
+        "skor": 2
+      }
     ],
-    "kunci_jawaban": "Menjalin komunikasi dan koordinasi antarbagian demi hasil terbaik",
+    "kunci_jawaban": "C",
     "pembahasan": "Kerja sama lintas bagian memerlukan komunikasi dan koordinasi yang terbuka. Sikap proaktif menjalin komunikasi mendukung keberhasilan program. Menolak atau bekerja sendiri menghambat tujuan bersama dan tidak profesional."
   },
   {
@@ -415,13 +895,33 @@
     "hp": 20,
     "pertanyaan": "Pada sebuah forum resmi, seorang rekan berbicara menggunakan bahasa daerah. Sikap yang paling tepat adalah...",
     "opsi": [
-      {"kunci": false, "teks": "Menegur rekan dengan keras di depan forum", "skor": 1},
-      {"kunci": false, "teks": "Ikut berbicara menggunakan bahasa daerah", "skor": 2},
-      {"kunci": false, "teks": "Mengingatkan dengan santun bahwa forum resmi menggunakan bahasa Indonesia", "skor": 5},
-      {"kunci": false, "teks": "Diam saja dan tidak menghiraukan", "skor": 2},
-      {"kunci": false, "teks": "Menertawakan ucapan rekan tersebut", "skor": 1}
+      {
+        "kunci": "A",
+        "teks": "Menegur rekan dengan keras di depan forum",
+        "skor": 1
+      },
+      {
+        "kunci": "B",
+        "teks": "Ikut berbicara menggunakan bahasa daerah",
+        "skor": 2
+      },
+      {
+        "kunci": "C",
+        "teks": "Mengingatkan dengan santun bahwa forum resmi menggunakan bahasa Indonesia",
+        "skor": 5
+      },
+      {
+        "kunci": "D",
+        "teks": "Diam saja dan tidak menghiraukan",
+        "skor": 2
+      },
+      {
+        "kunci": "E",
+        "teks": "Menertawakan ucapan rekan tersebut",
+        "skor": 1
+      }
     ],
-    "kunci_jawaban": "Mengingatkan dengan santun bahwa forum resmi menggunakan bahasa Indonesia",
+    "kunci_jawaban": "C",
     "pembahasan": "Dalam forum resmi, bahasa Indonesia adalah bahasa pengantar yang tepat. Mengingatkan dengan santun menjaga suasana profesional tanpa merendahkan. Menegur keras atau menertawakan dapat melukai perasaan dan tidak sesuai etika bermusyawarah."
   },
   {
@@ -432,13 +932,33 @@
     "hp": 20,
     "pertanyaan": "Di lingkungan kerja Anda terdapat rekan dengan keyakinan berbeda yang mengadakan acara keagamaan. Sikap Anda adalah...",
     "opsi": [
-      {"kunci": false, "teks": "Tidak menghadiri karena berbeda keyakinan", "skor": 1},
-      {"kunci": false, "teks": "Menghormati dan turut menjaga kondusivitas acara", "skor": 5},
-      {"kunci": false, "teks": "Mengkritik penyelenggaraan acara tersebut", "skor": 1},
-      {"kunci": false, "teks": "Hadir sebentar lalu meninggalkan acara", "skor": 3},
-      {"kunci": false, "teks": "Menolak membantu panitia karena berbeda keyakinan", "skor": 2}
+      {
+        "kunci": "A",
+        "teks": "Tidak menghadiri karena berbeda keyakinan",
+        "skor": 1
+      },
+      {
+        "kunci": "B",
+        "teks": "Menghormati dan turut menjaga kondusivitas acara",
+        "skor": 5
+      },
+      {
+        "kunci": "C",
+        "teks": "Mengkritik penyelenggaraan acara tersebut",
+        "skor": 1
+      },
+      {
+        "kunci": "D",
+        "teks": "Hadir sebentar lalu meninggalkan acara",
+        "skor": 3
+      },
+      {
+        "kunci": "E",
+        "teks": "Menolak membantu panitia karena berbeda keyakinan",
+        "skor": 2
+      }
     ],
-    "kunci_jawaban": "Menghormati dan turut menjaga kondusivitas acara",
+    "kunci_jawaban": "B",
     "pembahasan": "Toleransi beragama di tempat kerja diwujudkan dengan menghormati kegiatan keagamaan rekan. Menjaga kondusivitas mencerminkan penghargaan terhadap keberagaman. Sikap menolak atau mengkritik bertentangan dengan nilai sosial budaya yang inklusif."
   },
   {
@@ -449,13 +969,33 @@
     "hp": 20,
     "pertanyaan": "Anda harus mengirim dokumen penting melalui email kepada rekan. Sikap yang paling tepat adalah...",
     "opsi": [
-      {"kunci": false, "teks": "Mengirim tanpa proteksi agar lebih cepat", "skor": 1},
-      {"kunci": false, "teks": "Mengirim dengan lampiran terenkripsi dan memastikan alamat penerima tepat", "skor": 5},
-      {"kunci": false, "teks": "Mengirim melalui media sosial yang terbuka", "skor": 1},
-      {"kunci": false, "teks": "Mengirim setelah mengompres berkas tanpa proteksi", "skor": 2},
-      {"kunci": false, "teks": "Menanyakan format yang diinginkan penerima baru mengirim", "skor": 3}
+      {
+        "kunci": "A",
+        "teks": "Mengirim tanpa proteksi agar lebih cepat",
+        "skor": 1
+      },
+      {
+        "kunci": "B",
+        "teks": "Mengirim dengan lampiran terenkripsi dan memastikan alamat penerima tepat",
+        "skor": 5
+      },
+      {
+        "kunci": "C",
+        "teks": "Mengirim melalui media sosial yang terbuka",
+        "skor": 1
+      },
+      {
+        "kunci": "D",
+        "teks": "Mengirim setelah mengompres berkas tanpa proteksi",
+        "skor": 2
+      },
+      {
+        "kunci": "E",
+        "teks": "Menanyakan format yang diinginkan penerima baru mengirim",
+        "skor": 3
+      }
     ],
-    "kunci_jawaban": "Mengirim dengan lampiran terenkripsi dan memastikan alamat penerima tepat",
+    "kunci_jawaban": "B",
     "pembahasan": "Dokumen penting memerlukan pengamanan dan kehati-hatian pengiriman. Enkripsi dan verifikasi penerima mencegah kebocoran data. Mengirim lewat media terbuka atau tanpa proteksi membahayakan kerahasiaan informasi."
   },
   {
@@ -466,13 +1006,33 @@
     "hp": 20,
     "pertanyaan": "Menjelang tenggat pengumpulan laporan, Anda menemukan kesalahan kecil pada data. Sikap yang paling tepat adalah...",
     "opsi": [
-      {"kunci": false, "teks": "Mengabaikan karena sudah mendekati tenggat", "skor": 1},
-      {"kunci": false, "teks": "Memperbaiki kesalahan meskipun harus bekerja lembur demi kualitas", "skor": 5},
-      {"kunci": false, "teks": "Menyerahkan laporan apa adanya", "skor": 1},
-      {"kunci": false, "teks": "Meminta rekan menandatangani tanpa memeriksa ulang", "skor": 2},
-      {"kunci": false, "teks": "Menunda penyerahan tanpa memberi kabar kepada atasan", "skor": 1}
+      {
+        "kunci": "A",
+        "teks": "Mengabaikan karena sudah mendekati tenggat",
+        "skor": 1
+      },
+      {
+        "kunci": "B",
+        "teks": "Memperbaiki kesalahan meskipun harus bekerja lembur demi kualitas",
+        "skor": 5
+      },
+      {
+        "kunci": "C",
+        "teks": "Menyerahkan laporan apa adanya",
+        "skor": 1
+      },
+      {
+        "kunci": "D",
+        "teks": "Meminta rekan menandatangani tanpa memeriksa ulang",
+        "skor": 2
+      },
+      {
+        "kunci": "E",
+        "teks": "Menunda penyerahan tanpa memberi kabar kepada atasan",
+        "skor": 1
+      }
     ],
-    "kunci_jawaban": "Memperbaiki kesalahan meskipun harus bekerja lembur demi kualitas",
+    "kunci_jawaban": "B",
     "pembahasan": "Profesionalisme menuntut kualitas dan tanggung jawab atas hasil kerja. Memperbaiki kesalahan menunjukkan integritas meskipun membutuhkan usaha ekstra. Mengabaikan kesalahan atau menyerahkan tanpa perbaikan bertentangan dengan standar profesional."
   },
   {
@@ -483,13 +1043,33 @@
     "hp": 20,
     "pertanyaan": "Atasan meminta Anda melakukan tindakan yang bertentangan dengan prosedur yang berlaku. Sikap yang paling tepat adalah...",
     "opsi": [
-      {"kunci": false, "teks": "Menolak dengan sopan dan menjelaskan aturan yang berlaku", "skor": 5},
-      {"kunci": false, "teks": "Mengerjakan karena takut kepada atasan", "skor": 2},
-      {"kunci": false, "teks": "Mengikuti tanpa bertanya apa pun", "skor": 1},
-      {"kunci": false, "teks": "Mengerjakan diam-diam tanpa sepengetahuan siapa pun", "skor": 1},
-      {"kunci": false, "teks": "Melakukan setengah-setengah agar tidak terlihat menolak", "skor": 2}
+      {
+        "kunci": "A",
+        "teks": "Menolak dengan sopan dan menjelaskan aturan yang berlaku",
+        "skor": 5
+      },
+      {
+        "kunci": "B",
+        "teks": "Mengerjakan karena takut kepada atasan",
+        "skor": 2
+      },
+      {
+        "kunci": "C",
+        "teks": "Mengikuti tanpa bertanya apa pun",
+        "skor": 1
+      },
+      {
+        "kunci": "D",
+        "teks": "Mengerjakan diam-diam tanpa sepengetahuan siapa pun",
+        "skor": 1
+      },
+      {
+        "kunci": "E",
+        "teks": "Melakukan setengah-setengah agar tidak terlihat menolak",
+        "skor": 2
+      }
     ],
-    "kunci_jawaban": "Menolak dengan sopan dan menjelaskan aturan yang berlaku",
+    "kunci_jawaban": "A",
     "pembahasan": "Profesionalisme tidak menuntut kepatuhan buta. Menolak dengan sopan dan menjelaskan aturan menjaga kepatuhan pada regulasi sekaligus etika terhadap atasan. Melanggar prosedur karena takut tidak dapat dibenarkan meskipun berasal dari atasan."
   },
   {
@@ -500,13 +1080,33 @@
     "hp": 20,
     "pertanyaan": "Teman Anda menyebarkan informasi hoaks bernuansa ujaran kebencian di grup media sosial. Sikap yang paling tepat adalah...",
     "opsi": [
-      {"kunci": false, "teks": "Membagikan ulang informasi tersebut", "skor": 1},
-      {"kunci": false, "teks": "Melaporkan ke pihak berwenang dan mengingatkan bahaya hoaks", "skor": 5},
-      {"kunci": false, "teks": "Membalas dengan kemarahan di grup", "skor": 1},
-      {"kunci": false, "teks": "Diam saja dan tidak ambil pusing", "skor": 2},
-      {"kunci": false, "teks": "Menghapus pertemanan tanpa memberikan tanggapan apa pun", "skor": 3}
+      {
+        "kunci": "A",
+        "teks": "Membagikan ulang informasi tersebut",
+        "skor": 1
+      },
+      {
+        "kunci": "B",
+        "teks": "Melaporkan ke pihak berwenang dan mengingatkan bahaya hoaks",
+        "skor": 5
+      },
+      {
+        "kunci": "C",
+        "teks": "Membalas dengan kemarahan di grup",
+        "skor": 1
+      },
+      {
+        "kunci": "D",
+        "teks": "Diam saja dan tidak ambil pusing",
+        "skor": 2
+      },
+      {
+        "kunci": "E",
+        "teks": "Menghapus pertemanan tanpa memberikan tanggapan apa pun",
+        "skor": 3
+      }
     ],
-    "kunci_jawaban": "Melaporkan ke pihak berwenang dan mengingatkan bahaya hoaks",
+    "kunci_jawaban": "B",
     "pembahasan": "Hoaks dan ujaran kebencian dapat menimbulkan perpecahan, sehingga perlu dilaporkan dan diingatkan bahayanya. Sikap ini menunjang ketahanan nasional dan anti radikalisme. Membagikan ulang atau membalas dengan kemarahan justru memperluas penyebaran konten negatif."
   }
 ]
