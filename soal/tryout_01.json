@@ -3498,7 +3498,7 @@
    {
     "kunci": "C",
     "teks": "Menutup-nutupi agar tidak dianggap ceroboh",
-    "skor": 3
+    "skor": 2
    },
    {
     "kunci": "D",
@@ -3646,7 +3646,7 @@
    {
     "kunci": "C",
     "teks": "Menyalin laporan periode sebelumnya dengan mengubah tanggal",
-    "skor": 3
+    "skor": 1
    },
    {
     "kunci": "D",
