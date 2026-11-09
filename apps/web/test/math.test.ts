@@ -7,7 +7,7 @@ import {
   levelFromXp,
   tkpDamage,
   xpForResult,
-} from "../lib/math.ts";
+} from "../lib/math";
 
 // Kombo
 assert.equal(comboMultiplier(1), 1.0);
