@@ -1,4 +1,21 @@
 {
   "default": "cpns",
-  "tracks": ["cpns"]
+  "tracks": [
+    {
+      "slug": "cpns",
+      "nama": "CPNS",
+      "tagline": "CPNS — Perjalanan Menuju NIP",
+      "deskripsi": "Latihan soal SKD CPNS bergaya JRPG: TWK, TIU, TKP, try out 110 soal, dan pemetaan formasi CPNS 2024 dari data resmi.",
+      "status": "live",
+      "chips": ["Cek Formasi 8.401", "Try Out SKD ala JRPG", "Tracker Formasi"]
+    },
+    {
+      "slug": "inggris",
+      "nama": "Bahasa Inggris",
+      "tagline": "Tes Bahasa Inggris — IELTS/PTE/TOEFL",
+      "deskripsi": "Persiapan tes bahasa Inggris internasional IELTS, PTE, dan TOEFL dalam satu dunia belajar.",
+      "status": "segera",
+      "chips": []
+    }
+  ]
 }
