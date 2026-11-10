@@ -10,6 +10,7 @@
     "test": "tsx test/math.test.ts && tsx test/battle.test.ts && tsx test/matcher.test.ts && tsx test/tracker.test.ts && tsx test/sync.test.ts && tsx test/music.test.ts && tsx test/results.test.ts && tsx test/quests.test.ts && tsx test/analytics.test.ts"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "next": "^15.3.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"
