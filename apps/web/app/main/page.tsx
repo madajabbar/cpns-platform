@@ -320,12 +320,31 @@ export default function Home() {
             flexWrap: "wrap",
           }}
         >
-          <div>
-            <div style={{ display: "flex", alignItems: "center", gap: 8, fontSize: "15px", fontWeight: 800, letterSpacing: ".3px", color: "#1c2333" }}>
-              <img src="/art/vidya-icon.png" alt="" style={{ width: 26, height: 26, borderRadius: 7, display: "block" }} />
-              {PRODUCT_NAME}
+          <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
+            <img
+              src="/art/heroine.jpg"
+              alt=""
+              loading="lazy"
+              width="46"
+              height="46"
+              style={{
+                width: 46,
+                height: 46,
+                borderRadius: "50%",
+                objectFit: "cover",
+                objectPosition: "center 25%",
+                border: `2px solid ${C.border}`,
+                boxShadow: "0 2px 8px rgba(0,0,0,.12)",
+                flex: "none",
+              }}
+            />
+            <div>
+              <div style={{ display: "flex", alignItems: "center", gap: 8, fontSize: "15px", fontWeight: 800, letterSpacing: ".3px", color: "#1c2333" }}>
+                <img src="/art/vidya-icon.png" alt="" style={{ width: 26, height: 26, borderRadius: 7, display: "block" }} />
+                {PRODUCT_NAME}
+              </div>
+              <div style={{ color: C.sub, fontSize: "13px" }}>Selamat datang, {name}</div>
             </div>
-            <div style={{ color: C.sub, fontSize: "13px" }}>Selamat datang, {name}</div>
           </div>
           <div
             style={{
