@@ -19,6 +19,13 @@ import type { Question } from "./questions.data";
  * Auth wajib; gerbang kuota/entitlement dijalankan di service SEBELUM soal
  * dikirim. Manipulasi localStorage tidak pernah terbaca di sini.
  */
+
+// Payload yang disajikan ke klien: TANPA kunci jawaban, pembahasan, dan skor
+// opsi. Skor hanya diungkap lewat POST /battle/check (sumber kebenaran server)
+// — skor opsi pre-jawaban adalah kunci yang bocor (D-SIT-7).
+type ServeQuestion = Omit<Question, 'kunci_jawaban' | 'pembahasan' | 'opsi'> & {
+  opsi: Omit<Question['opsi'][number], 'skor'>[];
+};
 @Controller("battle")
 @UseGuards(JwtAuthGuard)
 export class BattleController {
@@ -33,12 +40,14 @@ export class BattleController {
     @Query("tryout") tryout?: string,
     @Query("track") track?: string,
     @Query("qids") qids?: string,
-  ): Promise<Question[]> {
+  ): Promise<ServeQuestion[]> {
     const ids = qids ? qids.split(",").map((s) => s.trim()).filter(Boolean) : undefined;
     const qs = await this.battle.serve(req.user.sub, track, { mode, subtes, topik, tryout, qids: ids });
-    // JANGAN kirim kunci jawaban / pembahasan ke browser. Klien menilai per
-    // jawaban lewat POST /battle/check (sumber kebenaran server, gated).
-    return qs.map(({ kunci_jawaban, pembahasan, ...safe }) => safe as Question);
+    // JANGAN kirim kunci/pembahasan/skor opsi — penilaian hanya via POST /battle/check.
+    return qs.map(({ kunci_jawaban, pembahasan, opsi, ...safe }) => ({
+      ...safe,
+      opsi: opsi.map(({ skor, ...opt }) => opt),
+    }));
   }
 
   @Post("check")

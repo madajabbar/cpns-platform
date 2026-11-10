@@ -11,8 +11,8 @@ function mkQ(id: string, subtes: Subtes, score: number): Question {
     hp: 10,
     pertanyaan: `Q ${id}`,
     opsi: [
-      { kunci: "A", teks: "benar", skor: score },
-      { kunci: "B", teks: "salah", skor: 0 },
+      { kunci: "A", teks: "benar" },
+      { kunci: "B", teks: "salah" },
     ],
     kunci_jawaban: "A",
     pembahasan: "p",
@@ -21,7 +21,8 @@ function mkQ(id: string, subtes: Subtes, score: number): Question {
 
 function run(subtes: Subtes, scores: number[]) {
   const questions = scores.map((s, i) => mkQ(`${subtes}-${i}`, subtes, s));
-  const answered = questions.map((q) => ({ q, chosen: "A", correct: true }));
+  // skor jawaban dari POST /battle/check (sumber kebenaran server).
+  const answered = questions.map((q, i) => ({ q, chosen: "A", correct: true, skor: scores[i] }));
   return buildResult("boss", questions, answered);
 }
 

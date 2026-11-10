@@ -95,7 +95,6 @@ export default function BattleRoom({
   const [checking, setChecking] = useState<string | null>(null);
   const [err, setErr] = useState<string | null>(null);
   const [hidden, setHidden] = useState<string[]>([]);
-  const [hintBest, setHintBest] = useState<string | null>(null);
   const [hintUsed, setHintUsed] = useState(false);
   const [flash, setFlash] = useState<"player" | "enemy" | null>(null);
   const [attackAnim, setAttackAnim] = useState<"player" | "enemy" | null>(null);
@@ -356,7 +355,6 @@ export default function BattleRoom({
     window.setTimeout(() => {
       setIdx((i) => i + 1);
       setHidden([]);
-      setHintBest(null);
       setHintUsed(false);
       setFlash(null);
       setAttackAnim(null);
@@ -370,14 +368,11 @@ export default function BattleRoom({
     sound.sfx("skill");
     setSkills((s) => ({ ...s, petunjuk: s.petunjuk - 1 }));
     setHintUsed(true);
-    if (current.subtes === "TKP") {
-      const best = current.opsi.reduce((a, b) => (b.skor > a.skor ? b : a));
-      setHintBest(best.kunci);
-    } else {
-      const wrong = current.opsi.map((o) => o.kunci).filter((k) => k !== current.kunci_jawaban);
-      const shuffled = [...wrong].sort(() => Math.random() - 0.5).slice(0, 2);
-      setHidden(shuffled);
-    }
+    // Petunjuk: sembunyikan 2 opsi acak. Tidak memakai skor/kunci opsi
+    // (keduanya tidak lagi dipertontonkan server — D-SIT-7).
+    const opts = current.opsi.map((o) => o.kunci);
+    const shuffled = [...opts].sort(() => Math.random() - 0.5).slice(0, 2);
+    setHidden(shuffled);
   }
 
   function usePerisai() {
@@ -494,12 +489,11 @@ export default function BattleRoom({
               <div className="opsi">
                 {current.opsi.map((o) => {
                   const hid = hidden.includes(o.kunci);
-                  const best = hintUsed && enemySubtes === "TKP" && o.kunci === hintBest;
                   const busyNow = checking === o.kunci;
                   return (
                     <button
                       key={o.kunci}
-                      className={`opt ${hid ? "hid" : ""} ${best ? "best" : ""}`}
+                      className={`opt ${hid ? "hid" : ""}`}
                       disabled={hid || checking !== null}
                       onClick={() => answer(o.kunci)}
                     >

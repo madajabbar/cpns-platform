@@ -15,7 +15,6 @@ export const SUBTES_PER_TRACK: Record<string, readonly Subtes[]> = {
 export interface Option {
   kunci: string;
   teks: string;
-  skor: number;
 }
 
 export interface Question {
