@@ -63,12 +63,31 @@ jobs:
           echo "API tidak sehat dalam 30s" >&2
           exit 1
 
-      - name: Record success tag
+      - name: Probe rute nyata (leaderboard)
         if: steps.health.outputs.health == 'ok'
+        id: routes
+        run: |
+          ok=1
+          for i in $(seq 1 10); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' http://localhost:3001/leaderboard || true)
+            if [ "$code" = "200" ]; then ok=0; break; fi
+            sleep 1
+          done
+          if [ "$ok" = "0" ]; then
+            echo "routes=ok" >> "$GITHUB_OUTPUT"
+            echo "Leaderboard OK setelah ${i}x1s"
+          else
+            echo "routes=fail" >> "$GITHUB_OUTPUT"
+            echo "Leaderboard tidak 200 (terakhir $code)" >&2
+            exit 1
+          fi
+
+      - name: Record success tag
+        if: steps.health.outputs.health == 'ok' && steps.routes.outputs.routes == 'ok'
         run: echo "${{ steps.tag.outputs.tag }}" > "$STATE_FILE"
 
-      - name: Rollback (health gagal)
-        if: ${{ always() && steps.health.outputs.health != 'ok' }}
+      - name: Rollback (health/probe gagal)
+        if: ${{ always() && (steps.health.outputs.health != 'ok' || steps.routes.outputs.routes != 'ok') }}
         run: |
           cd "${{ github.workspace }}"
           if [ -f "$STATE_FILE" ]; then
