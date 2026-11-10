@@ -1,0 +1,111 @@
+import assert from "node:assert";
+import { readFileSync } from "node:fs";
+import {
+  normalizeJurusan,
+  findProdi,
+  matchFormasi,
+  jenjangMatches,
+  labelJenjang,
+  estimasiPeluang,
+  type FormasiRow,
+  type Prodi,
+} from "../lib/matcher";
+
+const seed = JSON.parse(
+  readFileSync(new URL("../data/formasi_2024_seed.json", import.meta.url), "utf8"),
+) as FormasiRow[];
+const taxonomy = JSON.parse(
+  readFileSync(new URL("../data/jurusan_taxonomy.json", import.meta.url), "utf8"),
+) as Prodi[];
+const idx = new Map(taxonomy.map((p) => [p.id, p]));
+
+// --- normalizeJurusan ---
+assert.equal(normalizeJurusan("s1 sistem komputer"), "sistem komputer");
+assert.equal(normalizeJurusan("Sistem Komputer"), "sistem komputer");
+assert.equal(normalizeJurusan("S-1 SISTEM KOMPUTER"), "sistem komputer");
+assert.equal(normalizeJurusan("D-III KEHUTANAN"), "kehutanan");
+assert.equal(normalizeJurusan("  S-2   ILMU KOMPUTER  "), "ilmu komputer");
+
+// --- findProdi ---
+const p1 = findProdi(taxonomy, "Sistem Komputer");
+assert.ok(p1, "prodi Sistem Komputer harus ditemukan");
+assert.equal(p1!.id, "sistem-komputer");
+const p2 = findProdi(taxonomy, "s1 sistem komputer");
+assert.ok(p2);
+assert.equal(p2!.id, p1!.id, "awalan s1 menghasilkan prodi sama");
+assert.equal(findProdi(taxonomy, "xyz-tidak-ada"), null);
+
+// --- matchFormasi: Sistem Komputer ---
+function fmt(q: string) {
+  const prodi = findProdi(taxonomy, q);
+  assert.ok(prodi, `prodi untuk '${q}' harus ditemukan`);
+  return matchFormasi(seed, idx, prodi!, "Semua");
+}
+
+const r = fmt("Sistem Komputer");
+assert.ok(r.prodi);
+
+// Exact TIDAK kosong & semua memuat formasi yang raw-nya menyebut Sistem Komputer
+assert.ok(r.groups.Exact.items.length > 0, "kelompok Exact tidak boleh kosong");
+for (const it of r.groups.Exact.items) {
+  assert.ok(
+    it.row.kualifikasi_normalized.includes("sistem-komputer"),
+    "setiap Exact memuat id prodi",
+  );
+  assert.ok(
+    (it.row.kualifikasi_raw || "").toLowerCase().includes("sistem komputer"),
+    "raw menyebut Sistem Komputer",
+  );
+}
+
+// Terurut kuota terbesar dulu
+const sorted = (arr: { row: { kuota: number } }[]) => {
+  for (let i = 1; i < arr.length; i++) {
+    assert.ok(arr[i - 1].row.kuota >= arr[i].row.kuota, "urut kuota menurun");
+  }
+};
+sorted(r.groups.Exact.items);
+sorted(r.groups.Rumpun.items);
+
+// Rumpun memuat formasi berkualifikasi Teknik Informatika / Ilmu Komputer
+assert.ok(r.groups.Rumpun.items.length > 0, "kelompok Rumpun tidak boleh kosong");
+const hasTIorIK = r.groups.Rumpun.items.some((it) =>
+  it.row.kualifikasi_normalized.includes("teknik-informatika") ||
+  it.row.kualifikasi_normalized.includes("ilmu-komputer"),
+);
+assert.ok(hasTIorIK, "rumpun memuat Teknik Informatika / Ilmu Komputer");
+
+// input 's1 sistem komputer' hasil sama
+assert.deepStrictEqual(fmt("s1 sistem komputer"), r, "awalan tidak mengubah hasil");
+
+// --- jenjang ---
+assert.equal(jenjangMatches("", "S1"), true, "jenjang kosong selalu tampil");
+assert.equal(jenjangMatches("D-III", "D3"), true);
+assert.equal(jenjangMatches("D-III", "S1"), false);
+assert.equal(jenjangMatches("S-1", "S1"), true);
+assert.equal(jenjangMatches("S-2; SMA", "SMA"), true);
+assert.equal(jenjangMatches("S-2; SMA", "S2"), true);
+assert.equal(jenjangMatches("SPESIALIS/DOKTER", "S2"), false);
+assert.equal(labelJenjang({ jenjang: "" }), "Khusus/Spesialis");
+assert.equal(labelJenjang({ jenjang: "S-1" }), "S-1");
+
+// --- estimasi peluang ---
+const mkRow = (q: number, n: number): FormasiRow =>
+  ({
+    id: "x",
+    instansi: "I",
+    unit_penempatan: "",
+    jabatan: "",
+    jenis_jabatan: "",
+    kuota: q,
+    jenjang: "S-1",
+    kualifikasi_raw: "raw",
+    kualifikasi_normalized: Array(n).fill("x"),
+    lokasi: "",
+    sumber_url: "",
+  }) as FormasiRow;
+assert.equal(estimasiPeluang(mkRow(60, 1), "Exact").peluang, "Tinggi");
+assert.equal(estimasiPeluang(mkRow(50, 1), "Terbuka").peluang, "Sedang");
+assert.equal(estimasiPeluang(mkRow(1, 20), "Exact").peluang, "Rendah");
+
+console.log("matcher.test: ALL PASS");

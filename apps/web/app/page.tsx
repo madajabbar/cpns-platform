@@ -226,6 +226,10 @@ export default function Home() {
             <BattleButton label="Mulai Try Out #1" href="/battle?mode=boss" />
           </Node>
 
+          <Node title="Gerbang Formasi" subtitle="Cocokkan jurusan dengan formasi CPNS 2024">
+            <BattleButton label="Buka Peta Formasi" href="/formasi" />
+          </Node>
+
           <Node title="Kamp Perbaikan" subtitle="Ulangi soal yang masih salah">
             <BattleButton
               label="Masuk Kamp Perbaikan"
