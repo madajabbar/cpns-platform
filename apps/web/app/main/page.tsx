@@ -10,7 +10,10 @@ import { PRODUCT_NAME } from "../../lib/brand";
 import ProgressBar from "../../components/ProgressBar";
 import AuthBar from "../../components/AuthBar";
 import KakNaraDialog from "../../components/KakNaraDialog";
+import TravelOverlay from "../../components/TravelOverlay";
 import { sound } from "../../lib/sound";
+import { currentQuests } from "../../lib/quests";
+import { TOWERS, floorAvailable, type Floor } from "../../lib/towers";
 
 const AMBANG: Record<Subtes, number> = {
   TWK: AMBANG_TWK,
@@ -144,11 +147,12 @@ function Node({ title, subtitle, children }: { title: string; subtitle: string; 
   );
 }
 
-function BattleButton({ label, href, disabled, badge }: {
+function BattleButton({ label, href, disabled, badge, onNavigate }: {
   label: string;
   href: string;
   disabled?: boolean;
   badge?: string;
+  onNavigate?: (href: string) => void;
 }) {
   const box: React.CSSProperties = {
     display: "block",
@@ -163,16 +167,69 @@ function BattleButton({ label, href, disabled, badge }: {
     cursor: disabled ? "not-allowed" : "pointer",
     marginBottom: 8,
     border: "none",
+    fontFamily: "inherit",
   };
   const inner = disabled ? (
     <span>{label} · {badge}</span>
   ) : (
     <span>{label} {badge ? <span style={{ opacity: .85 }}>· {badge}</span> : null}</span>
   );
-  return disabled ? (
-    <button style={box} disabled>{inner}</button>
-  ) : (
-    <Link href={href} style={box}>{inner}</Link>
+  if (disabled) return <button style={box} disabled>{inner}</button>;
+  if (onNavigate) return <button style={box} onClick={() => onNavigate(href)}>{inner}</button>;
+  return <Link href={href} style={box}>{inner}</Link>;
+}
+
+function FloorList({ subtes, floors, onNavigate }: { subtes: Subtes; floors: Floor[]; onNavigate: (href: string) => void }) {
+  return (
+    <div style={{ marginTop: 4 }}>
+      {floors.map((f) => {
+        const avail = floorAvailable(f);
+        return (
+          <div
+            key={f.key}
+            style={{
+              display: "flex",
+              justifyContent: "space-between",
+              alignItems: "center",
+              fontSize: 13,
+              padding: "7px 2px",
+              borderTop: `1px solid ${C.border}`,
+              gap: 8,
+            }}
+          >
+            <span style={{ color: C.text }}>
+              {f.nama}
+              <span style={{ color: C.sub, fontSize: 11, marginLeft: 8 }}>
+                {f.musuh}
+              </span>
+            </span>
+            {avail ? (
+              <button
+                onClick={() => onNavigate(`/battle?mode=drill&subtes=${subtes}&topik=${f.key}`)}
+                style={{
+                  background: C.card,
+                  color: C.accent,
+                  border: `1px solid ${C.accent}`,
+                  borderRadius: 9,
+                  padding: "5px 12px",
+                  fontSize: 12,
+                  fontWeight: 700,
+                  cursor: "pointer",
+                  fontFamily: "inherit",
+                  whiteSpace: "nowrap",
+                }}
+              >
+                Latih
+              </button>
+            ) : (
+              <span style={{ color: C.sub, fontSize: 11, fontStyle: "italic", textAlign: "right" }}>
+                soal lantai ini sedang disiapkan
+              </span>
+            )}
+          </div>
+        );
+      })}
+    </div>
   );
 }
 
@@ -183,6 +240,33 @@ export default function Home() {
   const name = p.name || DEFAULT_PROGRESS.name;
   const router = useRouter();
   const [dialog, setDialog] = useState<null | "chapter1" | "boss">(null);
+  const [travel, setTravel] = useState<{ href: string; label: string; sublabel?: string } | null>(null);
+
+  // Transisi perjalanan saat pindah node/bab.
+  function go(href: string) {
+    let label = "Berangkat";
+    let sublabel: string | undefined;
+    if (href.includes("mode=boss")) {
+      label = "Menuju puncak";
+      sublabel = "Pertempuran bos";
+    } else if (href.includes("mode=remedial")) {
+      label = "Menuju Kamp Perbaikan";
+      sublabel = "Ulangi yang salah";
+    } else if (href.includes("mode=drill") && href.includes("topik=")) {
+      label = "Menanjak lantai";
+      sublabel = "Drill terfokus";
+    } else if (href.includes("mode=drill")) {
+      label = "Memasuki menara";
+      sublabel = "Drill";
+    } else if (href.startsWith("/formasi")) {
+      label = "Membuka peta formasi";
+    }
+    setTravel({ href, label, sublabel });
+    window.setTimeout(() => {
+      setTravel(null);
+      router.push(href);
+    }, 900);
+  }
 
   // BGM peta/landing
   useEffect(() => {
@@ -211,7 +295,7 @@ export default function Home() {
         /* abaikan */
       }
     } else if (kind === "boss") {
-      router.push("/battle?mode=boss");
+      go("/battle?mode=boss");
     }
   }
 
@@ -274,6 +358,23 @@ export default function Home() {
           <Stat label="Streak" value={`${p.streak}🔥`} />
         </div>
 
+        {/* Misi harian */}
+        <div style={{ ...card, marginBottom: 16 }}>
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: 10 }}>
+            <div style={{ fontSize: "15px", fontWeight: 700, color: C.text }}>Misi Harian</div>
+            <div style={{ fontSize: "12px", color: C.sub }}>reset tiap hari</div>
+          </div>
+          {currentQuests(p.quests).missions.map((m) => (
+            <div key={m.kind} style={{ marginBottom: 10 }}>
+              <div style={{ display: "flex", justifyContent: "space-between", fontSize: "13px", marginBottom: 5 }}>
+                <span style={{ color: C.text }}>{m.label}</span>
+                <span style={{ color: C.sub }}>{m.done ? "✓ tuntas" : `${m.progress} / ${m.target}`}</span>
+              </div>
+              <ProgressBar value={m.progress} max={m.target} color={m.done ? C.green : C.accent} />
+            </div>
+          ))}
+        </div>
+
         {/* Gerbang */}
         <GerbangCard boss={p.lastBoss} />
 
@@ -285,10 +386,23 @@ export default function Home() {
             </div>
           </Node>
 
-          <Node title="Tiga Menara SKD" subtitle="Pilih menara untuk berlatih (10 soal)">
-            <BattleButton label="Menara TWK" href="/battle?mode=drill&subtes=TWK" />
-            <BattleButton label="Menara TIU" href="/battle?mode=drill&subtes=TIU" />
-            <BattleButton label="Menara TKP" href="/battle?mode=drill&subtes=TKP" />
+          <Node title="Tiga Menara SKD" subtitle="Pilih lantai untuk drill terfokus">
+            {SUBTES_LIST.map((st) => {
+              const tw = TOWERS.find((t) => t.subtes === st);
+              if (!tw) return null;
+              return (
+                <div key={st} style={{ marginBottom: 18 }}>
+                  <div style={{ fontWeight: 700, color: C.text, fontSize: 14, marginBottom: 6 }}>
+                    {tw.nama}
+                    <span style={{ color: C.sub, fontSize: 12, fontWeight: 400, marginLeft: 8 }}>
+                      {tw.tagline}
+                    </span>
+                  </div>
+                  <BattleButton label={`Drill ${st} · semua lantai`} href={`/battle?mode=drill&subtes=${st}`} onNavigate={go} />
+                  <FloorList subtes={st} floors={tw.floors} onNavigate={go} />
+                </div>
+              );
+            })}
           </Node>
 
           <Node title="Bos Besar" subtitle="Try Out #1 · 110 soal · 100 menit">
@@ -315,7 +429,7 @@ export default function Home() {
           </Node>
 
           <Node title="Gerbang Formasi" subtitle="Cocokkan jurusan dengan formasi CPNS 2024">
-            <BattleButton label="Buka Peta Formasi" href="/formasi" />
+            <BattleButton label="Buka Peta Formasi" href="/formasi" onNavigate={go} />
           </Node>
 
           <Node title="Kamp Perbaikan" subtitle="Ulangi soal yang masih salah">
@@ -324,6 +438,7 @@ export default function Home() {
               href="/battle?mode=remedial"
               disabled={remedialCount === 0}
               badge={`${remedialCount} soal`}
+              onNavigate={go}
             />
             {remedialCount === 0 ? (
               <div style={{ fontSize: "12px", color: C.sub }}>
@@ -340,6 +455,7 @@ export default function Home() {
       {dialog === "boss" && (
         <KakNaraDialog lines={BOSS_LINES} onDone={handleDialogDone} />
       )}
+      {travel && <TravelOverlay label={travel.label} sublabel={travel.sublabel} />}
     </main>
   );
 }

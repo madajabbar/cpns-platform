@@ -8,7 +8,7 @@
 import { buildTrack, freq } from "./music";
 
 export type TrackId = "map" | "battle" | "boss";
-export type SfxName = "select" | "hit" | "hurt" | "skill" | "blip" | "unlock";
+export type SfxName = "select" | "hit" | "hurt" | "skill" | "blip" | "unlock" | "gate";
 export type JingleName = "victory" | "defeat" | "levelup";
 
 interface Prefs {
@@ -34,6 +34,8 @@ const SFX: Record<SfxName, NoteDef> = {
   skill: { f: 300, fEnd: 900, dur: 0.3, type: "sine", gain: 0.2 },
   blip: { f: 1200, dur: 0.04, type: "square", gain: 0.12 },
   unlock: { f: 660, fEnd: 990, dur: 0.25, type: "triangle", gain: 0.25 },
+  // bunyi gerbang perjalanan: deru naik pendek
+  gate: { f: 170, fEnd: 520, dur: 0.38, type: "triangle", gain: 0.2 },
 };
 
 const JINGLE: Record<JingleName, { delay: number; f: number; dur: number; type: OscillatorType; gain: number }[]> = {

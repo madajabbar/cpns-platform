@@ -15,6 +15,7 @@ export default async function Page({
   const subtes = (
     Array.isArray(sp.subtes) ? sp.subtes[0] : sp.subtes ?? "TWK"
   ) as Subtes;
+  const topikKey = Array.isArray(sp.topik) ? sp.topik[0] : sp.topik;
 
-  return <BattleStart mode={mode} subtes={subtes} />;
+  return <BattleStart mode={mode} subtes={subtes} topikKey={topikKey} />;
 }

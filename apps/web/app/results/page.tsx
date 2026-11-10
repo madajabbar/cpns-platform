@@ -17,6 +17,7 @@ import ProgressBar from "../../components/ProgressBar";
 import KakNaraDialog from "../../components/KakNaraDialog";
 import { sound } from "../../lib/sound";
 import { isVictory, didLevelUp } from "../../lib/results";
+import { currentQuests, applyBattleToQuests } from "../../lib/quests";
 
 const AMBANG: Record<Subtes, number> = {
   TWK: AMBANG_TWK,
@@ -48,6 +49,7 @@ export default function Results() {
   const [result, setResult] = useState<BattleResult | null>(null);
   const [loaded, setLoaded] = useState(false);
   const [levelUp, setLevelUp] = useState(false);
+  const [bonusMisi, setBonusMisi] = useState(0);
   const [prevLevel, setPrevLevel] = useState(1);
   const [newLevel, setNewLevel] = useState(1);
   const [afterBattle, setAfterBattle] = useState(false);
@@ -79,16 +81,22 @@ export default function Results() {
     let p = loadProgress();
     const prevLevel = levelOf(p);
     p = markActive(p);
-    p = addXp(p, r.xp);
+    // misi harian: catat progres + bonus XP kosmetik level
+    const qs = currentQuests(p.quests);
+    const { quests, bonusXp } = applyBattleToQuests(qs, r);
+    p = { ...p, quests };
+    const gained = r.xp + bonusXp;
+    p = addXp(p, gained);
     p = recordWrong(p, r.answered.filter((a) => !a.correct).map((a) => a.q.id));
     if (r.mode === "boss") p = { ...p, lastBoss: r };
     if (r.mode === "remedial") p = clearWrong(p, r.questions.map((q) => q.id));
     saveProgress(p);
 
-    const up = didLevelUp(prevLevel, prevLevel + r.xp);
+    const up = didLevelUp(prevLevel, prevLevel + gained);
     setPrevLevel(prevLevel);
     setNewLevel(levelOf(p));
     setLevelUp(up);
+    setBonusMisi(bonusXp);
     setResult(r);
     setLoaded(true);
     done.current = true;
@@ -192,6 +200,11 @@ export default function Results() {
             <div className="jr-stat-label">XP Diperoleh</div>
           </div>
         </div>
+        {bonusMisi > 0 && (
+          <div style={{ textAlign: "center", fontSize: 12, color: "#d9b45b", marginTop: -6, marginBottom: 12 }}>
+            +{bonusMisi} XP bonus misi harian
+          </div>
+        )}
 
         {/* Level */}
         <div className="jr-card jr-level">
