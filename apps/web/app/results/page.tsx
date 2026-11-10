@@ -19,6 +19,7 @@ import { sound } from "../../lib/sound";
 import { isVictory, didLevelUp } from "../../lib/results";
 import { recordAnswers } from "../../lib/analytics";
 import { currentQuests, applyBattleToQuests } from "../../lib/quests";
+import { useEntitlement } from "../../lib/entitlement";
 
 const AMBANG: Record<Subtes, number> = {
   TWK: AMBANG_TWK,
@@ -42,6 +43,11 @@ function titleFor(result: { mode: string; tryoutId?: number }): string {
   return TITLE[result.mode] ?? "Hasil";
 }
 
+function teaser(text: string): string {
+  const t = (text || "").trim();
+  return t.length > 120 ? t.slice(0, 120) + "…" : t;
+}
+
 const FIRST_LINES_WIN = [
   "Pertempuran pertamamu usai — dan kau berdiri tegak!",
   "Terus asah tiap gerbang; lawan makin kuat.",
@@ -54,6 +60,8 @@ const FIRST_LINES_LOSE = [
 ];
 
 export default function Results() {
+  const ent = useEntitlement();
+  const fullDiscussion = ent.level !== "none";
   const [result, setResult] = useState<BattleResult | null>(null);
   const [loaded, setLoaded] = useState(false);
   const [levelUp, setLevelUp] = useState(false);
@@ -274,8 +282,23 @@ export default function Results() {
                 Kunci: <b style={{ color: "#5fd68a" }}>{correctLetter}</b>
               </div>
               <div className="jr-loot-pembahasan">
-                <b>Pembahasan:</b> {q.pembahasan}
+                <b>Pembahasan:</b> {fullDiscussion ? q.pembahasan : teaser(q.pembahasan)}
               </div>
+              {!fullDiscussion && (
+                <Link
+                  href="/premium"
+                  style={{
+                    display: "block",
+                    marginTop: 8,
+                    fontSize: 12.5,
+                    fontWeight: 700,
+                    color: "#d9b45b",
+                    textDecoration: "underline",
+                  }}
+                >
+                  Buka Premium untuk pembahasan lengkap
+                </Link>
+              )}
             </div>
           );
         })}

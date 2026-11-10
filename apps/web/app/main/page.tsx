@@ -16,6 +16,8 @@ import LeaderboardPanel from "../../components/LeaderboardPanel";
 import { sound } from "../../lib/sound";
 import { currentQuests } from "../../lib/quests";
 import { TOWERS, floorAvailable, type Floor } from "../../lib/towers";
+import ContentGate from "../../components/ContentGate";
+import { useEntitlement } from "../../lib/entitlement";
 
 const AMBANG: Record<Subtes, number> = {
   TWK: AMBANG_TWK,
@@ -243,6 +245,8 @@ export default function Home() {
   const router = useRouter();
   const [dialog, setDialog] = useState<null | "chapter1" | "boss">(null);
   const [travel, setTravel] = useState<{ href: string; label: string; sublabel?: string } | null>(null);
+  const [gate, setGate] = useState<null | { title: string; desc: string }>(null);
+  const ent = useEntitlement();
 
   // Transisi perjalanan saat pindah node/bab.
   function go(href: string) {
@@ -268,6 +272,18 @@ export default function Home() {
       setTravel(null);
       router.push(href);
     }, 900);
+  }
+
+  async function startTryout2() {
+    const s = await ent.refresh();
+    if (s.level === "none") {
+      setGate({
+        title: "Try Out #2",
+        desc: "Gerbang kedua hanya terbuka untuk Premium atau akses iklan 24 jam.",
+      });
+    } else {
+      go("/battle?mode=boss&tryout=2");
+    }
   }
 
   // BGM peta/landing
@@ -453,7 +469,7 @@ export default function Home() {
               Mulai Try Out #1
             </button>
             <button
-              onClick={() => go("/battle?mode=boss&tryout=2")}
+              onClick={startTryout2}
               style={{
                 display: "block",
                 width: "100%",
@@ -499,6 +515,13 @@ export default function Home() {
         </div>
       </div>
 
+      {gate && (
+        <ContentGate
+          title={gate.title}
+          desc={gate.desc}
+          onClose={() => setGate(null)}
+        />
+      )}
       {dialog === "chapter1" && (
         <KakNaraDialog lines={CHAPTER1_LINES} onDone={handleDialogDone} />
       )}

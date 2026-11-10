@@ -5,8 +5,11 @@ import type { Mode, Question, Subtes } from "../lib/types";
 import { bossQuestions, drillQuestions, questionsByIds, type TryoutId } from "../lib/questions";
 import { findFloor, floorQuestions, floorAvailable } from "../lib/towers";
 import { loadProgress, saveProgress } from "../lib/progress";
+import { useEntitlement } from "../lib/entitlement";
+import { MONETIZATION } from "../lib/monetization";
 import BattleRoom from "./BattleRoom";
 import IntroCard from "./IntroCard";
+import ContentGate from "./ContentGate";
 
 export default function BattleStart({
   mode,
@@ -22,6 +25,8 @@ export default function BattleStart({
   const [questions, setQuestions] = useState<Question[] | null>(null);
   const [stage, setStage] = useState<"intro" | "battle">("intro");
   const [plain, setPlain] = useState(() => loadProgress().plainMode ?? false);
+  const [gate, setGate] = useState<null | { title: string; desc: string }>(null);
+  const ent = useEntitlement();
 
   const floor = useMemo(() => findFloor(topikKey), [topikKey]);
 
@@ -29,8 +34,18 @@ export default function BattleStart({
   const floorPreparing = !!floor && !floorAvailable(floor);
 
   useEffect(() => {
+    if (!ent.loaded) return;
     let q: Question[];
+
     if (mode === "boss") {
+      if (tryoutId === 2 && ent.level === "none") {
+        setQuestions(null);
+        setGate({
+          title: "Try Out #2",
+          desc: "Gerbang kedua hanya terbuka untuk Premium atau akses iklan 24 jam.",
+        });
+        return;
+      }
       q = bossQuestions(tryoutId);
     } else if (mode === "remedial") {
       // but soal salah hanya ada di localStorage (klien)
@@ -41,9 +56,29 @@ export default function BattleStart({
     } else {
       q = drillQuestions(subtes);
     }
+
+    // Kuota drill harian untuk pengguna gratis.
+    if (mode === "drill" && ent.level === "none") {
+      const p = loadProgress();
+      const d = new Date();
+      const today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+      const used = p.drillDay === today ? (p.drillUsed ?? 0) : 0;
+      const remaining = Math.max(0, MONETIZATION.freeDrillDailyLimit - used);
+      if (remaining === 0) {
+        setQuestions(null);
+        setGate({
+          title: "Kuota latihan habis",
+          desc: `Latihan gratis dibatasi ${MONETIZATION.freeDrillDailyLimit} soal per hari. Buka Premium atau tonton iklan untuk tanpa batas.`,
+        });
+        return;
+      }
+      q = q.slice(0, remaining);
+      saveProgress({ ...p, drillDay: today, drillUsed: used + q.length });
+    }
+
     setQuestions(q);
     setStage("intro");
-  }, [mode, subtes, floor, tryoutId]);
+  }, [mode, subtes, floor, tryoutId, ent.loaded, ent.level]);
 
   function togglePlain(v: boolean) {
     setPlain(v);
@@ -52,6 +87,16 @@ export default function BattleStart({
     } catch {
       /* abaikan */
     }
+  }
+
+  if (gate) {
+    return (
+      <ContentGate
+        title={gate.title}
+        desc={gate.desc}
+        onClose={() => setGate(null)}
+      />
+    );
   }
 
   if (!questions || floorPreparing) {

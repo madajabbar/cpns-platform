@@ -52,6 +52,36 @@ export interface NewLeaderboard {
   bossScore: number;
 }
 
+export interface PaymentOrderRow {
+  id: string;
+  user_id: string;
+  merchant_order_id: string;
+  jumlah: number;
+  status: string;
+  channel: string | null;
+  created_at: Date;
+}
+
+export interface EntitlementRow {
+  id: string;
+  user_id: string;
+  jenis: string;
+  sumber: string;
+  aktif_dari: Date;
+  aktif_sampai: Date;
+  referensi: string | null;
+  created_at: Date;
+}
+
+export interface NewEntitlement {
+  userId: string;
+  jenis: string;
+  sumber: string;
+  aktifDari: Date;
+  aktifSampai: Date;
+  referensi?: string | null;
+}
+
 /**
  * DbService — satu-satunya titik akses DB (pg Pool).
  * Dibuat injectable agar test bisa mengganti dengan fake tanpa DB sungguhan.
@@ -105,6 +135,39 @@ export class DbService {
       );
       CREATE INDEX IF NOT EXISTS idx_leaderboard_xp
         ON leaderboard(xp DESC);
+
+      CREATE TABLE IF NOT EXISTS payment_orders (
+        id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+        user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+        merchant_order_id TEXT NOT NULL UNIQUE,
+        jumlah INTEGER NOT NULL,
+        status TEXT NOT NULL DEFAULT 'pending',
+        channel TEXT,
+        created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+      );
+      CREATE INDEX IF NOT EXISTS idx_payment_orders_user
+        ON payment_orders(user_id);
+
+      CREATE TABLE IF NOT EXISTS user_entitlements (
+        id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+        user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+        jenis TEXT NOT NULL,
+        sumber TEXT NOT NULL,
+        aktif_dari TIMESTAMPTZ NOT NULL,
+        aktif_sampai TIMESTAMPTZ NOT NULL,
+        referensi TEXT,
+        created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+      );
+      CREATE INDEX IF NOT EXISTS idx_entitlements_user
+        ON user_entitlements(user_id);
+
+      CREATE TABLE IF NOT EXISTS payment_callback_log (
+        id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+        merchant_order_id TEXT,
+        verified BOOLEAN NOT NULL,
+        payload JSONB NOT NULL,
+        received_at TIMESTAMPTZ NOT NULL DEFAULT now()
+      );
     `;
     await this.pool.query(sql);
   }
@@ -260,5 +323,81 @@ export class DbService {
       [userId, visible],
     );
     return r.rows[0];
+  }
+
+  async createPaymentOrder(o: {
+    userId: string;
+    merchantOrderId: string;
+    jumlah: number;
+    channel?: string;
+  }): Promise<PaymentOrderRow> {
+    const r = await this.pool.query<PaymentOrderRow>(
+      `INSERT INTO payment_orders (user_id, merchant_order_id, jumlah, channel)
+       VALUES ($1, $2, $3, $4) RETURNING *`,
+      [o.userId, o.merchantOrderId, o.jumlah, o.channel ?? null],
+    );
+    return r.rows[0];
+  }
+
+  async paymentOrderByMerchantOrderId(
+    merchantOrderId: string,
+  ): Promise<PaymentOrderRow | undefined> {
+    const r = await this.pool.query<PaymentOrderRow>(
+      "SELECT * FROM payment_orders WHERE merchant_order_id = $1",
+      [merchantOrderId],
+    );
+    return r.rows[0];
+  }
+
+  async setPaymentOrderStatus(
+    merchantOrderId: string,
+    status: string,
+  ): Promise<void> {
+    await this.pool.query(
+      "UPDATE payment_orders SET status = $2 WHERE merchant_order_id = $1",
+      [merchantOrderId, status],
+    );
+  }
+
+  async insertEntitlement(e: NewEntitlement): Promise<EntitlementRow> {
+    const r = await this.pool.query<EntitlementRow>(
+      `INSERT INTO user_entitlements
+         (user_id, jenis, sumber, aktif_dari, aktif_sampai, referensi)
+       VALUES ($1, $2, $3, $4, $5, $6) RETURNING *`,
+      [
+        e.userId,
+        e.jenis,
+        e.sumber,
+        e.aktifDari,
+        e.aktifSampai,
+        e.referensi ?? null,
+      ],
+    );
+    return r.rows[0];
+  }
+
+  async activeEntitlements(
+    userId: string,
+    now: Date,
+  ): Promise<EntitlementRow[]> {
+    const r = await this.pool.query<EntitlementRow>(
+      `SELECT * FROM user_entitlements
+       WHERE user_id = $1 AND aktif_dari <= $2 AND aktif_sampai > $2
+       ORDER BY aktif_sampai DESC`,
+      [userId, now],
+    );
+    return r.rows;
+  }
+
+  async logPaymentCallback(
+    merchantOrderId: string | null,
+    verified: boolean,
+    payload: unknown,
+  ): Promise<void> {
+    await this.pool.query(
+      `INSERT INTO payment_callback_log (merchant_order_id, verified, payload)
+       VALUES ($1, $2, $3)`,
+      [merchantOrderId, verified, JSON.stringify(payload)],
+    );
   }
 }
