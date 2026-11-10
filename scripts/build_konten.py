@@ -45,9 +45,15 @@ def load_tracks():
         manifest = json.load(f)
     default = manifest.get("default")
     tracks = manifest.get("tracks", [])
-    if not isinstance(tracks, list) or not tracks or default not in tracks:
+    # tracks adalah list objek {slug,...}; hanya track berstatus "live"
+    # yang punya folder konten & ikut dibundel.
+    if not isinstance(tracks, list) or not tracks:
         sys.exit("manifest track invalid: shared/tracks.json")
-    return default, tracks
+    live = [t.get("slug") for t in tracks
+            if isinstance(t, dict) and t.get("status") == "live"]
+    if not live or default not in live:
+        sys.exit("manifest track invalid: shared/tracks.json")
+    return default, live
 
 
 def load_list(path):
