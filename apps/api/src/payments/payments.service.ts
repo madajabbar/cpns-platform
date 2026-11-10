@@ -27,8 +27,11 @@ export interface EntitlementSummary {
   temporary: { active: boolean; until: Date | null };
 }
 
-function hmacSha256Hex(data: string, key: string): string {
-  return crypto.createHmac("sha256", key).update(data, "utf8").digest("hex");
+// Signature Duitku = MD5(merchantCode . merchantOrderId . paymentAmount . apiKey)
+// untuk request inquiry, dan MD5(merchantCode . amount . merchantOrderId . apiKey)
+// untuk callback. Per docs.duitku.com — BUKAN HMAC.
+function md5Hex(data: string): string {
+  return crypto.createHash("md5").update(data, "utf8").digest("hex");
 }
 
 function safeEqual(a: string, b: string): boolean {
@@ -68,8 +71,9 @@ export class PaymentsService {
     const merchantOrderId = `CPNS-${Date.now()}-${crypto
       .randomBytes(4)
       .toString("hex")}`;
-    const stringToSign = `${this.cfg.merchantCode}${merchantOrderId}${amount}`;
-    const signature = hmacSha256Hex(stringToSign, this.cfg.apiKey);
+    const stringToSign =
+      `${this.cfg.merchantCode}${merchantOrderId}${amount}${this.cfg.apiKey}`;
+    const signature = md5Hex(stringToSign);
 
     const inquiryBody: InquiryRequest = {
       merchantCode: this.cfg.merchantCode,
@@ -116,8 +120,9 @@ export class PaymentsService {
     const resultCode = asStr(body.resultCode) ?? "";
 
     // Verifikasi signature — callback yang tidak cocok DITOLAK & dicatat.
-    const stringToSign = `${merchantCode}${amount}${merchantOrderId}`;
-    const expected = hmacSha256Hex(stringToSign, this.cfg.apiKey);
+    const stringToSign =
+      `${merchantCode}${amount}${merchantOrderId}${this.cfg.apiKey}`;
+    const expected = md5Hex(stringToSign);
     const verified = Boolean(signature) && safeEqual(expected, signature);
 
     const order = merchantOrderId

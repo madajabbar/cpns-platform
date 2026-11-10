@@ -14,8 +14,8 @@ const MERCHANT = "D1234";
 const API_KEY = "api-key-test";
 const SEASON = "2026-12-31";
 
-function hmac(data: string): string {
-  return crypto.createHmac("sha256", API_KEY).update(data, "utf8").digest("hex");
+function md5(data: string): string {
+  return crypto.createHash("md5").update(data, "utf8").digest("hex");
 }
 
 /** Fake DbService in-memory (subset pembayaran + auth). */
@@ -157,6 +157,18 @@ describe("API pembayaran & entitlement (fake DB + fake Duitku)", () => {
     delete process.env.API_PUBLIC_URL;
   });
 
+  // Known-vector: vektor tetap untuk konkatensi request inquiry & callback.
+  it("signature Duitku MD5 cocok dengan vektor tetap (rumus resmi)", () => {
+    // inquiry: md5(merchantCode . merchantOrderId . paymentAmount . apiKey)
+    expect(md5("D1234TESTORDER00149000api-key-test")).toBe(
+      "446c6f8f06ec47ebee85c6e0bd8b01d2",
+    );
+    // callback: md5(merchantCode . amount . merchantOrderId . apiKey)
+    expect(md5("D123449000TESTORDER001api-key-test")).toBe(
+      "d370d7d9c9015c0ec85eaa13e9b7def6",
+    );
+  });
+
   it("checkout tanpa auth → 401", () => {
     return request(app.getHttpServer()).post("/payments/checkout").expect(401);
   });
@@ -174,7 +186,7 @@ describe("API pembayaran & entitlement (fake DB + fake Duitku)", () => {
     const body = duitku.inquiryBody!;
     expect(body.merchantCode).toBe(MERCHANT);
     expect(body.paymentAmount).toBe(49000);
-    const expected = hmac(`${MERCHANT}${body.merchantOrderId}${49000}`);
+    const expected = md5(`${MERCHANT}${body.merchantOrderId}${49000}${API_KEY}`);
     expect(body.signature).toBe(expected);
     expect(body.callbackUrl).toBe("http://localhost:9999/payments/callback");
   });
@@ -220,7 +232,7 @@ describe("API pembayaran & entitlement (fake DB + fake Duitku)", () => {
         resultCode: "00",
         reference: "REF2",
         publisherOrderId: "MGUHWKJX3M1KMSQN5",
-        signature: hmac(`${MERCHANT}49000${orderId}`),
+        signature: md5(`${MERCHANT}49000${orderId}${API_KEY}`),
       })
       .expect(201);
 
@@ -255,7 +267,7 @@ describe("API pembayaran & entitlement (fake DB + fake Duitku)", () => {
         amount: "49000",
         merchantOrderId: orderId2,
         resultCode: "01",
-        signature: hmac(`${MERCHANT}49000${orderId2}`),
+        signature: md5(`${MERCHANT}49000${orderId2}${API_KEY}`),
       })
       .expect(201);
 
