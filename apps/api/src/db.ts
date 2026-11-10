@@ -1,0 +1,186 @@
+import { Injectable } from "@nestjs/common";
+import { Pool } from "pg";
+
+export interface UserRow {
+  id: string;
+  email: string;
+  password_hash: string;
+  nama: string | null;
+  jenjang: string | null;
+  prodi_id: string | null;
+  created_at: Date;
+}
+
+export interface ProgressRow {
+  user_id: string;
+  data: unknown;
+  updated_at: Date;
+}
+
+export interface TrackerRow {
+  id: string;
+  user_id: string;
+  formasi_id: string;
+  status: string;
+  snapshot: unknown;
+  saved_at: Date;
+}
+
+export interface NewTracker {
+  id: string;
+  userId: string;
+  formasiId: string;
+  status: string;
+  snapshot: unknown;
+}
+
+/**
+ * DbService — satu-satunya titik akses DB (pg Pool).
+ * Dibuat injectable agar test bisa mengganti dengan fake tanpa DB sungguhan.
+ */
+@Injectable()
+export class DbService {
+  private pool: Pool;
+
+  constructor() {
+    const url = process.env.DATABASE_URL;
+    if (!url) throw new Error("DATABASE_URL tidak diatur");
+    this.pool = new Pool({ connectionString: url });
+  }
+
+  /** Jalankan SQL migrasi idempoten. */
+  async runMigrations(): Promise<void> {
+    const sql = `
+      CREATE TABLE IF NOT EXISTS users (
+        id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+        email TEXT NOT NULL UNIQUE,
+        password_hash TEXT NOT NULL,
+        nama TEXT,
+        jenjang TEXT,
+        prodi_id TEXT,
+        created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+      );
+      CREATE TABLE IF NOT EXISTS user_progress (
+        user_id UUID PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+        data JSONB NOT NULL,
+        updated_at TIMESTAMPTZ NOT NULL DEFAULT now()
+      );
+      CREATE TABLE IF NOT EXISTS tracker_entries (
+        id TEXT NOT NULL,
+        user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+        formasi_id TEXT NOT NULL,
+        status TEXT NOT NULL,
+        snapshot JSONB NOT NULL,
+        saved_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+        PRIMARY KEY (user_id, id)
+      );
+      CREATE INDEX IF NOT EXISTS idx_tracker_user_saved
+        ON tracker_entries(user_id, saved_at);
+    `;
+    await this.pool.query(sql);
+  }
+
+  async userByEmail(email: string): Promise<UserRow | undefined> {
+    const r = await this.pool.query<UserRow>(
+      "SELECT * FROM users WHERE email = $1",
+      [email],
+    );
+    return r.rows[0];
+  }
+
+  async userById(id: string): Promise<UserRow | undefined> {
+    const r = await this.pool.query<UserRow>(
+      "SELECT * FROM users WHERE id = $1",
+      [id],
+    );
+    return r.rows[0];
+  }
+
+  async createUser(u: {
+    email: string;
+    passwordHash: string;
+    nama?: string;
+    jenjang?: string;
+    prodiId?: string;
+  }): Promise<UserRow> {
+    const r = await this.pool.query<UserRow>(
+      `INSERT INTO users (email, password_hash, nama, jenjang, prodi_id)
+       VALUES ($1, $2, $3, $4, $5) RETURNING *`,
+      [u.email, u.passwordHash, u.nama ?? null, u.jenjang ?? null, u.prodiId ?? null],
+    );
+    return r.rows[0];
+  }
+
+  async progressByUserId(userId: string): Promise<ProgressRow | undefined> {
+    const r = await this.pool.query<ProgressRow>(
+      "SELECT * FROM user_progress WHERE user_id = $1",
+      [userId],
+    );
+    return r.rows[0];
+  }
+
+  async upsertProgress(userId: string, data: unknown): Promise<ProgressRow> {
+    const r = await this.pool.query<ProgressRow>(
+      `INSERT INTO user_progress (user_id, data) VALUES ($1, $2)
+       ON CONFLICT (user_id) DO UPDATE
+         SET data = EXCLUDED.data, updated_at = now()
+       RETURNING *`,
+      [userId, JSON.stringify(data)],
+    );
+    return r.rows[0];
+  }
+
+  async trackerList(userId: string): Promise<TrackerRow[]> {
+    const r = await this.pool.query<TrackerRow>(
+      "SELECT * FROM tracker_entries WHERE user_id = $1 ORDER BY saved_at ASC",
+      [userId],
+    );
+    return r.rows;
+  }
+
+  async trackerById(userId: string, id: string): Promise<TrackerRow | undefined> {
+    const r = await this.pool.query<TrackerRow>(
+      "SELECT * FROM tracker_entries WHERE user_id = $1 AND id = $2",
+      [userId, id],
+    );
+    return r.rows[0];
+  }
+
+  async trackerCount(userId: string): Promise<number> {
+    const r = await this.pool.query<{ n: string }>(
+      "SELECT count(*)::int AS n FROM tracker_entries WHERE user_id = $1",
+      [userId],
+    );
+    return Number(r.rows[0]?.n ?? 0);
+  }
+
+  async trackerInsert(t: NewTracker): Promise<TrackerRow> {
+    const r = await this.pool.query<TrackerRow>(
+      `INSERT INTO tracker_entries (id, user_id, formasi_id, status, snapshot)
+       VALUES ($1, $2, $3, $4, $5) RETURNING *`,
+      [t.id, t.userId, t.formasiId, t.status, JSON.stringify(t.snapshot)],
+    );
+    return r.rows[0];
+  }
+
+  async trackerUpdateStatus(
+    userId: string,
+    id: string,
+    status: string,
+  ): Promise<TrackerRow | undefined> {
+    const r = await this.pool.query<TrackerRow>(
+      `UPDATE tracker_entries SET status = $3
+       WHERE user_id = $1 AND id = $2 RETURNING *`,
+      [userId, id, status],
+    );
+    return r.rows[0];
+  }
+
+  async trackerDelete(userId: string, id: string): Promise<boolean> {
+    const r = await this.pool.query(
+      "DELETE FROM tracker_entries WHERE user_id = $1 AND id = $2",
+      [userId, id],
+    );
+    return (r.rowCount ?? 0) > 0;
+  }
+}
