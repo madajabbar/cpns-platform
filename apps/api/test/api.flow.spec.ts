@@ -5,6 +5,9 @@ import { AuthController } from "../src/auth/auth.controller";
 import { AuthService } from "../src/auth/auth.service";
 import { JwtAuthGuard } from "../src/auth/jwt.guard";
 import { DbService } from "../src/db";
+import { LeaderboardController } from "../src/leaderboard/leaderboard.controller";
+import { MeLeaderboardController } from "../src/leaderboard/me-leaderboard.controller";
+import { LeaderboardService } from "../src/leaderboard/leaderboard.service";
 import { ProgressController } from "../src/progress/progress.controller";
 import { ProgressService } from "../src/progress/progress.service";
 import { TrackerController } from "../src/tracker/tracker.controller";
@@ -15,6 +18,7 @@ class FakeDb {
   users: Array<Record<string, unknown>> = [];
   progress: Array<Record<string, unknown>> = [];
   trackers: Array<Record<string, unknown>> = [];
+  lb: Array<Record<string, unknown>> = [];
   idSeq = 0;
 
   async userByEmail(email: string) {
@@ -84,6 +88,47 @@ class FakeDb {
     this.trackers.splice(i, 1);
     return true;
   }
+  async leaderboardUpsert(entry: { userId: string; nama: string | null; xp: number; level: number; bossScore: number }) {
+    const now = new Date();
+    const existing = this.lb.find((x) => x.user_id === entry.userId);
+    if (!existing) {
+      const row = {
+        user_id: entry.userId,
+        nama: entry.nama,
+        xp: entry.xp,
+        level: entry.level,
+        boss_score: entry.bossScore,
+        visible: true,
+        updated_at: now,
+      };
+      this.lb.push(row);
+      return row;
+    }
+    Object.assign(existing, {
+      nama: entry.nama,
+      xp: entry.xp,
+      level: entry.level,
+      boss_score: entry.bossScore,
+      updated_at: now,
+    });
+    return existing;
+  }
+  async leaderboardList(limit: number) {
+    return this.lb
+      .filter((x) => x.visible)
+      .sort((a, b) => (b.xp as number) - (a.xp as number))
+      .slice(0, limit);
+  }
+  async leaderboardByUserId(userId: string) {
+    return this.lb.find((x) => x.user_id === userId);
+  }
+  async setLeaderboardVisible(userId: string, visible: boolean) {
+    const row = this.lb.find((x) => x.user_id === userId);
+    if (!row) return undefined;
+    row.visible = visible;
+    row.updated_at = new Date();
+    return row;
+  }
 }
 
 describe("API alur akun & progres (fake DB)", () => {
@@ -95,11 +140,18 @@ describe("API alur akun & progres (fake DB)", () => {
     process.env.JWT_SECRET = "test-secret";
     fake = new FakeDb();
     const moduleRef = await Test.createTestingModule({
-      controllers: [AuthController, ProgressController, TrackerController],
+      controllers: [
+        AuthController,
+        ProgressController,
+        TrackerController,
+        LeaderboardController,
+        MeLeaderboardController,
+      ],
       providers: [
         AuthService,
         ProgressService,
         TrackerService,
+        LeaderboardService,
         JwtAuthGuard,
         { provide: DbService, useValue: fake },
       ],
@@ -276,6 +328,108 @@ describe("API alur akun & progres (fake DB)", () => {
         .delete("/me/tracker/tidak-ada")
         .set("Authorization", `Bearer ${token}`)
         .expect(404);
+    });
+  });
+
+  describe("leaderboard", () => {
+    let token2 = "";
+
+    beforeAll(async () => {
+      const res = await request(app.getHttpServer())
+        .post("/auth/register")
+        .send({ email: "lb2@example.com", password: "rahasia123", nama: "Petarung" })
+        .expect(201);
+      token2 = res.body.token;
+    });
+
+    it("PUT progres → baris leaderboard dibuat (visible default true)", async () => {
+      const payload = {
+        name: "Pejuang",
+        xp: 220,
+        streak: 3,
+        wrongIds: [],
+        lastBoss: {
+          subtes: [
+            { subtes: "TWK", skor: 70 },
+            { subtes: "TIU", skor: 85 },
+            { subtes: "TKP", skor: 170 },
+          ],
+        },
+      };
+      await request(app.getHttpServer())
+        .put("/me/progress")
+        .set("Authorization", `Bearer ${token}`)
+        .send(payload)
+        .expect(200);
+
+      const me = await request(app.getHttpServer())
+        .get("/me/leaderboard")
+        .set("Authorization", `Bearer ${token}`)
+        .expect(200);
+      expect(me.body.userId).toBeTruthy();
+      expect(me.body.xp).toBe(220);
+      expect(me.body.level).toBe(3); // floor(220/100)+1
+      expect(me.body.bossScore).toBe(325); // 70+85+170
+      expect(me.body.visible).toBe(true);
+    });
+
+    it("GET /leaderboard publik → urut xp desc, tanpa PII", async () => {
+      await request(app.getHttpServer())
+        .put("/me/progress")
+        .set("Authorization", `Bearer ${token2}`)
+        .send({ name: "Petarung", xp: 500, streak: 0, wrongIds: [] })
+        .expect(200);
+
+      const res = await request(app.getHttpServer())
+        .get("/leaderboard?limit=50")
+        .expect(200);
+      expect(res.body).toHaveLength(2);
+      expect(res.body[0].xp).toBe(500);
+      expect(res.body[0].nama).toBe("Petarung");
+      expect(JSON.stringify(res.body)).not.toContain("email");
+      expect(res.body[0]).not.toHaveProperty("email");
+      expect(res.body[0]).toHaveProperty("bossScore");
+    });
+
+    it("GET /leaderboard tanpa token & tanpa limit → tetap 200", async () => {
+      const res = await request(app.getHttpServer()).get("/leaderboard").expect(200);
+      expect(Array.isArray(res.body)).toBe(true);
+    });
+
+    it("PATCH /me/leaderboard tanpa token → 401", () => {
+      return request(app.getHttpServer())
+        .patch("/me/leaderboard")
+        .send({ visible: false })
+        .expect(401);
+    });
+
+    it("PATCH visible bukan boolean → 400", () => {
+      return request(app.getHttpServer())
+        .patch("/me/leaderboard")
+        .set("Authorization", `Bearer ${token2}`)
+        .send({ visible: "yes" })
+        .expect(400);
+    });
+
+    it("PATCH opt-out → hilang dari papan; balik true → muncul", async () => {
+      await request(app.getHttpServer())
+        .patch("/me/leaderboard")
+        .set("Authorization", `Bearer ${token2}`)
+        .send({ visible: false })
+        .expect(200);
+
+      let res = await request(app.getHttpServer()).get("/leaderboard").expect(200);
+      expect(res.body).toHaveLength(1);
+      expect(res.body[0].nama).toBe("Pejuang");
+
+      await request(app.getHttpServer())
+        .patch("/me/leaderboard")
+        .set("Authorization", `Bearer ${token2}`)
+        .send({ visible: true })
+        .expect(200);
+      res = await request(app.getHttpServer()).get("/leaderboard").expect(200);
+      expect(res.body).toHaveLength(2);
+      expect(res.body[0].nama).toBe("Petarung");
     });
   });
 });

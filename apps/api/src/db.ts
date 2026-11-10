@@ -34,6 +34,24 @@ export interface NewTracker {
   snapshot: unknown;
 }
 
+export interface LeaderboardRow {
+  user_id: string;
+  nama: string | null;
+  xp: number;
+  level: number;
+  boss_score: number;
+  visible: boolean;
+  updated_at: Date;
+}
+
+export interface NewLeaderboard {
+  userId: string;
+  nama: string | null;
+  xp: number;
+  level: number;
+  bossScore: number;
+}
+
 /**
  * DbService — satu-satunya titik akses DB (pg Pool).
  * Dibuat injectable agar test bisa mengganti dengan fake tanpa DB sungguhan.
@@ -76,6 +94,17 @@ export class DbService {
       );
       CREATE INDEX IF NOT EXISTS idx_tracker_user_saved
         ON tracker_entries(user_id, saved_at);
+      CREATE TABLE IF NOT EXISTS leaderboard (
+        user_id UUID PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+        nama TEXT,
+        xp INTEGER NOT NULL DEFAULT 0,
+        level INTEGER NOT NULL DEFAULT 1,
+        boss_score INTEGER NOT NULL DEFAULT 0,
+        visible BOOLEAN NOT NULL DEFAULT true,
+        updated_at TIMESTAMPTZ NOT NULL DEFAULT now()
+      );
+      CREATE INDEX IF NOT EXISTS idx_leaderboard_xp
+        ON leaderboard(xp DESC);
     `;
     await this.pool.query(sql);
   }
@@ -182,5 +211,54 @@ export class DbService {
       [userId, id],
     );
     return (r.rowCount ?? 0) > 0;
+  }
+
+  async leaderboardUpsert(entry: NewLeaderboard): Promise<LeaderboardRow> {
+    const r = await this.pool.query<LeaderboardRow>(
+      `INSERT INTO leaderboard (user_id, nama, xp, level, boss_score)
+       VALUES ($1, $2, $3, $4, $5)
+       ON CONFLICT (user_id) DO UPDATE
+         SET nama = EXCLUDED.nama,
+             xp = EXCLUDED.xp,
+             level = EXCLUDED.level,
+             boss_score = EXCLUDED.boss_score,
+             updated_at = now()
+       RETURNING *`,
+      [entry.userId, entry.nama, entry.xp, entry.level, entry.bossScore],
+    );
+    return r.rows[0];
+  }
+
+  async leaderboardList(limit: number): Promise<LeaderboardRow[]> {
+    const r = await this.pool.query<LeaderboardRow>(
+      `SELECT user_id, nama, xp, level, boss_score, visible, updated_at
+       FROM leaderboard
+       WHERE visible = true
+       ORDER BY xp DESC, updated_at ASC
+       LIMIT $1`,
+      [limit],
+    );
+    return r.rows;
+  }
+
+  async leaderboardByUserId(userId: string): Promise<LeaderboardRow | undefined> {
+    const r = await this.pool.query<LeaderboardRow>(
+      `SELECT user_id, nama, xp, level, boss_score, visible, updated_at
+       FROM leaderboard WHERE user_id = $1`,
+      [userId],
+    );
+    return r.rows[0];
+  }
+
+  async setLeaderboardVisible(
+    userId: string,
+    visible: boolean,
+  ): Promise<LeaderboardRow | undefined> {
+    const r = await this.pool.query<LeaderboardRow>(
+      `UPDATE leaderboard SET visible = $2, updated_at = now()
+       WHERE user_id = $1 RETURNING *`,
+      [userId, visible],
+    );
+    return r.rows[0];
   }
 }

@@ -1,5 +1,6 @@
 import { Injectable, NotFoundException } from "@nestjs/common";
 import { DbService } from "../db";
+import { LeaderboardService } from "../leaderboard/leaderboard.service";
 
 export interface ProgressResponse {
   data: unknown;
@@ -8,7 +9,10 @@ export interface ProgressResponse {
 
 @Injectable()
 export class ProgressService {
-  constructor(private db: DbService) {}
+  constructor(
+    private db: DbService,
+    private lb: LeaderboardService,
+  ) {}
 
   async get(userId: string): Promise<ProgressResponse> {
     const row = await this.db.progressByUserId(userId);
@@ -23,6 +27,8 @@ export class ProgressService {
       data = {};
     }
     const row = await this.db.upsertProgress(userId, data);
+    // Sinkronisasi leaderboard saat progres tersimpan (ambil dari blob progres).
+    await this.lb.syncFromProgress(userId, row.data);
     return { data: row.data, updatedAt: row.updated_at };
   }
 }
