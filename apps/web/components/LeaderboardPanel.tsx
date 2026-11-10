@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { getSession } from "../lib/auth";
+import { getSession, type AuthSession } from "../lib/auth";
 import { loadProgress, saveProgress } from "../lib/progress";
 import { lbList, lbMine, lbSetVisible } from "../lib/leaderboard";
 import { DEFAULT_TRACK } from "../lib/tracks";
@@ -26,10 +26,15 @@ export default function LeaderboardPanel() {
   const [rows, setRows] = useState<LBRow[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
-  const [session] = useState(() => getSession());
+  // Baca sesi HANYA di client (server merender tamu) agar hydration bersih.
+  const [session, setSession] = useState<AuthSession | null>(null);
   const [visible, setVisible] = useState(true);
   const [nameDraft, setNameDraft] = useState("");
   const [saving, setSaving] = useState(false);
+
+  useEffect(() => {
+    setSession(getSession());
+  }, []);
 
   async function refreshBoard() {
     try {

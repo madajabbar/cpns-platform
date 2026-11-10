@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import type { BattleResult, CPNSSubtes, Subtes } from "../../lib/types";
-import { loadProgress, levelOf, DEFAULT_PROGRESS } from "../../lib/progress";
+import { loadProgress, levelOf, DEFAULT_PROGRESS, type PlayerProgress } from "../../lib/progress";
 import { AMBANG_TWK, AMBANG_TIU, AMBANG_TKP } from "../../lib/math";
 import { PRODUCT_NAME } from "../../lib/brand";
 import ProgressBar from "../../components/ProgressBar";
@@ -238,7 +238,13 @@ function FloorList({ subtes, floors, onNavigate }: { subtes: Subtes; floors: Flo
 }
 
 export default function Home() {
-  const [p] = useState(() => loadProgress());
+  // Progres dibaca dari localStorage HANYA di client. Render pertama server &
+  // client sama-sama DEFAULT_PROGRESS agar hydration bersih; data nyata diisi
+  // setelah mounted. Menghilangkan React hydration error #418.
+  const [p, setP] = useState<PlayerProgress>(() => ({ ...DEFAULT_PROGRESS }));
+  useEffect(() => {
+    setP(loadProgress());
+  }, []);
   const level = levelOf(p);
   const remedialCount = p.wrongIds.length;
   const name = p.name || DEFAULT_PROGRESS.name;
