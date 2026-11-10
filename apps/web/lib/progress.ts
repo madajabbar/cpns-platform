@@ -4,6 +4,12 @@ import { levelFromXp } from "./battle";
 
 const KEY = "misinip_progress_v1";
 
+export interface AnswerRec {
+  subtes: string;
+  topik: string;
+  correct: boolean;
+}
+
 export interface PlayerProgress {
   name: string;
   xp: number;
@@ -14,6 +20,7 @@ export interface PlayerProgress {
   quests?: QuestState; // misi harian (reset per tanggal lokal)
   plainMode?: boolean; // pilihan mode ujian polos
   updatedAt?: string; // stamp waktu tulis terakhir (untuk last-write-wins)
+  answers?: Record<string, AnswerRec>; // riwayat jawaban per soal (untuk analitik)
 }
 
 function today(): string {
