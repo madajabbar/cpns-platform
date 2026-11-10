@@ -118,9 +118,9 @@ export default function PremiumPage() {
           </div>
           {!MONETIZATION.paymentsEnabled ? (
             <>
-              <div style={{ fontSize: 34, fontWeight: 800, lineHeight: 1.15 }}>
+              <h1 style={{ fontSize: 34, fontWeight: 800, lineHeight: 1.15, margin: 0 }}>
                 Premium — segera hadir
-              </div>
+              </h1>
               <div style={{ marginTop: 12, fontSize: 16, lineHeight: 1.6, color: C.sub }}>
                 Kami sedang menyiapkan paket Premium. Nantikan pembukaan untuk
                 akses penuh semua konten.
@@ -142,9 +142,9 @@ export default function PremiumPage() {
             </>
           ) : (
             <>
-              <div style={{ fontSize: 34, fontWeight: 800, lineHeight: 1.15 }}>
+              <h1 style={{ fontSize: 34, fontWeight: 800, lineHeight: 1.15, margin: 0 }}>
                 Premium — latihan penuh
-              </div>
+              </h1>
               <div style={{ marginTop: 12, fontSize: 16, lineHeight: 1.6, color: C.sub }}>
                 Buka seluruh konten perjalananmu menuju NIP.
               </div>
