@@ -33,6 +33,13 @@ const SKILL_LABEL: Record<keyof SkillCounts, string> = {
   elixir: "Elixir",
 };
 
+// Latar arena per subtes — gradien lama tetap jadi fallback bila gambar gagal dimuat.
+const ARENA_ART: Record<Subtes, string> = {
+  TWK: "/art/battle-twk-arsip.jpg",
+  TIU: "/art/battle-tiu-golem.jpg",
+  TKP: "/art/battle-tkp-cermin.jpg",
+};
+
 export default function BattleRoom({
   questions,
   mode,
@@ -78,8 +85,6 @@ export default function BattleRoom({
   const current: Question | undefined = questions[idx];
   const enemySubtes: Subtes = current?.subtes ?? initialSubtes;
   const remainingCount = questions.length - idx;
-
-  const usingArtBg = enemySubtes === "TIU";
 
   const enemyName = floor
     ? floor.musuh
@@ -340,10 +345,9 @@ export default function BattleRoom({
     <div className="arena">
       <div className="arena-scene">
         {/* latar adegan */}
-        <div
-          className={`bg bg-${enemySubtes.toLowerCase()}`}
-          style={usingArtBg ? { backgroundImage: "url(/art/battle-tiu-golem.jpg)" } : undefined}
-        />
+        <div className={`bg bg-${enemySubtes.toLowerCase()}`}>
+          <div className="bg-art" style={{ backgroundImage: `url(${ARENA_ART[enemySubtes]})` }} />
+        </div>
         <div className="vignette" />
 
         {/* header */}
@@ -469,6 +473,7 @@ export default function BattleRoom({
           padding: 10px 12px 12px; box-sizing: border-box; overflow: hidden;
         }
         .bg { position: absolute; inset: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
+        .bg-art { position: absolute; inset: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
         .bg-tiu { background-color: #1d2733; }
         .bg-twk { background: radial-gradient(120% 90% at 50% 8%, #3a3f4c 0%, #23262f 45%, #12141b 100%); }
         .bg-tkp { background: radial-gradient(120% 90% at 50% 8%, #4a3a6e 0%, #322948 45%, #181126 100%); }
