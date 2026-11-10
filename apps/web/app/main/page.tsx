@@ -11,6 +11,8 @@ import ProgressBar from "../../components/ProgressBar";
 import AuthBar from "../../components/AuthBar";
 import KakNaraDialog from "../../components/KakNaraDialog";
 import TravelOverlay from "../../components/TravelOverlay";
+import AnalyticsPanel from "../../components/AnalyticsPanel";
+import LeaderboardPanel from "../../components/LeaderboardPanel";
 import { sound } from "../../lib/sound";
 import { currentQuests } from "../../lib/quests";
 import { TOWERS, floorAvailable, type Floor } from "../../lib/towers";
@@ -397,6 +399,11 @@ export default function Home() {
         {/* Gerbang */}
         <GerbangCard boss={p.lastBoss} />
 
+        {/* Analisa kelemahan */}
+        <div style={{ marginBottom: 16 }}>
+          <AnalyticsPanel p={p} go={go} />
+        </div>
+
         {/* Journey */}
         <div style={{ marginTop: 24 }}>
           <Node title="Markas" subtitle="Pusat informasi perjuanganmu">
@@ -484,6 +491,11 @@ export default function Home() {
               </div>
             ) : null}
           </Node>
+        </div>
+
+        {/* Papan peringkat */}
+        <div style={{ marginTop: 24 }}>
+          <LeaderboardPanel />
         </div>
       </div>
 

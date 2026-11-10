@@ -17,6 +17,7 @@ import ProgressBar from "../../components/ProgressBar";
 import KakNaraDialog from "../../components/KakNaraDialog";
 import { sound } from "../../lib/sound";
 import { isVictory, didLevelUp } from "../../lib/results";
+import { recordAnswers } from "../../lib/analytics";
 import { currentQuests, applyBattleToQuests } from "../../lib/quests";
 
 const AMBANG: Record<Subtes, number> = {
@@ -95,6 +96,7 @@ export default function Results() {
     const gained = r.xp + bonusXp;
     p = addXp(p, gained);
     p = recordWrong(p, r.answered.filter((a) => !a.correct).map((a) => a.q.id));
+    p = recordAnswers(p, r); // riwayat jawaban untuk analitik kelemahan
     if (r.mode === "boss") p = { ...p, lastBoss: r };
     if (r.mode === "remedial") p = clearWrong(p, r.questions.map((q) => q.id));
     saveProgress(p);
