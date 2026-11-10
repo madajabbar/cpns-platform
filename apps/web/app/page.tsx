@@ -9,7 +9,10 @@ export default function Landing() {
     <main className="land">
       {/* ── Navbar ─────────────────────────────── */}
       <header className="land-nav">
-        <Link href="/" className="land-brand">{PRODUCT_NAME}</Link>
+        <Link href="/" className="land-brand">
+          <img src="/icon" alt="" className="land-brand-icon" />
+          {PRODUCT_NAME}
+        </Link>
         <nav className="land-links" aria-label="Navigasi utama">
           <a href="#cara-main">Cara Main</a>
           <a href="#fitur">Fitur</a>
@@ -128,7 +131,8 @@ export default function Landing() {
           backdrop-filter: blur(12px);
           border-bottom: 1px solid var(--line);
         }
-        .land-brand { font-weight: 800; font-size: 19px; letter-spacing: .2px; color: var(--ink); }
+        .land-brand { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 19px; letter-spacing: .2px; color: var(--ink); }
+        .land-brand-icon { width: 26px; height: 26px; border-radius: 7px; display: block; }
         .land-links { display: flex; gap: 22px; }
         .land-links a { color: var(--sub); font-size: 14px; font-weight: 500; }
         .land-links a:hover { color: var(--ink); }
