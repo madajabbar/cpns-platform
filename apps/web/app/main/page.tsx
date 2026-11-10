@@ -187,7 +187,7 @@ export default function Home() {
         >
           <div>
             <div style={{ display: "flex", alignItems: "center", gap: 8, fontSize: "15px", fontWeight: 800, letterSpacing: ".3px", color: "#1c2333" }}>
-              <img src="/icon" alt="" style={{ width: 26, height: 26, borderRadius: 7, display: "block" }} />
+              <img src="/art/vidya-icon.png" alt="" style={{ width: 26, height: 26, borderRadius: 7, display: "block" }} />
               {PRODUCT_NAME}
             </div>
             <div style={{ color: C.sub, fontSize: "13px" }}>Selamat datang, {name}</div>

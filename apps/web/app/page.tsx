@@ -10,7 +10,7 @@ export default function Landing() {
       {/* ── Navbar ─────────────────────────────── */}
       <header className="land-nav">
         <Link href="/" className="land-brand">
-          <img src="/icon" alt="" className="land-brand-icon" />
+          <img src="/art/vidya-icon.png" alt="" className="land-brand-icon" />
           {PRODUCT_NAME}
         </Link>
         <nav className="land-links" aria-label="Navigasi utama">
