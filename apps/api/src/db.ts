@@ -4,7 +4,8 @@ import { Pool } from "pg";
 export interface UserRow {
   id: string;
   email: string;
-  password_hash: string;
+  password_hash: string | null;
+  google_sub: string | null;
   nama: string | null;
   jenjang: string | null;
   prodi_id: string | null;
@@ -162,12 +163,18 @@ export class DbService {
         ON user_entitlements(user_id);
 
       CREATE TABLE IF NOT EXISTS payment_callback_log (
-        id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
         merchant_order_id TEXT,
         verified BOOLEAN NOT NULL,
         payload JSONB NOT NULL,
         received_at TIMESTAMPTZ NOT NULL DEFAULT now()
       );
+
+      -- Google SSO: akun Google-only tanpa password + tautan google_sub unik.
+      ALTER TABLE users ADD COLUMN IF NOT EXISTS google_sub TEXT;
+      ALTER TABLE users ALTER COLUMN password_hash DROP NOT NULL;
+      CREATE UNIQUE INDEX IF NOT EXISTS idx_users_google_sub
+        ON users(google_sub);
     `;
     await this.pool.query(sql);
   }
@@ -188,17 +195,41 @@ export class DbService {
     return r.rows[0];
   }
 
+  async userByGoogleSub(sub: string): Promise<UserRow | undefined> {
+    const r = await this.pool.query<UserRow>(
+      "SELECT * FROM users WHERE google_sub = $1",
+      [sub],
+    );
+    return r.rows[0];
+  }
+
+  async linkGoogleSub(id: string, sub: string): Promise<UserRow | undefined> {
+    const r = await this.pool.query<UserRow>(
+      "UPDATE users SET google_sub = $2 WHERE id = $1 RETURNING *",
+      [id, sub],
+    );
+    return r.rows[0];
+  }
+
   async createUser(u: {
     email: string;
-    passwordHash: string;
+    passwordHash: string | null;
     nama?: string;
     jenjang?: string;
     prodiId?: string;
+    googleSub?: string;
   }): Promise<UserRow> {
     const r = await this.pool.query<UserRow>(
-      `INSERT INTO users (email, password_hash, nama, jenjang, prodi_id)
-       VALUES ($1, $2, $3, $4, $5) RETURNING *`,
-      [u.email, u.passwordHash, u.nama ?? null, u.jenjang ?? null, u.prodiId ?? null],
+      `INSERT INTO users (email, password_hash, nama, jenjang, prodi_id, google_sub)
+       VALUES ($1, $2, $3, $4, $5, $6) RETURNING *`,
+      [
+        u.email,
+        u.passwordHash,
+        u.nama ?? null,
+        u.jenjang ?? null,
+        u.prodiId ?? null,
+        u.googleSub ?? null,
+      ],
     );
     return r.rows[0];
   }

@@ -90,3 +90,28 @@ export function paymentConfig(): PaymentConfig {
     apiPublicUrl,
   };
 }
+
+/**
+ * Konfigurasi Google SSO — fail-closed, dormant.
+ * Default NONAKTIF. Saat GOOGLE_SSO_ENABLED=true, kredensial WAJIB ada
+ * (pola sama dengan JWT_SECRET); bila tidak, API menolak start.
+ * Endpoint Google menjawab 404 ketika nonaktif.
+ */
+export interface GoogleSsoConfig {
+  clientId: string;
+  clientSecret: string;
+  redirectUri: string;
+}
+
+export function googleSsoConfig(): GoogleSsoConfig | null {
+  if (process.env.GOOGLE_SSO_ENABLED !== "true") return null;
+  const clientId = process.env.GOOGLE_CLIENT_ID;
+  const clientSecret = process.env.GOOGLE_CLIENT_SECRET;
+  const redirectUri = process.env.GOOGLE_REDIRECT_URI;
+  if (!clientId || !clientSecret || !redirectUri) {
+    throw new Error(
+      "GOOGLE_SSO_ENABLED=true tapi GOOGLE_CLIENT_ID / GOOGLE_CLIENT_SECRET / GOOGLE_REDIRECT_URI belum diatur di .env",
+    );
+  }
+  return { clientId, clientSecret, redirectUri };
+}
