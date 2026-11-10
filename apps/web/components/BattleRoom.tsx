@@ -5,7 +5,8 @@ import { useRouter } from "next/navigation";
 import type { Mode, Question, Subtes } from "../lib/types";
 import type { TryoutId } from "../lib/questions";
 import type { Floor } from "../lib/towers";
-import { isCorrect, chosenScore } from "../lib/questions";
+import { apiFetch } from "../lib/api";
+import { getToken } from "../lib/auth";
 import {
   PLAYER_HP,
   SKILLS,
@@ -21,9 +22,25 @@ import { sound } from "../lib/sound";
 import { DEFAULT_TRACK } from "../lib/tracks";
 import { bossMinutes, subtesNama } from "../lib/trackconfig";
 
-type Answer = { q: Question; chosen: string; correct: boolean };
+type Answer = {
+  q: Question;
+  chosen: string;
+  correct: boolean;
+  skor?: number;
+  kunci_jawaban?: string;
+  pembahasan?: string;
+};
 type SkillCounts = { petunjuk: number; perisai: number; elixir: number };
 type DmgFx = { id: number; target: "player" | "enemy"; value: number };
+
+// Respons POST /battle/check (sumber kebenaran benar/salah per-jawaban).
+interface CheckAnswer {
+  benar: boolean;
+  kunci_jawaban: string;
+  pembahasan: string;
+  skor: number;
+  skor_maksimal: number;
+}
 
 const ADVANCE_MS = 900;
 const RESULT_KEY = "misinip_result_pending";
@@ -75,6 +92,8 @@ export default function BattleRoom({
   const [skills, setSkills] = useState<SkillCounts>({ ...SKILLS });
   const [shield, setShield] = useState(false);
   const [answered, setAnswered] = useState<Answer[]>([]);
+  const [checking, setChecking] = useState<string | null>(null);
+  const [err, setErr] = useState<string | null>(null);
   const [hidden, setHidden] = useState<string[]>([]);
   const [hintBest, setHintBest] = useState<string | null>(null);
   const [hintUsed, setHintUsed] = useState(false);
@@ -197,12 +216,18 @@ export default function BattleRoom({
             <div className="exam-q">{current.pertanyaan}</div>
             <div className="exam-opsi">
               {current.opsi.map((o) => (
-                <button key={o.kunci} className="exam-opt" onClick={() => answer(o.kunci)}>
+                <button
+                  key={o.kunci}
+                  className="exam-opt"
+                  disabled={checking !== null}
+                  onClick={() => answer(o.kunci)}
+                >
                   <span className="exam-key">{o.kunci}</span>
-                  <span className="exam-text">{o.teks}</span>
+                  <span className="exam-text">{checking === o.kunci ? "Menilai…" : o.teks}</span>
                 </button>
               ))}
             </div>
+            {err && <div className="exam-err">{err}</div>}
           </div>
         )}
         <style>{`
@@ -234,6 +259,7 @@ export default function BattleRoom({
           .exam-opt:hover { border-color: #4a6cf7; background: #f3f6ff; }
           .exam-key { flex: none; width: 26px; height: 26px; border-radius: 8px; background: #4a6cf7; color: #fff; font-weight: 800; font-size: 13px; display: flex; align-items: center; justify-content: center; }
           .exam-text { font-size: 14px; line-height: 1.4; }
+          .exam-err { text-align: center; font-size: 12.5px; font-weight: 700; color: #c0392b; margin-top: 10px; }
           .exam-done { text-align: center; color: #6b7280; padding: 40px 0; }
           @media (max-width: 430px) { .exam-q { font-size: 14px; } .exam-text { font-size: 13px; } }
         `}</style>
@@ -265,16 +291,43 @@ export default function BattleRoom({
     setPlayerHp((h) => Math.max(0, h - incoming));
   }
 
-  function answer(chosen: string) {
+  async function answer(chosen: string) {
     if (!current) return;
     if (hidden.includes(chosen)) return;
-    const correct = isCorrect(current, chosen);
-    const entry: Answer = { q: current, chosen, correct };
+    if (checking) return;
+    const token = getToken();
+    if (!token) return;
+    setChecking(chosen);
+    let res: CheckAnswer;
+    try {
+      res = await apiFetch<CheckAnswer>("/battle/check", {
+        method: "POST",
+        token,
+        body: { questionId: current.id, kunci: chosen },
+      });
+    } catch {
+      setChecking(null);
+      setErr("Penilaian gagal. Coba lagi.");
+      window.setTimeout(() => setErr(null), 1800);
+      return;
+    }
+    setChecking(null);
+
+    // benar/skor dari server — sumber kebenaran, bukan dari payload serve.
+    const correct = res.benar;
+    const score = res.skor;
+    const entry: Answer = {
+      q: current,
+      chosen,
+      correct,
+      skor: score,
+      kunci_jawaban: res.kunci_jawaban,
+      pembahasan: res.pembahasan,
+    };
     const nextAnswered = [...answered, entry];
     setAnswered(nextAnswered);
 
     if (!isPlain) sound.sfx("select");
-    const score = chosenScore(current, chosen);
     if (correct) {
       // adegan/animasi hanya di mode battle; engine & penilaian identik.
       if (!isPlain) {
@@ -442,19 +495,21 @@ export default function BattleRoom({
                 {current.opsi.map((o) => {
                   const hid = hidden.includes(o.kunci);
                   const best = hintUsed && enemySubtes === "TKP" && o.kunci === hintBest;
+                  const busyNow = checking === o.kunci;
                   return (
                     <button
                       key={o.kunci}
                       className={`opt ${hid ? "hid" : ""} ${best ? "best" : ""}`}
-                      disabled={hid}
+                      disabled={hid || checking !== null}
                       onClick={() => answer(o.kunci)}
                     >
                       <span className="opt-key">{o.kunci}</span>
-                      <span className="opt-text">{o.teks}</span>
+                      <span className="opt-text">{busyNow ? "Menilai…" : o.teks}</span>
                     </button>
                   );
                 })}
               </div>
+              {err && <div className="q-err">{err}</div>}
               {remainingCount > 0 && <div className="q-remaining">Sisa {remainingCount} soal</div>}
             </div>
           )}
@@ -590,6 +645,7 @@ export default function BattleRoom({
         }
         .opt-text { font-size: 13.5px; line-height: 1.4; }
         .q-remaining { margin-top: 9px; text-align: center; font-size: 10.5px; color: #8a7a5c; }
+        .q-err { margin-top: 9px; text-align: center; font-size: 11.5px; font-weight: 700; color: #f2707a; }
 
         .btn { font: inherit; font-weight: 700; font-size: 13px; border-radius: 10px; padding: 7px 13px; cursor: pointer; border: 1.5px solid transparent; transition: background .15s, transform .1s; }
         .btn.ghost { background: rgba(0,0,0,.35); border-color: rgba(217,180,91,.5); color: #f0e7d2; }

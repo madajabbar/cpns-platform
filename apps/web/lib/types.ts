@@ -52,7 +52,14 @@ export interface BattleResult {
   mode: Mode;
   track: string;
   questions: Question[];
-  answered: { q: Question; chosen: string; correct: boolean }[];
+  answered: {
+    q: Question;
+    chosen: string;
+    correct: boolean;
+    skor?: number;
+    kunci_jawaban?: string;
+    pembahasan?: string;
+  }[];
   subtes: ResultSubtes[];
   totalBenar: number;
   totalSalah: number;

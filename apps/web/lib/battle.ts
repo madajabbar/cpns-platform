@@ -1,5 +1,5 @@
 import type { BattleResult, Mode, Question, ResultSubtes, Subtes } from "./types";
-import { chosenScore, isCorrect } from "./questions";
+import { chosenScore } from "./questions";
 import { subtesFor, TRACK_CONFIG } from "./trackconfig";
 import {
   ambangFor,
@@ -47,6 +47,11 @@ export interface AnsweredEntry {
   q: Question;
   chosen: string;
   correct: boolean;
+  // Nilai dari POST /battle/check (sumber kebenaran server). Absen pada
+  // sesi lama — fallback ke perhitungan lokal di buildResult.
+  skor?: number;
+  kunci_jawaban?: string;
+  pembahasan?: string;
 }
 
 export function buildResult(
@@ -72,10 +77,11 @@ export function buildResult(
       if (!a) continue;
       if (a.correct) {
         benar++;
-        skor += st === "TKP" ? chosenScore(q, a.chosen) : 5;
+        // skor TKP dari check (server); fallback untuk sesi lama.
+        skor += st === "TKP" ? (a.skor ?? chosenScore(q, a.chosen)) : 5;
       } else {
         salah++;
-        if (st === "TKP") skor += chosenScore(q, a.chosen);
+        if (st === "TKP") skor += a.skor ?? chosenScore(q, a.chosen);
       }
     }
     const answeredCount = benar + salah;

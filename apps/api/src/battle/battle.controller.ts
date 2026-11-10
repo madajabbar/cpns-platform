@@ -1,13 +1,17 @@
 import {
+  Body,
   Controller,
   Get,
+  HttpCode,
+  HttpStatus,
+  Post,
   Query,
   Req,
   UseGuards,
 } from "@nestjs/common";
 import { Request } from "express";
 import { JwtAuthGuard, JwtPayload } from "../auth/jwt.guard";
-import { BattleService, FloorAvailability } from "./battle.service";
+import { BattleService, CheckAnswer, FloorAvailability } from "./battle.service";
 import type { Question } from "./questions.data";
 
 /**
@@ -32,10 +36,18 @@ export class BattleController {
   ): Promise<Question[]> {
     const ids = qids ? qids.split(",").map((s) => s.trim()).filter(Boolean) : undefined;
     const qs = await this.battle.serve(req.user.sub, track, { mode, subtes, topik, tryout, qids: ids });
-    // Gerbang kuota/entitlement ditegakkan server-side di atas (403 bila tak
-    // berhak). Soal lengkap hanya dikirim ke pengguna terautentikasi yang lolos
-    // gerbang — layar klien tetap dapat menilai. Tidak ada bundel di build web.
-    return qs;
+    // JANGAN kirim kunci jawaban / pembahasan ke browser. Klien menilai per
+    // jawaban lewat POST /battle/check (sumber kebenaran server, gated).
+    return qs.map(({ kunci_jawaban, pembahasan, ...safe }) => safe as Question);
+  }
+
+  @Post("check")
+  @HttpCode(HttpStatus.OK)
+  async check(
+    @Req() req: Request & { user: JwtPayload },
+    @Body() body: { questionId?: string; kunci?: string },
+  ): Promise<CheckAnswer> {
+    return this.battle.check(req.user.sub, body.questionId ?? "", body.kunci);
   }
 
   @Get("meta")

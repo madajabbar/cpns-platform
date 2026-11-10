@@ -1,4 +1,4 @@
-import { ForbiddenException, Injectable } from "@nestjs/common";
+import { BadRequestException, ForbiddenException, Injectable, NotFoundException } from "@nestjs/common";
 import { DbService } from "../db";
 import { PaymentsService } from "../payments/payments.service";
 import { resolveTrack } from "../tracks";
@@ -9,6 +9,7 @@ import {
   floorMatches,
   floorQuestions,
   gatedQuestionIds,
+  questionById,
   questionsByIds,
   towersFor,
   type Question,
@@ -38,6 +39,14 @@ export interface FloorAvailability {
   key: string;
   subtes: string;
   count: number;
+}
+
+export interface CheckAnswer {
+  benar: boolean;
+  kunci_jawaban: string;
+  pembahasan: string;
+  skor: number;
+  skor_maksimal: number;
 }
 
 @Injectable()
@@ -118,6 +127,38 @@ export class BattleService {
       }
     }
     return questionsByIds(ids, track);
+  }
+
+  /**
+   * Penilaian per-jawaban (sumber kebenaran benar/salah). Dipanggil klien
+   * SAAT menjawab satu soal — bukan menyajikan kunci penuh. Hanya soal yang
+   * diminta yang dibalas; set gated tetap dijaga entitlement.
+   */
+  async check(userId: string, questionId: string, kunci: string | undefined): Promise<CheckAnswer> {
+    if (!questionId || kunci === undefined) {
+      throw new BadRequestException("questionId dan kunci wajib diisi");
+    }
+    const q = questionById(questionId);
+    if (!q) throw new NotFoundException("soal tidak dikenal");
+    const gated =
+      gatedQuestionIds("cpns").has(questionId) || gatedQuestionIds("utbk").has(questionId);
+    if (gated) {
+      const entitlement = await this.payments.entitlementsForUser(userId);
+      const active = entitlement.premium.active || entitlement.temporary.active;
+      if (!active) {
+        throw new ForbiddenException("Gerbang kedua hanya terbuka untuk Premium atau akses iklan 24 jam.");
+      }
+    }
+    const opt = q.opsi.find((o) => o.kunci === kunci);
+    const skor = opt ? opt.skor : 0;
+    const skorMaksimal = Math.max(...q.opsi.map((o) => o.skor));
+    return {
+      benar: kunci === q.kunci_jawaban,
+      kunci_jawaban: q.kunci_jawaban,
+      pembahasan: q.pembahasan,
+      skor,
+      skor_maksimal: skorMaksimal,
+    };
   }
 
   /** Metadata ketersediaan lantai (count soal) — untuk tampilan peta. */
