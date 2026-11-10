@@ -28,10 +28,11 @@ export default function Landing() {
       {/* ── Hero ───────────────────────────────── */}
       <section className="land-hero">
         <div className="land-hero-text">
-          <h1 className="land-h1">{PRODUCT_TAGLINE}</h1>
+          <div className="land-eyebrow">{PRODUCT_TAGLINE}</div>
+          <h1 className="land-h1">Lolos CPNS, Rasanya Seperti Menamatkan JRPG.</h1>
           <p className="land-sub">
-            Latih 3 menara SKD, cocokkan jurusanmu dengan formasi resmi 2024, dan
-            kalahkan bos Try Out 110 soal — semua dibungkus petualangan JRPG.
+            Pilih formasi dari data resmi, berlatih SKD di tiga menara, dan taklukkan
+            bos try out 110 soal — perjalananmu menuju NIP dimulai dari sini.
           </p>
           <div className="land-ctarow">
             <Link href="/main" className="land-cta land-cta-lg">Mulai Petualangan</Link>
@@ -160,6 +161,11 @@ export default function Landing() {
           gap: 40px; align-items: center;
           padding: clamp(48px, 8vw, 88px) clamp(16px, 4vw, 40px) clamp(32px, 6vw, 64px);
           max-width: 1180px; margin: 0 auto;
+        }
+        .land-eyebrow {
+          font-size: 13px; font-weight: 800; letter-spacing: 2px;
+          text-transform: uppercase; color: var(--gold);
+          margin: 0 0 12px;
         }
         .land-h1 {
           font-size: clamp(34px, 7vw, 62px); line-height: 1.04;
