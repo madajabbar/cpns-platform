@@ -41,6 +41,7 @@ Catatan pemetaan:
 ## 3. Pemetaan kualifikasi → taksonomi
 
 - **8.401/8.401 baris (100%)** memiliki ≥ 1 `kualifikasi_normalized` valid.
+- `sistem-komputer` (Sistem Komputer) kini menjadi **entri kanonik terpisah** (rumpun Komputer/Informatika, jenjang S-1) dan **49 baris** terpetakan padanya (semuanya memuat `REKAYASA SISTEM KOMPUTER` di `kualifikasi_raw`; id `rekayasa-sistem-komputer` tetap dipertahankan di baris yang sama). Sebelumnya 0 baris terpetakan ke `sistem-komputer` karena entri belum ada.
 - Token yang **tidak terpetakan** (43 kejadian, 7 pola) — semuanya fragment jenjang tanpa prodi spesifik, bukan program yang terlewat:
 
 | Instansi | Pola | Kejadian |

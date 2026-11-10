@@ -2041,8 +2041,7 @@
    "manajemen-atau-pengelolaan-sumber-daya-lahan",
    "sains-informasi-geografi",
    "silvikultur",
-   "ilmu-komunikasi",
-   "s"
+   "ilmu-komunikasi"
   ],
   "syarat_tambahan": "UMUM",
   "lokasi": "",
@@ -3280,8 +3279,7 @@
    "manajemen-atau-pengelolaan-sumber-daya-lahan",
    "sains-informasi-geografi",
    "silvikultur",
-   "ilmu-komunikasi",
-   "s"
+   "ilmu-komunikasi"
   ],
   "syarat_tambahan": "UMUM (3) / PUTRA/PUTRI PAPUA (3)",
   "lokasi": "",
@@ -11225,6 +11223,7 @@
    "teknologi-rekayasa-perangkat-lunak",
    "sains-komputasi",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "rekayasa-komputer",
    "rekayasa-keamanan-siber"
   ],
@@ -11347,6 +11346,7 @@
   "kualifikasi_normalized": [
    "teknik-komputer",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "rekayasa-komputer"
   ],
   "syarat_tambahan": "",
@@ -11493,7 +11493,8 @@
    "sistem-dan-teknologi-informasi",
    "sistem-informasi",
    "teknik-informatika",
-   "rekayasa-sistem-komputer"
+   "rekayasa-sistem-komputer",
+   "sistem-komputer"
   ],
   "syarat_tambahan": "",
   "lokasi": "BADAN STANDAR, KURIKULUM, DAN ASESMEN PENDIDIKAN | PUSAT KURIKULUM DAN PEMBELAJARAN | SUBBAGIAN TATA USAHA",
@@ -11862,7 +11863,8 @@
   "kualifikasi_normalized": [
    "sistem-dan-teknologi-informasi",
    "teknik-informatika",
-   "rekayasa-sistem-komputer"
+   "rekayasa-sistem-komputer",
+   "sistem-komputer"
   ],
   "syarat_tambahan": "",
   "lokasi": "BADAN STANDAR, KURIKULUM, DAN ASESMEN PENDIDIKAN | SEKRETARIAT BADAN STANDAR, KURIKULUM, DAN ASESMEN PENDIDIKAN | SUBBAGIAN TATA USAHA",
@@ -16387,6 +16389,7 @@
    "ilmu-komputasi",
    "sains-komputasi",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "ilmu-komputer",
    "teknologi-informasi"
   ],
@@ -16764,6 +16767,7 @@
    "ilmu-komputasi",
    "sains-komputasi",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "rekayasa-komputer",
    "rekayasa-keamanan-siber",
    "ilmu-komputer",
@@ -22516,6 +22520,7 @@
    "sistem-informasi",
    "teknik-komputer",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "ilmu-komputer"
   ],
   "syarat_tambahan": "",
@@ -27205,7 +27210,8 @@
   "kualifikasi_normalized": [
    "ilmu-informatika",
    "rekayasa-perangkat-lunak",
-   "rekayasa-sistem-komputer"
+   "rekayasa-sistem-komputer",
+   "sistem-komputer"
   ],
   "syarat_tambahan": "",
   "lokasi": "PERGURUAN TINGGI NEGERI | INSTITUT TEKNOLOGI SUMATERA | FAKULTAS SAINS | PRODI S1 SAINS DATA, FAKULTAS SAINS",
@@ -29425,6 +29431,7 @@
    "teknik-informatika",
    "teknik-komputer",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "ilmu-komputer",
    "teknologi-informasi"
   ],
@@ -31184,6 +31191,7 @@
    "ilmu-komputer",
    "rekayasa-perangkat-lunak",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "sistem-informasi"
   ],
   "syarat_tambahan": "",
@@ -36804,7 +36812,8 @@
   "kualifikasi_raw": "S-2 KECERDASAN BUATAN - S-2 REKAYASA SISTEM KOMPUTER",
   "kualifikasi_normalized": [
    "kecerdasan-buatan",
-   "rekayasa-sistem-komputer"
+   "rekayasa-sistem-komputer",
+   "sistem-komputer"
   ],
   "syarat_tambahan": "",
   "lokasi": "PERGURUAN TINGGI NEGERI | POLITEKNIK NEGERI BATAM | JURUSAN TEKNIK ELEKTRO | D4 TEKNIK ROBOTIKA",
@@ -37049,6 +37058,7 @@
    "ilmu-komputer",
    "rekayasa-perangkat-lunak",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "sistem-informasi"
   ],
   "syarat_tambahan": "",
@@ -37236,6 +37246,7 @@
    "ilmu-komputer",
    "rekayasa-perangkat-lunak",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "sistem-informasi"
   ],
   "syarat_tambahan": "",
@@ -39489,6 +39500,7 @@
    "teknik-informatika",
    "teknik-komputer",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "rekayasa-komputer",
    "ilmu-komputer",
    "teknologi-informasi"
@@ -42454,6 +42466,7 @@
    "teknologi-informasi",
    "ilmu-komputer",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "sistem-informasi"
   ],
   "syarat_tambahan": "",
@@ -44635,6 +44648,7 @@
    "teknologi-informasi",
    "rekayasa-perangkat-lunak",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "sistem-informasi"
   ],
   "syarat_tambahan": "",
@@ -45901,6 +45915,7 @@
    "kecerdasan-buatan",
    "rekayasa-perangkat-lunak",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "sistem-informasi"
   ],
   "syarat_tambahan": "",
@@ -47094,6 +47109,7 @@
   "kualifikasi_normalized": [
    "manajemen",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "teknologi-informasi"
   ],
   "syarat_tambahan": "",
@@ -47751,7 +47767,8 @@
   "kualifikasi_raw": "S-2 REKAYASA PERANGKAT LUNAK - S-2 REKAYASA SISTEM KOMPUTER",
   "kualifikasi_normalized": [
    "rekayasa-perangkat-lunak",
-   "rekayasa-sistem-komputer"
+   "rekayasa-sistem-komputer",
+   "sistem-komputer"
   ],
   "syarat_tambahan": "",
   "lokasi": "PERGURUAN TINGGI NEGERI | POLITEKNIK NEGERI MEDIA KREATIF | JURUSAN DESAIN GRAFIS | PROGRAM STUDI D4 TEKNOLOGI REKAYASA MULTIMEDIA-JURUSAN DESAIN",
@@ -50062,7 +50079,8 @@
   "jenjang": "S-2",
   "kualifikasi_raw": "S-2 REKAYASA SISTEM KOMPUTER",
   "kualifikasi_normalized": [
-   "rekayasa-sistem-komputer"
+   "rekayasa-sistem-komputer",
+   "sistem-komputer"
   ],
   "syarat_tambahan": "",
   "lokasi": "PERGURUAN TINGGI NEGERI | POLITEKNIK NEGERI PONTIANAK | JURUSAN TEKNIK ELEKTRO | D3 TEKNIK INFORMATIKA - JURUSAN TEKNIK ELEKTRO",
@@ -51862,6 +51880,7 @@
    "teknologi-informasi",
    "ilmu-komputer",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "bahasa-inggris",
    "linguistik"
   ],
@@ -54599,6 +54618,7 @@
   "kualifikasi_normalized": [
    "ilmu-komputer",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "sistem-informasi"
   ],
   "syarat_tambahan": "",
@@ -55639,7 +55659,8 @@
   "jenjang": "S-2",
   "kualifikasi_raw": "S-2 REKAYASA SISTEM KOMPUTER",
   "kualifikasi_normalized": [
-   "rekayasa-sistem-komputer"
+   "rekayasa-sistem-komputer",
+   "sistem-komputer"
   ],
   "syarat_tambahan": "",
   "lokasi": "PERGURUAN TINGGI NEGERI | POLITEKNIK NEGERI UJUNG PANDANG | JURUSAN TEKNIK INFORMATIKA DAN KOMPUTER | D4 TEKNIK KOMPUTER DAN JARINGAN",
@@ -55849,7 +55870,8 @@
   "jenjang": "S-2",
   "kualifikasi_raw": "S-2 REKAYASA SISTEM KOMPUTER",
   "kualifikasi_normalized": [
-   "rekayasa-sistem-komputer"
+   "rekayasa-sistem-komputer",
+   "sistem-komputer"
   ],
   "syarat_tambahan": "",
   "lokasi": "PERGURUAN TINGGI NEGERI | POLITEKNIK NEGERI UJUNG PANDANG | JURUSAN TEKNIK INFORMATIKA DAN KOMPUTER | D4 TEKNIK MULTIMEDIA DAN JARINGAN",
@@ -58245,6 +58267,7 @@
    "teknologi-informasi",
    "ilmu-komputer",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "sistem-informasi"
   ],
   "syarat_tambahan": "",
@@ -58325,7 +58348,8 @@
    "ilmu-informatika",
    "teknologi-informasi",
    "ilmu-komputer",
-   "rekayasa-sistem-komputer"
+   "rekayasa-sistem-komputer",
+   "sistem-komputer"
   ],
   "syarat_tambahan": "",
   "lokasi": "PERGURUAN TINGGI NEGERI | POLITEKNIK PERTANIAN NEGERI KUPANG | JURUSAN MANAJEMEN PERTANIAN LAHAN KERING | D4 PENGELOLAAN AGRIBISNIS",
@@ -58425,6 +58449,7 @@
    "teknologi-informasi",
    "ilmu-komputer",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "sistem-informasi"
   ],
   "syarat_tambahan": "",
@@ -59375,6 +59400,7 @@
    "teknologi-informasi",
    "ilmu-komputer",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "sistem-informasi"
   ],
   "syarat_tambahan": "",
@@ -67558,6 +67584,7 @@
    "teknologi-informasi",
    "rekayasa-perangkat-lunak",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "sistem-informasi"
   ],
   "syarat_tambahan": "",
@@ -74277,6 +74304,7 @@
    "ilmu-komputer",
    "rekayasa-perangkat-lunak",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "sistem-informasi"
   ],
   "syarat_tambahan": "",
@@ -77254,6 +77282,7 @@
    "ilmu-komputer",
    "rekayasa-perangkat-lunak",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "sistem-informasi"
   ],
   "syarat_tambahan": "",
@@ -80686,7 +80715,8 @@
    "kecerdasan-buatan",
    "ilmu-komputer",
    "rekayasa-perangkat-lunak",
-   "rekayasa-sistem-komputer"
+   "rekayasa-sistem-komputer",
+   "sistem-komputer"
   ],
   "syarat_tambahan": "",
   "lokasi": "PERGURUAN TINGGI NEGERI | UNIVERSITAS MARITIM RAJA ALI HAJI | FAKULTAS TEKNIK DAN TEKNOLOGI KEMARITIMAN | PRODI S1 TEKNIK INFORMATIKA - FAKULTAS TEKNIK DAN TEKNOLOGI KEMARITIMAN",
@@ -97910,6 +97940,7 @@
    "ilmu-komputer",
    "rekayasa-perangkat-lunak",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "sistem-informasi"
   ],
   "syarat_tambahan": "",
@@ -97934,6 +97965,7 @@
    "ilmu-komputer",
    "rekayasa-perangkat-lunak",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "sistem-informasi"
   ],
   "syarat_tambahan": "",
@@ -103487,6 +103519,7 @@
    "ilmu-informatika",
    "rekayasa-perangkat-lunak",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "ilmu-komputer",
    "teknologi-informasi"
   ],
@@ -104755,6 +104788,7 @@
    "teknologi-informasi",
    "ilmu-komputer",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "sistem-informasi"
   ],
   "syarat_tambahan": "",
@@ -107149,6 +107183,7 @@
    "ilmu-komputer",
    "rekayasa-perangkat-lunak",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "sistem-informasi"
   ],
   "syarat_tambahan": "",
@@ -116956,7 +116991,8 @@
   "jenjang": "S-2",
   "kualifikasi_raw": "S-2 REKAYASA SISTEM KOMPUTER",
   "kualifikasi_normalized": [
-   "rekayasa-sistem-komputer"
+   "rekayasa-sistem-komputer",
+   "sistem-komputer"
   ],
   "syarat_tambahan": "",
   "lokasi": "PERGURUAN TINGGI NEGERI | UNIVERSITAS SAMUDRA | FAKULTAS SAINS DAN TEKNOLOGI | PRODI S1 INFORMATIKA, FAKULTAS SAINS DAN TEKNOLOGI",
@@ -120982,7 +121018,8 @@
    "ilmu-informatika",
    "teknologi-informasi",
    "ilmu-komputer",
-   "rekayasa-sistem-komputer"
+   "rekayasa-sistem-komputer",
+   "sistem-komputer"
   ],
   "syarat_tambahan": "",
   "lokasi": "PERGURUAN TINGGI NEGERI | UNIVERSITAS SRIWIJAYA | FAKULTAS ILMU KOMPUTER | JURUSAN SISTEM KOMPUTER FAKULTAS ILMU KOMPUTER | PROGRAM STUDI S1 SISTEM KOMPUTER FAKULTAS ILMU KOMPUTER",
@@ -121003,7 +121040,8 @@
   "kualifikasi_normalized": [
    "ilmu-informatika",
    "ilmu-komputer",
-   "rekayasa-sistem-komputer"
+   "rekayasa-sistem-komputer",
+   "sistem-komputer"
   ],
   "syarat_tambahan": "",
   "lokasi": "PERGURUAN TINGGI NEGERI | UNIVERSITAS SRIWIJAYA | FAKULTAS ILMU KOMPUTER | JURUSAN TEKNIK INFORMATIKA FAKULTAS ILMU KOMPUTER | PROGRAM STUDI S1 TEKNIK INFORMATIKA JURUSAN TEKNIK INFORMATIKA FAKULTAS ILMU KOMPUTER",
@@ -121044,7 +121082,8 @@
    "ilmu-informatika",
    "teknologi-informasi",
    "ilmu-komputer",
-   "rekayasa-sistem-komputer"
+   "rekayasa-sistem-komputer",
+   "sistem-komputer"
   ],
   "syarat_tambahan": "",
   "lokasi": "PERGURUAN TINGGI NEGERI | UNIVERSITAS SRIWIJAYA | FAKULTAS ILMU KOMPUTER | JURUSAN TEKNIK KOMPUTER FAKULTAS ILMU KOMPUTER | PROGRAM STUDI D3 TEKNIK KOMPUTER FAKULTAS ILMU KOMPUTER",
@@ -123471,6 +123510,7 @@
   "kualifikasi_normalized": [
    "sistem-informasi",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "ilmu-komputer"
   ],
   "syarat_tambahan": "",
@@ -124865,7 +124905,8 @@
   "kualifikasi_normalized": [
    "ilmu-informatika",
    "ilmu-komputer",
-   "rekayasa-sistem-komputer"
+   "rekayasa-sistem-komputer",
+   "sistem-komputer"
   ],
   "syarat_tambahan": "",
   "lokasi": "PERGURUAN TINGGI NEGERI | UNIVERSITAS SULAWESI BARAT | FAKULTAS TEKNIK | PRODI S1 INFORMATIKA, FAKULTAS TEKNIK",
@@ -129506,7 +129547,8 @@
   "jenjang": "S-2",
   "kualifikasi_raw": "S-2 REKAYASA SISTEM KOMPUTER",
   "kualifikasi_normalized": [
-   "rekayasa-sistem-komputer"
+   "rekayasa-sistem-komputer",
+   "sistem-komputer"
   ],
   "syarat_tambahan": "",
   "lokasi": "PERGURUAN TINGGI NEGERI | UNIVERSITAS TANJUNGPURA | FAKULTAS MATEMATIKA DAN ILMU PENGETAHUAN ALAM | JURUSAN REKAYASA SISTEM KOMPUTER, FAKULTAS MATEMATIKA DAN ILMU PENGETAHUAN ALAM | PRODI S1 REKAYASA SISTEM KOMPUTER, JURUSAN REKAYASA SISTEM KOMPUTER",
@@ -130013,6 +130055,7 @@
    "ilmu-komputer",
    "rekayasa-perangkat-lunak",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "sistem-informasi"
   ],
   "syarat_tambahan": "",
@@ -131404,6 +131447,7 @@
    "teknik-informatika",
    "teknik-komputer",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "rekayasa-komputer",
    "ilmu-komputer",
    "teknologi-informasi"
@@ -132307,7 +132351,8 @@
   "kualifikasi_raw": "S-2 KECERDASAN BUATAN - S-2 REKAYASA SISTEM KOMPUTER",
   "kualifikasi_normalized": [
    "kecerdasan-buatan",
-   "rekayasa-sistem-komputer"
+   "rekayasa-sistem-komputer",
+   "sistem-komputer"
   ],
   "syarat_tambahan": "",
   "lokasi": "PERGURUAN TINGGI NEGERI | UNIVERSITAS TIDAR | FAKULTAS TEKNIK | JURUSAN TEKNIK ELEKTRO, FAKULTAS TEKNIK | PRODI S1 TEKNOLOGI INFORMASI, JURUSAN TEKNIK ELEKTRO",
@@ -137477,6 +137522,7 @@
    "rekayasa-perangkat-lunak",
    "manajemen",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "hukum",
    "ilmu-komputer",
    "kearsipan",
@@ -138085,6 +138131,7 @@
    "teknik-komputer",
    "ilmu-komputasi",
    "rekayasa-sistem-komputer",
+   "sistem-komputer",
    "ilmu-komputer",
    "teknologi-informasi"
   ],

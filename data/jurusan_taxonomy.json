@@ -6231,15 +6231,6 @@
   ]
  },
  {
-  "id": "s",
-  "nama": "S-",
-  "jenjang": [],
-  "rumpun": "Lainnya",
-  "alias": [
-   "S-"
-  ]
- },
- {
   "id": "sederajat",
   "nama": "SEDERAJAT",
   "jenjang": [
@@ -9381,6 +9372,17 @@
   "rumpun": "Seni",
   "alias": [
    "SENI PERTUNJUKAN"
+  ]
+ },
+ {
+  "id": "sistem-komputer",
+  "nama": "SISTEM KOMPUTER",
+  "jenjang": [
+   "S-1"
+  ],
+  "rumpun": "Komputer/Informatika",
+  "alias": [
+   "SISTEM KOMPUTER"
   ]
  },
  {
