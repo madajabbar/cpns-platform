@@ -33,6 +33,15 @@ export const SKILLS = {
 
 export type SkillName = keyof typeof SKILLS;
 
+// Normalisasi mode pertempuran dari parameter URL. Try out adalah alias publik
+// untuk mode bos (Try Out resmi — 110 soal + timer); mode tak dikenal jatuh
+// ke drill (fallback histori).
+export function normalizeBattleMode(raw: string | undefined): Mode {
+  if (raw === "tryout") return "boss";
+  if (raw === "drill" || raw === "boss" || raw === "remedial") return raw;
+  return "drill";
+}
+
 // ==== Aggregate hasil ====
 export interface AnsweredEntry {
   q: Question;

@@ -1,6 +1,6 @@
 import assert from "node:assert";
 import type { Question, Subtes } from "../lib/types";
-import { buildResult } from "../lib/battle";
+import { buildResult, normalizeBattleMode } from "../lib/battle";
 
 function mkQ(id: string, subtes: Subtes, score: number): Question {
   return {
@@ -49,6 +49,17 @@ function run(subtes: Subtes, scores: number[]) {
   const s = r.subtes.find((x) => x.subtes === "TKP")!;
   assert.equal(s.skor, 166);
   assert.equal(s.lolos, true);
+}
+
+// D-SIT-2: mode tryout (URL langsung) → harus dikenali sebagai bos try out
+// resmi (110 soal + timer), bukan jatuh ke drill / default.
+{
+  assert.equal(normalizeBattleMode("tryout"), "boss");
+  assert.equal(normalizeBattleMode("boss"), "boss");
+  assert.equal(normalizeBattleMode("drill"), "drill");
+  assert.equal(normalizeBattleMode("remedial"), "remedial");
+  assert.equal(normalizeBattleMode(undefined), "drill");
+  assert.equal(normalizeBattleMode("sembarang"), "drill");
 }
 
 console.log("battle.test: ALL PASS");

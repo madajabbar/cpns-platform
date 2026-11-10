@@ -25,6 +25,7 @@ const pending = new Map<string, Pending>();
 const timers = new Map<string, ReturnType<typeof setTimeout>>();
 
 export function scheduleProgressSync(track: string, p: PlayerProgress): void {
+  bindUnloadFlush();
   const prev = timers.get(track);
   if (prev !== undefined) clearTimeout(prev);
   pending.set(track, { ns: currentNs(), p });
@@ -35,6 +36,27 @@ export function scheduleProgressSync(track: string, p: PlayerProgress): void {
       void flushTrack(track);
     }, PUSH_DEBOUNCE_MS),
   );
+}
+
+/** Flush semua track yang masih menunggu — dipanggil saat akan kehilangan
+ *  halaman (pagehide / tab disembunyikan) agar simpan terakhir tidak hilang
+ *  hanya karena jendela debounce belum habis. */
+export function flushPendingNow(): void {
+  for (const track of Array.from(pending.keys())) void flushTrack(track);
+}
+
+let listenersBound = false;
+function bindUnloadFlush(): void {
+  if (listenersBound || typeof window === "undefined") return;
+  const w = window as unknown as { addEventListener?: (t: string, f: () => void) => void };
+  if (typeof w.addEventListener !== "function") return;
+  listenersBound = true;
+  w.addEventListener("pagehide", flushPendingNow);
+  w.addEventListener("visibilitychange", () => {
+    if (typeof document !== "undefined" && document.visibilityState === "hidden") {
+      flushPendingNow();
+    }
+  });
 }
 
 async function flushTrack(track: string): Promise<void> {

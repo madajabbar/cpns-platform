@@ -1,6 +1,7 @@
-import type { Mode, Subtes } from "../../lib/types";
+import type { Subtes } from "../../lib/types";
 import type { TryoutId } from "../../lib/questions";
 import BattleStart from "../../components/BattleStart";
+import { normalizeBattleMode } from "../../lib/battle";
 import { DEFAULT_TRACK } from "../../lib/tracks";
 
 type SearchParams = Promise<Record<string, string | string[] | undefined>>;
@@ -11,9 +12,8 @@ export default async function Page({
   searchParams: SearchParams;
 }) {
   const sp = await searchParams;
-  const mode = (
-    Array.isArray(sp.mode) ? sp.mode[0] : sp.mode ?? "drill"
-  ) as Mode;
+  const rawMode = Array.isArray(sp.mode) ? sp.mode[0] : sp.mode ?? "drill";
+  const mode = normalizeBattleMode(rawMode);
   const subtes = (
     Array.isArray(sp.subtes) ? sp.subtes[0] : sp.subtes ?? "TWK"
   ) as Subtes;

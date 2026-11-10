@@ -1,7 +1,7 @@
 import assert from "node:assert";
 import { setSession, clearSession } from "../lib/auth";
 import { saveProgress, type PlayerProgress } from "../lib/progress";
-import { setPushDebounceMs } from "../lib/progress-sync";
+import { setPushDebounceMs, flushPendingNow } from "../lib/progress-sync";
 import { DEFAULT_TRACK } from "../lib/tracks";
 
 setPushDebounceMs(15);
@@ -164,6 +164,20 @@ async function main(): Promise<void> {
     setSession(B);
     await sleep(60);
     assert.equal(putCallsOf(calls).length, 0, "jangan PUT di bawah akun lain");
+  }
+
+  // 6) flushPendingNow → PUT langsung tanpa menunggu debounce (mis. pagehide)
+  {
+    resetStorage();
+    setSession(A);
+    const { calls } = makeFetch(okRoutes());
+    saveProgress(p({ xp: 60 }), DEFAULT_TRACK, "A");
+    await sleep(5); // sebelum jendela debounce habis
+    flushPendingNow();
+    await sleep(40);
+    const putCalls = putCallsOf(calls);
+    assert.equal(putCalls.length, 1, "flushPendingNow mengirim PUT segera");
+    assert.equal((putCalls[0].body as PlayerProgress).xp, 60);
   }
 }
 
