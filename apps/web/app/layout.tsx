@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { PRODUCT_NAME, PRODUCT_TAGLINE } from "@/lib/brand";
 import { SITE_URL } from "@/lib/seo";
 import SoundControls from "@/components/SoundControls";
+import { Analytics } from "@vercel/analytics/react";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -47,6 +48,7 @@ export default function RootLayout({
       <body style={{ margin: 0 }}>
         {children}
         <SoundControls />
+        <Analytics />
       </body>
     </html>
   );
