@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { PRODUCT_NAME, PRODUCT_TAGLINE } from "../lib/brand";
 import { PlayerPejuang, BossTryOut } from "../components/Sprites";
+import LegalFooter from "../components/LegalFooter";
 
 export default function LandingClient() {
   return (
@@ -103,6 +104,7 @@ export default function LandingClient() {
 
       {/* ── Footer ──────────────────────────────── */}
       <footer className="land-footer">
+        <LegalFooter />
         <div className="land-disc">{PRODUCT_NAME} bukan situs resmi BKN. Pendaftaran CPNS hanya di sscasn.bkn.go.id.</div>
       </footer>
 

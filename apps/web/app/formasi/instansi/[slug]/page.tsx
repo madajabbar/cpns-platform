@@ -6,6 +6,7 @@ import {
   getJurusanSeo,
   SITE_URL,
 } from "@/lib/seo";
+import LegalFooter from "@/components/LegalFooter";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -186,6 +187,9 @@ export default async function InstansiPage({ params }: Props) {
           </section>
         )}
       </div>
+      <footer style={{ padding: "0 20px 48px", textAlign: "center" }}>
+        <LegalFooter />
+      </footer>
     </main>
   );
 }

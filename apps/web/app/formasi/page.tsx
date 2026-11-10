@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import FormasiSearch from "@/components/FormasiSearch";
 import { getJurusanSeo, getInstansiSeo, SITE_URL } from "@/lib/seo";
+import LegalFooter from "@/components/LegalFooter";
 
 export const metadata: Metadata = {
   title: "Data Formasi CPNS 2024 & Matcher Jurusan",
@@ -107,6 +108,9 @@ export default function FormasiPage() {
           </div>
         </section>
       </div>
+      <footer style={{ padding: "0 20px 48px", textAlign: "center" }}>
+        <LegalFooter />
+      </footer>
     </>
   );
 }
