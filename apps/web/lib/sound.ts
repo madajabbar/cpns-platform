@@ -8,7 +8,7 @@
 import { buildTrack, freq } from "./music";
 
 export type TrackId = "map" | "battle" | "boss";
-export type SfxName = "select" | "hit" | "hurt" | "skill" | "blip" | "unlock" | "gate";
+export type SfxName = "select" | "hit" | "crit" | "hurt" | "counter" | "skill" | "blip" | "unlock" | "gate";
 export type JingleName = "victory" | "defeat" | "levelup";
 
 interface Prefs {
@@ -30,7 +30,11 @@ interface NoteDef {
 const SFX: Record<SfxName, NoteDef> = {
   select: { f: 880, dur: 0.07, type: "square", gain: 0.18 },
   hit: { f: 320, fEnd: 70, dur: 0.22, type: "sawtooth", gain: 0.3 },
+  // kritikal: kilat naik terang (kombo tinggi)
+  crit: { f: 520, fEnd: 1600, dur: 0.28, type: "square", gain: 0.22 },
   hurt: { f: 220, fEnd: 90, dur: 0.28, type: "triangle", gain: 0.3 },
+  // serangan balik: deru rendah mengancam
+  counter: { f: 165, fEnd: 62, dur: 0.32, type: "sawtooth", gain: 0.3 },
   skill: { f: 300, fEnd: 900, dur: 0.3, type: "sine", gain: 0.2 },
   blip: { f: 1200, dur: 0.04, type: "square", gain: 0.12 },
   unlock: { f: 660, fEnd: 990, dur: 0.25, type: "triangle", gain: 0.25 },

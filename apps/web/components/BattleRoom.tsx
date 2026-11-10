@@ -106,6 +106,19 @@ export default function BattleRoom({
 
   const finishedRef = useRef(false);
   const questionsRef = useRef(questions);
+  const prevPhaseRef = useRef(initialSubtes);
+
+  // Drama bos: banner intro, transisi fase, layar menang/kalah.
+  const [bossIntro, setBossIntro] = useState(isBoss && !isPlain);
+  const [phaseBanner, setPhaseBanner] = useState<string | null>(null);
+  const [endScreen, setEndScreen] = useState<"victory" | "defeat" | null>(null);
+
+  // Segmen bar HP bos = banyaknya subtes berbeda dalam rute ini.
+  const phaseList = useMemo(() => {
+    const seen: Subtes[] = [];
+    for (const q of questions) if (!seen.includes(q.subtes)) seen.push(q.subtes);
+    return seen;
+  }, [questions]);
 
   const current: Question | undefined = questions[idx];
   const enemySubtes: Subtes = current?.subtes ?? initialSubtes;
@@ -135,9 +148,7 @@ export default function BattleRoom({
             ? "Arsiparis · Batu Garuda"
             : "Latihan · Subtes";
 
-  function finish(ans: Answer[]) {
-    if (finishedRef.current) return;
-    finishedRef.current = true;
+  function commitResult(ans: Answer[]) {
     const result = buildResult(mode, questionsRef.current, ans, tryoutId, track);
     try {
       sessionStorage.setItem(RESULT_KEY, JSON.stringify(result));
@@ -145,6 +156,20 @@ export default function BattleRoom({
       /* abaikan */
     }
     router.push("/results");
+  }
+
+  function finish(ans: Answer[]) {
+    if (finishedRef.current) return;
+    finishedRef.current = true;
+    if (!isPlain) {
+      // Layar menang/kalah beranimasi dulu sebelum pindah ke hasil.
+      const won = playerHp > 0;
+      setEndScreen(won ? "victory" : "defeat");
+      sound.jingle(won ? "victory" : "defeat");
+      window.setTimeout(() => commitResult(ans), 1600);
+      return;
+    }
+    commitResult(ans);
   }
 
   // selesai saat semua soal terjawab
@@ -171,6 +196,29 @@ export default function BattleRoom({
     sound.requestMusic(isBoss ? "boss" : "battle");
     return () => sound.stopMusic();
   }, [isBoss]);
+
+  // Auto-tutup banner intro bos.
+  useEffect(() => {
+    if (!bossIntro) return;
+    const t = window.setTimeout(() => setBossIntro(false), 1800);
+    return () => window.clearTimeout(t);
+  }, [bossIntro]);
+
+  // Auto-tutup banner transisi fase.
+  useEffect(() => {
+    if (!phaseBanner) return;
+    const t = window.setTimeout(() => setPhaseBanner(null), 1400);
+    return () => window.clearTimeout(t);
+  }, [phaseBanner]);
+
+  // Deteksi ganti subtes (fase) di mode bos → banner fase + efek bar HP.
+  useEffect(() => {
+    if (isPlain || !current || mode !== "boss") return;
+    if (current.subtes !== prevPhaseRef.current) {
+      prevPhaseRef.current = current.subtes;
+      setPhaseBanner(current.subtes);
+    }
+  }, [current, mode, isPlain, enemySubtes]);
 
   if (questions.length === 0) {
     return (
@@ -330,9 +378,9 @@ export default function BattleRoom({
     if (correct) {
       // adegan/animasi hanya di mode battle; engine & penilaian identik.
       if (!isPlain) {
-        sound.sfx("hit");
         const newCombo = combo + 1;
         setCombo(newCombo);
+        sound.sfx(newCombo >= 3 ? "crit" : "hit");
         const dmg =
           current.subtes === "TKP" ? tkpDamage(score) : damageToEnemy(current.hp, newCombo);
         setAttackAnim("player");
@@ -344,6 +392,7 @@ export default function BattleRoom({
       if (!isPlain) {
         const incoming = counterAttackDamage(current.hp, current.subtes, false, score);
         setAttackAnim("enemy");
+        sound.sfx("counter");
         handleIncoming(incoming);
         if (!shield && incoming > 0) {
           sound.sfx("hurt");
@@ -391,7 +440,7 @@ export default function BattleRoom({
 
   function flee() {
     if (isBoss) return;
-    finish(answered);
+    commitResult(answered);
   }
 
   const mm = String(Math.floor(timeLeft / 60)).padStart(2, "0");
@@ -429,6 +478,11 @@ export default function BattleRoom({
             <div className="nameplate-wrap">
               <Nameplate name="Pejuang" meta={`Lv ${playerLevel}`} hp={playerHp} maxHp={PLAYER_HP} fill="green" />
             </div>
+            {combo > 0 && (
+              <div className="hud-combo" key={combo}>
+                KOMBO {combo}{comboLabel}
+              </div>
+            )}
             <div className={`sprite-act player-act ${attackAnim === "player" ? "plunge" : ""} ${flash === "player" ? "crit" : ""} ${playerKO ? "ko" : ""}`}>
               <div className="sprite">
                 <PlayerPejuang />
@@ -443,7 +497,16 @@ export default function BattleRoom({
               </div>
             </div>
             <div className="nameplate-wrap">
-              <Nameplate name={enemyName} meta={enemyMeta} hp={enemyHp} maxHp={enemyMaxHp} fill="red" compact={isBoss} />
+              <Nameplate
+                name={enemyName}
+                meta={enemyMeta}
+                hp={enemyHp}
+                maxHp={enemyMaxHp}
+                fill="red"
+                compact={isBoss}
+                segments={phaseList.length > 1 ? phaseList.length : 1}
+                segBreak={!!phaseBanner}
+              />
             </div>
           </div>
 
@@ -455,6 +518,15 @@ export default function BattleRoom({
         </div>
 
         {playerKO && <div className="dim-overlay" />}
+
+        {bossIntro && (
+          <div className="bossintro">
+            <span className="bossintro-word">BOS</span>
+            <b className="bossintro-name">{enemyName}</b>
+          </div>
+        )}
+
+        {phaseBanner && <div className="phaseban" key={phaseBanner}>{phaseBanner}</div>}
 
         {/* jendela perintah klasik */}
         <div className="cmd-window">
@@ -483,7 +555,6 @@ export default function BattleRoom({
                 <span>{enemySubtes}</span>
                 <span>{current.kesulitan}</span>
                 <span>Soal {idx + 1}/{questions.length}</span>
-                <span className="combo">{combo > 0 ? `Kombo ${combo}${comboLabel}` : ""}</span>
               </div>
               <div className="q-text">{current.pertanyaan}</div>
               <div className="opsi">
@@ -508,6 +579,17 @@ export default function BattleRoom({
             </div>
           )}
         </div>
+
+        {endScreen && (
+          <div className={`endscreen endscreen-${endScreen}`}>
+            <div className="endscreen-title">
+              {endScreen === "victory" ? "MENANG" : "KALAH"}
+            </div>
+            <div className="endscreen-sub">
+              {endScreen === "victory" ? "Musuh tumbang!" : "Pejuang gugur…"}
+            </div>
+          </div>
+        )}
       </div>
 
       <style>{`
@@ -623,19 +705,22 @@ export default function BattleRoom({
         .q-text { font-size: 15px; line-height: 1.45; margin-bottom: 11px; color: #f4eedf; }
         .opsi { display: flex; flex-direction: column; gap: 7px; }
         .opt {
-          display: flex; align-items: flex-start; gap: 9px; text-align: left;
-          background: rgba(255,255,255,.055); border: 1.5px solid rgba(150,158,190,.35);
-          border-radius: 10px; padding: 8px 11px; font: inherit; color: var(--ink);
-          cursor: pointer; transition: border-color .15s, background .15s, transform .1s, opacity .2s;
+          display: flex; align-items: center; gap: 11px; text-align: left;
+          background: linear-gradient(180deg, rgba(40,46,74,.9), rgba(22,26,44,.95));
+          border: 2px solid rgba(150,158,190,.4); border-radius: 12px;
+          padding: 9px 12px; font: inherit; color: var(--ink);
+          cursor: pointer; box-shadow: 0 2px 0 rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.06);
+          transition: border-color .15s, transform .1s, box-shadow .1s, background .15s, opacity .2s;
         }
-        .opt:hover:not(:disabled) { border-color: var(--gold); background: rgba(217,180,91,.12); }
-        .opt:active:not(:disabled) { transform: translateY(1px); }
-        .opt.hid { opacity: .35; text-decoration: line-through; cursor: not-allowed; }
-        .opt.best { border-color: #6bd68a; background: rgba(107,214,138,.16); box-shadow: 0 0 0 2px rgba(107,214,138,.2); }
+        .opt:hover:not(:disabled) { border-color: var(--gold); background: linear-gradient(180deg, rgba(52,58,92,.95), rgba(30,34,58,.98)); transform: translateX(3px); box-shadow: 0 2px 0 rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.08); }
+        .opt:active:not(:disabled) { transform: translateY(1px); box-shadow: 0 0 0 rgba(0,0,0,.45); }
+        .opt.hid { opacity: .3; text-decoration: line-through; cursor: not-allowed; }
         .opt-key {
-          flex: none; width: 26px; height: 26px; border-radius: 8px;
-          background: var(--gold); color: #231a08; font-weight: 800; font-size: 13px;
+          flex: none; width: 28px; height: 28px; border-radius: 50%;
+          background: radial-gradient(circle at 35% 30%, #f4d98e, var(--gold) 60%, #9a7b35);
+          color: #231a08; font-weight: 900; font-size: 14px;
           display: flex; align-items: center; justify-content: center;
+          box-shadow: inset 0 -2px 0 rgba(0,0,0,.35), 0 1px 2px rgba(0,0,0,.4);
         }
         .opt-text { font-size: 13.5px; line-height: 1.4; }
         .q-remaining { margin-top: 9px; text-align: center; font-size: 10.5px; color: #8a7a5c; }
@@ -644,6 +729,71 @@ export default function BattleRoom({
         .btn { font: inherit; font-weight: 700; font-size: 13px; border-radius: 10px; padding: 7px 13px; cursor: pointer; border: 1.5px solid transparent; transition: background .15s, transform .1s; }
         .btn.ghost { background: rgba(0,0,0,.35); border-color: rgba(217,180,91,.5); color: #f0e7d2; }
         .btn.ghost:hover { background: rgba(217,180,91,.18); }
+
+        /* —HUD kombo & drama bos (CSS murni, ringan)— */
+        .hud-combo {
+          margin-bottom: 6px; padding: 3px 11px;
+          font-size: 10.5px; font-weight: 800; letter-spacing: .6px;
+          color: #ffd166; background: rgba(20,14,4,.78);
+          border: 1px solid rgba(217,180,91,.65); border-radius: 99px;
+          text-shadow: 0 0 8px rgba(255,209,102,.9);
+          box-shadow: 0 0 12px rgba(255,180,0,.35);
+          animation: combPop .35s cubic-bezier(.2,1.4,.4,1);
+        }
+        .bossintro {
+          position: absolute; z-index: 40; inset: 0;
+          display: flex; flex-direction: column; align-items: center; justify-content: center;
+          gap: 8px; pointer-events: none;
+          background: radial-gradient(80% 60% at 50% 45%, rgba(0,0,0,.35), rgba(0,0,0,0) 70%);
+          animation: introFade 1.8s ease forwards;
+        }
+        .bossintro-word {
+          font-size: clamp(40px, 10vw, 84px); font-weight: 900; letter-spacing: 8px;
+          color: #ffe9a8; text-shadow: 0 0 22px rgba(255,200,80,.7), 0 4px 0 #7a4b00;
+          animation: wordZoom .7s cubic-bezier(.2,1.3,.4,1);
+        }
+        .bossintro-name {
+          font-size: 16px; font-weight: 700; color: #fff;
+          background: rgba(0,0,0,.55); padding: 6px 18px; border-radius: 99px;
+          border: 1px solid rgba(217,180,91,.6);
+        }
+        .phaseban {
+          position: absolute; z-index: 40; top: 22%; left: 50%;
+          transform: translateX(-50%);
+          font-size: 30px; font-weight: 900; letter-spacing: 4px; color: #fff;
+          background: linear-gradient(90deg, transparent, rgba(120,20,40,.85), transparent);
+          padding: 8px 26px; border-radius: 10px;
+          border-top: 1px solid rgba(255,255,255,.25); border-bottom: 1px solid rgba(255,255,255,.25);
+          text-shadow: 0 0 16px rgba(255,80,60,.7); pointer-events: none;
+          animation: phaseIn 1.4s ease forwards;
+        }
+        .endscreen {
+          position: absolute; z-index: 45; inset: 0;
+          display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+          animation: endIn .5s ease both;
+        }
+        .endscreen-title {
+          font-size: clamp(36px, 9vw, 72px); font-weight: 900; letter-spacing: 4px;
+          color: #fff; text-shadow: 0 4px 0 rgba(0,0,0,.6), 0 0 30px rgba(255,255,255,.3);
+        }
+        .endscreen-victory { background: radial-gradient(80% 70% at 50% 45%, rgba(30,80,30,.85), rgba(5,10,5,.82)); }
+        .endscreen-victory .endscreen-title { color: #9fe0a6; text-shadow: 0 0 24px rgba(120,220,140,.8); }
+        .endscreen-defeat { background: radial-gradient(80% 70% at 50% 45%, rgba(90,20,20,.88), rgba(16,6,6,.85)); }
+        .endscreen-defeat .endscreen-title { color: #ff9c94; }
+        .endscreen-sub { font-size: 15px; font-weight: 700; color: rgba(255,255,255,.85); }
+
+        /* segmen bar HP bos */
+        .np-hpbar { position: relative; }
+        .np-segs { position: absolute; inset: 0; pointer-events: none; }
+        .np-seg { position: absolute; top: 0; bottom: 0; width: 2px; background: rgba(0,0,0,.55); box-shadow: 0 0 0 1px rgba(255,255,255,.18); }
+        .np-hpbar.np-segbreak { animation: segBreak .5s ease; }
+
+        @keyframes combPop { 0% { transform: scale(.6); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+        @keyframes wordZoom { 0% { transform: scale(2.2); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+        @keyframes introFade { 0%,70% { opacity: 1; } 100% { opacity: 0; } }
+        @keyframes phaseIn { 0% { opacity: 0; transform: translateX(-50%) scaleY(.2); } 30% { opacity: 1; transform: translateX(-50%) scaleY(1); } 100% { opacity: 0; transform: translateX(-50%) translateY(-20px); } }
+        @keyframes endIn { from { opacity: 0; transform: scale(1.15); } to { opacity: 1; transform: scale(1); } }
+        @keyframes segBreak { 0% { box-shadow: 0 0 0 2px rgba(255,209,102,0), 0 0 0 rgba(255,209,102,0); } 40% { box-shadow: 0 0 0 3px rgba(255,209,102,.8), 0 0 18px rgba(255,209,102,.6); } 100% { box-shadow: 0 0 0 0 rgba(255,209,102,0), 0 0 0 rgba(255,209,102,0); } }
 
         @keyframes idleFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
         @keyframes playerLunge { 0% { transform: translate(0,0); } 38% { transform: translate(44px,-12px); } 100% { transform: translate(0,0); } }
@@ -681,7 +831,7 @@ export default function BattleRoom({
         }
 
         @media (prefers-reduced-motion: reduce) {
-          .sprite, .sprite-act, .q-panel, .dmgfx, .dim-overlay { animation: none !important; }
+          .sprite, .sprite-act, .q-panel, .dmgfx, .dim-overlay, .hud-combo, .bossintro, .bossintro-word, .phaseban, .endscreen, .np-hpbar.np-segbreak { animation: none !important; }
           .np-hpfill { transition: none !important; }
         }
       `}</style>
