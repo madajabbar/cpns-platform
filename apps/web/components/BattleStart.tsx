@@ -2,12 +2,12 @@
 
 import { useEffect, useMemo, useState } from "react";
 import type { Mode, Question, Subtes } from "../lib/types";
-import { bossQuestions, drillQuestions, questionsByIds, type TryoutId } from "../lib/questions";
-import { findFloor, floorQuestions, floorAvailable } from "../lib/towers";
+import { type TryoutId } from "../lib/questions";
+import { findFloor } from "../lib/towers";
 import { loadProgress, saveProgress } from "../lib/progress";
 import { useEntitlement } from "../lib/entitlement";
-import { MONETIZATION } from "../lib/monetization";
-import { isAuthenticated } from "../lib/auth";
+import { ApiError, apiFetch } from "../lib/api";
+import { clearSession, getToken, isAuthenticated } from "../lib/auth";
 import BattleRoom from "./BattleRoom";
 import IntroCard from "./IntroCard";
 import ContentGate from "./ContentGate";
@@ -15,6 +15,11 @@ import AuthPrompt from "./AuthPrompt";
 import { DEFAULT_TRACK } from "../lib/tracks";
 import { subtesNama } from "../lib/trackconfig";
 
+/**
+ * D-SIT-6: soal battle sepenuhnya dari API GET /battle/questions (JWT).
+ * Bundel soal lokal dihapus dari build web; server yang menegakkan gerbang
+ * kuota/entitlement (403 → ContentGate), auth (401 → login), dan penyajian.
+ */
 export default function BattleStart({
   mode,
   subtes,
@@ -33,6 +38,9 @@ export default function BattleStart({
   const [plain, setPlain] = useState(() => loadProgress(track).plainMode ?? false);
   const [gate, setGate] = useState<null | { title: string; desc: string }>(null);
   const [authPrompt, setAuthPrompt] = useState(false);
+  const [error, setError] = useState<null | string>(null);
+  const [retry, setRetry] = useState(0);
+  const [auth, setAuth] = useState(() => isAuthenticated());
   const ent = useEntitlement();
 
   const floor = useMemo(() => findFloor(topikKey, track), [topikKey, track]);
@@ -45,55 +53,56 @@ export default function BattleStart({
     return `/battle?${p.toString()}`;
   }, [mode, subtes, topikKey, tryoutId, track]);
 
-  // Lantai tanpa tag topik tersedia (pool jujur tidak mengarang soal).
-  const floorPreparing = !!floor && !floorAvailable(floor, track);
-
   useEffect(() => {
     if (!ent.loaded) return;
-    let q: Question[];
-
-    if (mode === "boss") {
-      if (tryoutId === 2 && ent.level === "none") {
-        setQuestions(null);
-        setGate({
-          title: "Try Out #2",
-          desc: "Gerbang kedua hanya terbuka untuk Premium atau akses iklan 24 jam.",
-        });
-        return;
-      }
-      q = bossQuestions(track, tryoutId);
-    } else if (mode === "remedial") {
-      // but soal salah hanya ada di localStorage (klien)
-      q = questionsByIds(loadProgress(track).wrongIds, track);
-    } else if (floor) {
-      // drill terfokus lantai — filter pool by topik
-      q = floorQuestions(floor, track);
-    } else {
-      q = drillQuestions(subtes, track);
+    if (!auth) {
+      setAuthPrompt(true);
+      return;
     }
-
-    // Kuota drill harian untuk pengguna gratis.
-    if (mode === "drill" && ent.level === "none") {
-      const p = loadProgress(track);
-      const d = new Date();
-      const today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-      const used = p.drillDay === today ? (p.drillUsed ?? 0) : 0;
-      const remaining = Math.max(0, MONETIZATION.freeDrillDailyLimit - used);
-      if (remaining === 0) {
-        setQuestions(null);
-        setGate({
-          title: "Kuota latihan habis",
-          desc: `Latihan gratis dibatasi ${MONETIZATION.freeDrillDailyLimit} soal per hari. Buka Premium atau tonton iklan untuk tanpa batas.`,
+    let alive = true;
+    (async () => {
+      setError(null);
+      setGate(null);
+      try {
+        const p = new URLSearchParams({ mode, track });
+        if (mode === "drill" && topikKey) {
+          p.set("topik", topikKey);
+        } else if (mode !== "remedial") {
+          p.set("subtes", subtes);
+        }
+        if (mode === "boss") p.set("tryout", String(tryoutId));
+        if (mode === "remedial") {
+          const wrong = loadProgress(track).wrongIds;
+          if (wrong.length) p.set("qids", wrong.join(","));
+        }
+        const qs = await apiFetch<Question[]>(`/battle/questions?${p.toString()}`, {
+          token: getToken(),
         });
-        return;
+        if (!alive) return;
+        setQuestions(qs);
+        setStage("intro");
+      } catch (e) {
+        if (!alive) return;
+        if (e instanceof ApiError) {
+          if (e.status === 401) {
+            clearSession();
+            setAuth(false);
+            setAuthPrompt(true);
+          } else if (e.status === 403) {
+            setQuestions(null);
+            setGate({ title: "Gerbang Terkunci", desc: e.message });
+          } else {
+            setError(e.message || "Gagal memuat soal.");
+          }
+        } else {
+          setError("Gagal memuat soal. Periksa koneksi.");
+        }
       }
-      q = q.slice(0, remaining);
-      saveProgress({ ...p, drillDay: today, drillUsed: used + q.length }, track);
-    }
-
-    setQuestions(q);
-    setStage("intro");
-  }, [mode, subtes, floor, tryoutId, track, ent.loaded, ent.level]);
+    })();
+    return () => {
+      alive = false;
+    };
+  }, [mode, subtes, topikKey, tryoutId, track, auth, ent.loaded, retry]);
 
   function togglePlain(v: boolean) {
     setPlain(v);
@@ -102,6 +111,10 @@ export default function BattleStart({
     } catch {
       /* abaikan */
     }
+  }
+
+  function retryLoad() {
+    setRetry((n) => n + 1);
   }
 
   if (gate) {
@@ -114,7 +127,54 @@ export default function BattleStart({
     );
   }
 
-  if (!questions || floorPreparing) {
+  if (authPrompt) {
+    return (
+      <AuthPrompt
+        target={battleTarget}
+        intro="Bermain butuh akun, Pejuang — agar progresmu tersimpan."
+        onClose={() => setAuthPrompt(false)}
+      />
+    );
+  }
+
+  if (error) {
+    return (
+      <div
+        style={{
+          minHeight: "100vh",
+          background: "linear-gradient(#F5E6C8,#EAE0C8)",
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          justifyContent: "center",
+          fontFamily: "system-ui,sans-serif",
+          color: "#6b5a3a",
+          gap: 12,
+          padding: "0 20px",
+          textAlign: "center",
+        }}
+      >
+        <div style={{ fontWeight: 700, fontSize: 16 }}>{error}</div>
+        <button
+          onClick={retryLoad}
+          style={{
+            padding: "9px 18px",
+            borderRadius: 10,
+            border: "1px solid #6b5a3a",
+            background: "transparent",
+            color: "#6b5a3a",
+            fontWeight: 700,
+            cursor: "pointer",
+            fontFamily: "inherit",
+          }}
+        >
+          Coba lagi
+        </button>
+      </div>
+    );
+  }
+
+  if (!questions) {
     return (
       <div
         style={{
@@ -131,14 +191,32 @@ export default function BattleStart({
           textAlign: "center",
         }}
       >
-        {floorPreparing ? (
-          <>
-            <div style={{ fontWeight: 700, fontSize: 16 }}>{floor?.nama}</div>
-            <div>Soal lantai ini sedang disiapkan.</div>
-          </>
-        ) : (
-          <div>Memuat…</div>
-        )}
+        <div>Memuat…</div>
+      </div>
+    );
+  }
+
+  // Lantai drill tanpa soal (API mengembalikan kosong) → status disiapkan.
+  const floorPreparing = mode === "drill" && !!floor && questions.length === 0;
+  if (floorPreparing) {
+    return (
+      <div
+        style={{
+          minHeight: "100vh",
+          background: "linear-gradient(#F5E6C8,#EAE0C8)",
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          justifyContent: "center",
+          fontFamily: "system-ui,sans-serif",
+          color: "#6b5a3a",
+          gap: 8,
+          padding: "0 20px",
+          textAlign: "center",
+        }}
+      >
+        <div style={{ fontWeight: 700, fontSize: 16 }}>{floor?.nama}</div>
+        <div>Soal lantai ini sedang disiapkan.</div>
       </div>
     );
   }
@@ -184,16 +262,6 @@ export default function BattleStart({
             ? "Arsiparis · Batu Garuda"
             : isUtbkSub ? "Latihan · Subtes" : "Arsiparis";
 
-  if (authPrompt) {
-    return (
-      <AuthPrompt
-        target={battleTarget}
-        intro="Bermain butuh akun, Pejuang — agar progresmu tersimpan."
-        onClose={() => setAuthPrompt(false)}
-      />
-    );
-  }
-
   if (stage === "intro") {
     return (
       <IntroCard
@@ -208,13 +276,7 @@ export default function BattleStart({
         totalHp={totalHp}
         plain={plain}
         onTogglePlain={togglePlain}
-        onStart={() => {
-          if (!isAuthenticated()) {
-            setAuthPrompt(true);
-            return;
-          }
-          setStage("battle");
-        }}
+        onStart={() => setStage("battle")}
       />
     );
   }
