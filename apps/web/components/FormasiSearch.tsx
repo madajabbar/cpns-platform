@@ -13,7 +13,7 @@ import {
   type Prodi,
 } from "@/lib/matcher";
 import {
-  TRACKER_KEY,
+  trackerStorageKey,
   TRACKER_MAX,
   STATUS_TRACKER,
   addTrackerEntry,
@@ -22,6 +22,7 @@ import {
   type TrackerEntry,
   type StatusTracker,
 } from "@/lib/tracker";
+import { currentNs } from "@/lib/namespace";
 import AuthBar from "@/components/AuthBar";
 import AuthPrompt from "@/components/AuthPrompt";
 import { isAuthenticated } from "@/lib/auth";
@@ -106,7 +107,7 @@ export default function FormasiSearch() {
 
   useEffect(() => {
     try {
-      const raw = localStorage.getItem(TRACKER_KEY);
+      const raw = localStorage.getItem(trackerStorageKey(currentNs()));
       if (raw) setTracker(JSON.parse(raw));
     } catch {
       /* abaikan */
@@ -115,7 +116,7 @@ export default function FormasiSearch() {
 
   useEffect(() => {
     try {
-      localStorage.setItem(TRACKER_KEY, JSON.stringify(tracker));
+      localStorage.setItem(trackerStorageKey(currentNs()), JSON.stringify(tracker));
     } catch {
       /* abaikan */
     }

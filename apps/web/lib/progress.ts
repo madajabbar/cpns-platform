@@ -2,13 +2,16 @@ import type { BattleResult } from "./types";
 import type { QuestState } from "./quests";
 import { levelFromXp } from "./battle";
 import { DEFAULT_TRACK } from "./tracks";
+import { GUEST_NS, currentNs } from "./namespace";
 
 const LEGACY_KEY = "misinip_progress_v1";
 
-// Kunci localStorage per track — progres track terpisah. Track default
-// memakai kunci lama agar progres cpns yang ada tidak hilang.
-function keyFor(track: string): string {
-  return track === DEFAULT_TRACK ? LEGACY_KEY : `${LEGACY_KEY}_${track}`;
+// Kunci localStorage per track & per namespace. Guest (legacy) memakai
+// kunci lama agar progres lama tidak hilang; akun memakai suffix :<userId>
+// sehingga progres akun terisolasi dan tidak pernah terbaca akun lain.
+function keyFor(ns: string, track: string): string {
+  const base = track === DEFAULT_TRACK ? LEGACY_KEY : `${LEGACY_KEY}_${track}`;
+  return ns === GUEST_NS ? base : `${base}:${ns}`;
 }
 
 export interface AnswerRec {
@@ -52,8 +55,11 @@ export const DEFAULT_PROGRESS: PlayerProgress = {
   lastBoss: null,
 };
 
-export function loadProgress(track: string = DEFAULT_TRACK): PlayerProgress {
-  const key = keyFor(track);
+export function loadProgress(
+  track: string = DEFAULT_TRACK,
+  ns: string = currentNs(),
+): PlayerProgress {
+  const key = keyFor(ns, track);
   if (typeof window === "undefined") return { ...DEFAULT_PROGRESS };
   try {
     const raw = localStorage.getItem(key);
@@ -64,9 +70,13 @@ export function loadProgress(track: string = DEFAULT_TRACK): PlayerProgress {
   }
 }
 
-export function saveProgress(p: PlayerProgress, track: string = DEFAULT_TRACK): void {
+export function saveProgress(
+  p: PlayerProgress,
+  track: string = DEFAULT_TRACK,
+  ns: string = currentNs(),
+): void {
   if (typeof window === "undefined") return;
-  const key = keyFor(track);
+  const key = keyFor(ns, track);
   const stamped = { ...p, updatedAt: new Date().toISOString() };
   localStorage.setItem(key, JSON.stringify(stamped));
 }

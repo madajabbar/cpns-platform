@@ -7,9 +7,15 @@ import {
 } from "./progress";
 import { DEFAULT_TRACK, TRACK_META, isLive } from "./tracks";
 import {
-  TRACKER_KEY,
+  trackerStorageKey,
   type TrackerEntry,
 } from "./tracker";
+import {
+  GUEST_NS,
+  currentNs,
+  isMigrated,
+  markMigrated,
+} from "./namespace";
 
 const TRACKER_MAX = 3;
 
@@ -82,28 +88,29 @@ export async function putProgressRemote(
   await apiFetch(progressUrl(track), { method: "PUT", token, body: p });
 }
 
-function readLocalTrackers(): TrackerEntry[] {
+function readLocalTrackers(ns: string): TrackerEntry[] {
   if (typeof window === "undefined") return [];
   try {
-    const raw = localStorage.getItem(TRACKER_KEY);
+    const raw = localStorage.getItem(trackerStorageKey(ns));
     return raw ? (JSON.parse(raw) as TrackerEntry[]) : [];
   } catch {
     return [];
   }
 }
 
-function writeLocalTrackers(entries: TrackerEntry[]): void {
+function writeLocalTrackers(entries: TrackerEntry[], ns: string): void {
   if (typeof window === "undefined") return;
-  localStorage.setItem(TRACKER_KEY, JSON.stringify(entries));
+  localStorage.setItem(trackerStorageKey(ns), JSON.stringify(entries));
 }
 
 /**
- * Jalankan sinkronisasi setelah login:
- *  - progres: migrasi sekali (server kosong & lokal ada → unggah);
- *    selanjutnya last-write-wins per updatedAt.
- *  - tracker: unggah entri lokal yang hilang (maks 3 server),
- *    patch status yang lebih baru, lalu tarik daftar final server ke lokal.
- * Mode tamu: tidak dipanggil; data lokal tidak pernah dihapus saat logout.
+ * Jalankan sinkronisasi setelah login (hanya untuk akun — tamu tak dipanggil):
+ *  - progres: migrasi dari namespace GUEST terjadi TEPAT SATU KALI per akun
+ *    per perangkat (saat server kosong & belum-termigrasi). Setelah itu
+ *    last-write-wins hanya berjalan di dalam namespace akun yang sama;
+ *    namespace akun lain tidak pernah jadi sumber migrasi/merge.
+ *  - tracker: sumber migrasi (sekali) = tracker guest; selanjutnya merge
+ *    dalam namespace akun, lalu tarik daftar final server ke lokal akun.
  */
 export async function syncAfterLogin(): Promise<SyncReport> {
   const token = getToken();
@@ -114,11 +121,14 @@ export async function syncAfterLogin(): Promise<SyncReport> {
   };
   if (!token) return report;
 
+  const ns = currentNs();
+  if (ns === GUEST_NS) return report; // tanpa identitas → tanpa sinkronisasi
+  const migrated = isMigrated(ns);
+
   // ---- PROGRESS (loop tiap track live) ----
   const liveTracks = TRACK_META.filter(isLive).map((t) => t.slug);
   for (const track of liveTracks) {
     const url = progressUrl(track);
-    const local = loadProgress(track);
     let serverProgress: ServerProgress | null = null;
     let serverEmpty = false;
     try {
@@ -129,11 +139,17 @@ export async function syncAfterLogin(): Promise<SyncReport> {
     }
 
     if (serverEmpty) {
-      if (hasLocalProgress(local)) {
-        await putProgressRemote(token, local, track);
-        report.progressSource = "local";
+      // Migrasi SATU KALI: hanya dari namespace guest, hanya bila belum
+      // termigrasi utk akun ini. Account lain tidak pernah jadi sumber.
+      if (!migrated) {
+        const guest = loadProgress(track, GUEST_NS);
+        if (hasLocalProgress(guest)) {
+          await putProgressRemote(token, guest, track);
+          report.progressSource = "local";
+        }
       }
     } else if (serverProgress) {
+      const local = loadProgress(track, ns);
       const { winner, source } = mergeProgress(
         local,
         serverProgress.data,
@@ -144,7 +160,7 @@ export async function syncAfterLogin(): Promise<SyncReport> {
         await putProgressRemote(token, winner, track);
         report.progressSource = "local";
       } else {
-        saveProgress(winner, track);
+        saveProgress(winner, track, ns);
         // lokal lebih signifikan (migrasi naik) — jangan ditimpa 'server'
         if (report.progressSource !== "local") report.progressSource = "server";
       }
@@ -152,7 +168,6 @@ export async function syncAfterLogin(): Promise<SyncReport> {
   }
 
   // ---- TRACKER ----
-  const localTrackers = readLocalTrackers();
   let serverTrackers: TrackerEntry[] = [];
   try {
     serverTrackers = await apiFetch<TrackerEntry[]>("/me/tracker", { token });
@@ -160,7 +175,14 @@ export async function syncAfterLogin(): Promise<SyncReport> {
     if (!(e instanceof ApiError && e.status === 404)) throw e;
   }
 
-  const plan = planTrackerMerge(localTrackers, serverTrackers);
+  // Sumber lokal: guest bila belum termigrasi & server kosong (migrasi);
+  // selain itu namespace akun.
+  const srcTrackers =
+    !migrated && serverTrackers.length === 0
+      ? readLocalTrackers(GUEST_NS)
+      : readLocalTrackers(ns);
+
+  const plan = planTrackerMerge(srcTrackers, serverTrackers);
   const allowedNew = Math.max(0, TRACKER_MAX - serverTrackers.length);
   for (const c of plan.toCreate.slice(0, allowedNew)) {
     try {
@@ -193,10 +215,12 @@ export async function syncAfterLogin(): Promise<SyncReport> {
 
   try {
     const finalList = await apiFetch<TrackerEntry[]>("/me/tracker", { token });
-    writeLocalTrackers(finalList);
+    writeLocalTrackers(finalList, ns);
   } catch {
     // daftar final gagal — biarkan lokal apa adanya
   }
+
+  if (!migrated) markMigrated(ns);
 
   return report;
 }

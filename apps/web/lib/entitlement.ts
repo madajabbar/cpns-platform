@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { apiFetch } from "./api";
 import { getSession } from "./auth";
+import { GUEST_NS, currentNs } from "./namespace";
 
 export type EntitlementLevel = "none" | "rewarded_ad" | "premium";
 
@@ -12,7 +13,13 @@ export interface EntitlementState {
   temporaryUntil: string | null;
 }
 
-let cache: EntitlementState | null = null;
+// Cache per namespace (guest / userId) — ganti akun tidak mewarisi level
+// akun sebelumnya. Dibersihkan saat logout via clearEntitlementCache().
+const cacheByUser = new Map<string, EntitlementState>();
+
+export function clearEntitlementCache(): void {
+  cacheByUser.clear();
+}
 
 const GUEST: EntitlementState = {
   level: "none",
@@ -24,11 +31,16 @@ const GUEST: EntitlementState = {
 export async function loadEntitlements(
   force = false,
 ): Promise<EntitlementState> {
-  if (!force && cache) return cache;
+  const ns = currentNs();
+  if (!force) {
+    const hit = cacheByUser.get(ns);
+    if (hit) return hit;
+  }
   const session = getSession();
   if (!session) {
-    cache = GUEST;
-    return cache;
+    const g = { ...GUEST };
+    cacheByUser.set(ns, g);
+    return g;
   }
   try {
     const res = await apiFetch<{
@@ -40,21 +52,24 @@ export async function loadEntitlements(
       : res.temporary.active
         ? "rewarded_ad"
         : "none";
-    cache = {
+    const state: EntitlementState = {
       level,
       loaded: true,
       premiumUntil: res.premium.until ? String(res.premium.until) : null,
       temporaryUntil: res.temporary.until ? String(res.temporary.until) : null,
     };
+    cacheByUser.set(ns, state);
+    return state;
   } catch {
-    cache = { ...GUEST };
+    const g = { ...GUEST };
+    cacheByUser.set(ns, g);
+    return g;
   }
-  return cache;
 }
 
 export function useEntitlement() {
   const [state, setState] = useState<EntitlementState>(
-    () => cache ?? { ...GUEST },
+    () => cacheByUser.get(currentNs()) ?? { ...GUEST },
   );
   useEffect(() => {
     let alive = true;
