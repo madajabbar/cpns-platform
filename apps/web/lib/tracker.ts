@@ -1,7 +1,14 @@
 // Tracker formasi — logika murni (tanpa localStorage/DOM), mudah diuji unit.
 
+import { GUEST_NS } from "./namespace";
+
 export const TRACKER_KEY = "misinip_tracker_v1";
 export const TRACKER_MAX = 3;
+
+/** Kunci storage tracker per namespace — guest pakai kunci legacy. */
+export function trackerStorageKey(ns: string): string {
+  return ns === GUEST_NS ? TRACKER_KEY : `${TRACKER_KEY}:${ns}`;
+}
 
 export type StatusTracker =
   | "Belum dilamar"

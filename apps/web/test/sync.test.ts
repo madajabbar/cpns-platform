@@ -240,7 +240,7 @@ async function main(): Promise<void> {
   const report = await syncAfterLogin();
   assert.equal(report.progressSource, "server");
   assert.ok(!calls.some((c) => c.method === "PUT"));
-    const stored = JSON.parse(globalThis.localStorage.getItem("misinip_progress_v1")!);
+    const stored = JSON.parse(globalThis.localStorage.getItem("misinip_progress_v1:1")!);
   assert.equal(stored.xp, 50);
 }
 
@@ -248,7 +248,7 @@ async function main(): Promise<void> {
 {
   resetStorage();
   const local = p({ xp: 90, updatedAt: "2026-01-05T00:00:00Z" });
-    globalThis.localStorage.setItem("misinip_progress_v1", JSON.stringify(local));
+    globalThis.localStorage.setItem("misinip_progress_v1:1", JSON.stringify(local));
     globalThis.localStorage.setItem(
     "misinip_auth_v1",
     JSON.stringify({ token: "T", user: { id: "1", email: "a@b.c", nama: null, jenjang: null, prodiId: null } }),

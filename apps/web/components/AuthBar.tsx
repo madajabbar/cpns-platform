@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { clearSession, getSession } from "../lib/auth";
-import { useEntitlement } from "../lib/entitlement";
+import { clearEntitlementCache, useEntitlement } from "../lib/entitlement";
 
 const C = {
   text: "#1c2333",
@@ -78,7 +78,8 @@ export default function AuthBar() {
       </span>
       <button
         onClick={() => {
-          clearSession(); // data lokal TIDAK dihapus
+          clearSession(); // data lokal TIDAK dihapus; namespace kembali ke tamu
+          clearEntitlementCache(); // jangan mewarisi level akun sebelumnya
           setSession(null);
           router.refresh();
         }}
