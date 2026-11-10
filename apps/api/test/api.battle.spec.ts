@@ -151,7 +151,7 @@ describe("API battle gerbang server-side (kuota & entitlement)", () => {
   });
 
   // ── REGRESI ALUR SAH ──────────────────────────────────────────
-  it("drill kuota tersisa -> soal terlayani & TANPA kunci jawaban/pembahasan", async () => {
+  it("drill kuota tersisa -> soal terlayani lengkap (kunci utk grading klien)", async () => {
     fake.quota.set(`${userId}|cpns|${dayKey()}`, 0);
     const res = await request(app.getHttpServer())
       .get("/battle/questions")
@@ -163,10 +163,10 @@ describe("API battle gerbang server-side (kuota & entitlement)", () => {
     expect(qs.length).toBeGreaterThan(0);
     expect(qs.length).toBeLessThanOrEqual(10);
     for (const q of qs) {
-      expect(q).not.toHaveProperty("kunci_jawaban");
-      expect(q).not.toHaveProperty("pembahasan");
       expect(typeof q.pertanyaan).toBe("string");
       expect(Array.isArray(q.opsi)).toBe(true);
+      // Kunci dikirim: klien terautentikasi yang lolos gerbang perlu menilai.
+      expect(typeof q.kunci_jawaban).toBe("string");
     }
   });
 
@@ -187,7 +187,7 @@ describe("API battle gerbang server-side (kuota & entitlement)", () => {
     const qs = res.body as Array<Record<string, unknown>>;
     expect(qs.length).toBeGreaterThan(0);
     for (const q of qs) {
-      expect(q).not.toHaveProperty("kunci_jawaban");
+      expect(typeof q.kunci_jawaban).toBe("string");
     }
   });
 

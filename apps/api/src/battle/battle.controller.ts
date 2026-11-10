@@ -32,8 +32,10 @@ export class BattleController {
   ): Promise<Question[]> {
     const ids = qids ? qids.split(",").map((s) => s.trim()).filter(Boolean) : undefined;
     const qs = await this.battle.serve(req.user.sub, track, { mode, subtes, topik, tryout, qids: ids });
-    // JANGAN kirim kunci jawaban / pembahasan ke browser.
-    return qs.map(({ kunci_jawaban, pembahasan, ...safe }) => safe as Question);
+    // Gerbang kuota/entitlement ditegakkan server-side di atas (403 bila tak
+    // berhak). Soal lengkap hanya dikirim ke pengguna terautentikasi yang lolos
+    // gerbang — layar klien tetap dapat menilai. Tidak ada bundel di build web.
+    return qs;
   }
 
   @Get("meta")
