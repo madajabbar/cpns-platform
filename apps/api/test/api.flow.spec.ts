@@ -458,6 +458,52 @@ describe("API alur akun & progres (fake DB)", () => {
       expect(res.body).toHaveLength(2);
       expect(res.body[0].nama).toBe("Petarung");
     });
+
+    it("D-SIT-5: opt-out langsung menyembunyikan & persisten lintas reload/perangkat", async () => {
+      const reg = await request(app.getHttpServer())
+        .post("/auth/register")
+        .send({ email: "sit5@example.com", password: "rahasia123", nama: "QA SIT B" })
+        .expect(201);
+      const t5 = reg.body.token;
+
+      // dup baris leaderboard (muncul di papan publik).
+      await request(app.getHttpServer())
+        .put("/me/progress")
+        .set("Authorization", `Bearer ${t5}`)
+        .send({ name: "QA SIT B", xp: 777, streak: 0, wrongIds: [] })
+        .expect(200);
+      const before = await request(app.getHttpServer()).get("/leaderboard?limit=50").expect(200);
+      expect(before.body.some((r: { nama: string | null }) => r.nama === "QA SIT B")).toBe(true);
+
+      // matikan (checkbox OFF).
+      await request(app.getHttpServer())
+        .patch("/me/leaderboard")
+        .set("Authorization", `Bearer ${t5}`)
+        .send({ visible: false })
+        .expect(200);
+
+      // SEGERA hilang dari GET /leaderboard publik (sesi sama).
+      const afterOff = await request(app.getHttpServer()).get("/leaderboard?limit=50").expect(200);
+      expect(afterOff.body.some((r: { nama: string | null }) => r.nama === "QA SIT B")).toBe(false);
+
+      // "reload"/perangkat baru: sumber kebenaran server → tetap OFF.
+      const mineReload = await request(app.getHttpServer())
+        .get("/me/leaderboard")
+        .set("Authorization", `Bearer ${t5}`)
+        .expect(200);
+      expect(mineReload.body.visible).toBe(false);
+      const afterReload = await request(app.getHttpServer()).get("/leaderboard?limit=50").expect(200);
+      expect(afterReload.body.some((r: { nama: string | null }) => r.nama === "QA SIT B")).toBe(false);
+
+      // menyalakan lagi → tampil kembali.
+      await request(app.getHttpServer())
+        .patch("/me/leaderboard")
+        .set("Authorization", `Bearer ${t5}`)
+        .send({ visible: true })
+        .expect(200);
+      const backOn = await request(app.getHttpServer()).get("/leaderboard?limit=50").expect(200);
+      expect(backOn.body.some((r: { nama: string | null }) => r.nama === "QA SIT B")).toBe(true);
+    });
   });
 
   describe("Dunia/track migrasi", () => {

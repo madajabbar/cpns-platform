@@ -46,20 +46,36 @@ export default function LeaderboardPanel() {
   }
 
   useEffect(() => {
+    let alive = true;
     (async () => {
       await refreshBoard();
-      if (session) {
-        try {
-          const me = await lbMine(session.token);
-          if (me) setVisible(me.visible);
-        } catch {
-          /* belum ada baris — default visible */
-        }
-      }
-      setLoading(false);
+      if (alive) setLoading(false);
     })();
+    return () => {
+      alive = false;
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  // Muat preferensi opt-out dari server HANYA setelah sesi tersedia (client-only).
+  // Sebelumnya efek baca sesi di closure yang masih null → pilihan tidak pernah
+  // dipulihkan, jadi checkbox selalu balik ke true setelah reload. Kini sumber
+  // kebenaran = server; reload/perangkat baru ikut pilihan tersimpan.
+  useEffect(() => {
+    if (!session) return;
+    let alive = true;
+    (async () => {
+      try {
+        const me = await lbMine(session.token);
+        if (alive && me) setVisible(me.visible);
+      } catch {
+        /* belum ada baris — default visible */
+      }
+    })();
+    return () => {
+      alive = false;
+    };
+  }, [session]);
 
   async function toggleVisible(v: boolean) {
     if (!session) return;
