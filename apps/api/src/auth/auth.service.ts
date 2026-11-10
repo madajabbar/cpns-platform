@@ -25,7 +25,7 @@ export interface AuthResult {
   user: PublicUser;
 }
 
-function toPublic(u: UserRow): PublicUser {
+export function toPublic(u: UserRow): PublicUser {
   return {
     id: u.id,
     email: u.email,
@@ -36,7 +36,7 @@ function toPublic(u: UserRow): PublicUser {
   };
 }
 
-function sign(user: UserRow): string {
+export function sign(user: UserRow): string {
   return jwt.sign(
     { sub: user.id, email: user.email },
     appConfig().jwtSecret,
@@ -82,7 +82,17 @@ export class AuthService {
     const email = (body.email ?? "").trim().toLowerCase();
     const password = body.password ?? "";
     const user = await this.db.userByEmail(email);
-    if (!user || !(await bcrypt.compare(password, user.password_hash))) {
+    if (!user) {
+      throw new UnauthorizedException("Email atau password salah");
+    }
+    if (user.google_sub && !user.password_hash) {
+      throw new UnauthorizedException("Akun ini memakai Login Google");
+    }
+    const hash = user.password_hash;
+    if (!hash) {
+      throw new UnauthorizedException("Email atau password salah");
+    }
+    if (!(await bcrypt.compare(password, hash))) {
       throw new UnauthorizedException("Email atau password salah");
     }
     return { token: sign(user), user: toPublic(user) };

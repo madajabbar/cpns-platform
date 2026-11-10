@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import { ApiError, apiFetch } from "../../lib/api";
 import { setSession } from "../../lib/auth";
 import { syncAfterLogin } from "../../lib/sync";
+import GoogleLoginButton from "../../components/google-login-button";
 
 const C = {
   bg: "#f5f7fa",
@@ -144,6 +145,22 @@ export default function DaftarPage() {
             {busy ? "Memproses…" : "Buat Akun"}
           </button>
         </form>
+
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            gap: 12,
+            margin: "20px 0",
+            color: C.sub,
+            fontSize: 13,
+          }}
+        >
+          <span style={{ flex: 1, height: 1, background: C.border }} />
+          atau
+          <span style={{ flex: 1, height: 1, background: C.border }} />
+        </div>
+        <GoogleLoginButton />
 
         <div style={{ fontSize: 14, color: C.sub, marginTop: 20, textAlign: "center" }}>
           Sudah punya akun?{" "}
