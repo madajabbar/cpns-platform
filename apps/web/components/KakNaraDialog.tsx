@@ -7,7 +7,7 @@ import { sound } from "../lib/sound";
  * Kotak dialog JRPG klasik — Kak Nara.
  * - Teks ketik per karakter + bunyi blip.
  * - Ketuk: saat mengetik → tampil penuh; sebaliknya → lanjut baris / selesai.
- * - Potret: placeholder monogram elegan (aset gambar menyusul fase aset).
+ * - Potret: kak-nara.jpg (krop rapi, object-position atas, rasio konsisten).
  */
 export default function KakNaraDialog({
   lines,
@@ -81,12 +81,7 @@ export default function KakNaraDialog({
 
         <div className="kn-body">
           <div className="kn-portrait">
-            <svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true">
-              <circle cx="32" cy="32" r="30" fill="#141a2e" stroke="#d9b45b" strokeWidth="1.5" />
-              <text x="32" y="40" textAnchor="middle" fontSize="24" fontWeight="700" fill="#d9b45b" fontFamily="Georgia, serif">
-                KN
-              </text>
-            </svg>
+            <img src="/art/kak-nara.jpg" alt="Potret Kak Nara" loading="lazy" width="64" height="64" />
           </div>
           <div className="kn-text">
             <span>{shown.slice(0, chars)}</span>
@@ -122,7 +117,12 @@ export default function KakNaraDialog({
         }
         .kn-body { display: flex; gap: 14px; align-items: flex-start; margin-top: 10px; }
         .kn-portrait { flex: none; }
-        .kn-portrait svg { display: block; filter: drop-shadow(0 3px 8px rgba(0,0,0,.5)); }
+        .kn-portrait img {
+          display: block; width: 64px; height: 64px;
+          object-fit: cover; object-position: center 18%;
+          border-radius: 12px; border: 2px solid #d9b45b;
+          filter: drop-shadow(0 3px 8px rgba(0,0,0,.5));
+        }
         .kn-text {
           flex: 1; font-size: 15px; line-height: 1.5; min-height: 72px;
           padding-top: 4px; color: #f4eedf; user-select: none;
@@ -137,7 +137,7 @@ export default function KakNaraDialog({
         @keyframes knPulse { 0%,100% { opacity: .4; } 50% { opacity: 1; } }
         @media (max-width: 430px) {
           .kn-text { font-size: 13.5px; min-height: 64px; }
-          .kn-portrait svg { width: 52px; height: 52px; }
+          .kn-portrait img { width: 52px; height: 52px; }
         }
         @media (prefers-reduced-motion: reduce) {
           .kn-box, .kn-caret, .kn-next { animation: none !important; }
