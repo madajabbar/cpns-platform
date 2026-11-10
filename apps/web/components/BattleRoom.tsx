@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import type { Mode, Question, Subtes } from "../lib/types";
+import type { Floor } from "../lib/towers";
 import { isCorrect, chosenScore } from "../lib/questions";
 import {
   PLAYER_HP,
@@ -35,13 +36,18 @@ export default function BattleRoom({
   questions,
   mode,
   initialSubtes,
+  plain = false,
+  floor,
 }: {
   questions: Question[];
   mode: Mode;
   initialSubtes: Subtes;
+  plain?: boolean;
+  floor?: (Floor & { subtes: Subtes }) | undefined;
 }) {
   const router = useRouter();
   const isBoss = mode === "boss";
+  const isPlain = plain;
 
   const enemyMaxHp = useMemo(() => questions.reduce((s, q) => s + q.hp, 0), [questions]);
 
@@ -71,21 +77,25 @@ export default function BattleRoom({
 
   const usingArtBg = enemySubtes === "TIU";
 
-  const enemyName = isBoss
-    ? "Bos Try Out #1"
-    : enemySubtes === "TIU"
-      ? "Golem Deret"
-      : enemySubtes === "TKP"
-        ? "Cermin Watak"
-        : "Penjaga Arsip";
+  const enemyName = floor
+    ? floor.musuh
+    : isBoss
+      ? "Bos Try Out #1"
+      : enemySubtes === "TIU"
+        ? "Golem Deret"
+        : enemySubtes === "TKP"
+          ? "Cermin Watak"
+          : "Penjaga Arsip";
 
-  const enemyMeta = isBoss
-    ? `Fase ${enemySubtes}`
-    : enemySubtes === "TIU"
-      ? "Golem · Arsitek Angka"
-      : enemySubtes === "TKP"
-        ? "Cermin · Pantulan Watak"
-        : "Arsiparis · Batu Garuda";
+  const enemyMeta = floor
+    ? floor.menara
+    : isBoss
+      ? `Fase ${enemySubtes}`
+      : enemySubtes === "TIU"
+        ? "Golem · Arsitek Angka"
+        : enemySubtes === "TKP"
+          ? "Cermin · Pantulan Watak"
+          : "Arsiparis · Batu Garuda";
 
   function finish(ans: Answer[]) {
     if (finishedRef.current) return;
@@ -132,6 +142,85 @@ export default function BattleRoom({
     );
   }
 
+  // Mode Ujian Polos — tampilan bersih, engine/penilaian identik.
+  if (isPlain) {
+    const mm = String(Math.floor(timeLeft / 60)).padStart(2, "0");
+    const ss = String(timeLeft % 60).padStart(2, "0");
+    const title = isBoss
+      ? "Try Out #1"
+      : mode === "remedial"
+        ? "Kamp Perbaikan"
+        : `Latihan ${enemySubtes}`;
+    return (
+      <div className="exam">
+        <div className="exam-bar">
+          <div className="exam-title">{title}</div>
+          {isBoss ? (
+            <div className="exam-timer">⏱ {mm}:{ss}</div>
+          ) : (
+            <button className="exam-flee" onClick={flee}>
+              Keluar
+            </button>
+          )}
+        </div>
+        <div className="exam-progress">
+          Soal {idx + 1} / {questions.length}
+        </div>
+        {!current ? (
+          <div className="exam-done">Menyusun hasil…</div>
+        ) : (
+          <div className="exam-card" key={idx}>
+            <div className="exam-meta">
+              <span>{enemySubtes}</span>
+              <span>{current.kesulitan}</span>
+            </div>
+            <div className="exam-q">{current.pertanyaan}</div>
+            <div className="exam-opsi">
+              {current.opsi.map((o) => (
+                <button key={o.kunci} className="exam-opt" onClick={() => answer(o.kunci)}>
+                  <span className="exam-key">{o.kunci}</span>
+                  <span className="exam-text">{o.teks}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+        <style>{`
+          .exam {
+            min-height: 100dvh; background: #eef1f6; color: #1c2333;
+            font-family: system-ui, sans-serif; display: flex; flex-direction: column;
+            padding: 16px; box-sizing: border-box;
+          }
+          .exam-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+          .exam-title { font-weight: 800; font-size: 16px; letter-spacing: .4px; }
+          .exam-timer { background: #fff; border: 1px solid #dde3ec; border-radius: 99px; padding: 5px 14px; font-weight: 700; font-variant-numeric: tabular-nums; }
+          .exam-flee { font: inherit; font-weight: 700; font-size: 13px; background: #fff; border: 1px solid #dde3ec; border-radius: 10px; padding: 6px 14px; cursor: pointer; }
+          .exam-flee:hover { background: #f5f7fa; }
+          .exam-progress { text-align: center; font-size: 12px; color: #6b7280; margin-bottom: 12px; }
+          .exam-card {
+            background: #fff; border-radius: 16px; padding: 20px 18px;
+            box-shadow: 0 1px 3px rgba(16,24,40,.06); border: 1px solid #eef1f6;
+            max-width: 680px; width: 100%; margin: 0 auto;
+          }
+          .exam-meta { display: flex; gap: 8px; font-size: 12px; font-weight: 700; color: #6b7280; margin-bottom: 10px; }
+          .exam-q { font-size: 16px; line-height: 1.5; margin-bottom: 16px; }
+          .exam-opsi { display: flex; flex-direction: column; gap: 9px; }
+          .exam-opt {
+            display: flex; align-items: flex-start; gap: 10px; text-align: left;
+            background: #fafbfc; border: 1.5px solid #e3e8ef;
+            border-radius: 10px; padding: 10px 12px; font: inherit; color: #1c2333;
+            cursor: pointer; transition: border-color .15s, background .15s;
+          }
+          .exam-opt:hover { border-color: #4a6cf7; background: #f3f6ff; }
+          .exam-key { flex: none; width: 26px; height: 26px; border-radius: 8px; background: #4a6cf7; color: #fff; font-weight: 800; font-size: 13px; display: flex; align-items: center; justify-content: center; }
+          .exam-text { font-size: 14px; line-height: 1.4; }
+          .exam-done { text-align: center; color: #6b7280; padding: 40px 0; }
+          @media (max-width: 430px) { .exam-q { font-size: 14px; } .exam-text { font-size: 13px; } }
+        `}</style>
+      </div>
+    );
+  }
+
   function applyEnemyDamage(dmg: number) {
     if (dmg <= 0) return;
     setFlash("enemy");
@@ -164,25 +253,30 @@ export default function BattleRoom({
     const nextAnswered = [...answered, entry];
     setAnswered(nextAnswered);
 
-    sound.sfx("select");
+    if (!isPlain) sound.sfx("select");
     const score = chosenScore(current, chosen);
     if (correct) {
-      sound.sfx("hit");
-      const newCombo = combo + 1;
-      setCombo(newCombo);
-      const dmg =
-        current.subtes === "TKP" ? tkpDamage(score) : damageToEnemy(current.hp, newCombo);
-      setAttackAnim("player");
-      applyEnemyDamage(dmg);
-      if (dmg > 0) setDmgFx({ id: Date.now(), target: "enemy", value: dmg });
+      // adegan/animasi hanya di mode battle; engine & penilaian identik.
+      if (!isPlain) {
+        sound.sfx("hit");
+        const newCombo = combo + 1;
+        setCombo(newCombo);
+        const dmg =
+          current.subtes === "TKP" ? tkpDamage(score) : damageToEnemy(current.hp, newCombo);
+        setAttackAnim("player");
+        applyEnemyDamage(dmg);
+        if (dmg > 0) setDmgFx({ id: Date.now(), target: "enemy", value: dmg });
+      }
     } else {
       setCombo(0);
-      const incoming = counterAttackDamage(current.hp, current.subtes, false, score);
-      setAttackAnim("enemy");
-      handleIncoming(incoming);
-      if (!shield && incoming > 0) {
-        sound.sfx("hurt");
-        setDmgFx({ id: Date.now(), target: "player", value: incoming });
+      if (!isPlain) {
+        const incoming = counterAttackDamage(current.hp, current.subtes, false, score);
+        setAttackAnim("enemy");
+        handleIncoming(incoming);
+        if (!shield && incoming > 0) {
+          sound.sfx("hurt");
+          setDmgFx({ id: Date.now(), target: "player", value: incoming });
+        }
       }
     }
 

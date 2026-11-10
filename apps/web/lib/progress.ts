@@ -1,4 +1,5 @@
 import type { BattleResult } from "./types";
+import type { QuestState } from "./quests";
 import { levelFromXp } from "./battle";
 
 const KEY = "misinip_progress_v1";
@@ -10,6 +11,8 @@ export interface PlayerProgress {
   lastActiveDate: string; // YYYY-MM-DD
   wrongIds: string[];
   lastBoss: BattleResult | null;
+  quests?: QuestState; // misi harian (reset per tanggal lokal)
+  plainMode?: boolean; // pilihan mode ujian polos
   updatedAt?: string; // stamp waktu tulis terakhir (untuk last-write-wins)
 }
 
