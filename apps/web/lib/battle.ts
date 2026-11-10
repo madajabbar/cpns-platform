@@ -1,5 +1,4 @@
 import type { BattleResult, Mode, Question, ResultSubtes, Subtes } from "./types";
-import { chosenScore } from "./questions";
 import { subtesFor, TRACK_CONFIG } from "./trackconfig";
 import {
   ambangFor,
@@ -78,10 +77,10 @@ export function buildResult(
       if (a.correct) {
         benar++;
         // skor TKP dari check (server); fallback untuk sesi lama.
-        skor += st === "TKP" ? (a.skor ?? chosenScore(q, a.chosen)) : 5;
+        skor += st === "TKP" ? (a.skor ?? 0) : 5;
       } else {
         salah++;
-        if (st === "TKP") skor += a.skor ?? chosenScore(q, a.chosen);
+        if (st === "TKP") skor += a.skor ?? 0;
       }
     }
     const answeredCount = benar + salah;

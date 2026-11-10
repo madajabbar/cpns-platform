@@ -72,6 +72,20 @@ class FakeDb {
   }
 }
 
+// D-SIT-7: payload serve tidak boleh memuat skor opsi (kunci) maupun kunci/pembahasan.
+function expectNoSkorLeak(qs: Array<Record<string, unknown>>) {
+  for (const q of qs) {
+    expect(q).not.toHaveProperty('kunci_jawaban');
+    expect(q).not.toHaveProperty('pembahasan');
+    expect(Array.isArray(q.opsi)).toBe(true);
+    for (const o of q.opsi as Array<Record<string, unknown>>) {
+      expect(o).not.toHaveProperty('skor');
+      expect(typeof o.teks).toBe('string');
+      expect(typeof o.kunci).toBe('string');
+    }
+  }
+}
+
 class FakeDuitku {
   async inquiry() {
     return { paymentUrl: "https://pay.test/pv", statusCode: "00" };
@@ -163,6 +177,7 @@ describe("API battle gerbang server-side (kuota & entitlement)", () => {
     expect(Array.isArray(qs)).toBe(true);
     expect(qs.length).toBeGreaterThan(0);
     expect(qs.length).toBeLessThanOrEqual(10);
+    expectNoSkorLeak(qs);
     for (const q of qs) {
       expect(q).not.toHaveProperty("kunci_jawaban");
       expect(q).not.toHaveProperty("pembahasan");
@@ -187,6 +202,7 @@ describe("API battle gerbang server-side (kuota & entitlement)", () => {
       .expect(200);
     const qs = res.body as Array<Record<string, unknown>>;
     expect(qs.length).toBeGreaterThan(0);
+    expectNoSkorLeak(qs);
     for (const q of qs) {
       // Try Out bundel besar — tidak boleh membocorkan kunci ke browser.
       expect(q).not.toHaveProperty("kunci_jawaban");
@@ -196,6 +212,33 @@ describe("API battle gerbang server-side (kuota & entitlement)", () => {
 
   it("tanpa auth -> 401", async () => {
     await request(app.getHttpServer()).get("/battle/questions").query({ mode: "drill" }).expect(401);
+  });
+
+  it("remedial ids sah (non-gated) -> soal terlayani tanpa skor opsi", async () => {
+    const ids = allQuestions("cpns")
+      .filter((q) => !q.id.startsWith("TO2-"))
+      .slice(0, 3)
+      .map((q) => q.id);
+    const res = await request(app.getHttpServer())
+      .get("/battle/questions")
+      .query({ mode: "remedial", qids: ids.join(",") })
+      .set("Authorization", `Bearer ${token}`)
+      .expect(200);
+    const qs = res.body as Array<Record<string, unknown>>;
+    expect(qs.length).toBe(ids.length);
+    expectNoSkorLeak(qs);
+  });
+
+  it("utbk: drill subtes PU terlayani tanpa skor opsi (track kedua)", async () => {
+    fake.quota.set(`${userId}|utbk|${dayKey()}`, 0);
+    const res = await request(app.getHttpServer())
+      .get("/battle/questions")
+      .query({ mode: "drill", subtes: "PU", track: "utbk" })
+      .set("Authorization", `Bearer ${token}`)
+      .expect(200);
+    const qs = res.body as Array<Record<string, unknown>>;
+    expect(qs.length).toBeGreaterThan(0);
+    expectNoSkorLeak(qs);
   });
 
   // ── POST /battle/check (sumber kebenaran per-jawaban) ───────

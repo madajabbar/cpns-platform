@@ -29,8 +29,3 @@ export function isCorrect(q: Question, chosen: string): boolean {
 export function counterDamage(q: Question): number {
   return q.hp >= 35 ? 15 : q.hp >= 20 ? 10 : 5;
 }
-
-export function chosenScore(q: Question, chosen: string): number {
-  const opt = q.opsi.find((o) => o.kunci === chosen);
-  return opt ? opt.skor : 0;
-}
