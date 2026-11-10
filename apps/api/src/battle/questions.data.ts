@@ -138,6 +138,15 @@ export function allQuestions(track: string): Question[] {
   return [...p.drill, ...p.tryout1, ...p.tryout2];
 }
 
+/** Cari soal berdasarkan id di seluruh pool (cpns & utbk). */
+export function questionById(id: string): Question | undefined {
+  for (const track of ["cpns", "utbk"]) {
+    const found = allQuestions(track).find((q) => q.id === id);
+    if (found) return found;
+  }
+  return undefined;
+}
+
 /** Drill: N soal acak dari pool drill track tsb, filter subtes. */
 export function drillQuestions(subtes: string, track: string, n = 10): Question[] {
   return shuffle(poolFor(track).drill.filter((q) => q.subtes === subtes)).slice(0, n);

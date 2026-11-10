@@ -15,7 +15,8 @@ import AnalyticsPanel from "../../components/AnalyticsPanel";
 import LeaderboardPanel from "../../components/LeaderboardPanel";
 import { sound } from "../../lib/sound";
 import { currentQuests } from "../../lib/quests";
-import { TOWERS, floorAvailable, type Floor } from "../../lib/towers";
+import { TOWERS, type Floor } from "../../lib/towers";
+import { useFloorAvailability } from "../../lib/floorMeta";
 import ContentGate from "../../components/ContentGate";
 import { useEntitlement } from "../../lib/entitlement";
 
@@ -183,11 +184,14 @@ function BattleButton({ label, href, disabled, badge, onNavigate }: {
   return <Link href={href} style={box}>{inner}</Link>;
 }
 
-function FloorList({ subtes, floors, onNavigate }: { subtes: Subtes; floors: Floor[]; onNavigate: (href: string) => void }) {
+function FloorList({ subtes, floors, counts, onNavigate }: { subtes: Subtes; floors: Floor[]; counts: Map<string, number>; onNavigate: (href: string) => void }) {
+  // counts kosong (belum login / belum termuat) → semua lantai diperlakukan
+  // tersedia; API battle yang memutuskan sesungguhnya.
+  const known = counts.size > 0;
   return (
     <div style={{ marginTop: 4 }}>
       {floors.map((f) => {
-        const avail = floorAvailable(f);
+        const avail = !known || (counts.get(f.key) ?? 0) > 0;
         return (
           <div
             key={f.key}
@@ -253,6 +257,7 @@ export default function Home() {
   const [travel, setTravel] = useState<{ href: string; label: string; sublabel?: string } | null>(null);
   const [gate, setGate] = useState<null | { title: string; desc: string }>(null);
   const ent = useEntitlement();
+  const floorCounts = useFloorAvailability();
 
   // Transisi perjalanan saat pindah node/bab.
   function go(href: string) {
@@ -447,7 +452,7 @@ export default function Home() {
                     </span>
                   </div>
                   <BattleButton label={`Drill ${st} · semua lantai`} href={`/battle?mode=drill&subtes=${st}`} onNavigate={go} />
-                  <FloorList subtes={st} floors={tw.floors} onNavigate={go} />
+                  <FloorList subtes={st} floors={tw.floors} counts={floorCounts} onNavigate={go} />
                 </div>
               );
             })}

@@ -283,8 +283,8 @@ export default function Results() {
           const correct = a ? a.correct : false;
           const chosenIdx = q.opsi.findIndex((o) => o.kunci === chosen);
           const chosenLetter = chosenIdx >= 0 ? String.fromCharCode(65 + chosenIdx) : "?";
-          const correctIdx = q.opsi.findIndex((o) => o.kunci === q.kunci_jawaban);
-          const correctLetter = correctIdx >= 0 ? String.fromCharCode(65 + correctIdx) : q.kunci_jawaban;
+          const correctIdx = q.opsi.findIndex((o) => o.kunci === (a?.kunci_jawaban ?? q.kunci_jawaban));
+          const correctLetter = correctIdx >= 0 ? String.fromCharCode(65 + correctIdx) : (a?.kunci_jawaban ?? q.kunci_jawaban);
           return (
             <div key={q.id} className="jr-card jr-loot">
               <div className="jr-loot-meta">
@@ -301,7 +301,7 @@ export default function Results() {
                 Kunci: <b style={{ color: "#5fd68a" }}>{correctLetter}</b>
               </div>
               <div className="jr-loot-pembahasan">
-                <b>Pembahasan:</b> {fullDiscussion ? q.pembahasan : teaser(q.pembahasan)}
+                <b>Pembahasan:</b> {fullDiscussion ? (a?.pembahasan ?? q.pembahasan) : teaser(a?.pembahasan ?? q.pembahasan)}
               </div>
               {!fullDiscussion && (
                 <Link

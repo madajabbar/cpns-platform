@@ -10,6 +10,7 @@ import { DbService } from "../src/db";
 import { DuitkuClient } from "../src/payments/duitku.client";
 import { PaymentsController } from "../src/payments/payments.controller";
 import { PaymentsService, SEASON_JENIS, SOURCE_DUITKU } from "../src/payments/payments.service";
+import { allQuestions } from "../src/battle/questions.data";
 
 /**
  * Simulasi SERVER sebagai sumber kebenaran kuota/entitlement.
@@ -187,11 +188,113 @@ describe("API battle gerbang server-side (kuota & entitlement)", () => {
     const qs = res.body as Array<Record<string, unknown>>;
     expect(qs.length).toBeGreaterThan(0);
     for (const q of qs) {
+      // Try Out bundel besar — tidak boleh membocorkan kunci ke browser.
       expect(q).not.toHaveProperty("kunci_jawaban");
+      expect(q).not.toHaveProperty("pembahasan");
     }
   });
 
   it("tanpa auth -> 401", async () => {
     await request(app.getHttpServer()).get("/battle/questions").query({ mode: "drill" }).expect(401);
+  });
+
+  // ── POST /battle/check (sumber kebenaran per-jawaban) ───────
+  it("check tanpa auth -> 401", async () => {
+    await request(app.getHttpServer())
+      .post("/battle/check")
+      .send({ questionId: "X", kunci: "A" })
+      .expect(401);
+  });
+
+  it("PG: jawaban benar/salah dinilai tepat; respons hanya memuat kunci soal tsb", async () => {
+    fake.quota.set(`${userId}|cpns|${dayKey()}`, 0);
+    const served = await request(app.getHttpServer())
+      .get("/battle/questions")
+      .query({ mode: "drill", subtes: "TIU" })
+      .set("Authorization", `Bearer ${token}`)
+      .expect(200);
+    const qs = served.body as Array<Record<string, unknown>>;
+    expect(qs.length).toBeGreaterThan(0);
+    const q = qs[0];
+    const full = allQuestions("cpns").find((x) => x.id === q.id)!;
+    const wrongKey = full.opsi.find((o) => o.kunci !== full.kunci_jawaban)!.kunci;
+
+    const okRes = await request(app.getHttpServer())
+      .post("/battle/check")
+      .send({ questionId: q.id, kunci: full.kunci_jawaban })
+      .set("Authorization", `Bearer ${token}`)
+      .expect(200);
+    expect(okRes.body.benar).toBe(true);
+    expect(okRes.body.kunci_jawaban).toBe(full.kunci_jawaban);
+    expect(okRes.body.pembahasan).toBe(full.pembahasan);
+    expect(okRes.body.skor_maksimal).toBe(5);
+    // TIDAK membocorkan kunci soal lain.
+    expect(okRes.body.kunci_jawaban).not.toBe(wrongKey);
+
+    const badRes = await request(app.getHttpServer())
+      .post("/battle/check")
+      .send({ questionId: q.id, kunci: wrongKey })
+      .set("Authorization", `Bearer ${token}`)
+      .expect(200);
+    expect(badRes.body.benar).toBe(false);
+  });
+
+  it("TKP: skor opsi terpilih + skor maksimal disertakan", async () => {
+    fake.quota.set(`${userId}|cpns|${dayKey()}`, 0);
+    const served = await request(app.getHttpServer())
+      .get("/battle/questions")
+      .query({ mode: "drill", subtes: "TKP" })
+      .set("Authorization", `Bearer ${token}`)
+      .expect(200);
+    const qs = served.body as Array<Record<string, unknown>>;
+    expect(qs.length).toBeGreaterThan(0);
+    const q = qs[0];
+    const full = allQuestions("cpns").find((x) => x.id === q.id)!;
+    const sorted = [...full.opsi].sort((a, b) => a.skor - b.skor);
+    const best = sorted[sorted.length - 1];
+    const worst = sorted[0];
+    const maxSkor = Math.max(...full.opsi.map((o) => o.skor));
+
+    const bestRes = await request(app.getHttpServer())
+      .post("/battle/check")
+      .send({ questionId: q.id, kunci: best.kunci })
+      .set("Authorization", `Bearer ${token}`)
+      .expect(200);
+    expect(bestRes.body.benar).toBe(true);
+    expect(bestRes.body.skor).toBe(maxSkor);
+    expect(bestRes.body.skor_maksimal).toBe(maxSkor);
+
+    const worstRes = await request(app.getHttpServer())
+      .post("/battle/check")
+      .send({ questionId: q.id, kunci: worst.kunci })
+      .set("Authorization", `Bearer ${token}`)
+      .expect(200);
+    expect(worstRes.body.benar).toBe(false);
+    expect(worstRes.body.skor).toBe(worst.skor);
+    expect(typeof worstRes.body.skor).toBe("number");
+  });
+
+  it("check soal tidak dikenal -> 404", async () => {
+    await request(app.getHttpServer())
+      .post("/battle/check")
+      .send({ questionId: "TIDAK-ADA", kunci: "A" })
+      .set("Authorization", `Bearer ${token}`)
+      .expect(404);
+  });
+
+  it("check soal gated (Try Out #2) tanpa entitlement -> 403", async () => {
+    const gated = allQuestions("cpns").find((x) => x.id.startsWith("TO2-"));
+    if (!gated) return;
+    // User kedua tanpa entitlement — isolasi dari entitlement user utama.
+    const reg2 = await request(app.getHttpServer())
+      .post("/auth/register")
+      .send({ email: "battle-check@example.com", password: "rahasia123" })
+      .expect(201);
+    const tok2 = reg2.body.token;
+    await request(app.getHttpServer())
+      .post("/battle/check")
+      .send({ questionId: gated.id, kunci: "A" })
+      .set("Authorization", `Bearer ${tok2}`)
+      .expect(403);
   });
 });

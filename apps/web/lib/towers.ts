@@ -1,8 +1,7 @@
 // Struktur lantai menara per track — taksonomi materi per subtes.
 // cpns: source struktur docs/10_RISET_PEMBANGUNAN_DAN_TAKSONOMI.md
 // utbk: struktur 7 subtes resmi SNBT (kisi-kisi SNPMB) — topik orisinal.
-import type { Question, Subtes } from "./types";
-import { allQuestions, shuffle } from "./questions";
+import type { Subtes } from "./types";
 import { DEFAULT_TRACK } from "./tracks";
 
 export interface Floor {
@@ -171,20 +170,3 @@ export function findFloor(key?: string, track: string = DEFAULT_TRACK): (Floor &
   return undefined;
 }
 
-export function floorMatches(f: Floor, q: Question): boolean {
-  const t = normalizeTag(q.topik || "");
-  return f.exact.some((k) => t === k);
-}
-
-export function floorCount(f: Floor, track: string = DEFAULT_TRACK): number {
-  return allQuestions(track).filter((q) => floorMatches(f, q)).length;
-}
-
-export function floorAvailable(f: Floor, track: string = DEFAULT_TRACK): boolean {
-  return floorCount(f, track) > 0;
-}
-
-/** Soal terfokus lantai: filter pool by topik; jujur kosong bila belum ada tag. */
-export function floorQuestions(f: Floor, track: string = DEFAULT_TRACK, n = 10): Question[] {
-  return shuffle(allQuestions(track).filter((q) => floorMatches(f, q))).slice(0, n);
-}
