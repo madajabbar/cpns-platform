@@ -218,11 +218,11 @@ export class DbService {
       `INSERT INTO leaderboard (user_id, nama, xp, level, boss_score)
        VALUES ($1, $2, $3, $4, $5)
        ON CONFLICT (user_id) DO UPDATE
-         SET nama = EXCLUDED.nama,
-             xp = EXCLUDED.xp,
-             level = EXCLUDED.level,
-             boss_score = EXCLUDED.boss_score,
-             updated_at = now()
+        SET nama = EXCLUDED.nama,
+            xp = EXCLUDED.xp,
+            level = EXCLUDED.level,
+            boss_score = GREATEST(EXCLUDED.boss_score, leaderboard.boss_score),
+            updated_at = now()
        RETURNING *`,
       [entry.userId, entry.nama, entry.xp, entry.level, entry.bossScore],
     );

@@ -108,7 +108,7 @@ class FakeDb {
       nama: entry.nama,
       xp: entry.xp,
       level: entry.level,
-      boss_score: entry.bossScore,
+      boss_score: Math.max(existing.boss_score as number, entry.bossScore),
       updated_at: now,
     });
     return existing;
@@ -371,6 +371,32 @@ describe("API alur akun & progres (fake DB)", () => {
       expect(me.body.level).toBe(3); // floor(220/100)+1
       expect(me.body.bossScore).toBe(325); // 70+85+170
       expect(me.body.visible).toBe(true);
+    });
+
+    it("PUT progres skor bos lebih rendah → tidak menurunkan (simpan terbaik)", async () => {
+      await request(app.getHttpServer())
+        .put("/me/progress")
+        .set("Authorization", `Bearer ${token}`)
+        .send({
+          name: "Pejuang",
+          xp: 220,
+          streak: 3,
+          wrongIds: [],
+          lastBoss: {
+            subtes: [
+              { subtes: "TWK", skor: 30 },
+              { subtes: "TIU", skor: 40 },
+              { subtes: "TKP", skor: 60 },
+            ],
+          },
+        })
+        .expect(200);
+
+      const me = await request(app.getHttpServer())
+        .get("/me/leaderboard")
+        .set("Authorization", `Bearer ${token}`)
+        .expect(200);
+      expect(me.body.bossScore).toBe(325); // tetap skor terbaik, bukan yang terakhir
     });
 
     it("GET /leaderboard publik → urut xp desc, tanpa PII", async () => {
