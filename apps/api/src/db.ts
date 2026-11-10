@@ -169,6 +169,17 @@ export class DbService {
       CREATE INDEX IF NOT EXISTS idx_entitlements_user
         ON user_entitlements(user_id);
 
+      -- Kuota harian drill — dicatat SERVER-side tiap kali soal drill dilayani.
+      -- Sengaja TERPISAH dari blob progres (yang ditulis klien) agar tidak bisa
+      -- direset lewat PUT /me/progress. Kunci (user, track, day).
+      CREATE TABLE IF NOT EXISTS user_quota (
+        user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+        track TEXT NOT NULL DEFAULT 'cpns',
+        day TEXT NOT NULL,
+        drill_used INTEGER NOT NULL DEFAULT 0,
+        PRIMARY KEY (user_id, track, day)
+      );
+
       CREATE TABLE IF NOT EXISTS payment_callback_log (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
         merchant_order_id TEXT,
@@ -448,6 +459,38 @@ export class DbService {
       [userId, now],
     );
     return r.rows;
+  }
+
+  async quotaDrillUsed(
+    userId: string,
+    track: string,
+    day: string,
+  ): Promise<number> {
+    const r = await this.pool.query<{ n: string }>(
+      `SELECT drill_used::int AS n FROM user_quota
+       WHERE user_id = $1 AND track = $2 AND day = $3`,
+      [userId, track, day],
+    );
+    return Number(r.rows[0]?.n ?? 0);
+  }
+
+  /** Tambah pemakaian drill secara atomik; kembalikan angka baru. */
+  async quotaAddDrill(
+    userId: string,
+    track: string,
+    day: string,
+    n: number,
+  ): Promise<number> {
+    if (n <= 0) return this.quotaDrillUsed(userId, track, day);
+    const r = await this.pool.query<{ n: string }>(
+      `INSERT INTO user_quota (user_id, track, day, drill_used)
+       VALUES ($1, $2, $3, $4)
+       ON CONFLICT (user_id, track, day) DO UPDATE
+         SET drill_used = user_quota.drill_used + EXCLUDED.drill_used
+       RETURNING drill_used::int AS n`,
+      [userId, track, day, n],
+    );
+    return Number(r.rows[0].n);
   }
 
   async logPaymentCallback(

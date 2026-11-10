@@ -11,5 +11,6 @@ import { PaymentsService } from "./payments.service";
     DuitkuClient,
     { provide: "PAYMENT_CONFIG", useFactory: () => paymentConfig() },
   ],
+  exports: [PaymentsService],
 })
 export class PaymentsModule {}
