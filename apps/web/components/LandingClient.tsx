@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { PRODUCT_NAME, PRODUCT_TAGLINE } from "../lib/brand";
+import { TRACK_META, isLive } from "../lib/tracks";
 import { PlayerPejuang, BossTryOut } from "../components/Sprites";
 import LegalFooter from "../components/LegalFooter";
 
@@ -18,6 +19,7 @@ export default function LandingClient() {
           <a href="#cara-main">Cara Main</a>
           <a href="#fitur">Fitur</a>
           <Link href="/formasi">Formasi</Link>
+          <Link href="/dunia">Dunia</Link>
           <Link href="/battle?mode=boss">Try Out</Link>
         </nav>
         <div className="land-navcta">
@@ -29,6 +31,7 @@ export default function LandingClient() {
       {/* ── Hero ───────────────────────────────── */}
       <section className="land-hero">
         <div className="land-hero-text">
+          <div className="land-frame">Platform belajar sambil berpetualang</div>
           <div className="land-eyebrow">{PRODUCT_TAGLINE}</div>
           <h1 className="land-h1">Lolos CPNS, Rasanya Seperti Menamatkan JRPG.</h1>
           <p className="land-sub">
@@ -73,6 +76,26 @@ export default function LandingClient() {
           <Card t="Matcher Jurusan" d="Exact, Rumpun, Terbuka — kecocokan jurusanmu dengan formasi diterjemahkan otomatis." />
           <Card t="Tracker Formasi" d="Simpan hingga 3 formasi pilihan, tandai status lamaran, dan pantau kuotanya." />
           <Card t="Battle JRPG" d="HP, kombo, dan skill. Setiap jawaban benar menyerang musuh; salah berarti menerima serangan." />
+        </div>
+      </section>
+
+      {/* ── Pilih Duniamu (platform) ─────────────── */}
+      <section className="land-section" id="pilih-dunia">
+        <h2 className="land-h2">Pilih Duniamu</h2>
+        <p className="land-lead">Satu akun, satu karakter, banyak dunia belajar.</p>
+        <div className="land-cards">
+          {TRACK_META.map((t) => (
+            <Link key={t.slug} href="/dunia" className="land-card land-card-track">
+              <div className="land-card-t">{t.nama}</div>
+              <div className="land-card-d">{t.tagline}</div>
+              <span className={isLive(t) ? "land-badge land-badge-live" : "land-badge land-badge-soon"}>
+                {isLive(t) ? "Live" : "Segera Hadir"}
+              </span>
+            </Link>
+          ))}
+        </div>
+        <div className="land-more">
+          <Link href="/dunia" className="land-cta2">Lihat Semua Dunia</Link>
         </div>
       </section>
 
@@ -169,6 +192,10 @@ export default function LandingClient() {
           text-transform: uppercase; color: var(--gold);
           margin: 0 0 12px;
         }
+        .land-frame {
+          font-size: 12px; font-weight: 600; letter-spacing: .4px;
+          color: var(--emerald); margin: 0 0 6px;
+        }
         .land-h1 {
           font-size: clamp(34px, 7vw, 62px); line-height: 1.04;
           font-weight: 800; letter-spacing: -1.5px; margin: 0 0 20px;
@@ -202,6 +229,13 @@ export default function LandingClient() {
         .land-card-n { font-size: 13px; font-weight: 800; color: var(--gold); letter-spacing: 1px; margin-bottom: 10px; }
         .land-card-t { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
         .land-card-d { font-size: 14px; line-height: 1.55; color: var(--sub); }
+        .land-card-track { display: block; transition: border-color .15s, transform .15s; }
+        .land-card-track:hover { border-color: var(--gold); transform: translateY(-2px); }
+        .land-card-track .land-card-d { margin-bottom: 14px; }
+        .land-badge { align-self: flex-start; font-size: 12px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; padding: 5px 11px; border-radius: 999px; }
+        .land-badge-live { color: #0a6a48; background: rgba(14,138,95,.12); }
+        .land-badge-soon { color: var(--gold-deep); background: rgba(182,137,47,.14); }
+        .land-more { margin-top: 22px; text-align: center; }
 
         /* Snapshot */
         .land-snap {

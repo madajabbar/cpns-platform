@@ -4,7 +4,7 @@ import * as path from "path";
 
 export interface TrackManifest {
   default: string;
-  tracks: string[];
+  tracks: { slug: string; status: "live" | "segera" }[];
 }
 
 /** Cari shared/tracks.json dengan menaiki direktori dari __dirname. */
@@ -27,7 +27,7 @@ const manifest = JSON.parse(
 /** Slug track default (kini 'cpns') — satu tempat: shared/tracks.json. */
 export const DEFAULT_TRACK = manifest.default;
 /** Daftar slug track terdaftar — hanya ini yang valid. */
-export const TRACKS: readonly string[] = manifest.tracks;
+export const TRACKS: readonly string[] = manifest.tracks.map((t) => t.slug);
 
 /**
  * Normalisasi parameter track opsional. Tanpa menyebut track -> DEFAULT_TRACK.
