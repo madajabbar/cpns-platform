@@ -98,6 +98,9 @@ export class GoogleAuthService {
   }
 
   private async resolveUser(info: GoogleUserInfo): Promise<UserRow> {
+    if (info.emailVerified !== true) {
+      throw new UnauthorizedException("Email Google belum terverifikasi");
+    }
     const bySub = await this.db.userByGoogleSub(info.sub);
     if (bySub) return bySub;
 

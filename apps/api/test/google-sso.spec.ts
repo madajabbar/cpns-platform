@@ -190,6 +190,27 @@ describe("Google SSO", () => {
     expect(fakeDb.users).toHaveLength(2); // tidak membuat user baru
   });
 
+  it("callback email belum terverifikasi → 401, tidak ada tautan/akun terbuat", async () => {
+    const before = fakeDb.users.length;
+    gateway.userInfo = async () => ({
+      sub: "google-sub-unverified",
+      email: "belum@example.com",
+      emailVerified: false,
+      name: "Belum",
+    });
+    await fakeStore.set("google_oauth_state:st-unverified", "1");
+
+    await request(app.getHttpServer())
+      .get("/auth/google/callback")
+      .query({ code: "c-unverified", state: "st-unverified" })
+      .expect(401);
+
+    expect(fakeDb.users).toHaveLength(before); // tidak membuat akun baru
+    // email tidak tertaut ke sub mana pun
+    const match = fakeDb.users.find((u) => u.email === "belum@example.com");
+    expect(match?.google_sub).not.toBe("google-sub-unverified");
+  });
+
   it("callback state salah/dipakai → 401", async () => {
     await request(app.getHttpServer())
       .get("/auth/google/callback")
