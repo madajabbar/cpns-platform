@@ -12,6 +12,7 @@ services:
     environment:
       NODE_ENV: production
       API_PORT: "3001"
+      JWT_SECRET: ${JWT_SECRET}
       DATABASE_URL: postgres://${POSTGRES_USER}:${POSTGRES_PASSWORD}@pgbouncer:6432/${POSTGRES_DB}
       REDIS_URL: redis://valkey:6379
     depends_on:
