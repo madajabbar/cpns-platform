@@ -1,8 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { Suspense, useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { ApiError, apiFetch } from "../../lib/api";
 import { setSession } from "../../lib/auth";
 import { syncAfterLogin } from "../../lib/sync";
@@ -30,11 +30,30 @@ const input: React.CSSProperties = {
 };
 
 export default function MasukPage() {
+  return (
+    <Suspense fallback={<div style={{ fontFamily: "system-ui,sans-serif", padding: 40, textAlign: "center" }}>Memuat…</div>}>
+      <MasukForm />
+    </Suspense>
+  );
+}
+
+function MasukForm() {
   const router = useRouter();
+  const searchParams = useSearchParams();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [err, setErr] = useState("");
   const [busy, setBusy] = useState(false);
+
+  // Redirect pasca-login: kembalikan ke tujuan semula bila aman (path internal),
+  // fallback /main. Cegah open-redirect.
+  function targetReturn(): string {
+    const raw = searchParams.get("kembali");
+    if (raw && raw.startsWith("/") && !raw.startsWith("//") && !raw.includes("://")) {
+      return raw;
+    }
+    return "/main";
+  }
 
   async function onSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -47,7 +66,7 @@ export default function MasukPage() {
       );
       setSession({ token: res.token, user: res.user });
       await syncAfterLogin(); // migrasi + LWW
-      router.push("/main");
+      router.push(targetReturn());
     } catch (e) {
       setErr(e instanceof ApiError ? e.message : "Gagal masuk. Coba lagi.");
     } finally {

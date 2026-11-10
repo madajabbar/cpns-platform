@@ -7,9 +7,11 @@ import { findFloor, floorQuestions, floorAvailable } from "../lib/towers";
 import { loadProgress, saveProgress } from "../lib/progress";
 import { useEntitlement } from "../lib/entitlement";
 import { MONETIZATION } from "../lib/monetization";
+import { isAuthenticated } from "../lib/auth";
 import BattleRoom from "./BattleRoom";
 import IntroCard from "./IntroCard";
 import ContentGate from "./ContentGate";
+import AuthPrompt from "./AuthPrompt";
 
 export default function BattleStart({
   mode,
@@ -26,9 +28,18 @@ export default function BattleStart({
   const [stage, setStage] = useState<"intro" | "battle">("intro");
   const [plain, setPlain] = useState(() => loadProgress().plainMode ?? false);
   const [gate, setGate] = useState<null | { title: string; desc: string }>(null);
+  const [authPrompt, setAuthPrompt] = useState(false);
   const ent = useEntitlement();
 
   const floor = useMemo(() => findFloor(topikKey), [topikKey]);
+
+  // Tujuan kembali pasca-login = battle dengan konfigurasi saat ini.
+  const battleTarget = useMemo(() => {
+    const p = new URLSearchParams({ mode, subtes });
+    if (topikKey) p.set("topik", topikKey);
+    p.set("tryout", String(tryoutId));
+    return `/battle?${p.toString()}`;
+  }, [mode, subtes, topikKey, tryoutId]);
 
   // Lantai tanpa tag topik tersedia (pool jujur tidak mengarang soal).
   const floorPreparing = !!floor && !floorAvailable(floor);
@@ -162,6 +173,16 @@ export default function BattleStart({
           ? "Cermin · Pantulan Watak"
           : "Arsiparis · Batu Garuda";
 
+  if (authPrompt) {
+    return (
+      <AuthPrompt
+        target={battleTarget}
+        intro="Bermain butuh akun, Pejuang — agar progresmu tersimpan."
+        onClose={() => setAuthPrompt(false)}
+      />
+    );
+  }
+
   if (stage === "intro") {
     return (
       <IntroCard
@@ -175,7 +196,13 @@ export default function BattleStart({
         totalHp={totalHp}
         plain={plain}
         onTogglePlain={togglePlain}
-        onStart={() => setStage("battle")}
+        onStart={() => {
+          if (!isAuthenticated()) {
+            setAuthPrompt(true);
+            return;
+          }
+          setStage("battle");
+        }}
       />
     );
   }
