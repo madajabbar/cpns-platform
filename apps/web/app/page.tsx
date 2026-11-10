@@ -4,14 +4,16 @@ import { PRODUCT_NAME } from "@/lib/brand";
 import { SITE_URL, getMetaSeo } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: PRODUCT_NAME,
+  title: {
+    absolute: "The Journey of Vidya — Belajar CPNS & UTBK Sambil Berpetualang",
+  },
   description:
-    "Latihan soal SKD CPNS bergaya JRPG: TWK, TIU, TKP, try out 110 soal, dan pemetaan formasi CPNS 2024 dari 4 instansi. Gratis untuk memulai.",
+    "Platform belajar sambil berpetualang bergaya JRPG: latihan soal SKD CPNS (TWK, TIU, TKP), try out 110 soal, pemetaan formasi, dan latihan UTBK-SNBT 7 subtes dengan simulasi 155 soal. Gratis untuk memulai.",
   alternates: { canonical: SITE_URL },
   openGraph: {
-    title: PRODUCT_NAME,
+    title: "The Journey of Vidya — Belajar CPNS & UTBK Sambil Berpetualang",
     description:
-      "Lolos CPNS, rasanya seperti menamatkan JRPG. Latihan SKD gratis + pemetaan formasi 2024.",
+      "Satu akun, satu karakter, banyak dunia belajar. Latihan CPNS (SKD, formasi) & UTBK-SNBT (7 subtes, simulasi 155 soal) bergaya JRPG.",
     url: SITE_URL,
     type: "website",
     images: [
@@ -25,8 +27,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: PRODUCT_NAME,
-    description: "Lolos CPNS, rasanya seperti menamatkan JRPG. Latihan SKD gratis.",
+    title: "The Journey of Vidya — Belajar CPNS & UTBK Sambil Berpetualang",
+    description: "Satu akun, satu karakter, banyak dunia belajar. Latihan CPNS & UTBK-SNBT bergaya JRPG.",
   },
 };
 
@@ -35,11 +37,15 @@ export default function LandingPage() {
   const faq = [
     {
       q: "Apa itu The Journey of Vidya?",
-      a: "Platform latihan soal SKD CPNS bergaya JRPG. Kamu berlatih TWK, TIU, dan TKP melalui battle, plus pemetaan formasi CPNS 2024 dari data resmi 4 instansi.",
+      a: "Platform belajar sambil berpetualang bergaya JRPG. Satu akun dan satu karakter untuk banyak dunia belajar — termasuk latihan soal SKD CPNS (TWK, TIU, TKP) dan latihan UTBK-SNBT, plus pemetaan formasi CPNS 2024 dari data resmi 4 instansi.",
     },
     {
       q: "Apakah ini situs resmi BKN?",
       a: `Bukan. ${PRODUCT_NAME} bukan situs resmi BKN. Pendaftaran CPNS hanya dilakukan di situs resmi sscasn.bkn.go.id. Kami hanya menyediakan alat latihan dan pemetaan.`,
+    },
+    {
+      q: "Apa itu dunia UTBK-SNBT?",
+      a: "Dunia UTBK-SNBT adalah mode belajar kedua di platform, menampilkan 7 subtes resmi (PU, PPU, PBM, PK, PM, LBI, LBIng) dan simulasi UTBK penuh 155 soal. Satu akun yang sama dipakai untuk semua dunia.",
     },
     {
       q: "Berapa biaya untuk memulai?",
@@ -91,5 +97,5 @@ export default function LandingPage() {
 }
 
 function metaOpenGraphDesc(meta: { totalRows: number; instansiCount: number }) {
-  return `Platform latihan SKD CPNS bergaya JRPG plus pemetaan formasi CPNS 2024 (${meta.totalRows} baris, ${meta.instansiCount} instansi). Gratis untuk memulai.`;
+  return `Platform belajar sambil berpetualang bergaya JRPG: latihan SKD CPNS plus pemetaan formasi 2024 (${meta.totalRows} baris, ${meta.instansiCount} instansi) dan latihan UTBK-SNBT. Gratis untuk memulai.`;
 }
