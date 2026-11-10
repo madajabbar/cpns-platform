@@ -1,0 +1,257 @@
+[
+  {
+    "id": "T1-PK01",
+    "subtes": "PK",
+    "topik": "bilangan - operasi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Hasil dari 45 − 12 + 10 adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "41", "skor": 0},
+      {"kunci": "B", "teks": "42", "skor": 0},
+      {"kunci": "C", "teks": "43", "skor": 5},
+      {"kunci": "D", "teks": "44", "skor": 0},
+      {"kunci": "E", "teks": "45", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "45 − 12 = 33, lalu 33 + 10 = 43."
+  },
+  {
+    "id": "T1-PK02",
+    "subtes": "PK",
+    "topik": "aljabar - persamaan",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Jika 3x = 27, maka nilai x adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "7", "skor": 0},
+      {"kunci": "B", "teks": "8", "skor": 0},
+      {"kunci": "C", "teks": "9", "skor": 5},
+      {"kunci": "D", "teks": "10", "skor": 0},
+      {"kunci": "E", "teks": "11", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "x = 27 : 3 = 9."
+  },
+  {
+    "id": "T1-PK03",
+    "subtes": "PK",
+    "topik": "aljabar - pertidaksamaan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Penyelesaian dari 2x + 4 > 12 adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "x > 4", "skor": 5},
+      {"kunci": "B", "teks": "x > 8", "skor": 0},
+      {"kunci": "C", "teks": "x < 4", "skor": 0},
+      {"kunci": "D", "teks": "x < 8", "skor": 0},
+      {"kunci": "E", "teks": "x = 4", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "2x > 12 − 4 = 8, sehingga x > 4."
+  },
+  {
+    "id": "T1-PK04",
+    "subtes": "PK",
+    "topik": "geometri - luas lingkaran",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Luas lingkaran dengan jari-jari 7 cm (π = 22/7) adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "144 cm²", "skor": 0},
+      {"kunci": "B", "teks": "150 cm²", "skor": 0},
+      {"kunci": "C", "teks": "154 cm²", "skor": 5},
+      {"kunci": "D", "teks": "160 cm²", "skor": 0},
+      {"kunci": "E", "teks": "168 cm²", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Luas = πr² = 22/7 × 7 × 7 = 154 cm²."
+  },
+  {
+    "id": "T1-PK05",
+    "subtes": "PK",
+    "topik": "statistik - rata-rata",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Rata-rata dari nilai 6, 8, 9, 7, 10 adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "7", "skor": 0},
+      {"kunci": "B", "teks": "8", "skor": 5},
+      {"kunci": "C", "teks": "9", "skor": 0},
+      {"kunci": "D", "teks": "7,5", "skor": 0},
+      {"kunci": "E", "teks": "8,5", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Jumlah = 6+8+9+7+10 = 40, dibagi 5 → 8."
+  },
+  {
+    "id": "T1-PK06",
+    "subtes": "PK",
+    "topik": "statistik - median",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Median dari data 8, 3, 6, 9, 5, 4 adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "5", "skor": 0},
+      {"kunci": "B", "teks": "5,5", "skor": 5},
+      {"kunci": "C", "teks": "6", "skor": 0},
+      {"kunci": "D", "teks": "6,5", "skor": 0},
+      {"kunci": "E", "teks": "7", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Urutkan: 3, 4, 5, 6, 8, 9. Karena genap, median = (5+6)/2 = 5,5."
+  },
+  {
+    "id": "T1-PK07",
+    "subtes": "PK",
+    "topik": "peluang dasar",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Peluang munculnya angka pada pelemparan satu koin adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "0", "skor": 0},
+      {"kunci": "B", "teks": "1/4", "skor": 0},
+      {"kunci": "C", "teks": "1/2", "skor": 5},
+      {"kunci": "D", "teks": "2/3", "skor": 0},
+      {"kunci": "E", "teks": "1", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Koin memiliki 2 sisi, angka adalah 1 dari 2, sehingga peluangnya 1/2."
+  },
+  {
+    "id": "T1-PK08",
+    "subtes": "PK",
+    "topik": "perbandingan",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Skala peta 1 : 100.000. Jika jarak pada peta 5 cm, jarak sebenarnya adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "50 km", "skor": 0},
+      {"kunci": "B", "teks": "5 km", "skor": 5},
+      {"kunci": "C", "teks": "500 km", "skor": 0},
+      {"kunci": "D", "teks": "0,5 km", "skor": 0},
+      {"kunci": "E", "teks": "50.000 km", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Jarak sebenarnya = 5 cm × 100.000 = 500.000 cm = 5 km."
+  },
+  {
+    "id": "T1-PK09",
+    "subtes": "PK",
+    "topik": "persentase",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "15% dari 300 adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "40", "skor": 0},
+      {"kunci": "B", "teks": "42", "skor": 0},
+      {"kunci": "C", "teks": "45", "skor": 5},
+      {"kunci": "D", "teks": "48", "skor": 0},
+      {"kunci": "E", "teks": "50", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "15% × 300 = 0,15 × 300 = 45."
+  },
+  {
+    "id": "T1-PK10",
+    "subtes": "PK",
+    "topik": "geometri - keliling lingkaran",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Keliling lingkaran dengan diameter 20 cm (π = 3,14) adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "62,8 cm", "skor": 5},
+      {"kunci": "B", "teks": "31,4 cm", "skor": 0},
+      {"kunci": "C", "teks": "40 cm", "skor": 0},
+      {"kunci": "D", "teks": "52,8 cm", "skor": 0},
+      {"kunci": "E", "teks": "64 cm", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Keliling = π × d = 3,14 × 20 = 62,8 cm."
+  },
+  {
+    "id": "T1-PK11",
+    "subtes": "PK",
+    "topik": "aljabar - bentuk aljabar",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Jika a = 3 dan b = 4, nilai dari 2a² − b adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "12", "skor": 0},
+      {"kunci": "B", "teks": "14", "skor": 5},
+      {"kunci": "C", "teks": "16", "skor": 0},
+      {"kunci": "D", "teks": "18", "skor": 0},
+      {"kunci": "E", "teks": "20", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "2(3²) − 4 = 2(9) − 4 = 18 − 4 = 14."
+  },
+  {
+    "id": "T1-PK12",
+    "subtes": "PK",
+    "topik": "statistik - rata-rata gabungan",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Rata-rata nilai 5 siswa adalah 70. Jika ditambah satu siswa dengan nilai 88, rata-rata baru adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "72", "skor": 0},
+      {"kunci": "B", "teks": "73", "skor": 5},
+      {"kunci": "C", "teks": "74", "skor": 0},
+      {"kunci": "D", "teks": "75", "skor": 0},
+      {"kunci": "E", "teks": "76", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Jumlah awal = 5 × 70 = 350. Jumlah baru = 350 + 88 = 438. Rata-rata = 438 : 6 = 73."
+  },
+  {
+    "id": "T1-PK13",
+    "subtes": "PK",
+    "topik": "peluang - kombinasi sederhana",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Dua koin dilempar bersamaan. Peluang munculnya kedua sisi sama adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "1/2", "skor": 5},
+      {"kunci": "B", "teks": "1/3", "skor": 0},
+      {"kunci": "C", "teks": "1/4", "skor": 0},
+      {"kunci": "D", "teks": "2/3", "skor": 0},
+      {"kunci": "E", "teks": "3/4", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Ruang sampel: (G,G), (G,A), (A,G), (A,A). Kedua sisi sama ada 2 dari 4, sehingga peluangnya 2/4 = 1/2."
+  },
+  {
+    "id": "T1-PK14",
+    "subtes": "PK",
+    "topik": "persentase - kerugian/keuntungan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Sebuah barang dibeli seharga Rp80.000,00 dan dijual Rp100.000,00. Persentase keuntungannya adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "20%", "skor": 0},
+      {"kunci": "B", "teks": "25%", "skor": 5},
+      {"kunci": "C", "teks": "35%", "skor": 0},
+      {"kunci": "D", "teks": "30%", "skor": 0},
+      {"kunci": "E", "teks": "15%", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Keuntungan = 100.000 − 80.000 = 20.000. Persentase = 20.000/80.000 × 100% = 25%."
+  },
+  {
+    "id": "T1-PK15",
+    "subtes": "PK",
+    "topik": "bilangan - faktor",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "FPB dari 24 dan 36 adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "6", "skor": 0},
+      {"kunci": "B", "teks": "8", "skor": 0},
+      {"kunci": "C", "teks": "10", "skor": 0},
+      {"kunci": "D", "teks": "12", "skor": 5},
+      {"kunci": "E", "teks": "18", "skor": 0}
+    ],
+    "kunci_jawaban": "D",
+    "pembahasan": "Faktorisasi: 24 = 2³×3, 36 = 2²×3². FPB = 2²×3 = 12."
+  }
+]

@@ -95,7 +95,8 @@ export default function Results() {
     sessionStorage.removeItem(KEY);
 
     // Urutan persistensi tidak berubah (engine/progres perilaku sama).
-    let p = loadProgress();
+    const rTrack = r.track ?? DEFAULT_TRACK;
+    let p = loadProgress(rTrack);
     const prevLevel = levelOf(p);
     p = markActive(p);
     // misi harian: catat progres + bonus XP kosmetik level
@@ -108,7 +109,7 @@ export default function Results() {
     p = recordAnswers(p, r); // riwayat jawaban untuk analitik kelemahan
     if (r.mode === "boss") p = { ...p, lastBoss: r };
     if (r.mode === "remedial") p = clearWrong(p, r.questions.map((q) => q.id));
-    saveProgress(p);
+    saveProgress(p, rTrack);
 
     const up = didLevelUp(prevLevel, prevLevel + gained);
     setPrevLevel(prevLevel);

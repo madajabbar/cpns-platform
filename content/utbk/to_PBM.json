@@ -1,0 +1,342 @@
+[
+  {
+    "id": "T1-PBM01",
+    "subtes": "PBM",
+    "topik": "ide pokok",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Sampah plastik menjadi persoalan serius di kota-kota besar. Setiap hari berton-ton sampah plastik dihasilkan dari aktivitas rumah tangga. Jika tidak dikelola dengan baik, sampah ini mencemari lingkungan dan laut.\n\nIde pokok paragraf tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Sampah plastik merupakan persoalan serius bagi lingkungan", "skor": 5},
+      {"kunci": "B", "teks": "Sampah plastik hanya berasal dari rumah tangga", "skor": 0},
+      {"kunci": "C", "teks": "Kota besar tidak mampu mengelola sampah", "skor": 0},
+      {"kunci": "D", "teks": "Laut menjadi tempat pembuangan sampah", "skor": 0},
+      {"kunci": "E", "teks": "Sampah plastik tidak berbahaya", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Kalimat pertama menyatakan bahwa sampah plastik menjadi persoalan serius. Kalimat berikutnya hanya menjelaskan sumber dan akibatnya. Maka ide pokoknya adalah sampah plastik sebagai persoalan serius bagi lingkungan."
+  },
+  {
+    "id": "T1-PBM02",
+    "subtes": "PBM",
+    "topik": "simpulan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Setiap minggu, para siswa bergiliran membersihkan kelas. Mereka menyapu lantai, mengelap meja, dan merapikan perpustakaan kecil. Dengan begitu, kelas selalu terlihat bersih dan nyaman.\n\nSimpulan yang tepat berdasarkan wacana tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Siswa tidak suka membersihkan kelas", "skor": 0},
+      {"kunci": "B", "teks": "Kegiatan bersih-bersih rutin menjaga kebersihan kelas", "skor": 5},
+      {"kunci": "C", "teks": "Kelas dibersihkan oleh petugas khusus", "skor": 0},
+      {"kunci": "D", "teks": "Perpustakaan dibersihkan setiap minggu", "skor": 0},
+      {"kunci": "E", "teks": "Siswa membersihkan kelas setiap hari", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Wacana menjelaskan siswa membersihkan kelas secara rutin setiap minggu dan hasilnya kelas bersih. Simpulan yang tepat adalah kegiatan bersih-bersih rutin menjaga kebersihan kelas."
+  },
+  {
+    "id": "T1-PBM03",
+    "subtes": "PBM",
+    "topik": "makna kata",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Wacana: Dinas kesehatan melakukan sosialisasi kepada warga tentang pentingnya imunisasi. Sosialisasi itu dihadiri banyak orang tua balita.\n\nKata \"sosialisasi\" dalam wacana tersebut bermakna...",
+    "opsi": [
+      {"kunci": "A", "teks": "Pengumuman larangan beraktivitas", "skor": 0},
+      {"kunci": "B", "teks": "Penyampaian informasi kepada masyarakat", "skor": 5},
+      {"kunci": "C", "teks": "Pemungutan biaya kesehatan", "skor": 0},
+      {"kunci": "D", "teks": "Pemeriksaan kesehatan gratis", "skor": 0},
+      {"kunci": "E", "teks": "Pengadaan vaksin oleh pemerintah", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Sosialisasi adalah proses penyampaian informasi atau hal kepada masyarakat agar dipahami. Dalam konteks ini berarti penyampaian informasi tentang imunisasi kepada warga."
+  },
+  {
+    "id": "T1-PBM04",
+    "subtes": "PBM",
+    "topik": "konjungsi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Wacana: Kami tiba di stasiun lebih awal, ... kereta baru berangkat satu jam kemudian.\n\nKonjungsi yang tepat untuk melengkapi kalimat rumpang tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "karena", "skor": 0},
+      {"kunci": "B", "teks": "tetapi", "skor": 5},
+      {"kunci": "C", "teks": "sehingga", "skor": 0},
+      {"kunci": "D", "teks": "sejak", "skor": 0},
+      {"kunci": "E", "teks": "walaupun", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Ragam 'tiba lebih awal' bertentangan dengan 'kereta berangkat satu jam kemudian', sehingga digunakan konjungsi perlawanan 'tetapi'."
+  },
+  {
+    "id": "T1-PBM05",
+    "subtes": "PBM",
+    "topik": "EYD",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Kalimat berikut yang penulisannya sesuai kaidah EYD adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Rapat berlangsung di gedung MPR dan DPR.", "skor": 0},
+      {"kunci": "B", "teks": "Buku itu diterbitkan oleh penerbit Gramedia.", "skor": 5},
+      {"kunci": "C", "teks": "Soekarno dan Hatta memproklamasikan kemerdekaan.", "skor": 0},
+      {"kunci": "D", "teks": "Kami menyaksikan upacara bendera setiap hari senin.", "skor": 0},
+      {"kunci": "E", "teks": "Ibu membeli sabun mandi dan pasta gigi.", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Opsi B benar: 'penerbit Gramedia' menggunakan huruf kapital 'Gramedia' sebagai nama badan. Opsi A seharusnya 'MPR' dan 'DPR' adalah singkatan nama lembaga yang ditulis kapital semua, sehingga 'MPR dan DPR' pada opsi A salah karena huruf kecil. Opsi C salah karena 'Soekarno' tidak boleh ditulis 'Soekarno' dengan huruf kecil; seharusnya kapital. Opsi D salah karena 'senin' harus kapital. Opsi E tidak salah: 'sabun mandi dan pasta gigi' merupakan kata umum sehingga huruf kecil benar. Maka pilihan yang paling tepat adalah B."
+  },
+  {
+    "id": "T1-PBM06",
+    "subtes": "PBM",
+    "topik": "kepaduan & keruntutan",
+    "kesulitan": "sukar",
+    "hp": 10,
+    "pertanyaan": "Wacana: (1) Dengan demikian, sampah dapat diubah menjadi energi. (2) Sampah organik dapat diolah melalui proses fermentasi. (3) Hasil fermentasi berupa gas metana yang dapat digunakan sebagai bahan bakar. (4) Teknologi pengolahan sampah kini semakin berkembang.\n\nUrutan kalimat yang tepat agar menjadi paragraf padu adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "(4)-(2)-(3)-(1)", "skor": 5},
+      {"kunci": "B", "teks": "(2)-(4)-(3)-(1)", "skor": 0},
+      {"kunci": "C", "teks": "(1)-(2)-(3)-(4)", "skor": 0},
+      {"kunci": "D", "teks": "(3)-(2)-(4)-(1)", "skor": 0},
+      {"kunci": "E", "teks": "(4)-(1)-(2)-(3)", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Kalimat (4) menjadi kalimat utama yang memperkenalkan teknologi pengolahan sampah. Kalimat (2) menjelaskan pengolahan sampah organik, (3) hasilnya berupa gas metana, dan (1) simpulan bahwa sampah dapat diubah menjadi energi. Urutan: (4)-(2)-(3)-(1)."
+  },
+  {
+    "id": "T1-PBM07",
+    "subtes": "PBM",
+    "topik": "kerangka karangan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Perhatikan kerangka karangan berikut! (1) Perkembangan teknologi di era digital. (2) Dampak positif teknologi bagi pendidikan. (3) Dampak negatif teknologi bagi pelajar. (4) Kesimpulan mengenai penggunaan teknologi.\n\nUrutan kerangka karangan yang logis adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "(1)-(2)-(3)-(4)", "skor": 5},
+      {"kunci": "B", "teks": "(2)-(1)-(3)-(4)", "skor": 0},
+      {"kunci": "C", "teks": "(1)-(3)-(2)-(4)", "skor": 0},
+      {"kunci": "D", "teks": "(4)-(1)-(2)-(3)", "skor": 0},
+      {"kunci": "E", "teks": "(3)-(2)-(1)-(4)", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Kerangka karangan diawali pengenalan topik (1), lalu dampak positif (2), dilanjutkan dampak negatif (3), dan ditutup simpulan (4). Urutan ini runtut dari umum ke rinci, lalu kesimpulan."
+  },
+  {
+    "id": "T1-PBM08",
+    "subtes": "PBM",
+    "topik": "makna kalimat",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: \"Bersusah-susah dahulu, bersenang-senang kemudian.\"\n\nMakna peribahasa tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Bekerja keras kini untuk menikmati hasil kemudian", "skor": 5},
+      {"kunci": "B", "teks": "Bersenang-senang harus didahulukan", "skor": 0},
+      {"kunci": "C", "teks": "Hidup tidak pernah mengenal kesulitan", "skor": 0},
+      {"kunci": "D", "teks": "Kesulitan selalu datang di akhir hidup", "skor": 0},
+      {"kunci": "E", "teks": "Bersenang-senang membuat susah", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Peribahasa 'bersusah-susah dahulu, bersenang-senang kemudian' berarti bila kita mau berjerih payah sekarang, kelak kita akan memperoleh kesenangan. Makna yang tepat adalah bekerja keras kini untuk menikmati hasil kemudian."
+  },
+  {
+    "id": "T1-PBM09",
+    "subtes": "PBM",
+    "topik": "kalimat efektif",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Kalimat berikut yang merupakan kalimat efektif adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Dengan menabung, kita dapat menyimpan uang.", "skor": 0},
+      {"kunci": "B", "teks": "Semua anak-anak bermain di lapangan.", "skor": 0},
+      {"kunci": "C", "teks": "Para tamu undangan dipersilakan masuk ke ruangan.", "skor": 5},
+      {"kunci": "D", "teks": "Mereka saling tolong-menolong satu sama lain.", "skor": 0},
+      {"kunci": "E", "teks": "Dia sangat sangat senang sekali hari ini.", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Kalimat efektif hemat kata dan tidak berlebihan. Opsi C sudah padat. Opsi A mubazir ('dengan menabung' dan 'menyimpan uang' searti); B 'semua anak-anak' jamak ganda; D 'saling tolong-menolong satu sama lain' berlebih; E 'sangat sangat senang sekali' pleonasme."
+  },
+  {
+    "id": "T1-PBM10",
+    "subtes": "PBM",
+    "topik": "ide pokok",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Latihan fisik teratur membantu menjaga kesehatan jantung. Olahraga juga memperkuat otot dan tulang. Selain itu, aktivitas fisik dapat mengurangi stres dan meningkatkan suasana hati.\n\nGagasan utama paragraf tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Olahraga menguatkan tulang", "skor": 0},
+      {"kunci": "B", "teks": "Latihan fisik teratur bermanfaat bagi kesehatan", "skor": 5},
+      {"kunci": "C", "teks": "Stres berkurang karena olahraga", "skor": 0},
+      {"kunci": "D", "teks": "Jantung terjaga karena berolahraga", "skor": 0},
+      {"kunci": "E", "teks": "Aktivitas fisik meningkatkan selera makan", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Kalimat pertama merupakan kalimat utama. Kalimat-kalimat berikutnya adalah penjelas yang memerinci manfaat latihan fisik. Maka gagasan utamanya adalah latihan fisik teratur bermanfaat bagi kesehatan."
+  },
+  {
+    "id": "T1-PBM11",
+    "subtes": "PBM",
+    "topik": "simpulan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Harga bahan pokok di pasar naik menjelang hari raya. Pemerintah membuka pasar murah untuk membantu warga. Warga pun dapat membeli kebutuhan dengan harga terjangkau.\n\nSimpulan yang tepat dari wacana tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Pasar murah membantu warga memenuhi kebutuhan", "skor": 5},
+      {"kunci": "B", "teks": "Harga bahan pokok turun permanen", "skor": 0},
+      {"kunci": "C", "teks": "Pemerintah melarang kenaikan harga", "skor": 0},
+      {"kunci": "D", "teks": "Warga tidak membutuhkan pasar murah", "skor": 0},
+      {"kunci": "E", "teks": "Pasar murah hanya buka saat hari raya", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Wacana menjelaskan pemerintah membuka pasar murah dan akibatnya warga dapat membeli dengan harga terjangkau. Simpulan yang tepat adalah pasar murah membantu warga memenuhi kebutuhan."
+  },
+  {
+    "id": "T1-PBM12",
+    "subtes": "PBM",
+    "topik": "konjungsi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Wacana: Ia bekerja keras ... dapat membiayai sekolah adiknya.\n\nKonjungsi yang tepat untuk melengkapi kalimat rumpang tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "tetapi", "skor": 0},
+      {"kunci": "B", "teks": "atau", "skor": 0},
+      {"kunci": "C", "teks": "agar", "skor": 5},
+      {"kunci": "D", "teks": "sedangkan", "skor": 0},
+      {"kunci": "E", "teks": "meskipun", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Kalimat menyatakan tujuan bekerja keras, yaitu membiayai sekolah adik. Konjungsi tujuan yang tepat adalah 'agar'."
+  },
+  {
+    "id": "T1-PBM13",
+    "subtes": "PBM",
+    "topik": "EYD",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Ejaan yang salah terdapat pada kalimat...",
+    "opsi": [
+      {"kunci": "A", "teks": "Kami berlibur ke pulau bali pada bulan Juni.", "skor": 5},
+      {"kunci": "B", "teks": "Saya lahir di kota Bandung.", "skor": 0},
+      {"kunci": "C", "teks": "Bahasa resmi negara kita adalah Bahasa Indonesia.", "skor": 0},
+      {"kunci": "D", "teks": "Matahari terbit dari arah timur.", "skor": 0},
+      {"kunci": "E", "teks": "Ayah membeli obat di apotek.", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Nama pulau 'Bali' seharusnya ditulis kapital di setiap kata awal. Opsi A menulis 'pulau bali' dengan huruf kecil pada 'bali', sehingga ejaannya salah. Opsi lainnya sudah sesuai kaidah EYD."
+  },
+  {
+    "id": "T1-PBM14",
+    "subtes": "PBM",
+    "topik": "kepaduan & keruntutan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: (1) Polusi udara di kota makin meningkat. (2) Salah satu sumbernya adalah asap kendaraan bermotor. (3) Kendaraan yang padat di jalan raya mengeluarkan gas buang. (4) Polusi ini dapat mengganggu kesehatan pernapasan.\n\nKalimat yang tidak padu pada paragraf tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "(1)", "skor": 0},
+      {"kunci": "B", "teks": "(2)", "skor": 0},
+      {"kunci": "C", "teks": "(3)", "skor": 0},
+      {"kunci": "D", "teks": "(4)", "skor": 0},
+      {"kunci": "E", "teks": "Semua kalimat padu", "skor": 5}
+    ],
+    "kunci_jawaban": "E",
+    "pembahasan": "Seluruh kalimat membahas polusi udara: pernyataan umum (1), sumber (2), rincian (3), dan akibat (4). Tidak ada kalimat yang keluar dari topik, sehingga semua kalimat padu."
+  },
+  {
+    "id": "T1-PBM15",
+    "subtes": "PBM",
+    "topik": "kerangka karangan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Urutan kerangka karangan yang paling tepat untuk karangan berjudul 'Cara Menghemat Penggunaan Air' adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Pentingnya air, cara menghemat air, jenis air", "skor": 0},
+      {"kunci": "B", "teks": "Pengertian air, cara menghemat air, manfaat hemat air", "skor": 5},
+      {"kunci": "C", "teks": "Cara menghemat air, pengertian air, simpulan", "skor": 0},
+      {"kunci": "D", "teks": "Manfaat air, pengertian, cara menghemat", "skor": 0},
+      {"kunci": "E", "teks": "Jenis air, cara menghemat, pengertian air", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Kerangka yang logis dimulai dari pengertian air sebagai landasan, lalu memaparkan cara menghemat air, dan ditutup manfaat hemat air. Urutan ini runtut dari konsep ke langkah, lalu hasil."
+  },
+  {
+    "id": "T1-PBM16",
+    "subtes": "PBM",
+    "topik": "menulis",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Mendengarkan musik memiliki banyak manfaat bagi siswa. Musik dapat mengurangi kecemasan saat menghadapi ujian. Selain itu, musik membantu meningkatkan fokus belajar.\n\nKalimat penutup yang paling sesuai untuk paragraf tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Oleh karena itu, musik bermanfaat mendukung aktivitas belajar.", "skor": 5},
+      {"kunci": "B", "teks": "Musik selalu merdu didengar telinga.", "skor": 0},
+      {"kunci": "C", "teks": "Siswa harus berhenti mendengarkan musik.", "skor": 0},
+      {"kunci": "D", "teks": "Alat musik dijual di banyak toko.", "skor": 0},
+      {"kunci": "E", "teks": "Musik hanya disukai kalangan muda.", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Paragraf membahas manfaat musik bagi siswa, sehingga penutup yang tepat adalah simpulan yang menegaskan manfaat musik dalam mendukung belajar. Opsi lain tidak berkaitan dengan gagasan utama."
+  },
+  {
+    "id": "T1-PBM17",
+    "subtes": "PBM",
+    "topik": "kalimat efektif",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Perbaikan kalimat tidak efektif berikut yang tepat adalah...\n\"Mereka saling bergotong-royong membersihkan lingkungan.\"",
+    "opsi": [
+      {"kunci": "A", "teks": "Mereka bergotong-royong membersihkan lingkungan.", "skor": 5},
+      {"kunci": "B", "teks": "Mereka saling bergotong-royong membersihkan lingkungan sekitar.", "skor": 0},
+      {"kunci": "C", "teks": "Mereka saling gotong-royong membersihkan lingkungan.", "skor": 0},
+      {"kunci": "D", "teks": "Mereka saling bergotong-royong membersihkan lingkungan sekali.", "skor": 0},
+      {"kunci": "E", "teks": "Mereka saling bergotong-royong membersihkan lingkungan selalu.", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Kata 'saling' tidak perlu karena 'bergotong-royong' sudah mengandung makna saling. Opsi A menghilangkan 'saling' sehingga kalimat menjadi efektif. Opsi lain masih mengandung kata mubazir."
+  },
+  {
+    "id": "T1-PBM18",
+    "subtes": "PBM",
+    "topik": "makna kata",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Wacana: Para relawan mendistribusikan bantuan makanan ke daerah terdampak banjir. Mereka bekerja selama berhari-hari tanpa lelah.\n\nKata \"mendistribusikan\" dalam wacana tersebut bermakna...",
+    "opsi": [
+      {"kunci": "A", "teks": "Memproduksi barang dalam jumlah besar", "skor": 0},
+      {"kunci": "B", "teks": "Menyampaikan atau membagikan ke berbagai pihak", "skor": 5},
+      {"kunci": "C", "teks": "Menimbun barang untuk kebutuhan sendiri", "skor": 0},
+      {"kunci": "D", "teks": "Membeli barang dari penyalur", "skor": 0},
+      {"kunci": "E", "teks": "Mengumpulkan dana dari masyarakat", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Mendistribusikan berarti menyalurkan atau membagikan barang kepada banyak pihak. Dalam konteks ini berarti menyampaikan bantuan makanan ke daerah terdampak banjir."
+  },
+  {
+    "id": "T1-PBM19",
+    "subtes": "PBM",
+    "topik": "makna kalimat",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: \"Sekali dayung, dua tiga pulau terlampaui.\"\n\nMakna peribahasa tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Satu usaha dapat menghasilkan banyak manfaat", "skor": 5},
+      {"kunci": "B", "teks": "Menempuh perjalanan laut yang jauh", "skor": 0},
+      {"kunci": "C", "teks": "Berlayar melewati banyak pulau", "skor": 0},
+      {"kunci": "D", "teks": "Bekerja dalam tim yang besar", "skor": 0},
+      {"kunci": "E", "teks": "Satu pekerjaan memerlukan banyak tenaga", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Peribahasa 'sekali dayung, dua tiga pulau terlampaui' berarti satu pekerjaan dapat sekaligus mencapai beberapa tujuan. Makna yang tepat adalah satu usaha dapat menghasilkan banyak manfaat."
+  },
+  {
+    "id": "T1-PBM20",
+    "subtes": "PBM",
+    "topik": "ide pokok",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Membaca cepat adalah kemampuan membaca dengan kecepatan tinggi tanpa mengabaikan pemahaman. Keterampilan ini penting bagi pelajar agar dapat menyerap banyak materi. Dengan membaca cepat, waktu belajar menjadi lebih efisien.\n\nIde pokok paragraf tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Membaca cepat adalah kemampuan membaca berkecepatan tinggi", "skor": 5},
+      {"kunci": "B", "teks": "Pelajar harus banyak membaca", "skor": 0},
+      {"kunci": "C", "teks": "Waktu belajar menjadi efisien", "skor": 0},
+      {"kunci": "D", "teks": "Materi pelajaran sangat banyak", "skor": 0},
+      {"kunci": "E", "teks": "Membaca cepat mengabaikan pemahaman", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Kalimat pertama mendefinisikan membaca cepat sebagai kemampuan membaca berkecepatan tinggi tanpa mengabaikan pemahaman. Kalimat berikutnya hanya menjelaskan pentingnya keterampilan itu. Ide pokoknya adalah definisi membaca cepat."
+  }
+]

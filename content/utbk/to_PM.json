@@ -1,0 +1,342 @@
+[
+  {
+    "id": "T1-PM01",
+    "subtes": "PM",
+    "topik": "pola bilangan",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Pola bilangan: 4, 8, 12, 16, ...\n\nSuku ke-7 dari pola tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "24", "skor": 0},
+      {"kunci": "B", "teks": "26", "skor": 0},
+      {"kunci": "C", "teks": "28", "skor": 5},
+      {"kunci": "D", "teks": "30", "skor": 0},
+      {"kunci": "E", "teks": "32", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Pola bertambah 4 setiap suku: Un = 4n. Suku ke-7 = 4 x 7 = 28."
+  },
+  {
+    "id": "T1-PM02",
+    "subtes": "PM",
+    "topik": "aljabar",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Jika 2x - 3 = 7, maka nilai x adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "3", "skor": 0},
+      {"kunci": "B", "teks": "4", "skor": 0},
+      {"kunci": "C", "teks": "5", "skor": 5},
+      {"kunci": "D", "teks": "6", "skor": 0},
+      {"kunci": "E", "teks": "7", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "2x - 3 = 7, tambahkan 3: 2x = 10, lalu bagi 2: x = 5."
+  },
+  {
+    "id": "T1-PM03",
+    "subtes": "PM",
+    "topik": "pemecahan masalah kontekstual",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Lina membeli 4 kg jeruk seharga Rp60.000. Harga 3 kg jeruk yang sama adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Rp40.000", "skor": 0},
+      {"kunci": "B", "teks": "Rp45.000", "skor": 5},
+      {"kunci": "C", "teks": "Rp50.000", "skor": 0},
+      {"kunci": "D", "teks": "Rp55.000", "skor": 0},
+      {"kunci": "E", "teks": "Rp60.000", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Harga 1 kg = Rp60.000 : 4 = Rp15.000. Harga 3 kg = 3 x Rp15.000 = Rp45.000."
+  },
+  {
+    "id": "T1-PM04",
+    "subtes": "PM",
+    "topik": "geometri",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Sebuah persegi memiliki sisi 9 cm. Keliling persegi tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "27 cm", "skor": 0},
+      {"kunci": "B", "teks": "32 cm", "skor": 0},
+      {"kunci": "C", "teks": "36 cm", "skor": 5},
+      {"kunci": "D", "teks": "45 cm", "skor": 0},
+      {"kunci": "E", "teks": "54 cm", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Keliling persegi = 4 x sisi = 4 x 9 = 36 cm."
+  },
+  {
+    "id": "T1-PM05",
+    "subtes": "PM",
+    "topik": "peluang & statistika",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Data nilai: 6, 7, 8, 8, 9, 10. Median dari data tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "7", "skor": 0},
+      {"kunci": "B", "teks": "7,5", "skor": 0},
+      {"kunci": "C", "teks": "8", "skor": 5},
+      {"kunci": "D", "teks": "8,5", "skor": 0},
+      {"kunci": "E", "teks": "9", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Data sudah terurut. Karena jumlah data genap, median adalah rata-rata dua nilai tengah: (8+8)/2 = 8."
+  },
+  {
+    "id": "T1-PM06",
+    "subtes": "PM",
+    "topik": "logika matematika",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Premis 1: Jika Andi rajin belajar, maka ia lulus ujian.\nPremis 2: Andi lulus ujian.\n\nSimpulan yang tidak sah (fallacy) adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Andi rajin belajar", "skor": 5},
+      {"kunci": "B", "teks": "Mungkin Andi rajin belajar", "skor": 0},
+      {"kunci": "C", "teks": "Andi tidak rajin belajar", "skor": 0},
+      {"kunci": "D", "teks": "Andi lulus ujian", "skor": 0},
+      {"kunci": "E", "teks": "Tidak dapat dipastikan Andi rajin belajar", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Premis: jika p maka q, dan q benar. Menyimpulkan p benar adalah fallacy (affirming the consequent). Lulus ujian tidak menjamin Andi rajin belajar, jadi simpulan yang tidak sah adalah 'Andi rajin belajar'."
+  },
+  {
+    "id": "T1-PM07",
+    "subtes": "PM",
+    "topik": "representasi",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Tabel menunjukkan suhu (dalam °C) selama 5 hari: Senin 28, Selasa 30, Rabu 29, Kamis 31, Jumat 32.\n\nRata-rata suhu selama lima hari adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "29", "skor": 0},
+      {"kunci": "B", "teks": "30", "skor": 5},
+      {"kunci": "C", "teks": "31", "skor": 0},
+      {"kunci": "D", "teks": "32", "skor": 0},
+      {"kunci": "E", "teks": "33", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Jumlah suhu = 28+30+29+31+32 = 150. Rata-rata = 150 : 5 = 30 °C."
+  },
+  {
+    "id": "T1-PM08",
+    "subtes": "PM",
+    "topik": "penalaran & pembuktian",
+    "kesulitan": "sukar",
+    "hp": 10,
+    "pertanyaan": "Umur ibu tiga kali umur anaknya. Jika jumlah umur mereka 48 tahun, umur anak adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "10 tahun", "skor": 0},
+      {"kunci": "B", "teks": "12 tahun", "skor": 5},
+      {"kunci": "C", "teks": "14 tahun", "skor": 0},
+      {"kunci": "D", "teks": "16 tahun", "skor": 0},
+      {"kunci": "E", "teks": "18 tahun", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Misal umur anak = x, umur ibu = 3x. Jumlah = x + 3x = 4x = 48, maka x = 12. Umur anak 12 tahun."
+  },
+  {
+    "id": "T1-PM09",
+    "subtes": "PM",
+    "topik": "aljabar",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Jika x = 3 dan y = 5, maka nilai dari x² + y adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "11", "skor": 0},
+      {"kunci": "B", "teks": "13", "skor": 0},
+      {"kunci": "C", "teks": "14", "skor": 5},
+      {"kunci": "D", "teks": "15", "skor": 0},
+      {"kunci": "E", "teks": "16", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "x² + y = 3² + 5 = 9 + 5 = 14."
+  },
+  {
+    "id": "T1-PM10",
+    "subtes": "PM",
+    "topik": "logika matematika",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Premis 1: Semua kucing suka ikan.\nPremis 2: Tomi adalah kucing.\n\nSimpulan yang sah adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Tomi tidak suka ikan", "skor": 0},
+      {"kunci": "B", "teks": "Tomi suka ikan", "skor": 5},
+      {"kunci": "C", "teks": "Beberapa kucing tidak suka ikan", "skor": 0},
+      {"kunci": "D", "teks": "Tomi bukan kucing", "skor": 0},
+      {"kunci": "E", "teks": "Ikan tidak disukai kucing", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Dari premis universal (semua kucing suka ikan) dan premis partikular (Tomi kucing), dapat disimpulkan Tomi suka ikan. Ini silogisme yang sah."
+  },
+  {
+    "id": "T1-PM11",
+    "subtes": "PM",
+    "topik": "pola bilangan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Pola bilangan: 3, 6, 12, 24, ...\n\nSuku ke-6 dari pola tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "72", "skor": 0},
+      {"kunci": "B", "teks": "96", "skor": 5},
+      {"kunci": "C", "teks": "108", "skor": 0},
+      {"kunci": "D", "teks": "120", "skor": 0},
+      {"kunci": "E", "teks": "144", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Pola dikalikan 2 setiap suku: 3, 6, 12, 24, 48, 96. Suku ke-6 = 96."
+  },
+  {
+    "id": "T1-PM12",
+    "subtes": "PM",
+    "topik": "pemecahan masalah kontekstual",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Sebuah kereta menempuh jarak 240 km dalam waktu 3 jam. Kecepatan rata-rata kereta tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "70 km/jam", "skor": 0},
+      {"kunci": "B", "teks": "75 km/jam", "skor": 0},
+      {"kunci": "C", "teks": "80 km/jam", "skor": 5},
+      {"kunci": "D", "teks": "85 km/jam", "skor": 0},
+      {"kunci": "E", "teks": "90 km/jam", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Kecepatan = jarak : waktu = 240 : 3 = 80 km/jam."
+  },
+  {
+    "id": "T1-PM13",
+    "subtes": "PM",
+    "topik": "geometri",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Sebuah lingkaran memiliki jari-jari 7 cm (π = 22/7). Luas lingkaran tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "144 cm²", "skor": 0},
+      {"kunci": "B", "teks": "154 cm²", "skor": 5},
+      {"kunci": "C", "teks": "164 cm²", "skor": 0},
+      {"kunci": "D", "teks": "175 cm²", "skor": 0},
+      {"kunci": "E", "teks": "196 cm²", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Luas lingkaran = πr² = 22/7 x 7 x 7 = 22 x 7 = 154 cm²."
+  },
+  {
+    "id": "T1-PM14",
+    "subtes": "PM",
+    "topik": "peluang & statistika",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Sebuah koin dilempar dua kali. Peluang muncul keduanya gambar adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "1/4", "skor": 5},
+      {"kunci": "B", "teks": "1/3", "skor": 0},
+      {"kunci": "C", "teks": "1/2", "skor": 0},
+      {"kunci": "D", "teks": "2/3", "skor": 0},
+      {"kunci": "E", "teks": "3/4", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Ruang sampel: GG, GA, AG, AA (4). Kejadian keduanya gambar hanya GG (1). Peluang = 1/4."
+  },
+  {
+    "id": "T1-PM15",
+    "subtes": "PM",
+    "topik": "penalaran & pembuktian",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Dalam sebuah kotak terdapat 12 bola merah dan 8 bola biru. Jika diambil satu bola secara acak, peluang terambil bola merah adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "1/2", "skor": 0},
+      {"kunci": "B", "teks": "3/5", "skor": 5},
+      {"kunci": "C", "teks": "2/3", "skor": 0},
+      {"kunci": "D", "teks": "3/4", "skor": 0},
+      {"kunci": "E", "teks": "4/5", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Total bola = 12 + 8 = 20. Peluang merah = 12/20 = 3/5."
+  },
+  {
+    "id": "T1-PM16",
+    "subtes": "PM",
+    "topik": "representasi",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Diagram batang menunjukkan hasil panen (dalam ton): Padi 40, Jagung 25, Kedelai 15, Singkong 20.\n\nHasil panen terbanyak adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Padi", "skor": 5},
+      {"kunci": "B", "teks": "Jagung", "skor": 0},
+      {"kunci": "C", "teks": "Kedelai", "skor": 0},
+      {"kunci": "D", "teks": "Singkong", "skor": 0},
+      {"kunci": "E", "teks": "Jagung dan kedelai", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Dari tabel, padi memiliki hasil panen tertinggi yaitu 40 ton, diikuti jagung 25 ton, singkong 20 ton, dan kedelai 15 ton."
+  },
+  {
+    "id": "T1-PM17",
+    "subtes": "PM",
+    "topik": "aljabar",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Jika 3a + 2 = 17, maka nilai a adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "4", "skor": 0},
+      {"kunci": "B", "teks": "5", "skor": 5},
+      {"kunci": "C", "teks": "6", "skor": 0},
+      {"kunci": "D", "teks": "7", "skor": 0},
+      {"kunci": "E", "teks": "8", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "3a + 2 = 17, kurangi 2: 3a = 15, lalu bagi 3: a = 5."
+  },
+  {
+    "id": "T1-PM18",
+    "subtes": "PM",
+    "topik": "logika matematika",
+    "kesulitan": "sukar",
+    "hp": 10,
+    "pertanyaan": "Premis 1: Jika hari tidak hujan, maka Rudi berangkat piknik.\nPremis 2: Rudi tidak berangkat piknik.\n\nSimpulan yang sah adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Hari tidak hujan", "skor": 0},
+      {"kunci": "B", "teks": "Hari hujan", "skor": 5},
+      {"kunci": "C", "teks": "Rudi berangkat piknik", "skor": 0},
+      {"kunci": "D", "teks": "Cuaca cerah", "skor": 0},
+      {"kunci": "E", "teks": "Rudi tetap berangkat", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Modus tollens: jika tidak p maka q, dan tidak q, maka p. Karena Rudi tidak berangkat (tidak q), maka hari hujan (p)."
+  },
+  {
+    "id": "T1-PM19",
+    "subtes": "PM",
+    "topik": "pola bilangan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Pola bilangan: 1, 4, 9, 16, 25, ...\n\nSuku ke-8 dari pola tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "49", "skor": 0},
+      {"kunci": "B", "teks": "56", "skor": 0},
+      {"kunci": "C", "teks": "64", "skor": 5},
+      {"kunci": "D", "teks": "72", "skor": 0},
+      {"kunci": "E", "teks": "81", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Pola adalah bilangan kuadrat: 1², 2², 3², ... Suku ke-8 = 8² = 64."
+  },
+  {
+    "id": "T1-PM20",
+    "subtes": "PM",
+    "topik": "pemecahan masalah kontekstual",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Harga sebuah tas Rp240.000. Toko memberi diskon 25%. Harga yang harus dibayar pembeli adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Rp150.000", "skor": 0},
+      {"kunci": "B", "teks": "Rp160.000", "skor": 0},
+      {"kunci": "C", "teks": "Rp170.000", "skor": 0},
+      {"kunci": "D", "teks": "Rp175.000", "skor": 0},
+      {"kunci": "E", "teks": "Rp180.000", "skor": 5}
+    ],
+    "kunci_jawaban": "E",
+    "pembahasan": "Diskon = 25% x Rp240.000 = Rp60.000. Harga bayar = Rp240.000 - Rp60.000 = Rp180.000."
+  }
+]

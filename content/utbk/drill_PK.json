@@ -1,0 +1,342 @@
+[
+  {
+    "id": "DU-PK01",
+    "subtes": "PK",
+    "topik": "bilangan - operasi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Hasil dari 24 + 18 − 7 adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "33", "skor": 0},
+      {"kunci": "B", "teks": "35", "skor": 5},
+      {"kunci": "C", "teks": "37", "skor": 0},
+      {"kunci": "D", "teks": "39", "skor": 0},
+      {"kunci": "E", "teks": "40", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "24 + 18 = 42, lalu 42 − 7 = 35."
+  },
+  {
+    "id": "DU-PK02",
+    "subtes": "PK",
+    "topik": "bilangan - operasi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Hasil dari 15 × 4 : 5 adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "10", "skor": 0},
+      {"kunci": "B", "teks": "12", "skor": 5},
+      {"kunci": "C", "teks": "15", "skor": 0},
+      {"kunci": "D", "teks": "18", "skor": 0},
+      {"kunci": "E", "teks": "20", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "15 × 4 = 60, lalu 60 : 5 = 12."
+  },
+  {
+    "id": "DU-PK03",
+    "subtes": "PK",
+    "topik": "bilangan - sifat bilangan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Bilangan prima antara 20 dan 30 ada sebanyak ....",
+    "opsi": [
+      {"kunci": "A", "teks": "1", "skor": 0},
+      {"kunci": "B", "teks": "2", "skor": 5},
+      {"kunci": "C", "teks": "3", "skor": 0},
+      {"kunci": "D", "teks": "4", "skor": 0},
+      {"kunci": "E", "teks": "5", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Bilangan prima antara 20 dan 30: 23 dan 29. Ada 2."
+  },
+  {
+    "id": "DU-PK04",
+    "subtes": "PK",
+    "topik": "aljabar - persamaan",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Jika x + 7 = 15, maka nilai x adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "6", "skor": 0},
+      {"kunci": "B", "teks": "7", "skor": 0},
+      {"kunci": "C", "teks": "8", "skor": 5},
+      {"kunci": "D", "teks": "9", "skor": 0},
+      {"kunci": "E", "teks": "10", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "x = 15 − 7 = 8."
+  },
+  {
+    "id": "DU-PK05",
+    "subtes": "PK",
+    "topik": "aljabar - persamaan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Jika 2y + 5 = 17, maka nilai y adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "4", "skor": 0},
+      {"kunci": "B", "teks": "5", "skor": 0},
+      {"kunci": "C", "teks": "6", "skor": 5},
+      {"kunci": "D", "teks": "7", "skor": 0},
+      {"kunci": "E", "teks": "8", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "2y = 17 − 5 = 12, sehingga y = 6."
+  },
+  {
+    "id": "DU-PK06",
+    "subtes": "PK",
+    "topik": "aljabar - pertidaksamaan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Himpunan penyelesaian dari x − 3 < 5 adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "x > 8", "skor": 0},
+      {"kunci": "B", "teks": "x < 8", "skor": 5},
+      {"kunci": "C", "teks": "x < 2", "skor": 0},
+      {"kunci": "D", "teks": "x > 2", "skor": 0},
+      {"kunci": "E", "teks": "x = 8", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "x − 3 < 5 → x < 8."
+  },
+  {
+    "id": "DU-PK07",
+    "subtes": "PK",
+    "topik": "geometri - luas persegi panjang",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Luas persegi panjang dengan panjang 12 cm dan lebar 5 cm adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "50 cm²", "skor": 0},
+      {"kunci": "B", "teks": "55 cm²", "skor": 0},
+      {"kunci": "C", "teks": "60 cm²", "skor": 5},
+      {"kunci": "D", "teks": "65 cm²", "skor": 0},
+      {"kunci": "E", "teks": "70 cm²", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Luas = panjang × lebar = 12 × 5 = 60 cm²."
+  },
+  {
+    "id": "DU-PK08",
+    "subtes": "PK",
+    "topik": "geometri - keliling",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Keliling persegi dengan sisi 9 cm adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "27 cm", "skor": 0},
+      {"kunci": "B", "teks": "32 cm", "skor": 0},
+      {"kunci": "C", "teks": "36 cm", "skor": 5},
+      {"kunci": "D", "teks": "40 cm", "skor": 0},
+      {"kunci": "E", "teks": "45 cm", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Keliling persegi = 4 × sisi = 4 × 9 = 36 cm."
+  },
+  {
+    "id": "DU-PK09",
+    "subtes": "PK",
+    "topik": "geometri - volume balok",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Volume balok dengan panjang 8 cm, lebar 5 cm, dan tinggi 3 cm adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "96 cm³", "skor": 0},
+      {"kunci": "B", "teks": "110 cm³", "skor": 0},
+      {"kunci": "C", "teks": "120 cm³", "skor": 5},
+      {"kunci": "D", "teks": "125 cm³", "skor": 0},
+      {"kunci": "E", "teks": "135 cm³", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Volume = p × l × t = 8 × 5 × 3 = 120 cm³."
+  },
+  {
+    "id": "DU-PK10",
+    "subtes": "PK",
+    "topik": "statistik - rata-rata",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Rata-rata dari data 4, 6, 8, 10 adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "6", "skor": 0},
+      {"kunci": "B", "teks": "7", "skor": 5},
+      {"kunci": "C", "teks": "8", "skor": 0},
+      {"kunci": "D", "teks": "9", "skor": 0},
+      {"kunci": "E", "teks": "10", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Jumlah = 4+6+8+10 = 28, dibagi 4 → 7."
+  },
+  {
+    "id": "DU-PK11",
+    "subtes": "PK",
+    "topik": "statistik - median",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Median dari data 3, 7, 5, 9, 6 adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "5", "skor": 0},
+      {"kunci": "B", "teks": "6", "skor": 5},
+      {"kunci": "C", "teks": "7", "skor": 0},
+      {"kunci": "D", "teks": "8", "skor": 0},
+      {"kunci": "E", "teks": "9", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Urutkan: 3, 5, 6, 7, 9. Nilai tengah adalah 6."
+  },
+  {
+    "id": "DU-PK12",
+    "subtes": "PK",
+    "topik": "peluang dasar",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Peluang munculnya mata dadu genap pada pelemparan satu dadu adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "1/6", "skor": 0},
+      {"kunci": "B", "teks": "1/3", "skor": 0},
+      {"kunci": "C", "teks": "1/2", "skor": 5},
+      {"kunci": "D", "teks": "2/3", "skor": 0},
+      {"kunci": "E", "teks": "5/6", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Mata dadu genap: 2, 4, 6 (3 dari 6), sehingga peluangnya 3/6 = 1/2."
+  },
+  {
+    "id": "DU-PK13",
+    "subtes": "PK",
+    "topik": "perbandingan",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Perbandingan umur A dan B adalah 3 : 4. Jika umur A adalah 12 tahun, umur B adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "14 tahun", "skor": 0},
+      {"kunci": "B", "teks": "15 tahun", "skor": 0},
+      {"kunci": "C", "teks": "16 tahun", "skor": 5},
+      {"kunci": "D", "teks": "18 tahun", "skor": 0},
+      {"kunci": "E", "teks": "20 tahun", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "3 bagian = 12 → 1 bagian = 4. Umur B = 4 × 4 = 16 tahun."
+  },
+  {
+    "id": "DU-PK14",
+    "subtes": "PK",
+    "topik": "persentase",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "20% dari 250 adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "40", "skor": 0},
+      {"kunci": "B", "teks": "45", "skor": 0},
+      {"kunci": "C", "teks": "50", "skor": 5},
+      {"kunci": "D", "teks": "55", "skor": 0},
+      {"kunci": "E", "teks": "60", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "20% × 250 = 0,2 × 250 = 50."
+  },
+  {
+    "id": "DU-PK15",
+    "subtes": "PK",
+    "topik": "aljabar - bentuk aljabar",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Nilai dari 3a + 2b jika a = 4 dan b = 5 adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "20", "skor": 0},
+      {"kunci": "B", "teks": "22", "skor": 5},
+      {"kunci": "C", "teks": "24", "skor": 0},
+      {"kunci": "D", "teks": "26", "skor": 0},
+      {"kunci": "E", "teks": "28", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "3(4) + 2(5) = 12 + 10 = 22."
+  },
+  {
+    "id": "DU-PK16",
+    "subtes": "PK",
+    "topik": "geometri - luas segitiga",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Luas segitiga dengan alas 10 cm dan tinggi 6 cm adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "25 cm²", "skor": 0},
+      {"kunci": "B", "teks": "30 cm²", "skor": 5},
+      {"kunci": "C", "teks": "35 cm²", "skor": 0},
+      {"kunci": "D", "teks": "40 cm²", "skor": 0},
+      {"kunci": "E", "teks": "60 cm²", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Luas = ½ × alas × tinggi = ½ × 10 × 6 = 30 cm²."
+  },
+  {
+    "id": "DU-PK17",
+    "subtes": "PK",
+    "topik": "statistik - rata-rata",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Nilai rata-rata tiga bilangan adalah 12. Jika dua bilangan adalah 10 dan 14, bilangan ketiga adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "9", "skor": 0},
+      {"kunci": "B", "teks": "10", "skor": 0},
+      {"kunci": "C", "teks": "12", "skor": 5},
+      {"kunci": "D", "teks": "14", "skor": 0},
+      {"kunci": "E", "teks": "15", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Jumlah total = 3 × 12 = 36. Bilangan ketiga = 36 − 10 − 14 = 12."
+  },
+  {
+    "id": "DU-PK18",
+    "subtes": "PK",
+    "topik": "peluang dasar",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Dalam sebuah kotak terdapat 5 kelereng merah dan 3 kelereng biru. Peluang terambil kelereng merah adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "3/8", "skor": 0},
+      {"kunci": "B", "teks": "5/8", "skor": 5},
+      {"kunci": "C", "teks": "1/2", "skor": 0},
+      {"kunci": "D", "teks": "5/3", "skor": 0},
+      {"kunci": "E", "teks": "3/5", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Total kelereng = 8. Peluang merah = 5/8."
+  },
+  {
+    "id": "DU-PK19",
+    "subtes": "PK",
+    "topik": "persentase - kenaikan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Harga sebuah barang Rp120.000,00. Setelah diskon 15%, harga yang harus dibayar adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Rp102.000,00", "skor": 5},
+      {"kunci": "B", "teks": "Rp100.000,00", "skor": 0},
+      {"kunci": "C", "teks": "Rp105.000,00", "skor": 0},
+      {"kunci": "D", "teks": "Rp98.000,00", "skor": 0},
+      {"kunci": "E", "teks": "Rp108.000,00", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Diskon = 15% × 120.000 = 18.000. Harga bayar = 120.000 − 18.000 = 102.000."
+  },
+  {
+    "id": "DU-PK20",
+    "subtes": "PK",
+    "topik": "bilangan - operasi campuran",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Nilai dari 6 + 4 × 3 − 5 adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "10", "skor": 0},
+      {"kunci": "B", "teks": "13", "skor": 5},
+      {"kunci": "C", "teks": "17", "skor": 0},
+      {"kunci": "D", "teks": "25", "skor": 0},
+      {"kunci": "E", "teks": "30", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Kerjakan perkalian dulu: 4 × 3 = 12, lalu 6 + 12 − 5 = 13."
+  }
+]

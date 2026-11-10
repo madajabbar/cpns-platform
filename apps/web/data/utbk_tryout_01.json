@@ -1,1 +1,5737 @@
-[]
+[
+ {
+  "id": "T1-PU01",
+  "subtes": "PU",
+  "topik": "penalaran induktif - analogi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Pasangan kata \"garam : asin\" setara dengan ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "gula : manis",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "garam : dapur",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "air : minum",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "makan : kenyang",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "pedas : cabai",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Garam bercita rasa asin, sebagaimana gula bercita rasa manis. Keduanya hubungan benda-sifat."
+ },
+ {
+  "id": "T1-PU02",
+  "subtes": "PU",
+  "topik": "penalaran induktif - analogi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Analoginya \"kepala : rambut :: ...\"",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "wajah : mata",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "kaki : tangan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "baju : kancing",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "sepatu : kaus kaki",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "atap : rumah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Rambut tumbuh di kepala, sebagaimana mata berada di wajah. Hubungan bagian-lokasi."
+ },
+ {
+  "id": "T1-PU03",
+  "subtes": "PU",
+  "topik": "penalaran induktif - analogi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "\"AI : mesin :: otak : ....\"",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "manusia",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "komputer",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "robot",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "teknologi",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "pikiran",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "AI adalah kecerdasan buatan yang menjadi pusat penggerak mesin, sebagaimana otak menjadi pusat penggerak manusia."
+ },
+ {
+  "id": "T1-PU04",
+  "subtes": "PU",
+  "topik": "penalaran induktif - silogisme",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Premis 1: Semua burung memiliki sayap. Premis 2: Semua yang memiliki sayap dapat terbang. Simpulan yang benar adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Semua burung dapat terbang",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Sebagian burung tidak dapat terbang",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Semua yang dapat terbang adalah burung",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Burung tidak memiliki sayap",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Tidak ada kesimpulan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Silogisme: semua burung memiliki sayap, semua yang memiliki sayap dapat terbang, maka semua burung dapat terbang."
+ },
+ {
+  "id": "T1-PU05",
+  "subtes": "PU",
+  "topik": "penalaran induktif - silogisme",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Premis 1: Semua apoteker adalah tenaga kesehatan. Premis 2: Sebagian tenaga kesehatan bukan dokter. Simpulan yang benar adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Semua apoteker adalah dokter",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Tidak ada apoteker yang dokter",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Sebagian apoteker bukan dokter",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Sebagian tenaga kesehatan bukan apoteker",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Semua dokter adalah tenaga kesehatan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Jika sebagian tenaga kesehatan bukan dokter, dan semua apoteker adalah tenaga kesehatan, maka sebagian tenaga kesehatan (di luar apoteker) bukan apoteker."
+ },
+ {
+  "id": "T1-PU06",
+  "subtes": "PU",
+  "topik": "penalaran induktif - generalisasi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Dari 100 orang yang disurvei, 90 menyukai musik. Pernyataan yang paling tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Semua orang menyukai musik",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Sebagian besar orang menyukai musik",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Hanya 10 orang tidak menyukai musik",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Musik disukai semua orang",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Tidak ada yang menyukai musik",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "90 dari 100 menunjukkan mayoritas, sehingga simpulan \"sebagian besar\" yang tepat, bukan \"semua\"."
+ },
+ {
+  "id": "T1-PU07",
+  "subtes": "PU",
+  "topik": "penalaran induktif - generalisasi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Setiap pagi selama seminggu, langit cerah. Simpulan yang paling aman adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Langit selalu cerah",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Langit cerah hampir setiap hari",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Tidak pernah hujan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Pagi ini langit kemungkinan cerah",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Langit tidak pernah cerah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Generalisasi dari satu minggu tidak memastikan masa depan; simpulan paling aman hanyalah perkiraan/kemungkinan."
+ },
+ {
+  "id": "T1-PU08",
+  "subtes": "PU",
+  "topik": "penalaran induktif - hubungan kausal",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Penurunan suhu selalu disertai meningkatnya pemakaian selimut. Hubungan yang paling logis adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "selimut menyebabkan suhu turun",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "suhu dingin menyebabkan orang memakai selimut",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "pemakaian selimut menaikkan suhu",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "selimut tidak berguna",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "suhu tidak memengaruhi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Suhu dingin adalah penyebab orang memakai selimut untuk menghangatkan badan."
+ },
+ {
+  "id": "T1-PU09",
+  "subtes": "PU",
+  "topik": "penalaran induktif - hubungan kausal",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Setelah diberi pupuk, tanaman tumbuh lebih cepat. Akan tetapi, hujan juga turun pada waktu yang sama. Kesimpulan terbaik adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "pupuk pasti penyebab pertumbuhan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "hujan pasti penyebab pertumbuhan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "pupuk dan hujan sama-sama dapat berperan",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "pertumbuhan tidak terkait apa pun",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "pupuk menghambat pertumbuhan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Karena ada dua variabel yang berubah bersamaan, tidak dapat memastikan satu penyebab; keduanya berpotensi berperan."
+ },
+ {
+  "id": "T1-PU10",
+  "subtes": "PU",
+  "topik": "penalaran deduktif - validitas argumen",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Semua buah segar kaya vitamin. Jeruk adalah buah segar. Jadi, jeruk kaya vitamin. Argumen ini ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "tidak valid",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "valid karena memenuhi struktur silogisme",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "valid tetapi salah",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "tidak dapat ditentukan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "salah karena jeruk bukan buah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Struktur: semua A adalah B; C adalah A; maka C adalah B. Ini silogisme valid."
+ },
+ {
+  "id": "T1-PU11",
+  "subtes": "PU",
+  "topik": "penalaran deduktif - validitas argumen",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Jika suatu argumen tidak valid, maka ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "kesimpulannya pasti salah",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "kesimpulannya boleh benar atau salah",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "premisnya pasti salah",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "argumennya pasti tidak sehat",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "kesimpulannya pasti benar",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Validitas berkaitan dengan bentuk argumen, bukan kebenaran isi. Argumen tidak valid bisa tetap memiliki kesimpulan yang kebetulan benar."
+ },
+ {
+  "id": "T1-PU12",
+  "subtes": "PU",
+  "topik": "logika matematika - implikasi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Implikasi \"Jika belajar maka pandai\" setara secara logika dengan ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Jika pandai maka belajar",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Jika tidak belajar maka tidak pandai",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Jika tidak pandai maka belajar",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Belajar dan pandai",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Belajar atau pandai",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Implikasi P→Q setara dengan kontraposisinya ¬Q→¬P: jika tidak pandai maka tidak belajar."
+ },
+ {
+  "id": "T1-PU13",
+  "subtes": "PU",
+  "topik": "logika matematika - kontraposisi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kontraposisi dari \"Jika besi dipanaskan maka memuai\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Jika besi memuai maka dipanaskan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Jika besi tidak memuai maka tidak dipanaskan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Jika besi tidak dipanaskan maka tidak memuai",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Besi dipanaskan dan memuai",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Besi tidak pernah memuai",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Kontraposisi dari P→Q adalah ¬Q→¬P: jika besi tidak memuai maka tidak dipanaskan."
+ },
+ {
+  "id": "T1-PU14",
+  "subtes": "PU",
+  "topik": "logika matematika - negasi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Negasi dari \"Beberapa siswa tidak lulus\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Beberapa siswa lulus",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Semua siswa lulus",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Tidak ada siswa yang lulus",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Semua siswa tidak lulus",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Sebagian siswa lulus",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Negasi dari \"sebagian P bukan Q\" adalah \"semua P adalah Q\", yaitu semua siswa lulus."
+ },
+ {
+  "id": "T1-PU15",
+  "subtes": "PU",
+  "topik": "logika matematika - negasi implikasi",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Negasi dari \"Jika cuaca cerah maka kita pergi ke pantai\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Jika cuaca tidak cerah maka kita tidak pergi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Cuaca cerah tetapi kita tidak pergi",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Cuaca tidak cerah tetapi kita pergi",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Jika kita pergi maka cuaca cerah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Kita pergi dan cuaca cerah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Negasi dari P→Q adalah P∧¬Q: cuaca cerah tetapi kita tidak pergi ke pantai."
+ },
+ {
+  "id": "T1-PU16",
+  "subtes": "PU",
+  "topik": "pengambilan keputusan",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Hujan deras turun dan Anda lupa membawa payung sementara jarak ke rumah 5 menit. Keputusan paling logis adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "berlari cepat ke rumah",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "menunggu hujan berhenti tanpa melakukan apa pun",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "berjalan santai",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "tetap berdiri di tempat",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "meminjam payung dari orang asing",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Karena rumah hanya berjarak 5 menit, berlari adalah cara tercepat untuk mengurangi basah kuyup."
+ },
+ {
+  "id": "T1-PU17",
+  "subtes": "PU",
+  "topik": "pengambilan keputusan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Anda memiliki waktu 2 jam untuk mengerjakan 20 soal, tetapi soal nomor 5 sangat sulit dan memakan waktu 30 menit. Keputusan terbaik adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "mengabaikan soal sulit dan mengerjakan yang mudah dulu",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "menghabiskan seluruh waktu pada soal sulit",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "menyerah mengerjakan semua soal",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "tidur sebentar",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menebak semua soal",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Mengerjakan soal mudah lebih dulu memaksimalkan skor; soal sulit dapat dikerjakan jika masih ada sisa waktu."
+ },
+ {
+  "id": "T1-PU18",
+  "subtes": "PU",
+  "topik": "pengambilan keputusan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Dua opsi wisata: A lebih murah tetapi jauh; B lebih mahal tetapi dekat. Jika anggaran terbatas dan waktu longgar, pilihan terbaik adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "A karena lebih murah dan waktu longgar",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "B karena lebih dekat",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "tidak pergi ke mana pun",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "B karena lebih mahal",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "A karena lebih jauh",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Karena anggaran terbatas dan waktu longgar, opsi A yang lebih murah lebih sesuai dengan kendala utama."
+ },
+ {
+  "id": "T1-PU19",
+  "subtes": "PU",
+  "topik": "perbandingan logis",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "A lebih berat daripada B. B lebih berat daripada C. Manakah yang paling berat?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "A",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "B",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "C",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "B dan C",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "tidak dapat ditentukan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Urutan berat: A > B > C, sehingga A paling berat."
+ },
+ {
+  "id": "T1-PU20",
+  "subtes": "PU",
+  "topik": "perbandingan logis",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Harga buku 25% lebih mahal daripada pensil. Harga pensil 20% lebih murah daripada penghapus. Pernyataan yang benar adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "buku lebih mahal daripada penghapus",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "penghapus lebih mahal daripada buku",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "buku dan penghapus sama harga",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "pensil paling mahal",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "penghapus paling murah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Misal pensil=100, maka buku=125. Karena pensil 20% lebih murah daripada penghapus, pensil=0,8×penghapus sehingga penghapus=125. Jadi buku=penghapus=125, artinya keduanya sama harga."
+ },
+ {
+  "id": "T1-PU21",
+  "subtes": "PU",
+  "topik": "logika matematika - implikasi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Jika P maka Q adalah benar dan P benar, maka yang pasti benar adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Q",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "bukan Q",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "bukan P",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "P dan bukan Q",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "tidak dapat ditentukan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Modus ponens: jika P→Q dan P benar, maka Q pasti benar."
+ },
+ {
+  "id": "T1-PU22",
+  "subtes": "PU",
+  "topik": "penalaran deduktif - validitas argumen",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebagian hewan adalah harimau. Semua harimau adalah karnivora. Jadi, ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "semua hewan adalah karnivora",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "sebagian karnivora adalah harimau",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "sebagian hewan adalah karnivora",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "semua harimau bukan karnivora",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "tidak ada simpulan yang benar",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Karena sebagian hewan adalah harimau dan semua harimau karnivora, maka sebagian hewan adalah karnivora."
+ },
+ {
+  "id": "T1-PU23",
+  "subtes": "PU",
+  "topik": "penalaran induktif - silogisme",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Premis 1: Semua mahasiswa semester akhir mengikuti seminar. Premis 2: Beberapa yang mengikuti seminar adalah pekerja paruh waktu. Simpulan yang benar adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Semua pekerja paruh waktu adalah mahasiswa",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Beberapa mahasiswa semester akhir adalah pekerja paruh waktu",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Semua mahasiswa adalah pekerja paruh waktu",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Tidak ada pekerja paruh waktu yang mengikuti seminar",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Semua yang mengikuti seminar adalah mahasiswa",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Karena semua mahasiswa akhir mengikuti seminar dan beberapa peserta seminar adalah pekerja paruh waktu, maka ada mahasiswa akhir yang juga pekerja paruh waktu."
+ },
+ {
+  "id": "T1-PU24",
+  "subtes": "PU",
+  "topik": "penalaran induktif - generalisasi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Dari pengamatan 5 hari, harga cabai selalu naik pada pagi hari. Pernyataan yang paling tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "harga cabai selalu naik pada pagi hari",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "harga cabai cenderung naik pada pagi hari",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "harga cabai tidak pernah turun",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "harga cabai naik setiap malam",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "harga cabai stabil",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Sampel 5 hari terlalu kecil untuk menyimpulkan \"selalu\"; simpulan \"cenderung\" lebih aman."
+ },
+ {
+  "id": "T1-PU25",
+  "subtes": "PU",
+  "topik": "penalaran induktif - hubungan kausal",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Semakin banyak waktu belajar, semakin tinggi nilai ujian. Hubungan ini adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "korelasi positif",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "korelasi negatif",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "tidak ada hubungan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "kausalitas pasti",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "korelasi nol",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Bertambahnya waktu belajar beriringan dengan bertambahnya nilai, menandakan korelasi positif."
+ },
+ {
+  "id": "T1-PU26",
+  "subtes": "PU",
+  "topik": "logika matematika - negasi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Negasi dari \"Ada siswa yang tidak membawa buku\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Semua siswa membawa buku",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Beberapa siswa membawa buku",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Tidak ada siswa yang membawa buku",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Semua siswa tidak membawa buku",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Beberapa siswa tidak membawa buku",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Negasi dari \"ada/sebagian P bukan Q\" adalah \"semua P adalah Q\", yaitu semua siswa membawa buku."
+ },
+ {
+  "id": "T1-PU27",
+  "subtes": "PU",
+  "topik": "pengambilan keputusan",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Suhu tubuh tinggi dan dokter menyarankan minum banyak air. Tindakan yang paling logis adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "minum banyak air",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "minum air sedikit",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "tidak minum",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "minum air panas",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menghindari air",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Mengikuti saran dokter untuk minum banyak air merupakan tindakan paling logis untuk membantu pemulihan."
+ },
+ {
+  "id": "T1-PU28",
+  "subtes": "PU",
+  "topik": "perbandingan logis",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Umur Anto dua kali umur Beni. Umur Beni tiga kali umur Cici. Jika Cici berumur 4 tahun, umur Anto adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "18 tahun",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "20 tahun",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "24 tahun",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "12 tahun",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "16 tahun",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Cici=4, Beni=3×4=12, Anto=2×12=24 tahun."
+ },
+ {
+  "id": "T1-PU29",
+  "subtes": "PU",
+  "topik": "logika matematika - implikasi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Jika Andi makan pedas maka ia minum air. Andi tidak minum air. Maka ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Andi makan pedas",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Andi tidak makan pedas",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Andi minum air",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "tidak dapat ditentukan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Andi makan dan minum",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Modus tollens: jika P→Q dan tidak Q, maka tidak P. Karena Andi tidak minum air, ia tidak makan pedas."
+ },
+ {
+  "id": "T1-PU30",
+  "subtes": "PU",
+  "topik": "penalaran deduktif - validitas argumen",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Semua premis sebuah argumen benar, tetapi kesimpulannya salah. Maka argumen itu ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "valid",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "tidak valid",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "valid dan benar",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "tidak dapat dinilai",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "benar",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Jika premis benar tetapi kesimpulan salah, bentuk argumen pasti tidak valid karena validitas menjamin kebenaran kesimpulan bila premis benar."
+ },
+ {
+  "id": "T1-PPU01",
+  "subtes": "PPU",
+  "topik": "ide pokok",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "\"Kebiasaan menabung sejak dini membentuk pribadi yang disiplin. Selain itu, menabung membantu kita menghadapi kebutuhan mendadak. Karena itu, menabung harus dibiasakan.\" Ide pokok paragraf tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "kebiasaan menabung harus dibiasakan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "menabung membentuk pribadi disiplin",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "menabung untuk kebutuhan mendadak",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menabung membuang waktu",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menabung hanya untuk orang dewasa",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kalimat terakhir \"menabung harus dibiasakan\" merupakan kalimat utama yang memuat ide pokok."
+ },
+ {
+  "id": "T1-PPU02",
+  "subtes": "PPU",
+  "topik": "ide pokok",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Pernyataan yang benar tentang paragraf deduktif adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "ide pokok di akhir paragraf",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "ide pokok di awal paragraf",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "ide pokok di tengah",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "tidak memiliki ide pokok",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "terdiri atas satu kalimat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Paragraf deduktif menempatkan kalimat utama atau ide pokok di awal paragraf."
+ },
+ {
+  "id": "T1-PPU03",
+  "subtes": "PPU",
+  "topik": "simpulan",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Membaca keseluruhan paragraf sebelum menyimpulkan berguna untuk ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "mendapatkan simpulan yang utuh dan akurat",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "membuat paragraf lebih panjang",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "menghafal kata",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "mencari judul",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "mengubah isi paragraf",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Simpulan yang baik memerlukan pemahaman seluruh isi paragraf agar tidak keliru."
+ },
+ {
+  "id": "T1-PPU04",
+  "subtes": "PPU",
+  "topik": "simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "\"Di banyak kota besar, transportasi umum mulai dialihkan ke tenaga listrik. Kebijakan ini bertujuan mengurangi polusi udara. Selain itu, biaya operasionalnya lebih hemat.\" Simpulan yang tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "transportasi listrik ramah lingkungan dan hemat",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "transportasi umum mahal",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "polusi udara meningkat",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "transportasi listrik tidak efektif",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "bahan bakar fosil lebih baik",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Paragraf menjelaskan transportasi listrik mengurangi polusi dan hemat, sehingga simpulan yang tepat menggabungkan keduanya."
+ },
+ {
+  "id": "T1-PPU05",
+  "subtes": "PPU",
+  "topik": "makna kata dalam konteks",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Dalam kalimat \"Mereka berhasil menembus pasar ekspor\", kata menembus bermakna ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "masuk/mencapai",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "meninggalkan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "menutup",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menghindari",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "mengurangi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Dalam konteks ini, \"menembus\" berarti berhasil masuk atau mencapai pasar ekspor."
+ },
+ {
+  "id": "T1-PPU06",
+  "subtes": "PPU",
+  "topik": "makna kata dalam konteks",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kata \"mengakomodasi\" dalam kalimat \"Ruang rapat itu dapat mengakomodasi seratus peserta\" bermakna ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "menampung",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "menolak",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "mengurangi",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menambah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "memindahkan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Mengakomodasi berarti menampung atau menyediakan tempat bagi sesuatu."
+ },
+ {
+  "id": "T1-PPU07",
+  "subtes": "PPU",
+  "topik": "struktur teks",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Teks yang menceritakan kejadian urut waktu dengan tokoh dan alur disebut ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "teks narasi",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "teks eksposisi",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "teks prosedur",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "teks persuasi",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "teks laporan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Teks narasi menceritakan peristiwa secara urut dengan tokoh, alur, dan latar."
+ },
+ {
+  "id": "T1-PPU08",
+  "subtes": "PPU",
+  "topik": "struktur teks",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Struktur teks narasi yang tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "orientasi, komplikasi, resolusi",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "tesis, argumen, penegasan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "tujuan, bahan, langkah",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "saran, ajakan, larangan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "klasifikasi, deskripsi, simpulan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Teks narasi berstruktur orientasi, komplikasi, dan resolusi."
+ },
+ {
+  "id": "T1-PPU09",
+  "subtes": "PPU",
+  "topik": "kohesi/koherensi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Konjungsi yang menyatakan pertentangan adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "tetapi",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "dan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "karena",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "lalu",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "sehingga",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "\"Tetapi\" adalah konjungsi perlawanan atau pertentangan."
+ },
+ {
+  "id": "T1-PPU10",
+  "subtes": "PPU",
+  "topik": "kohesi/koherensi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Koherensi dalam paragraf mengacu pada ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "keterkaitan makna antar kalimat",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "pemakaian kata baku",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "jumlah kalimat",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "keindahan ejaan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "ukuran huruf",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Koherensi adalah kesatuan makna, yaitu keterkaitan logis antar kalimat dalam satu paragraf."
+ },
+ {
+  "id": "T1-PPU11",
+  "subtes": "PPU",
+  "topik": "kosakata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Sinonim kata \"akomodatif\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "fleksibel/mudah menyesuaikan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "kaku",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "keras kepala",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "tertutup",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "acuh",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Akomodatif berarti mudah menyesuaikan diri atau menampung kepentingan orang lain."
+ },
+ {
+  "id": "T1-PPU12",
+  "subtes": "PPU",
+  "topik": "kosakata",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Antonim kata \"otonom\" dalam konteks pengelolaan daerah adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "mandiri",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "bergantung",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "bebas",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "berdaulat",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "berwenang",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Otonom berarti berdiri sendiri atau mandiri; antonimnya adalah bergantung."
+ },
+ {
+  "id": "T1-PPU13",
+  "subtes": "PPU",
+  "topik": "gagasan utama paragraf",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Gagasan pendukung berfungsi untuk ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "memperjelas gagasan utama",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "mengganti judul",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "memperpanjang teks tanpa makna",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "membingungkan pembaca",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menghapus ide utama",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Gagasan pendukung berupa penjelasan, contoh, atau rincian yang memperjelas gagasan utama."
+ },
+ {
+  "id": "T1-PPU14",
+  "subtes": "PPU",
+  "topik": "gagasan utama paragraf",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "\"Olahraga teratur sangat bermanfaat. Ia memperkuat jantung, menjaga berat badan, dan meningkatkan suasana hati. Dengan demikian, olahraga mendukung hidup sehat.\" Gagasan utama paragraf tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "manfaat olahraga teratur",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "olahraga memperkuat jantung",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "olahraga menjaga berat badan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "olahraga meningkatkan suasana hati",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "olahraga menghabiskan waktu",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Paragraf menguraikan berbagai manfaat olahraga, sehingga gagasan utamanya adalah manfaat olahraga teratur."
+ },
+ {
+  "id": "T1-PPU15",
+  "subtes": "PPU",
+  "topik": "makna kata dalam konteks",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Dalam kalimat \"Pemerintah menggalakkan program literasi\", kata menggalakkan bermakna ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "menggenjot/menyemarakkan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "menghentikan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "memperlambat",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menghapus",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menyembunyikan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Menggalakkan berarti menggiatkan atau menyemarakkan suatu program/gerakan."
+ },
+ {
+  "id": "T1-PPU16",
+  "subtes": "PPU",
+  "topik": "simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "\"Harga bahan pokok cenderung naik menjelang hari raya. Pemerintah pun menambah pasokan dan mengadakan pasar murah.\" Simpulan yang tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "pemerintah berupaya meredam kenaikan harga",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "harga bahan pokok turun",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "pemerintah tidak peduli",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "pasar murah menurunkan mutu",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "harga selalu stabil",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Tindakan menambah pasokan dan pasar murah menunjukkan upaya pemerintah meredam kenaikan harga."
+ },
+ {
+  "id": "T1-PPU17",
+  "subtes": "PPU",
+  "topik": "kohesi/koherensi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kalimat \"Ia pandai bernyanyi, tetapi tidak pandai menari\" menggunakan konjungsi ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "pertentangan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "penambahan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "sebab-akibat",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "urutan waktu",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "pilihan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Konjungsi \"tetapi\" menyatakan hubungan pertentangan antara dua klausa."
+ },
+ {
+  "id": "T1-PPU18",
+  "subtes": "PPU",
+  "topik": "kosakata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Padanan kata \"alternatif\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "pilihan lain",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "satu-satunya",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "kegagalan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "larangan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "keharusan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Alternatif berarti pilihan lain atau kemungkinan yang berbeda."
+ },
+ {
+  "id": "T1-PPU19",
+  "subtes": "PPU",
+  "topik": "ide pokok",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Paragraf yang menempatkan ide pokok di tengah disebut ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "paragraf deduktif",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "paragraf induktif",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "paragraf campuran",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "paragraf deskriptif",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "paragraf persuasif",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Paragraf campuran menempatkan ide pokok di tengah-tengah paragraf."
+ },
+ {
+  "id": "T1-PPU20",
+  "subtes": "PPU",
+  "topik": "struktur teks",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Tujuan teks prosedur adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "memberi panduan melakukan sesuatu",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "menghibur pembaca",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "menggambarkan benda",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "meyakinkan orang membeli",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "melaporkan data",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Teks prosedur bertujuan memberikan panduan/langkah untuk melakukan atau membuat sesuatu."
+ },
+ {
+  "id": "T1-PBM01",
+  "subtes": "PBM",
+  "topik": "ide pokok",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Sampah plastik menjadi persoalan serius di kota-kota besar. Setiap hari berton-ton sampah plastik dihasilkan dari aktivitas rumah tangga. Jika tidak dikelola dengan baik, sampah ini mencemari lingkungan dan laut.\n\nIde pokok paragraf tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Sampah plastik merupakan persoalan serius bagi lingkungan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Sampah plastik hanya berasal dari rumah tangga",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Kota besar tidak mampu mengelola sampah",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Laut menjadi tempat pembuangan sampah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Sampah plastik tidak berbahaya",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kalimat pertama menyatakan bahwa sampah plastik menjadi persoalan serius. Kalimat berikutnya hanya menjelaskan sumber dan akibatnya. Maka ide pokoknya adalah sampah plastik sebagai persoalan serius bagi lingkungan."
+ },
+ {
+  "id": "T1-PBM02",
+  "subtes": "PBM",
+  "topik": "simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Setiap minggu, para siswa bergiliran membersihkan kelas. Mereka menyapu lantai, mengelap meja, dan merapikan perpustakaan kecil. Dengan begitu, kelas selalu terlihat bersih dan nyaman.\n\nSimpulan yang tepat berdasarkan wacana tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Siswa tidak suka membersihkan kelas",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Kegiatan bersih-bersih rutin menjaga kebersihan kelas",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Kelas dibersihkan oleh petugas khusus",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Perpustakaan dibersihkan setiap minggu",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Siswa membersihkan kelas setiap hari",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Wacana menjelaskan siswa membersihkan kelas secara rutin setiap minggu dan hasilnya kelas bersih. Simpulan yang tepat adalah kegiatan bersih-bersih rutin menjaga kebersihan kelas."
+ },
+ {
+  "id": "T1-PBM03",
+  "subtes": "PBM",
+  "topik": "makna kata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Dinas kesehatan melakukan sosialisasi kepada warga tentang pentingnya imunisasi. Sosialisasi itu dihadiri banyak orang tua balita.\n\nKata \"sosialisasi\" dalam wacana tersebut bermakna...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Pengumuman larangan beraktivitas",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Penyampaian informasi kepada masyarakat",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Pemungutan biaya kesehatan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Pemeriksaan kesehatan gratis",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Pengadaan vaksin oleh pemerintah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Sosialisasi adalah proses penyampaian informasi atau hal kepada masyarakat agar dipahami. Dalam konteks ini berarti penyampaian informasi tentang imunisasi kepada warga."
+ },
+ {
+  "id": "T1-PBM04",
+  "subtes": "PBM",
+  "topik": "konjungsi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Kami tiba di stasiun lebih awal, ... kereta baru berangkat satu jam kemudian.\n\nKonjungsi yang tepat untuk melengkapi kalimat rumpang tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "karena",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "tetapi",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "sehingga",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "sejak",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "walaupun",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Ragam 'tiba lebih awal' bertentangan dengan 'kereta berangkat satu jam kemudian', sehingga digunakan konjungsi perlawanan 'tetapi'."
+ },
+ {
+  "id": "T1-PBM05",
+  "subtes": "PBM",
+  "topik": "EYD",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kalimat berikut yang penulisannya sesuai kaidah EYD adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rapat berlangsung di gedung MPR dan DPR.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Buku itu diterbitkan oleh penerbit Gramedia.",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Soekarno dan Hatta memproklamasikan kemerdekaan.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Kami menyaksikan upacara bendera setiap hari senin.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Ibu membeli sabun mandi dan pasta gigi.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Opsi B benar: 'penerbit Gramedia' menggunakan huruf kapital 'Gramedia' sebagai nama badan. Opsi A seharusnya 'MPR' dan 'DPR' adalah singkatan nama lembaga yang ditulis kapital semua, sehingga 'MPR dan DPR' pada opsi A salah karena huruf kecil. Opsi C salah karena 'Soekarno' tidak boleh ditulis 'Soekarno' dengan huruf kecil; seharusnya kapital. Opsi D salah karena 'senin' harus kapital. Opsi E tidak salah: 'sabun mandi dan pasta gigi' merupakan kata umum sehingga huruf kecil benar. Maka pilihan yang paling tepat adalah B."
+ },
+ {
+  "id": "T1-PBM06",
+  "subtes": "PBM",
+  "topik": "kepaduan & keruntutan",
+  "kesulitan": "sukar",
+  "hp": 10,
+  "pertanyaan": "Wacana: (1) Dengan demikian, sampah dapat diubah menjadi energi. (2) Sampah organik dapat diolah melalui proses fermentasi. (3) Hasil fermentasi berupa gas metana yang dapat digunakan sebagai bahan bakar. (4) Teknologi pengolahan sampah kini semakin berkembang.\n\nUrutan kalimat yang tepat agar menjadi paragraf padu adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "(4)-(2)-(3)-(1)",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "(2)-(4)-(3)-(1)",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "(1)-(2)-(3)-(4)",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "(3)-(2)-(4)-(1)",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "(4)-(1)-(2)-(3)",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kalimat (4) menjadi kalimat utama yang memperkenalkan teknologi pengolahan sampah. Kalimat (2) menjelaskan pengolahan sampah organik, (3) hasilnya berupa gas metana, dan (1) simpulan bahwa sampah dapat diubah menjadi energi. Urutan: (4)-(2)-(3)-(1)."
+ },
+ {
+  "id": "T1-PBM07",
+  "subtes": "PBM",
+  "topik": "kerangka karangan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Perhatikan kerangka karangan berikut! (1) Perkembangan teknologi di era digital. (2) Dampak positif teknologi bagi pendidikan. (3) Dampak negatif teknologi bagi pelajar. (4) Kesimpulan mengenai penggunaan teknologi.\n\nUrutan kerangka karangan yang logis adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "(1)-(2)-(3)-(4)",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "(2)-(1)-(3)-(4)",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "(1)-(3)-(2)-(4)",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "(4)-(1)-(2)-(3)",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "(3)-(2)-(1)-(4)",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kerangka karangan diawali pengenalan topik (1), lalu dampak positif (2), dilanjutkan dampak negatif (3), dan ditutup simpulan (4). Urutan ini runtut dari umum ke rinci, lalu kesimpulan."
+ },
+ {
+  "id": "T1-PBM08",
+  "subtes": "PBM",
+  "topik": "makna kalimat",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: \"Bersusah-susah dahulu, bersenang-senang kemudian.\"\n\nMakna peribahasa tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Bekerja keras kini untuk menikmati hasil kemudian",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Bersenang-senang harus didahulukan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Hidup tidak pernah mengenal kesulitan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Kesulitan selalu datang di akhir hidup",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Bersenang-senang membuat susah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Peribahasa 'bersusah-susah dahulu, bersenang-senang kemudian' berarti bila kita mau berjerih payah sekarang, kelak kita akan memperoleh kesenangan. Makna yang tepat adalah bekerja keras kini untuk menikmati hasil kemudian."
+ },
+ {
+  "id": "T1-PBM09",
+  "subtes": "PBM",
+  "topik": "kalimat efektif",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kalimat berikut yang merupakan kalimat efektif adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Dengan menabung, kita dapat menyimpan uang.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Semua anak-anak bermain di lapangan.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Para tamu undangan dipersilakan masuk ke ruangan.",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Mereka saling tolong-menolong satu sama lain.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Dia sangat sangat senang sekali hari ini.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Kalimat efektif hemat kata dan tidak berlebihan. Opsi C sudah padat. Opsi A mubazir ('dengan menabung' dan 'menyimpan uang' searti); B 'semua anak-anak' jamak ganda; D 'saling tolong-menolong satu sama lain' berlebih; E 'sangat sangat senang sekali' pleonasme."
+ },
+ {
+  "id": "T1-PBM10",
+  "subtes": "PBM",
+  "topik": "ide pokok",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Latihan fisik teratur membantu menjaga kesehatan jantung. Olahraga juga memperkuat otot dan tulang. Selain itu, aktivitas fisik dapat mengurangi stres dan meningkatkan suasana hati.\n\nGagasan utama paragraf tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Olahraga menguatkan tulang",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Latihan fisik teratur bermanfaat bagi kesehatan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Stres berkurang karena olahraga",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Jantung terjaga karena berolahraga",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Aktivitas fisik meningkatkan selera makan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Kalimat pertama merupakan kalimat utama. Kalimat-kalimat berikutnya adalah penjelas yang memerinci manfaat latihan fisik. Maka gagasan utamanya adalah latihan fisik teratur bermanfaat bagi kesehatan."
+ },
+ {
+  "id": "T1-PBM11",
+  "subtes": "PBM",
+  "topik": "simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Harga bahan pokok di pasar naik menjelang hari raya. Pemerintah membuka pasar murah untuk membantu warga. Warga pun dapat membeli kebutuhan dengan harga terjangkau.\n\nSimpulan yang tepat dari wacana tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Pasar murah membantu warga memenuhi kebutuhan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Harga bahan pokok turun permanen",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Pemerintah melarang kenaikan harga",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Warga tidak membutuhkan pasar murah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Pasar murah hanya buka saat hari raya",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Wacana menjelaskan pemerintah membuka pasar murah dan akibatnya warga dapat membeli dengan harga terjangkau. Simpulan yang tepat adalah pasar murah membantu warga memenuhi kebutuhan."
+ },
+ {
+  "id": "T1-PBM12",
+  "subtes": "PBM",
+  "topik": "konjungsi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Ia bekerja keras ... dapat membiayai sekolah adiknya.\n\nKonjungsi yang tepat untuk melengkapi kalimat rumpang tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "tetapi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "atau",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "agar",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "sedangkan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "meskipun",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Kalimat menyatakan tujuan bekerja keras, yaitu membiayai sekolah adik. Konjungsi tujuan yang tepat adalah 'agar'."
+ },
+ {
+  "id": "T1-PBM13",
+  "subtes": "PBM",
+  "topik": "EYD",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Ejaan yang salah terdapat pada kalimat...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Kami berlibur ke pulau bali pada bulan Juni.",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Saya lahir di kota Bandung.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Bahasa resmi negara kita adalah Bahasa Indonesia.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Matahari terbit dari arah timur.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Ayah membeli obat di apotek.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Nama pulau 'Bali' seharusnya ditulis kapital di setiap kata awal. Opsi A menulis 'pulau bali' dengan huruf kecil pada 'bali', sehingga ejaannya salah. Opsi lainnya sudah sesuai kaidah EYD."
+ },
+ {
+  "id": "T1-PBM14",
+  "subtes": "PBM",
+  "topik": "kepaduan & keruntutan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: (1) Polusi udara di kota makin meningkat. (2) Salah satu sumbernya adalah asap kendaraan bermotor. (3) Kendaraan yang padat di jalan raya mengeluarkan gas buang. (4) Polusi ini dapat mengganggu kesehatan pernapasan.\n\nKalimat yang tidak padu pada paragraf tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "(1)",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "(2)",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "(3)",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "(4)",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Semua kalimat padu",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Seluruh kalimat membahas polusi udara: pernyataan umum (1), sumber (2), rincian (3), dan akibat (4). Tidak ada kalimat yang keluar dari topik, sehingga semua kalimat padu."
+ },
+ {
+  "id": "T1-PBM15",
+  "subtes": "PBM",
+  "topik": "kerangka karangan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Urutan kerangka karangan yang paling tepat untuk karangan berjudul 'Cara Menghemat Penggunaan Air' adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Pentingnya air, cara menghemat air, jenis air",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Pengertian air, cara menghemat air, manfaat hemat air",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Cara menghemat air, pengertian air, simpulan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Manfaat air, pengertian, cara menghemat",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Jenis air, cara menghemat, pengertian air",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Kerangka yang logis dimulai dari pengertian air sebagai landasan, lalu memaparkan cara menghemat air, dan ditutup manfaat hemat air. Urutan ini runtut dari konsep ke langkah, lalu hasil."
+ },
+ {
+  "id": "T1-PBM16",
+  "subtes": "PBM",
+  "topik": "menulis",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Mendengarkan musik memiliki banyak manfaat bagi siswa. Musik dapat mengurangi kecemasan saat menghadapi ujian. Selain itu, musik membantu meningkatkan fokus belajar.\n\nKalimat penutup yang paling sesuai untuk paragraf tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Oleh karena itu, musik bermanfaat mendukung aktivitas belajar.",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Musik selalu merdu didengar telinga.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Siswa harus berhenti mendengarkan musik.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Alat musik dijual di banyak toko.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Musik hanya disukai kalangan muda.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Paragraf membahas manfaat musik bagi siswa, sehingga penutup yang tepat adalah simpulan yang menegaskan manfaat musik dalam mendukung belajar. Opsi lain tidak berkaitan dengan gagasan utama."
+ },
+ {
+  "id": "T1-PBM17",
+  "subtes": "PBM",
+  "topik": "kalimat efektif",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Perbaikan kalimat tidak efektif berikut yang tepat adalah...\n\"Mereka saling bergotong-royong membersihkan lingkungan.\"",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mereka bergotong-royong membersihkan lingkungan.",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Mereka saling bergotong-royong membersihkan lingkungan sekitar.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Mereka saling gotong-royong membersihkan lingkungan.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Mereka saling bergotong-royong membersihkan lingkungan sekali.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Mereka saling bergotong-royong membersihkan lingkungan selalu.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kata 'saling' tidak perlu karena 'bergotong-royong' sudah mengandung makna saling. Opsi A menghilangkan 'saling' sehingga kalimat menjadi efektif. Opsi lain masih mengandung kata mubazir."
+ },
+ {
+  "id": "T1-PBM18",
+  "subtes": "PBM",
+  "topik": "makna kata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Para relawan mendistribusikan bantuan makanan ke daerah terdampak banjir. Mereka bekerja selama berhari-hari tanpa lelah.\n\nKata \"mendistribusikan\" dalam wacana tersebut bermakna...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Memproduksi barang dalam jumlah besar",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Menyampaikan atau membagikan ke berbagai pihak",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Menimbun barang untuk kebutuhan sendiri",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Membeli barang dari penyalur",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengumpulkan dana dari masyarakat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Mendistribusikan berarti menyalurkan atau membagikan barang kepada banyak pihak. Dalam konteks ini berarti menyampaikan bantuan makanan ke daerah terdampak banjir."
+ },
+ {
+  "id": "T1-PBM19",
+  "subtes": "PBM",
+  "topik": "makna kalimat",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: \"Sekali dayung, dua tiga pulau terlampaui.\"\n\nMakna peribahasa tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Satu usaha dapat menghasilkan banyak manfaat",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Menempuh perjalanan laut yang jauh",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Berlayar melewati banyak pulau",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Bekerja dalam tim yang besar",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Satu pekerjaan memerlukan banyak tenaga",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Peribahasa 'sekali dayung, dua tiga pulau terlampaui' berarti satu pekerjaan dapat sekaligus mencapai beberapa tujuan. Makna yang tepat adalah satu usaha dapat menghasilkan banyak manfaat."
+ },
+ {
+  "id": "T1-PBM20",
+  "subtes": "PBM",
+  "topik": "ide pokok",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Membaca cepat adalah kemampuan membaca dengan kecepatan tinggi tanpa mengabaikan pemahaman. Keterampilan ini penting bagi pelajar agar dapat menyerap banyak materi. Dengan membaca cepat, waktu belajar menjadi lebih efisien.\n\nIde pokok paragraf tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Membaca cepat adalah kemampuan membaca berkecepatan tinggi",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Pelajar harus banyak membaca",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Waktu belajar menjadi efisien",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Materi pelajaran sangat banyak",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Membaca cepat mengabaikan pemahaman",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kalimat pertama mendefinisikan membaca cepat sebagai kemampuan membaca berkecepatan tinggi tanpa mengabaikan pemahaman. Kalimat berikutnya hanya menjelaskan pentingnya keterampilan itu. Ide pokoknya adalah definisi membaca cepat."
+ },
+ {
+  "id": "T1-PK01",
+  "subtes": "PK",
+  "topik": "bilangan - operasi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Hasil dari 45 − 12 + 10 adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "41",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "42",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "43",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "44",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "45",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "45 − 12 = 33, lalu 33 + 10 = 43."
+ },
+ {
+  "id": "T1-PK02",
+  "subtes": "PK",
+  "topik": "aljabar - persamaan",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Jika 3x = 27, maka nilai x adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "7",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "8",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "9",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "10",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "11",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "x = 27 : 3 = 9."
+ },
+ {
+  "id": "T1-PK03",
+  "subtes": "PK",
+  "topik": "aljabar - pertidaksamaan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Penyelesaian dari 2x + 4 > 12 adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "x > 4",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "x > 8",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "x < 4",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "x < 8",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "x = 4",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "2x > 12 − 4 = 8, sehingga x > 4."
+ },
+ {
+  "id": "T1-PK04",
+  "subtes": "PK",
+  "topik": "geometri - luas lingkaran",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Luas lingkaran dengan jari-jari 7 cm (π = 22/7) adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "144 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "150 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "154 cm²",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "160 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "168 cm²",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Luas = πr² = 22/7 × 7 × 7 = 154 cm²."
+ },
+ {
+  "id": "T1-PK05",
+  "subtes": "PK",
+  "topik": "statistik - rata-rata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Rata-rata dari nilai 6, 8, 9, 7, 10 adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "7",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "8",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "9",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "7,5",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "8,5",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Jumlah = 6+8+9+7+10 = 40, dibagi 5 → 8."
+ },
+ {
+  "id": "T1-PK06",
+  "subtes": "PK",
+  "topik": "statistik - median",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Median dari data 8, 3, 6, 9, 5, 4 adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "5",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "5,5",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "6",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "6,5",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "7",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Urutkan: 3, 4, 5, 6, 8, 9. Karena genap, median = (5+6)/2 = 5,5."
+ },
+ {
+  "id": "T1-PK07",
+  "subtes": "PK",
+  "topik": "peluang dasar",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Peluang munculnya angka pada pelemparan satu koin adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "0",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "1/4",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "1/2",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "2/3",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "1",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Koin memiliki 2 sisi, angka adalah 1 dari 2, sehingga peluangnya 1/2."
+ },
+ {
+  "id": "T1-PK08",
+  "subtes": "PK",
+  "topik": "perbandingan",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Skala peta 1 : 100.000. Jika jarak pada peta 5 cm, jarak sebenarnya adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "50 km",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "5 km",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "500 km",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "0,5 km",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "50.000 km",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Jarak sebenarnya = 5 cm × 100.000 = 500.000 cm = 5 km."
+ },
+ {
+  "id": "T1-PK09",
+  "subtes": "PK",
+  "topik": "persentase",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "15% dari 300 adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "40",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "42",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "45",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "48",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "50",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "15% × 300 = 0,15 × 300 = 45."
+ },
+ {
+  "id": "T1-PK10",
+  "subtes": "PK",
+  "topik": "geometri - keliling lingkaran",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Keliling lingkaran dengan diameter 20 cm (π = 3,14) adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "62,8 cm",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "31,4 cm",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "40 cm",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "52,8 cm",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "64 cm",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Keliling = π × d = 3,14 × 20 = 62,8 cm."
+ },
+ {
+  "id": "T1-PK11",
+  "subtes": "PK",
+  "topik": "aljabar - bentuk aljabar",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Jika a = 3 dan b = 4, nilai dari 2a² − b adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "12",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "14",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "16",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "18",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "20",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "2(3²) − 4 = 2(9) − 4 = 18 − 4 = 14."
+ },
+ {
+  "id": "T1-PK12",
+  "subtes": "PK",
+  "topik": "statistik - rata-rata gabungan",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Rata-rata nilai 5 siswa adalah 70. Jika ditambah satu siswa dengan nilai 88, rata-rata baru adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "72",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "73",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "74",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "75",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "76",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Jumlah awal = 5 × 70 = 350. Jumlah baru = 350 + 88 = 438. Rata-rata = 438 : 6 = 73."
+ },
+ {
+  "id": "T1-PK13",
+  "subtes": "PK",
+  "topik": "peluang - kombinasi sederhana",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Dua koin dilempar bersamaan. Peluang munculnya kedua sisi sama adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "1/2",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "1/3",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "1/4",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "2/3",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "3/4",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Ruang sampel: (G,G), (G,A), (A,G), (A,A). Kedua sisi sama ada 2 dari 4, sehingga peluangnya 2/4 = 1/2."
+ },
+ {
+  "id": "T1-PK14",
+  "subtes": "PK",
+  "topik": "persentase - kerugian/keuntungan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah barang dibeli seharga Rp80.000,00 dan dijual Rp100.000,00. Persentase keuntungannya adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "20%",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "25%",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "35%",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "30%",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "15%",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Keuntungan = 100.000 − 80.000 = 20.000. Persentase = 20.000/80.000 × 100% = 25%."
+ },
+ {
+  "id": "T1-PK15",
+  "subtes": "PK",
+  "topik": "bilangan - faktor",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "FPB dari 24 dan 36 adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "6",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "8",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "10",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "12",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "18",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Faktorisasi: 24 = 2³×3, 36 = 2²×3². FPB = 2²×3 = 12."
+ },
+ {
+  "id": "T1-LBI01",
+  "subtes": "LBI",
+  "topik": "literalasi - ide pokok",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Kegiatan gotong royong mulai jarang terlihat di kota. Padahal, nilai kebersamaan itu menumbuhkan kepedulian antarwarga. Tanpa gotong royong, lingkungan menjadi kaku dan individualistis.\n\nIde pokok wacana tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "gotong royong penting untuk kebersamaan warga",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "kota adalah tempat paling individualistis",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "warga kota tidak suka bekerja sama",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "gotong royong hanya untuk desa",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "kepedulian tidak diperlukan di kota",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kalimat ketiga menyimpulkan pentingnya gotong royong bagi kebersamaan; kalimat lain mendukung."
+ },
+ {
+  "id": "T1-LBI02",
+  "subtes": "LBI",
+  "topik": "literalasi - makna kata",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Juru bicara perusahaan bersikap luwes dalam menanggapi pertanyaan wartawan. Ia tidak kaku dan mampu merangkai jawaban dengan santai tetapi tetap serius.\n\nKata luwes dalam wacana bermakna...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "kaku dan tegang",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "lentur dan mudah menyesuaikan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "banyak bicara",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "diam dan tertutup",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "keras dan lantang",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Luwes = lentur; konteks 'tidak kaku' menegaskan makna itu."
+ },
+ {
+  "id": "T1-LBI03",
+  "subtes": "LBI",
+  "topik": "literalasi - simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Sekolah menanam ratusan pohon di halaman dan sekitarnya. Suhu di lingkungan sekolah terasa lebih sejuk. Siswa juga berlindung dari panas saat jam istirahat.\n\nSimpulan yang tepat berdasarkan wacana adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Pohon membuat lingkungan sekolah lebih nyaman",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Sekolah kekurangan bangunan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Siswa tidak boleh keluar kelas",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Pohon menghalangi kegiatan belajar",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Suhu sekolah selalu lebih panas",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Sejuk dan teduh adalah efek nyaman dari pohon."
+ },
+ {
+  "id": "T1-LBI04",
+  "subtes": "LBI",
+  "topik": "literalasi - inferensi",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Wacana: Rina membuka toko kecil di pasar. Bulan pertama pengunjungnya sepi. Ia tidak menyerah dan mulai menjual produk yang sedang digemari. Kini tokonya ramai setiap hari.\n\nDari wacana dapat disimpulkan bahwa Rina...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "pantang menyerah menghadapi kegagalan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "mudah putus asa",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "tidak menyukai keramaian",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "lebih suka berdagang online",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "selalu mengikuti tren tanpa berpikir",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Meski sepi, Rina mencoba strategi baru hingga berhasil — mencerminkan kegigihan."
+ },
+ {
+  "id": "T1-LBI05",
+  "subtes": "LBI",
+  "topik": "literalasi - tema dan amanat",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Seorang anak menemukan dompet berisi uang. Ia mengembalikannya kepada pemilik. Pemilik itu ternyata sedang sangat membutuhkan uang untuk biaya pengobatan ibunya.\n\nAmanat wacana tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Kejujuran mendatangkan berkah",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Temuan harus disimpan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Uang adalah segalanya",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Jangan menolong orang tak dikenal",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Kekayaan membuat bahagia",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Mengembalikan dompet adalah perbuatan jujur yang membantu sesama — pesan moral utama."
+ },
+ {
+  "id": "T1-LBI06",
+  "subtes": "LBI",
+  "topik": "literalasi - struktur teks eksposisi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Minum air putih yang cukup penting bagi tubuh. Air membantu melancarkan pencernaan. Air juga menjaga fungsi ginjal dan mengatur suhu tubuh.\n\nStruktur teks tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "orientasi - komplikasi - resolusi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "pernyataan pendapat lalu alasan-alasan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "pengenalan lalu konflik",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "abstraksi - koda",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "latar - tokoh - alur",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Eksposisi diawali tesis (pentingnya air) lalu argumen pendukung."
+ },
+ {
+  "id": "T1-LBI07",
+  "subtes": "LBI",
+  "topik": "literalasi - fakta dan opini",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Bulan ini penjualan buku naik 15 persen dibanding bulan lalu. Diperkirakan peminat literasi kian meningkat. Toko buku mengaku pesanan buku motivasi paling banyak.\n\nPernyataan yang berupa opini adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "penjualan buku naik 15 persen",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "peminat literasi kian meningkat",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "bulan ini penjualan lebih tinggi",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "pesanan buku motivasi paling banyak",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "penjualan naik dibanding bulan lalu",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "'Diperkirakan' menandai perkiraan subjektif, bukan fakta terukur."
+ },
+ {
+  "id": "T1-LBI08",
+  "subtes": "LBI",
+  "topik": "literalasi - kalimat utama",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Digitalisasi membawa perubahan besar pada dunia kerja. Banyak pekerjaan baru yang muncul. Kompetensi teknologi menjadi syarat utama.\n\nKalimat utama paragraf tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Digitalisasi membawa perubahan besar pada dunia kerja",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "banyak pekerjaan baru yang muncul",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "kompetensi teknologi menjadi syarat utama",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "pekerjaan lama hilang semua",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "teknologi hanya untuk profesional",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Gagasan utama pada kalimat pertama; sisanya rincian perubahan tersebut."
+ },
+ {
+  "id": "T1-LBI09",
+  "subtes": "LBI",
+  "topik": "literalasi - makna istilah",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Pemerintah meluncurkan program subsidi bagi petani. Dana itu diharapkan meningkatkan produktivitas pertanian. Hasil panen pun diharapkan lebih melimpah.\n\nKata produktivitas dalam wacana bermakna...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "kemampuan menghasilkan sesuatu",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "harga jual hasil panen",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "luas lahan pertanian",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "jumlah tenaga kerja tani",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "jenis pupuk yang dipakai",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Produktivitas = daya hasil/output; konteks panen melimpah mendukung makna itu."
+ },
+ {
+  "id": "T1-LBI10",
+  "subtes": "LBI",
+  "topik": "literalasi - inferensi",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Wacana: Burung-burung di taman kota mulai jarang terlihat. Banyak pohon ditebang untuk pelebaran jalan. Suara bising kendaraan kian tak henti.\n\nPernyataan yang paling mungkin benar berdasarkan wacana adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Habitat burung terganggu oleh pembangunan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Burung berkembang biak dengan cepat",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Taman kota sepi dari manusia",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Jalan di kota sedang diperlebar",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Burung pindah ke taman lain",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Penebangan pohon dan kebisingan mengganggu tempat hidup burung — inferensi logis."
+ },
+ {
+  "id": "T1-LBI11",
+  "subtes": "LBI",
+  "topik": "literalasi - ide pokok",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Sampah plastik di laut menjadi ancaman serius. Banyak biota laut memakan partikel plastik. Rantai makanan laut pun ikut tercemar.\n\nIde pokok wacana adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "sampah plastik mengancam ekosistem laut",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "ikan suka memakan plastik",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "laut tidak perlu dijaga",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "plastik hanya masalah daratan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "rantai makanan laut tidak terpengaruh",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kalimat pertama menyatakan ancaman; dua kalimat berikut menjadi penjelas."
+ },
+ {
+  "id": "T1-LBI12",
+  "subtes": "LBI",
+  "topik": "literalasi - simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Desa itu tidak memiliki puskesmas. Jarak ke kota terdekat dua jam. Warga sering terlambat mendapat pertolongan saat sakit.\n\nSimpulan yang tepat adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Desa itu membutuhkan akses kesehatan lebih baik",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Warga desa selalu sehat",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Puskesmas tidak penting",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Kota terdekat sepi",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Warga menolak berobat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Tanpa puskesmas dan jauhnya akses membuat warga kekurangan layanan kesehatan — simpulan wajar."
+ },
+ {
+  "id": "T1-LBI13",
+  "subtes": "LBI",
+  "topik": "literalasi - tema dan amanat",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Seorang pengrajin membuat kerajinan dari bambu bekas. Awalnya usahanya kecil. Karena tekun dan inovatif, produknya kini diekspor ke luar negeri.\n\nTema wacana adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "ketekunan dan inovasi mengantarkan kesuksesan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "bambu tidak berguna",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "usaha kecil pasti gagal",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "ekspor hanya untuk pabrik besar",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "keberuntungan semata",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Tekun dan inovatif adalah kunci naiknya usaha ke pasar luar negeri."
+ },
+ {
+  "id": "T1-LBI14",
+  "subtes": "LBI",
+  "topik": "literalasi - fakta dan opini",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Sepeda listrik makin banyak melintas di jalan raya. Data dinas mencatat jumlahnya mencapai 10 ribu unit. Banyak warga menilai sepeda listrik lebih praktis.\n\nPernyataan yang berupa fakta adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "jumlah sepeda listrik mencapai 10 ribu unit",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "sepeda listrik lebih praktis",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "sepeda listrik paling nyaman",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "warga lebih suka sepeda listrik",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "sepeda listrik murah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Angka dari data dinas adalah fakta; penilaian 'praktis' adalah opini."
+ },
+ {
+  "id": "T1-LBI15",
+  "subtes": "LBI",
+  "topik": "literalasi - makna kata",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Program itu ditangguhkan karena anggaran terbatas. Rencananya, program akan dilanjutkan tahun depan setelah dana tersedia.\n\nKata ditangguhkan dalam wacana bermakna...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "dibatalkan secara permanen",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "ditunda untuk sementara",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "dipercepat pelaksanaannya",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "diganti program lain",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "dilipatgandakan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Mutawarkan = menunda; konteks 'dilanjutkan tahun depan' menegaskan sifat sementara."
+ },
+ {
+  "id": "T1-LBI16",
+  "subtes": "LBI",
+  "topik": "literalasi - struktur teks argumentasi",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Wacana: Pemerintah perlu memperbanyak jalur sepeda. Fasilitas ini mengurangi polusi udara. Jalur sepeda juga menyehatkan warga yang bersepeda.\n\nFungsi kalimat 'Jalur sepeda juga menyehatkan warga' dalam teks adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "alasan pendukung argumen",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "simpulan akhir teks",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "kritik kepada pengendara",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "latar belakang masalah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "pernyataan tesis",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kalimat tersebut memberi alasan tambahan yang memperkuat usulan pemerintah."
+ },
+ {
+  "id": "T1-LBI17",
+  "subtes": "LBI",
+  "topik": "literalasi - inferensi",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Wacana: Lulusan baru itu ditolak di beberapa perusahaan. Ia kemudian mengikuti pelatihan keterampilan. Setelah itu, ia berhasil memperoleh pekerjaan.\n\nDari wacana dapat disimpulkan bahwa pelatihan...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "meningkatkan daya saing lulusan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "mengganti ijazah formal",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "menjamin pekerjaan mudah",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "hanya untuk orang gagal",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "tidak berpengaruh apa pun",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Setelah pelatihan lulusan diterima bekerja — menunjukkan peningkatan daya saing."
+ },
+ {
+  "id": "T1-LBI18",
+  "subtes": "LBI",
+  "topik": "literalasi - kalimat utama",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Sarapan rutin menjaga energi tubuh sepanjang hari. Tubuh memerlukan asupan gula setelah berpuasa semalaman. Karena itu sarapan tidak boleh dilewatkan.\n\nKalimat utama paragraf tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Sarapan rutin menjaga energi tubuh sepanjang hari",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "tubuh memerlukan asupan gula",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "sarapan tidak boleh dilewatkan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "berpuasa semalaman membahayakan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "gula adalah satu-satunya energi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kalimat pertama gagasan utama; kalimat berikutnya penjelas."
+ },
+ {
+  "id": "T1-LBI19",
+  "subtes": "LBI",
+  "topik": "literalasi - makna istilah",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Dalam forum itu dibahas degradasi lingkungan di wilayah tambang. Lahan gundul dan air tercemar menjadi sorotan utama peserta.\n\nKata degradasi dalam wacana bermakna...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "kemerosotan atau penurunan kualitas",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "peningkatan kesuburan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "pengelolaan secara modern",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "pembagian hasil tambang",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "pemulihan lingkungan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Degradasi = penurunan kualitas; lahan gundul dan air tercemar menguatkan makna itu."
+ },
+ {
+  "id": "T1-LBI20",
+  "subtes": "LBI",
+  "topik": "literalasi - simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Anak-anak di desa itu belajar di bawah pohon. Buku-buku terbatas jumlahnya. Banyak anak bergantian meminjam satu buku.\n\nSimpulan yang tepat dari wacana adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Sarana belajar di desa itu masih sangat terbatas",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Anak-anak desa tidak suka belajar",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Buku sangat melimpah di desa",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Sekolah dibangun megah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Anak-anak malas meminjam buku",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Belajar di bawah pohon dan buku terbatas menunjukkan keterbatasan sarana."
+ },
+ {
+  "id": "T1-LBI21",
+  "subtes": "LBI",
+  "topik": "literalasi - ide pokok",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Literasi digital penting bagi pelajar. Mereka perlu menyaring informasi yang beredar. Kemampuan ini mencegah penyebaran berita bohong.\n\nIde pokok wacana adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "literasi digital penting bagi pelajar",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "pelajar sering menyebar hoaks",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "informasi di internet selalu benar",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "literasi digital hanya untuk orang tua",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "berita bohong tidak berbahaya",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kalimat pertama menyatakan gagasan utama, kalimat lain penjelas manfaat."
+ },
+ {
+  "id": "T1-LBI22",
+  "subtes": "LBI",
+  "topik": "literalasi - simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Warga memungut sampah di sungai setiap akhir pekan. Kualitas air berangsur membaik. Ikan mulai muncul kembali di aliran itu.\n\nSimpulan yang tepat dari wacana adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Perawatan sungai membawa perbaikan lingkungan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Sungai tidak butuh dijaga",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Warga mencemari sungai",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Ikan punah dari sungai",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Air sungai makin kotor",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Memungut sampah (perawatan) diikuti membaiknya air dan muncul ikan — perbaikan lingkungan."
+ },
+ {
+  "id": "T1-LBI23",
+  "subtes": "LBI",
+  "topik": "literalasi - inferensi",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Wacana: Hari berganti dan lampu di seberang rumah masih menyala. Tuan rumah tampak tak pernah tidur. Pagi harinya ia muncul dengan wajah lesu dan mata sembab.\n\nDari wacana dapat disimpulkan bahwa tuan rumah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "kurang tidur semalaman",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "tidur sangat nyenyak",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "suka bangun pagi",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menyalakan lampu sepanjang waktu",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "tidak pernah berada di rumah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Lampu menyala semalaman dan wajah lesu menandakan tuan rumah terjaga sepanjang malam."
+ },
+ {
+  "id": "T1-LBI24",
+  "subtes": "LBI",
+  "topik": "literalasi - tema dan amanat",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Dua sahabat berselisih karena salah paham. Salah satunya memilih berdamai lebih dulu meski merasa benar. Persahabatan mereka pun kembali erat.\n\nAmanat wacana adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "menjaga persahabatan lebih penting daripada menang sendiri",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "salah paham wajar membuat permusuhan abadi",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "teman harus selalu menuruti kita",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "berdamai berarti kalah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "persahabatan mudah ditinggalkan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Berbesar hati berdamai menjaga persahabatan — pesan nilai yang menonjol."
+ },
+ {
+  "id": "T1-LBI25",
+  "subtes": "LBI",
+  "topik": "literalasi - fakta dan opini",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Suhu kota naik dua derajat dalam sepuluh tahun. Perluasan bangunan mengurangi area hijau. Menurut penduduk, kota ini kini terasa paling panas.\n\nPernyataan yang berupa fakta adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "suhu kota naik dua derajat dalam sepuluh tahun",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "kota ini kini terasa paling panas",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "kota ini tidak nyaman ditinggali",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "penduduk paling menderita",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "bangunan tidak perlu diperbanyak",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Data kenaikan suhu adalah fakta terukur; 'paling panas' penilaian subjektif."
+ },
+ {
+  "id": "T1-LBI26",
+  "subtes": "LBI",
+  "topik": "literalasi - makna kata",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Perusahaan itu bangkrut setelah ditinggal pelanggan setianya. Produknya kalah bersaing dengan brand lain yang lebih inovatif.\n\nKata bangkrut dalam wacana bermakna...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "mengalami kebangkrutan atau gulung tikar",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "sedang maju pesat",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "melakukan ekspansi usaha",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "memperoleh laba besar",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "meluncurkan produk baru",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Bangkrut = gagal/berhenti beroperasi karena kerugian; konteks kalah bersaing mendukung."
+ },
+ {
+  "id": "T1-LBI27",
+  "subtes": "LBI",
+  "topik": "literalasi - struktur teks eksposisi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Musyawarah adalah cara terbaik menyelesaikan perbedaan. Dengan musyawarah semua pihak didengar. Keputusan yang diambil juga dirasa lebih adil.\n\nStruktur teks tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "tesis diikuti argumen pendukung",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "orientasi - komplikasi - resolusi",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "abstraksi - orientasi - koda",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "pengenalan tokoh - latar",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "klimaks - anti-klimaks",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Pernyataan umum (tesis) diikuti alasan yang memperkuatnya — ciri eksposisi."
+ },
+ {
+  "id": "T1-LBI28",
+  "subtes": "LBI",
+  "topik": "literalasi - kalimat utama",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Jalan berlubang membahayakan pengendara. Banyak kecelakaan terjadi karena lubang tak terlihat. Pemerintah perlu segera melakukan perbaikan.\n\nKalimat utama paragraf tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Jalan berlubang membahayakan pengendara",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "banyak kecelakaan terjadi karena lubang",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "pemerintah perlu segera memperbaiki",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "pengendara harus waspada",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "perbaikan jalan butuh waktu lama",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Gagasan utama pada kalimat pertama; kalimat berikutnya penjelas/dampak."
+ },
+ {
+  "id": "T1-LBI29",
+  "subtes": "LBI",
+  "topik": "literalasi - inferensi",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Wacana: Sebelum ujian, Risa menghafal rumus sampai larut malam. Tidurnya sangat sedikit. Saat ujian, ia kesulitan memusatkan pikiran.\n\nPernyataan yang paling mungkin benar berdasarkan wacana adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Kurang tidur memengaruhi konsentrasi Risa",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Risa tidur sangat cukup",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Risa tidak belajar sama sekali",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Soal ujian terlalu mudah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Risa sangat tenang saat ujian",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Belajar larut malam (kurang tidur) berkorelasi dengan sulit berkonsentrasi saat ujian."
+ },
+ {
+  "id": "T1-LBI30",
+  "subtes": "LBI",
+  "topik": "literalasi - tema dan amanat",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Seorang ibu mengajari anaknya berbagi makan siang dengan teman yang tidak membawa bekal. Anak itu tumbuh menjadi pribadi yang ringan tangan.\n\nTema wacana tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "keteladanan orang tua membentuk karakter anak",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "makan siang adalah hal terpenting",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "anak harus selalu diberi bekal",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "berbagi hanya untuk orang mampu",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "teman yang kelaparan diabaikan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Ajaran ibu membentuk si anak menjadi ringan tangan — mencerminkan keteladanan."
+ },
+ {
+  "id": "T1-LBIng01",
+  "subtes": "LBIng",
+  "topik": "reading - main idea",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Passage: Urban parks offer more than just green views. They provide space for exercise and relaxation. Parks also help cool the surrounding city air.\n\nWhat is the main idea of the passage?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Urban parks bring multiple benefits to cities",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Parks waste valuable city land",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Parks are only for decoration",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Cities need fewer parks",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Parks make the air warmer",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Gagasan umum: taman kota bermanfaat ganda bagi kota."
+ },
+ {
+  "id": "T1-LBIng02",
+  "subtes": "LBIng",
+  "topik": "reading - vocabulary in context",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Passage: The lecture was lengthy but the students remained attentive throughout. They took notes and asked thoughtful questions until the end.\n\nThe word attentive is closest in meaning to...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "paying close attention",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "bored and uninterested",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "sleepy and tired",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "absent-minded",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "noisy and disruptive",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Attentive = penuh perhatian; mencatat dan bertanya menegaskan makna itu."
+ },
+ {
+  "id": "T1-LBIng03",
+  "subtes": "LBIng",
+  "topik": "reading - inference",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Passage: Ani checked the clock every few minutes during the exam. She kept erasing and rewriting her answers. When time was called, she still looked uncertain.\n\nWhat can be inferred about Ani?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "She was anxious and unsure of her answers",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "She finished the exam very early and calmly",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "She was confident in every answer",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "She ignored the clock completely",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "She left the room before time was called",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Menengok jam terus-menerus dan menghapus menulis ulang menunjukkan kegelisahan dan keraguan."
+ },
+ {
+  "id": "T1-LBIng04",
+  "subtes": "LBIng",
+  "topik": "reading - reference",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Passage: The manager assigned each employee a new task. Some welcomed the challenge, while others found it stressful.\n\nWhat does the word it refer to?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "the task",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "the manager",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "the employee",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "the company",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "the meeting",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "It merujuk pada task (tugas baru) yang menjadi topik kalimat sebelumnya."
+ },
+ {
+  "id": "T1-LBIng05",
+  "subtes": "LBIng",
+  "topik": "reading - detail",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Passage: The museum offers guided tours every Saturday morning. Each tour lasts about ninety minutes and covers the history of the city.\n\nAccording to the passage, the guided tours...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "take place on Saturday mornings",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "happen only on weekdays",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "last for three hours",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "are free for everyone",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "canceled permanently",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Detail eksplisit: 'guided tours every Saturday morning'."
+ },
+ {
+  "id": "T1-LBIng06",
+  "subtes": "LBIng",
+  "topik": "reading - purpose of text",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Passage: Did you know that bees pollinate most of the food we eat? Without them, many fruits and vegetables would become scarce. Protecting bees means protecting our food supply.\n\nWhat is the purpose of the text?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "To raise awareness about the importance of bees",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "To sell honey to readers",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "To describe how bees build hives",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "To entertain with a bee story",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "To compare bees and wasps",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Teks menyampaikan informasi dan mengajak menjaga lebah — tujuan mengedukasi."
+ },
+ {
+  "id": "T1-LBIng07",
+  "subtes": "LBIng",
+  "topik": "reading - tone",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Passage: It is truly shameful that the beautiful old building was torn down for a parking lot. The town has lost a piece of its history for good.\n\nWhat is the tone of the passage?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "critical and regretful",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "cheerful and proud",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "neutral and objective only",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "excited and approving",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "sarcastic and mocking",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kata 'shameful' dan 'lost for good' menunjukkan nada kritis dan penyesalan."
+ },
+ {
+  "id": "T1-LBIng08",
+  "subtes": "LBIng",
+  "topik": "reading - main idea",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Passage: Social media connects people across long distances. It allows quick sharing of news and ideas. However, it can also spread false information swiftly.\n\nWhat is the main idea of the passage?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Social media has both benefits and drawbacks",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Social media is entirely harmful",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Social media is always truthful",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "People should never use social media",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Social media only spreads lies",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Teks memaparkan manfaat sekaligus kerugian — gagasan utama mencakup keduanya."
+ },
+ {
+  "id": "T1-LBIng09",
+  "subtes": "LBIng",
+  "topik": "reading - inference",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Passage: The bakery was nearly empty at noon. Yet the baker kept producing fresh loaves all afternoon. By six o'clock, customers were queuing out the door.\n\nWhat can be inferred about the bakery?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Its business peaks in the evening",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "It is always crowded",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "It stops selling in the afternoon",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "It only opens at night",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Few people like its bread",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Sepi siang, ramai pukul enam → puncak pengunjung malam hari."
+ },
+ {
+  "id": "T1-LBIng10",
+  "subtes": "LBIng",
+  "topik": "reading - vocabulary in context",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Passage: The chef added a pinch of salt to enhance the flavor of the soup. The result was a richer, more satisfying taste.\n\nThe word enhance is closest in meaning to...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "improve",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "reduce",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "hide",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "confuse",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "spoil",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Enhance = meningkatkan; hasil rasa lebih kaya mendukung makna memperbaiki."
+ },
+ {
+  "id": "T1-LBIng11",
+  "subtes": "LBIng",
+  "topik": "reading - detail",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Passage: The marathon starts at the city square and ends at the harbor. Runners who finish within four hours receive a special medal.\n\nAccording to the passage, runners who finish within four hours...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "receive a special medal",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "are disqualified",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "must run the race again",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "start at the harbor",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "get no reward",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Detail eksplisit: 'Runners who finish within four hours receive a special medal'."
+ },
+ {
+  "id": "T1-LBIng12",
+  "subtes": "LBIng",
+  "topik": "reading - reference",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Passage: The kittens were found near the market. They looked hungry and weak, so the volunteers took them to a shelter.\n\nWhat does the word They refer to?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "the kittens",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "the volunteers",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "the market",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "the shelter",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "the animals' owners",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "They merujuk pada kittens (anak kucing) yang lapar dan lemah."
+ },
+ {
+  "id": "T1-LBIng13",
+  "subtes": "LBIng",
+  "topik": "reading - purpose of text",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Passage: To improve your English, practice speaking every day. Listen to podcasts and read short articles. Most importantly, do not be afraid to make mistakes.\n\nWhat is the purpose of the text?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "To give advice on learning English",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "To promote a language school",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "To explain grammar rules in detail",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "To criticize English learners",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "To describe a podcast's content",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Teks memberi saran praktis belajar bahasa Inggris."
+ },
+ {
+  "id": "T1-LBIng14",
+  "subtes": "LBIng",
+  "topik": "reading - tone",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Passage: The sunset painted the sky in shades of gold and crimson. We sat quietly, humbled by nature's quiet splendor.\n\nWhat is the tone of the passage?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "peaceful and admiring",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "angry and frustrated",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "humorous and playful",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "sad and sorrowful",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "tense and anxious",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kata 'quiet', 'splendor', 'humbled' menunjukkan nada damai dan kagum."
+ },
+ {
+  "id": "T1-LBIng15",
+  "subtes": "LBIng",
+  "topik": "reading - inference",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Passage: Raka's bag was completely empty when he arrived at school. He borrowed a pen from a classmate and shared notes with his friend all day.\n\nWhat can be inferred about Raka?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "He forgot to bring his school supplies",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "He brought every book he needed",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "He never borrows anything",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "He skipped school entirely",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "He always carries two bags",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Tas kosong dan meminjam pena menunjukkan ia lupa membawa perlengkapan."
+ },
+ {
+  "id": "T1-LBIng16",
+  "subtes": "LBIng",
+  "topik": "reading - main idea",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Passage: Drinking enough water keeps the body hydrated. It helps regulate temperature and supports digestion. Staying hydrated also boosts energy levels.\n\nWhat is the main idea of the passage?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Adequate water intake is important for the body",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Water is needed only after meals",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "The body never needs water",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Dehydration improves health",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Water has no effect on energy",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Gagasan umum: asupan air cukup penting bagi tubuh."
+ },
+ {
+  "id": "T1-LBIng17",
+  "subtes": "LBIng",
+  "topik": "reading - vocabulary in context",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Passage: The two companies signed a pact to cooperate on new technology. Under the agreement, they will share research findings openly.\n\nThe word pact is closest in meaning to...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "agreement",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "disagreement",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "competition",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "rumor",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "conflict",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Pact = perjanjian; konteks 'under the agreement' menegaskan makna itu."
+ },
+ {
+  "id": "T1-LBIng18",
+  "subtes": "LBIng",
+  "topik": "reading - detail",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Passage: The flight departs from Terminal 2 at 7:15 in the morning. Passengers must check in at least one hour before departure.\n\nAccording to the passage, passengers must check in...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "at least one hour before departure",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "exactly at departure time",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "the day before the flight",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "after boarding",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "only at Terminal 1",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Detail eksplisit: check-in minimal satu jam sebelum keberangkatan."
+ },
+ {
+  "id": "T1-LBIng19",
+  "subtes": "LBIng",
+  "topik": "reading - reference",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Passage: The doctor examined the patient and studied the test results. After careful review, she prescribed a mild medication.\n\nWhat does the word she refer to?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "the doctor",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "the patient",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "the medication",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "the test",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "the nurse",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "She merujuk pada doctor yang melakukan pemeriksaan dan meresepkan obat."
+ },
+ {
+  "id": "T1-LBIng20",
+  "subtes": "LBIng",
+  "topik": "reading - inference",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Passage: Dina studied for weeks for the driving test. She practiced parking every evening. On the test day, she passed on her first attempt.\n\nWhat can be inferred about Dina?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Her preparation led to success",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "She failed the test many times",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "She never practiced parking",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "She skipped the test",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "She is a careless driver",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Belajar berminggu-minggu dan latihan parkir menghasilkan kelulusan pada percobaan pertama."
+ },
+ {
+  "id": "T1-PM01",
+  "subtes": "PM",
+  "topik": "pola bilangan",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Pola bilangan: 4, 8, 12, 16, ...\n\nSuku ke-7 dari pola tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "24",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "26",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "28",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "30",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "32",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Pola bertambah 4 setiap suku: Un = 4n. Suku ke-7 = 4 x 7 = 28."
+ },
+ {
+  "id": "T1-PM02",
+  "subtes": "PM",
+  "topik": "aljabar",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Jika 2x - 3 = 7, maka nilai x adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "3",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "4",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "5",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "6",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "7",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "2x - 3 = 7, tambahkan 3: 2x = 10, lalu bagi 2: x = 5."
+ },
+ {
+  "id": "T1-PM03",
+  "subtes": "PM",
+  "topik": "pemecahan masalah kontekstual",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Lina membeli 4 kg jeruk seharga Rp60.000. Harga 3 kg jeruk yang sama adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rp40.000",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Rp45.000",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Rp50.000",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Rp55.000",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Rp60.000",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Harga 1 kg = Rp60.000 : 4 = Rp15.000. Harga 3 kg = 3 x Rp15.000 = Rp45.000."
+ },
+ {
+  "id": "T1-PM04",
+  "subtes": "PM",
+  "topik": "geometri",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah persegi memiliki sisi 9 cm. Keliling persegi tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "27 cm",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "32 cm",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "36 cm",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "45 cm",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "54 cm",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Keliling persegi = 4 x sisi = 4 x 9 = 36 cm."
+ },
+ {
+  "id": "T1-PM05",
+  "subtes": "PM",
+  "topik": "peluang & statistika",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Data nilai: 6, 7, 8, 8, 9, 10. Median dari data tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "7",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "7,5",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "8",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "8,5",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "9",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Data sudah terurut. Karena jumlah data genap, median adalah rata-rata dua nilai tengah: (8+8)/2 = 8."
+ },
+ {
+  "id": "T1-PM06",
+  "subtes": "PM",
+  "topik": "logika matematika",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Premis 1: Jika Andi rajin belajar, maka ia lulus ujian.\nPremis 2: Andi lulus ujian.\n\nSimpulan yang tidak sah (fallacy) adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Andi rajin belajar",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Mungkin Andi rajin belajar",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Andi tidak rajin belajar",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Andi lulus ujian",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Tidak dapat dipastikan Andi rajin belajar",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Premis: jika p maka q, dan q benar. Menyimpulkan p benar adalah fallacy (affirming the consequent). Lulus ujian tidak menjamin Andi rajin belajar, jadi simpulan yang tidak sah adalah 'Andi rajin belajar'."
+ },
+ {
+  "id": "T1-PM07",
+  "subtes": "PM",
+  "topik": "representasi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Tabel menunjukkan suhu (dalam °C) selama 5 hari: Senin 28, Selasa 30, Rabu 29, Kamis 31, Jumat 32.\n\nRata-rata suhu selama lima hari adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "29",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "30",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "31",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "32",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "33",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Jumlah suhu = 28+30+29+31+32 = 150. Rata-rata = 150 : 5 = 30 °C."
+ },
+ {
+  "id": "T1-PM08",
+  "subtes": "PM",
+  "topik": "penalaran & pembuktian",
+  "kesulitan": "sukar",
+  "hp": 10,
+  "pertanyaan": "Umur ibu tiga kali umur anaknya. Jika jumlah umur mereka 48 tahun, umur anak adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "10 tahun",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "12 tahun",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "14 tahun",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "16 tahun",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "18 tahun",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Misal umur anak = x, umur ibu = 3x. Jumlah = x + 3x = 4x = 48, maka x = 12. Umur anak 12 tahun."
+ },
+ {
+  "id": "T1-PM09",
+  "subtes": "PM",
+  "topik": "aljabar",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Jika x = 3 dan y = 5, maka nilai dari x² + y adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "11",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "13",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "14",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "15",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "16",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "x² + y = 3² + 5 = 9 + 5 = 14."
+ },
+ {
+  "id": "T1-PM10",
+  "subtes": "PM",
+  "topik": "logika matematika",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Premis 1: Semua kucing suka ikan.\nPremis 2: Tomi adalah kucing.\n\nSimpulan yang sah adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Tomi tidak suka ikan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Tomi suka ikan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Beberapa kucing tidak suka ikan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Tomi bukan kucing",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Ikan tidak disukai kucing",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Dari premis universal (semua kucing suka ikan) dan premis partikular (Tomi kucing), dapat disimpulkan Tomi suka ikan. Ini silogisme yang sah."
+ },
+ {
+  "id": "T1-PM11",
+  "subtes": "PM",
+  "topik": "pola bilangan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Pola bilangan: 3, 6, 12, 24, ...\n\nSuku ke-6 dari pola tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "72",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "96",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "108",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "120",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "144",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Pola dikalikan 2 setiap suku: 3, 6, 12, 24, 48, 96. Suku ke-6 = 96."
+ },
+ {
+  "id": "T1-PM12",
+  "subtes": "PM",
+  "topik": "pemecahan masalah kontekstual",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah kereta menempuh jarak 240 km dalam waktu 3 jam. Kecepatan rata-rata kereta tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "70 km/jam",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "75 km/jam",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "80 km/jam",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "85 km/jam",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "90 km/jam",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Kecepatan = jarak : waktu = 240 : 3 = 80 km/jam."
+ },
+ {
+  "id": "T1-PM13",
+  "subtes": "PM",
+  "topik": "geometri",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah lingkaran memiliki jari-jari 7 cm (π = 22/7). Luas lingkaran tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "144 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "154 cm²",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "164 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "175 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "196 cm²",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Luas lingkaran = πr² = 22/7 x 7 x 7 = 22 x 7 = 154 cm²."
+ },
+ {
+  "id": "T1-PM14",
+  "subtes": "PM",
+  "topik": "peluang & statistika",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah koin dilempar dua kali. Peluang muncul keduanya gambar adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "1/4",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "1/3",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "1/2",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "2/3",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "3/4",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Ruang sampel: GG, GA, AG, AA (4). Kejadian keduanya gambar hanya GG (1). Peluang = 1/4."
+ },
+ {
+  "id": "T1-PM15",
+  "subtes": "PM",
+  "topik": "penalaran & pembuktian",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Dalam sebuah kotak terdapat 12 bola merah dan 8 bola biru. Jika diambil satu bola secara acak, peluang terambil bola merah adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "1/2",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "3/5",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "2/3",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "3/4",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "4/5",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Total bola = 12 + 8 = 20. Peluang merah = 12/20 = 3/5."
+ },
+ {
+  "id": "T1-PM16",
+  "subtes": "PM",
+  "topik": "representasi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Diagram batang menunjukkan hasil panen (dalam ton): Padi 40, Jagung 25, Kedelai 15, Singkong 20.\n\nHasil panen terbanyak adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Padi",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Jagung",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Kedelai",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Singkong",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Jagung dan kedelai",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Dari tabel, padi memiliki hasil panen tertinggi yaitu 40 ton, diikuti jagung 25 ton, singkong 20 ton, dan kedelai 15 ton."
+ },
+ {
+  "id": "T1-PM17",
+  "subtes": "PM",
+  "topik": "aljabar",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Jika 3a + 2 = 17, maka nilai a adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "4",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "5",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "6",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "7",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "8",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "3a + 2 = 17, kurangi 2: 3a = 15, lalu bagi 3: a = 5."
+ },
+ {
+  "id": "T1-PM18",
+  "subtes": "PM",
+  "topik": "logika matematika",
+  "kesulitan": "sukar",
+  "hp": 10,
+  "pertanyaan": "Premis 1: Jika hari tidak hujan, maka Rudi berangkat piknik.\nPremis 2: Rudi tidak berangkat piknik.\n\nSimpulan yang sah adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Hari tidak hujan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Hari hujan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Rudi berangkat piknik",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Cuaca cerah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Rudi tetap berangkat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Modus tollens: jika tidak p maka q, dan tidak q, maka p. Karena Rudi tidak berangkat (tidak q), maka hari hujan (p)."
+ },
+ {
+  "id": "T1-PM19",
+  "subtes": "PM",
+  "topik": "pola bilangan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Pola bilangan: 1, 4, 9, 16, 25, ...\n\nSuku ke-8 dari pola tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "49",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "56",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "64",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "72",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "81",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Pola adalah bilangan kuadrat: 1², 2², 3², ... Suku ke-8 = 8² = 64."
+ },
+ {
+  "id": "T1-PM20",
+  "subtes": "PM",
+  "topik": "pemecahan masalah kontekstual",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Harga sebuah tas Rp240.000. Toko memberi diskon 25%. Harga yang harus dibayar pembeli adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rp150.000",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Rp160.000",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Rp170.000",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Rp175.000",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Rp180.000",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Diskon = 25% x Rp240.000 = Rp60.000. Harga bayar = Rp240.000 - Rp60.000 = Rp180.000."
+ }
+]

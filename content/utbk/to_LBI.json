@@ -1,0 +1,512 @@
+[
+  {
+    "id": "T1-LBI01",
+    "subtes": "LBI",
+    "topik": "literalasi - ide pokok",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Wacana: Kegiatan gotong royong mulai jarang terlihat di kota. Padahal, nilai kebersamaan itu menumbuhkan kepedulian antarwarga. Tanpa gotong royong, lingkungan menjadi kaku dan individualistis.\n\nIde pokok wacana tersebut adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"gotong royong penting untuk kebersamaan warga","skor":5},
+      {"kunci":"B","teks":"kota adalah tempat paling individualistis","skor":0},
+      {"kunci":"C","teks":"warga kota tidak suka bekerja sama","skor":0},
+      {"kunci":"D","teks":"gotong royong hanya untuk desa","skor":0},
+      {"kunci":"E","teks":"kepedulian tidak diperlukan di kota","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Kalimat ketiga menyimpulkan pentingnya gotong royong bagi kebersamaan; kalimat lain mendukung."
+  },
+  {
+    "id": "T1-LBI02",
+    "subtes": "LBI",
+    "topik": "literalasi - makna kata",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Juru bicara perusahaan bersikap luwes dalam menanggapi pertanyaan wartawan. Ia tidak kaku dan mampu merangkai jawaban dengan santai tetapi tetap serius.\n\nKata luwes dalam wacana bermakna...",
+    "opsi": [
+      {"kunci":"A","teks":"kaku dan tegang","skor":0},
+      {"kunci":"B","teks":"lentur dan mudah menyesuaikan","skor":5},
+      {"kunci":"C","teks":"banyak bicara","skor":0},
+      {"kunci":"D","teks":"diam dan tertutup","skor":0},
+      {"kunci":"E","teks":"keras dan lantang","skor":0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Luwes = lentur; konteks 'tidak kaku' menegaskan makna itu."
+  },
+  {
+    "id": "T1-LBI03",
+    "subtes": "LBI",
+    "topik": "literalasi - simpulan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Sekolah menanam ratusan pohon di halaman dan sekitarnya. Suhu di lingkungan sekolah terasa lebih sejuk. Siswa juga berlindung dari panas saat jam istirahat.\n\nSimpulan yang tepat berdasarkan wacana adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"Pohon membuat lingkungan sekolah lebih nyaman","skor":5},
+      {"kunci":"B","teks":"Sekolah kekurangan bangunan","skor":0},
+      {"kunci":"C","teks":"Siswa tidak boleh keluar kelas","skor":0},
+      {"kunci":"D","teks":"Pohon menghalangi kegiatan belajar","skor":0},
+      {"kunci":"E","teks":"Suhu sekolah selalu lebih panas","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Sejuk dan teduh adalah efek nyaman dari pohon."
+  },
+  {
+    "id": "T1-LBI04",
+    "subtes": "LBI",
+    "topik": "literalasi - inferensi",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Wacana: Rina membuka toko kecil di pasar. Bulan pertama pengunjungnya sepi. Ia tidak menyerah dan mulai menjual produk yang sedang digemari. Kini tokonya ramai setiap hari.\n\nDari wacana dapat disimpulkan bahwa Rina...",
+    "opsi": [
+      {"kunci":"A","teks":"pantang menyerah menghadapi kegagalan","skor":5},
+      {"kunci":"B","teks":"mudah putus asa","skor":0},
+      {"kunci":"C","teks":"tidak menyukai keramaian","skor":0},
+      {"kunci":"D","teks":"lebih suka berdagang online","skor":0},
+      {"kunci":"E","teks":"selalu mengikuti tren tanpa berpikir","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Meski sepi, Rina mencoba strategi baru hingga berhasil — mencerminkan kegigihan."
+  },
+  {
+    "id": "T1-LBI05",
+    "subtes": "LBI",
+    "topik": "literalasi - tema dan amanat",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Seorang anak menemukan dompet berisi uang. Ia mengembalikannya kepada pemilik. Pemilik itu ternyata sedang sangat membutuhkan uang untuk biaya pengobatan ibunya.\n\nAmanat wacana tersebut adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"Kejujuran mendatangkan berkah","skor":5},
+      {"kunci":"B","teks":"Temuan harus disimpan","skor":0},
+      {"kunci":"C","teks":"Uang adalah segalanya","skor":0},
+      {"kunci":"D","teks":"Jangan menolong orang tak dikenal","skor":0},
+      {"kunci":"E","teks":"Kekayaan membuat bahagia","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Mengembalikan dompet adalah perbuatan jujur yang membantu sesama — pesan moral utama."
+  },
+  {
+    "id": "T1-LBI06",
+    "subtes": "LBI",
+    "topik": "literalasi - struktur teks eksposisi",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Minum air putih yang cukup penting bagi tubuh. Air membantu melancarkan pencernaan. Air juga menjaga fungsi ginjal dan mengatur suhu tubuh.\n\nStruktur teks tersebut adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"orientasi - komplikasi - resolusi","skor":0},
+      {"kunci":"B","teks":"pernyataan pendapat lalu alasan-alasan","skor":5},
+      {"kunci":"C","teks":"pengenalan lalu konflik","skor":0},
+      {"kunci":"D","teks":"abstraksi - koda","skor":0},
+      {"kunci":"E","teks":"latar - tokoh - alur","skor":0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Eksposisi diawali tesis (pentingnya air) lalu argumen pendukung."
+  },
+  {
+    "id": "T1-LBI07",
+    "subtes": "LBI",
+    "topik": "literalasi - fakta dan opini",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Bulan ini penjualan buku naik 15 persen dibanding bulan lalu. Diperkirakan peminat literasi kian meningkat. Toko buku mengaku pesanan buku motivasi paling banyak.\n\nPernyataan yang berupa opini adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"penjualan buku naik 15 persen","skor":0},
+      {"kunci":"B","teks":"peminat literasi kian meningkat","skor":5},
+      {"kunci":"C","teks":"bulan ini penjualan lebih tinggi","skor":0},
+      {"kunci":"D","teks":"pesanan buku motivasi paling banyak","skor":0},
+      {"kunci":"E","teks":"penjualan naik dibanding bulan lalu","skor":0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "'Diperkirakan' menandai perkiraan subjektif, bukan fakta terukur."
+  },
+  {
+    "id": "T1-LBI08",
+    "subtes": "LBI",
+    "topik": "literalasi - kalimat utama",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Wacana: Digitalisasi membawa perubahan besar pada dunia kerja. Banyak pekerjaan baru yang muncul. Kompetensi teknologi menjadi syarat utama.\n\nKalimat utama paragraf tersebut adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"Digitalisasi membawa perubahan besar pada dunia kerja","skor":5},
+      {"kunci":"B","teks":"banyak pekerjaan baru yang muncul","skor":0},
+      {"kunci":"C","teks":"kompetensi teknologi menjadi syarat utama","skor":0},
+      {"kunci":"D","teks":"pekerjaan lama hilang semua","skor":0},
+      {"kunci":"E","teks":"teknologi hanya untuk profesional","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Gagasan utama pada kalimat pertama; sisanya rincian perubahan tersebut."
+  },
+  {
+    "id": "T1-LBI09",
+    "subtes": "LBI",
+    "topik": "literalasi - makna istilah",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Pemerintah meluncurkan program subsidi bagi petani. Dana itu diharapkan meningkatkan produktivitas pertanian. Hasil panen pun diharapkan lebih melimpah.\n\nKata produktivitas dalam wacana bermakna...",
+    "opsi": [
+      {"kunci":"A","teks":"kemampuan menghasilkan sesuatu","skor":5},
+      {"kunci":"B","teks":"harga jual hasil panen","skor":0},
+      {"kunci":"C","teks":"luas lahan pertanian","skor":0},
+      {"kunci":"D","teks":"jumlah tenaga kerja tani","skor":0},
+      {"kunci":"E","teks":"jenis pupuk yang dipakai","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Produktivitas = daya hasil/output; konteks panen melimpah mendukung makna itu."
+  },
+  {
+    "id": "T1-LBI10",
+    "subtes": "LBI",
+    "topik": "literalasi - inferensi",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Wacana: Burung-burung di taman kota mulai jarang terlihat. Banyak pohon ditebang untuk pelebaran jalan. Suara bising kendaraan kian tak henti.\n\nPernyataan yang paling mungkin benar berdasarkan wacana adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"Habitat burung terganggu oleh pembangunan","skor":5},
+      {"kunci":"B","teks":"Burung berkembang biak dengan cepat","skor":0},
+      {"kunci":"C","teks":"Taman kota sepi dari manusia","skor":0},
+      {"kunci":"D","teks":"Jalan di kota sedang diperlebar","skor":0},
+      {"kunci":"E","teks":"Burung pindah ke taman lain","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Penebangan pohon dan kebisingan mengganggu tempat hidup burung — inferensi logis."
+  },
+  {
+    "id": "T1-LBI11",
+    "subtes": "LBI",
+    "topik": "literalasi - ide pokok",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Sampah plastik di laut menjadi ancaman serius. Banyak biota laut memakan partikel plastik. Rantai makanan laut pun ikut tercemar.\n\nIde pokok wacana adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"sampah plastik mengancam ekosistem laut","skor":5},
+      {"kunci":"B","teks":"ikan suka memakan plastik","skor":0},
+      {"kunci":"C","teks":"laut tidak perlu dijaga","skor":0},
+      {"kunci":"D","teks":"plastik hanya masalah daratan","skor":0},
+      {"kunci":"E","teks":"rantai makanan laut tidak terpengaruh","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Kalimat pertama menyatakan ancaman; dua kalimat berikut menjadi penjelas."
+  },
+  {
+    "id": "T1-LBI12",
+    "subtes": "LBI",
+    "topik": "literalasi - simpulan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Desa itu tidak memiliki puskesmas. Jarak ke kota terdekat dua jam. Warga sering terlambat mendapat pertolongan saat sakit.\n\nSimpulan yang tepat adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"Desa itu membutuhkan akses kesehatan lebih baik","skor":5},
+      {"kunci":"B","teks":"Warga desa selalu sehat","skor":0},
+      {"kunci":"C","teks":"Puskesmas tidak penting","skor":0},
+      {"kunci":"D","teks":"Kota terdekat sepi","skor":0},
+      {"kunci":"E","teks":"Warga menolak berobat","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Tanpa puskesmas dan jauhnya akses membuat warga kekurangan layanan kesehatan — simpulan wajar."
+  },
+  {
+    "id": "T1-LBI13",
+    "subtes": "LBI",
+    "topik": "literalasi - tema dan amanat",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Seorang pengrajin membuat kerajinan dari bambu bekas. Awalnya usahanya kecil. Karena tekun dan inovatif, produknya kini diekspor ke luar negeri.\n\nTema wacana adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"ketekunan dan inovasi mengantarkan kesuksesan","skor":5},
+      {"kunci":"B","teks":"bambu tidak berguna","skor":0},
+      {"kunci":"C","teks":"usaha kecil pasti gagal","skor":0},
+      {"kunci":"D","teks":"ekspor hanya untuk pabrik besar","skor":0},
+      {"kunci":"E","teks":"keberuntungan semata","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Tekun dan inovatif adalah kunci naiknya usaha ke pasar luar negeri."
+  },
+  {
+    "id": "T1-LBI14",
+    "subtes": "LBI",
+    "topik": "literalasi - fakta dan opini",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Sepeda listrik makin banyak melintas di jalan raya. Data dinas mencatat jumlahnya mencapai 10 ribu unit. Banyak warga menilai sepeda listrik lebih praktis.\n\nPernyataan yang berupa fakta adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"jumlah sepeda listrik mencapai 10 ribu unit","skor":5},
+      {"kunci":"B","teks":"sepeda listrik lebih praktis","skor":0},
+      {"kunci":"C","teks":"sepeda listrik paling nyaman","skor":0},
+      {"kunci":"D","teks":"warga lebih suka sepeda listrik","skor":0},
+      {"kunci":"E","teks":"sepeda listrik murah","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Angka dari data dinas adalah fakta; penilaian 'praktis' adalah opini."
+  },
+  {
+    "id": "T1-LBI15",
+    "subtes": "LBI",
+    "topik": "literalasi - makna kata",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Program itu ditangguhkan karena anggaran terbatas. Rencananya, program akan dilanjutkan tahun depan setelah dana tersedia.\n\nKata ditangguhkan dalam wacana bermakna...",
+    "opsi": [
+      {"kunci":"A","teks":"dibatalkan secara permanen","skor":0},
+      {"kunci":"B","teks":"ditunda untuk sementara","skor":5},
+      {"kunci":"C","teks":"dipercepat pelaksanaannya","skor":0},
+      {"kunci":"D","teks":"diganti program lain","skor":0},
+      {"kunci":"E","teks":"dilipatgandakan","skor":0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Mutawarkan = menunda; konteks 'dilanjutkan tahun depan' menegaskan sifat sementara."
+  },
+  {
+    "id": "T1-LBI16",
+    "subtes": "LBI",
+    "topik": "literalasi - struktur teks argumentasi",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Wacana: Pemerintah perlu memperbanyak jalur sepeda. Fasilitas ini mengurangi polusi udara. Jalur sepeda juga menyehatkan warga yang bersepeda.\n\nFungsi kalimat 'Jalur sepeda juga menyehatkan warga' dalam teks adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"alasan pendukung argumen","skor":5},
+      {"kunci":"B","teks":"simpulan akhir teks","skor":0},
+      {"kunci":"C","teks":"kritik kepada pengendara","skor":0},
+      {"kunci":"D","teks":"latar belakang masalah","skor":0},
+      {"kunci":"E","teks":"pernyataan tesis","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Kalimat tersebut memberi alasan tambahan yang memperkuat usulan pemerintah."
+  },
+  {
+    "id": "T1-LBI17",
+    "subtes": "LBI",
+    "topik": "literalasi - inferensi",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Wacana: Lulusan baru itu ditolak di beberapa perusahaan. Ia kemudian mengikuti pelatihan keterampilan. Setelah itu, ia berhasil memperoleh pekerjaan.\n\nDari wacana dapat disimpulkan bahwa pelatihan...",
+    "opsi": [
+      {"kunci":"A","teks":"meningkatkan daya saing lulusan","skor":5},
+      {"kunci":"B","teks":"mengganti ijazah formal","skor":0},
+      {"kunci":"C","teks":"menjamin pekerjaan mudah","skor":0},
+      {"kunci":"D","teks":"hanya untuk orang gagal","skor":0},
+      {"kunci":"E","teks":"tidak berpengaruh apa pun","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Setelah pelatihan lulusan diterima bekerja — menunjukkan peningkatan daya saing."
+  },
+  {
+    "id": "T1-LBI18",
+    "subtes": "LBI",
+    "topik": "literalasi - kalimat utama",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Wacana: Sarapan rutin menjaga energi tubuh sepanjang hari. Tubuh memerlukan asupan gula setelah berpuasa semalaman. Karena itu sarapan tidak boleh dilewatkan.\n\nKalimat utama paragraf tersebut adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"Sarapan rutin menjaga energi tubuh sepanjang hari","skor":5},
+      {"kunci":"B","teks":"tubuh memerlukan asupan gula","skor":0},
+      {"kunci":"C","teks":"sarapan tidak boleh dilewatkan","skor":0},
+      {"kunci":"D","teks":"berpuasa semalaman membahayakan","skor":0},
+      {"kunci":"E","teks":"gula adalah satu-satunya energi","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Kalimat pertama gagasan utama; kalimat berikutnya penjelas."
+  },
+  {
+    "id": "T1-LBI19",
+    "subtes": "LBI",
+    "topik": "literalasi - makna istilah",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Dalam forum itu dibahas degradasi lingkungan di wilayah tambang. Lahan gundul dan air tercemar menjadi sorotan utama peserta.\n\nKata degradasi dalam wacana bermakna...",
+    "opsi": [
+      {"kunci":"A","teks":"kemerosotan atau penurunan kualitas","skor":5},
+      {"kunci":"B","teks":"peningkatan kesuburan","skor":0},
+      {"kunci":"C","teks":"pengelolaan secara modern","skor":0},
+      {"kunci":"D","teks":"pembagian hasil tambang","skor":0},
+      {"kunci":"E","teks":"pemulihan lingkungan","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Degradasi = penurunan kualitas; lahan gundul dan air tercemar menguatkan makna itu."
+  },
+  {
+    "id": "T1-LBI20",
+    "subtes": "LBI",
+    "topik": "literalasi - simpulan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Anak-anak di desa itu belajar di bawah pohon. Buku-buku terbatas jumlahnya. Banyak anak bergantian meminjam satu buku.\n\nSimpulan yang tepat dari wacana adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"Sarana belajar di desa itu masih sangat terbatas","skor":5},
+      {"kunci":"B","teks":"Anak-anak desa tidak suka belajar","skor":0},
+      {"kunci":"C","teks":"Buku sangat melimpah di desa","skor":0},
+      {"kunci":"D","teks":"Sekolah dibangun megah","skor":0},
+      {"kunci":"E","teks":"Anak-anak malas meminjam buku","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Belajar di bawah pohon dan buku terbatas menunjukkan keterbatasan sarana."
+  },
+  {
+    "id": "T1-LBI21",
+    "subtes": "LBI",
+    "topik": "literalasi - ide pokok",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Wacana: Literasi digital penting bagi pelajar. Mereka perlu menyaring informasi yang beredar. Kemampuan ini mencegah penyebaran berita bohong.\n\nIde pokok wacana adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"literasi digital penting bagi pelajar","skor":5},
+      {"kunci":"B","teks":"pelajar sering menyebar hoaks","skor":0},
+      {"kunci":"C","teks":"informasi di internet selalu benar","skor":0},
+      {"kunci":"D","teks":"literasi digital hanya untuk orang tua","skor":0},
+      {"kunci":"E","teks":"berita bohong tidak berbahaya","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Kalimat pertama menyatakan gagasan utama, kalimat lain penjelas manfaat."
+  },
+  {
+    "id": "T1-LBI22",
+    "subtes": "LBI",
+    "topik": "literalasi - simpulan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Warga memungut sampah di sungai setiap akhir pekan. Kualitas air berangsur membaik. Ikan mulai muncul kembali di aliran itu.\n\nSimpulan yang tepat dari wacana adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"Perawatan sungai membawa perbaikan lingkungan","skor":5},
+      {"kunci":"B","teks":"Sungai tidak butuh dijaga","skor":0},
+      {"kunci":"C","teks":"Warga mencemari sungai","skor":0},
+      {"kunci":"D","teks":"Ikan punah dari sungai","skor":0},
+      {"kunci":"E","teks":"Air sungai makin kotor","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Memungut sampah (perawatan) diikuti membaiknya air dan muncul ikan — perbaikan lingkungan."
+  },
+  {
+    "id": "T1-LBI23",
+    "subtes": "LBI",
+    "topik": "literalasi - inferensi",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Wacana: Hari berganti dan lampu di seberang rumah masih menyala. Tuan rumah tampak tak pernah tidur. Pagi harinya ia muncul dengan wajah lesu dan mata sembab.\n\nDari wacana dapat disimpulkan bahwa tuan rumah...",
+    "opsi": [
+      {"kunci":"A","teks":"kurang tidur semalaman","skor":5},
+      {"kunci":"B","teks":"tidur sangat nyenyak","skor":0},
+      {"kunci":"C","teks":"suka bangun pagi","skor":0},
+      {"kunci":"D","teks":"menyalakan lampu sepanjang waktu","skor":0},
+      {"kunci":"E","teks":"tidak pernah berada di rumah","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Lampu menyala semalaman dan wajah lesu menandakan tuan rumah terjaga sepanjang malam."
+  },
+  {
+    "id": "T1-LBI24",
+    "subtes": "LBI",
+    "topik": "literalasi - tema dan amanat",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Dua sahabat berselisih karena salah paham. Salah satunya memilih berdamai lebih dulu meski merasa benar. Persahabatan mereka pun kembali erat.\n\nAmanat wacana adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"menjaga persahabatan lebih penting daripada menang sendiri","skor":5},
+      {"kunci":"B","teks":"salah paham wajar membuat permusuhan abadi","skor":0},
+      {"kunci":"C","teks":"teman harus selalu menuruti kita","skor":0},
+      {"kunci":"D","teks":"berdamai berarti kalah","skor":0},
+      {"kunci":"E","teks":"persahabatan mudah ditinggalkan","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Berbesar hati berdamai menjaga persahabatan — pesan nilai yang menonjol."
+  },
+  {
+    "id": "T1-LBI25",
+    "subtes": "LBI",
+    "topik": "literalasi - fakta dan opini",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Suhu kota naik dua derajat dalam sepuluh tahun. Perluasan bangunan mengurangi area hijau. Menurut penduduk, kota ini kini terasa paling panas.\n\nPernyataan yang berupa fakta adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"suhu kota naik dua derajat dalam sepuluh tahun","skor":5},
+      {"kunci":"B","teks":"kota ini kini terasa paling panas","skor":0},
+      {"kunci":"C","teks":"kota ini tidak nyaman ditinggali","skor":0},
+      {"kunci":"D","teks":"penduduk paling menderita","skor":0},
+      {"kunci":"E","teks":"bangunan tidak perlu diperbanyak","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Data kenaikan suhu adalah fakta terukur; 'paling panas' penilaian subjektif."
+  },
+  {
+    "id": "T1-LBI26",
+    "subtes": "LBI",
+    "topik": "literalasi - makna kata",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Perusahaan itu bangkrut setelah ditinggal pelanggan setianya. Produknya kalah bersaing dengan brand lain yang lebih inovatif.\n\nKata bangkrut dalam wacana bermakna...",
+    "opsi": [
+      {"kunci":"A","teks":"mengalami kebangkrutan atau gulung tikar","skor":5},
+      {"kunci":"B","teks":"sedang maju pesat","skor":0},
+      {"kunci":"C","teks":"melakukan ekspansi usaha","skor":0},
+      {"kunci":"D","teks":"memperoleh laba besar","skor":0},
+      {"kunci":"E","teks":"meluncurkan produk baru","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Bangkrut = gagal/berhenti beroperasi karena kerugian; konteks kalah bersaing mendukung."
+  },
+  {
+    "id": "T1-LBI27",
+    "subtes": "LBI",
+    "topik": "literalasi - struktur teks eksposisi",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Musyawarah adalah cara terbaik menyelesaikan perbedaan. Dengan musyawarah semua pihak didengar. Keputusan yang diambil juga dirasa lebih adil.\n\nStruktur teks tersebut adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"tesis diikuti argumen pendukung","skor":5},
+      {"kunci":"B","teks":"orientasi - komplikasi - resolusi","skor":0},
+      {"kunci":"C","teks":"abstraksi - orientasi - koda","skor":0},
+      {"kunci":"D","teks":"pengenalan tokoh - latar","skor":0},
+      {"kunci":"E","teks":"klimaks - anti-klimaks","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Pernyataan umum (tesis) diikuti alasan yang memperkuatnya — ciri eksposisi."
+  },
+  {
+    "id": "T1-LBI28",
+    "subtes": "LBI",
+    "topik": "literalasi - kalimat utama",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Wacana: Jalan berlubang membahayakan pengendara. Banyak kecelakaan terjadi karena lubang tak terlihat. Pemerintah perlu segera melakukan perbaikan.\n\nKalimat utama paragraf tersebut adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"Jalan berlubang membahayakan pengendara","skor":5},
+      {"kunci":"B","teks":"banyak kecelakaan terjadi karena lubang","skor":0},
+      {"kunci":"C","teks":"pemerintah perlu segera memperbaiki","skor":0},
+      {"kunci":"D","teks":"pengendara harus waspada","skor":0},
+      {"kunci":"E","teks":"perbaikan jalan butuh waktu lama","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Gagasan utama pada kalimat pertama; kalimat berikutnya penjelas/dampak."
+  },
+  {
+    "id": "T1-LBI29",
+    "subtes": "LBI",
+    "topik": "literalasi - inferensi",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Wacana: Sebelum ujian, Risa menghafal rumus sampai larut malam. Tidurnya sangat sedikit. Saat ujian, ia kesulitan memusatkan pikiran.\n\nPernyataan yang paling mungkin benar berdasarkan wacana adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"Kurang tidur memengaruhi konsentrasi Risa","skor":5},
+      {"kunci":"B","teks":"Risa tidur sangat cukup","skor":0},
+      {"kunci":"C","teks":"Risa tidak belajar sama sekali","skor":0},
+      {"kunci":"D","teks":"Soal ujian terlalu mudah","skor":0},
+      {"kunci":"E","teks":"Risa sangat tenang saat ujian","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Belajar larut malam (kurang tidur) berkorelasi dengan sulit berkonsentrasi saat ujian."
+  },
+  {
+    "id": "T1-LBI30",
+    "subtes": "LBI",
+    "topik": "literalasi - tema dan amanat",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Seorang ibu mengajari anaknya berbagi makan siang dengan teman yang tidak membawa bekal. Anak itu tumbuh menjadi pribadi yang ringan tangan.\n\nTema wacana tersebut adalah...",
+    "opsi": [
+      {"kunci":"A","teks":"keteladanan orang tua membentuk karakter anak","skor":5},
+      {"kunci":"B","teks":"makan siang adalah hal terpenting","skor":0},
+      {"kunci":"C","teks":"anak harus selalu diberi bekal","skor":0},
+      {"kunci":"D","teks":"berbagi hanya untuk orang mampu","skor":0},
+      {"kunci":"E","teks":"teman yang kelaparan diabaikan","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Ajaran ibu membentuk si anak menjadi ringan tangan — mencerminkan keteladanan."
+  }
+]

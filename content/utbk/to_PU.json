@@ -1,0 +1,512 @@
+[
+  {
+    "id": "T1-PU01",
+    "subtes": "PU",
+    "topik": "penalaran induktif - analogi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Pasangan kata \"garam : asin\" setara dengan ....",
+    "opsi": [
+      {"kunci": "A", "teks": "gula : manis", "skor": 5},
+      {"kunci": "B", "teks": "garam : dapur", "skor": 0},
+      {"kunci": "C", "teks": "air : minum", "skor": 0},
+      {"kunci": "D", "teks": "makan : kenyang", "skor": 0},
+      {"kunci": "E", "teks": "pedas : cabai", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Garam bercita rasa asin, sebagaimana gula bercita rasa manis. Keduanya hubungan benda-sifat."
+  },
+  {
+    "id": "T1-PU02",
+    "subtes": "PU",
+    "topik": "penalaran induktif - analogi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Analoginya \"kepala : rambut :: ...\"",
+    "opsi": [
+      {"kunci": "A", "teks": "wajah : mata", "skor": 5},
+      {"kunci": "B", "teks": "kaki : tangan", "skor": 0},
+      {"kunci": "C", "teks": "baju : kancing", "skor": 0},
+      {"kunci": "D", "teks": "sepatu : kaus kaki", "skor": 0},
+      {"kunci": "E", "teks": "atap : rumah", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Rambut tumbuh di kepala, sebagaimana mata berada di wajah. Hubungan bagian-lokasi."
+  },
+  {
+    "id": "T1-PU03",
+    "subtes": "PU",
+    "topik": "penalaran induktif - analogi",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "\"AI : mesin :: otak : ....\"",
+    "opsi": [
+      {"kunci": "A", "teks": "manusia", "skor": 5},
+      {"kunci": "B", "teks": "komputer", "skor": 0},
+      {"kunci": "C", "teks": "robot", "skor": 0},
+      {"kunci": "D", "teks": "teknologi", "skor": 0},
+      {"kunci": "E", "teks": "pikiran", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "AI adalah kecerdasan buatan yang menjadi pusat penggerak mesin, sebagaimana otak menjadi pusat penggerak manusia."
+  },
+  {
+    "id": "T1-PU04",
+    "subtes": "PU",
+    "topik": "penalaran induktif - silogisme",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Premis 1: Semua burung memiliki sayap. Premis 2: Semua yang memiliki sayap dapat terbang. Simpulan yang benar adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Semua burung dapat terbang", "skor": 5},
+      {"kunci": "B", "teks": "Sebagian burung tidak dapat terbang", "skor": 0},
+      {"kunci": "C", "teks": "Semua yang dapat terbang adalah burung", "skor": 0},
+      {"kunci": "D", "teks": "Burung tidak memiliki sayap", "skor": 0},
+      {"kunci": "E", "teks": "Tidak ada kesimpulan", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Silogisme: semua burung memiliki sayap, semua yang memiliki sayap dapat terbang, maka semua burung dapat terbang."
+  },
+  {
+    "id": "T1-PU05",
+    "subtes": "PU",
+    "topik": "penalaran induktif - silogisme",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Premis 1: Semua apoteker adalah tenaga kesehatan. Premis 2: Sebagian tenaga kesehatan bukan dokter. Simpulan yang benar adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Semua apoteker adalah dokter", "skor": 0},
+      {"kunci": "B", "teks": "Tidak ada apoteker yang dokter", "skor": 0},
+      {"kunci": "C", "teks": "Sebagian apoteker bukan dokter", "skor": 0},
+      {"kunci": "D", "teks": "Sebagian tenaga kesehatan bukan apoteker", "skor": 5},
+      {"kunci": "E", "teks": "Semua dokter adalah tenaga kesehatan", "skor": 0}
+    ],
+    "kunci_jawaban": "D",
+    "pembahasan": "Jika sebagian tenaga kesehatan bukan dokter, dan semua apoteker adalah tenaga kesehatan, maka sebagian tenaga kesehatan (di luar apoteker) bukan apoteker."
+  },
+  {
+    "id": "T1-PU06",
+    "subtes": "PU",
+    "topik": "penalaran induktif - generalisasi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Dari 100 orang yang disurvei, 90 menyukai musik. Pernyataan yang paling tepat adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Semua orang menyukai musik", "skor": 0},
+      {"kunci": "B", "teks": "Sebagian besar orang menyukai musik", "skor": 5},
+      {"kunci": "C", "teks": "Hanya 10 orang tidak menyukai musik", "skor": 0},
+      {"kunci": "D", "teks": "Musik disukai semua orang", "skor": 0},
+      {"kunci": "E", "teks": "Tidak ada yang menyukai musik", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "90 dari 100 menunjukkan mayoritas, sehingga simpulan \"sebagian besar\" yang tepat, bukan \"semua\"."
+  },
+  {
+    "id": "T1-PU07",
+    "subtes": "PU",
+    "topik": "penalaran induktif - generalisasi",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Setiap pagi selama seminggu, langit cerah. Simpulan yang paling aman adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Langit selalu cerah", "skor": 0},
+      {"kunci": "B", "teks": "Langit cerah hampir setiap hari", "skor": 0},
+      {"kunci": "C", "teks": "Tidak pernah hujan", "skor": 0},
+      {"kunci": "D", "teks": "Pagi ini langit kemungkinan cerah", "skor": 5},
+      {"kunci": "E", "teks": "Langit tidak pernah cerah", "skor": 0}
+    ],
+    "kunci_jawaban": "D",
+    "pembahasan": "Generalisasi dari satu minggu tidak memastikan masa depan; simpulan paling aman hanyalah perkiraan/kemungkinan."
+  },
+  {
+    "id": "T1-PU08",
+    "subtes": "PU",
+    "topik": "penalaran induktif - hubungan kausal",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Penurunan suhu selalu disertai meningkatnya pemakaian selimut. Hubungan yang paling logis adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "selimut menyebabkan suhu turun", "skor": 0},
+      {"kunci": "B", "teks": "suhu dingin menyebabkan orang memakai selimut", "skor": 5},
+      {"kunci": "C", "teks": "pemakaian selimut menaikkan suhu", "skor": 0},
+      {"kunci": "D", "teks": "selimut tidak berguna", "skor": 0},
+      {"kunci": "E", "teks": "suhu tidak memengaruhi", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Suhu dingin adalah penyebab orang memakai selimut untuk menghangatkan badan."
+  },
+  {
+    "id": "T1-PU09",
+    "subtes": "PU",
+    "topik": "penalaran induktif - hubungan kausal",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Setelah diberi pupuk, tanaman tumbuh lebih cepat. Akan tetapi, hujan juga turun pada waktu yang sama. Kesimpulan terbaik adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "pupuk pasti penyebab pertumbuhan", "skor": 0},
+      {"kunci": "B", "teks": "hujan pasti penyebab pertumbuhan", "skor": 0},
+      {"kunci": "C", "teks": "pupuk dan hujan sama-sama dapat berperan", "skor": 5},
+      {"kunci": "D", "teks": "pertumbuhan tidak terkait apa pun", "skor": 0},
+      {"kunci": "E", "teks": "pupuk menghambat pertumbuhan", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Karena ada dua variabel yang berubah bersamaan, tidak dapat memastikan satu penyebab; keduanya berpotensi berperan."
+  },
+  {
+    "id": "T1-PU10",
+    "subtes": "PU",
+    "topik": "penalaran deduktif - validitas argumen",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Semua buah segar kaya vitamin. Jeruk adalah buah segar. Jadi, jeruk kaya vitamin. Argumen ini ....",
+    "opsi": [
+      {"kunci": "A", "teks": "tidak valid", "skor": 0},
+      {"kunci": "B", "teks": "valid karena memenuhi struktur silogisme", "skor": 5},
+      {"kunci": "C", "teks": "valid tetapi salah", "skor": 0},
+      {"kunci": "D", "teks": "tidak dapat ditentukan", "skor": 0},
+      {"kunci": "E", "teks": "salah karena jeruk bukan buah", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Struktur: semua A adalah B; C adalah A; maka C adalah B. Ini silogisme valid."
+  },
+  {
+    "id": "T1-PU11",
+    "subtes": "PU",
+    "topik": "penalaran deduktif - validitas argumen",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Jika suatu argumen tidak valid, maka ....",
+    "opsi": [
+      {"kunci": "A", "teks": "kesimpulannya pasti salah", "skor": 0},
+      {"kunci": "B", "teks": "kesimpulannya boleh benar atau salah", "skor": 5},
+      {"kunci": "C", "teks": "premisnya pasti salah", "skor": 0},
+      {"kunci": "D", "teks": "argumennya pasti tidak sehat", "skor": 0},
+      {"kunci": "E", "teks": "kesimpulannya pasti benar", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Validitas berkaitan dengan bentuk argumen, bukan kebenaran isi. Argumen tidak valid bisa tetap memiliki kesimpulan yang kebetulan benar."
+  },
+  {
+    "id": "T1-PU12",
+    "subtes": "PU",
+    "topik": "logika matematika - implikasi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Implikasi \"Jika belajar maka pandai\" setara secara logika dengan ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Jika pandai maka belajar", "skor": 0},
+      {"kunci": "B", "teks": "Jika tidak belajar maka tidak pandai", "skor": 5},
+      {"kunci": "C", "teks": "Jika tidak pandai maka belajar", "skor": 0},
+      {"kunci": "D", "teks": "Belajar dan pandai", "skor": 0},
+      {"kunci": "E", "teks": "Belajar atau pandai", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Implikasi P→Q setara dengan kontraposisinya ¬Q→¬P: jika tidak pandai maka tidak belajar."
+  },
+  {
+    "id": "T1-PU13",
+    "subtes": "PU",
+    "topik": "logika matematika - kontraposisi",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Kontraposisi dari \"Jika besi dipanaskan maka memuai\" adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Jika besi memuai maka dipanaskan", "skor": 0},
+      {"kunci": "B", "teks": "Jika besi tidak memuai maka tidak dipanaskan", "skor": 5},
+      {"kunci": "C", "teks": "Jika besi tidak dipanaskan maka tidak memuai", "skor": 0},
+      {"kunci": "D", "teks": "Besi dipanaskan dan memuai", "skor": 0},
+      {"kunci": "E", "teks": "Besi tidak pernah memuai", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Kontraposisi dari P→Q adalah ¬Q→¬P: jika besi tidak memuai maka tidak dipanaskan."
+  },
+  {
+    "id": "T1-PU14",
+    "subtes": "PU",
+    "topik": "logika matematika - negasi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Negasi dari \"Beberapa siswa tidak lulus\" adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Beberapa siswa lulus", "skor": 0},
+      {"kunci": "B", "teks": "Semua siswa lulus", "skor": 5},
+      {"kunci": "C", "teks": "Tidak ada siswa yang lulus", "skor": 0},
+      {"kunci": "D", "teks": "Semua siswa tidak lulus", "skor": 0},
+      {"kunci": "E", "teks": "Sebagian siswa lulus", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Negasi dari \"sebagian P bukan Q\" adalah \"semua P adalah Q\", yaitu semua siswa lulus."
+  },
+  {
+    "id": "T1-PU15",
+    "subtes": "PU",
+    "topik": "logika matematika - negasi implikasi",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Negasi dari \"Jika cuaca cerah maka kita pergi ke pantai\" adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Jika cuaca tidak cerah maka kita tidak pergi", "skor": 0},
+      {"kunci": "B", "teks": "Cuaca cerah tetapi kita tidak pergi", "skor": 5},
+      {"kunci": "C", "teks": "Cuaca tidak cerah tetapi kita pergi", "skor": 0},
+      {"kunci": "D", "teks": "Jika kita pergi maka cuaca cerah", "skor": 0},
+      {"kunci": "E", "teks": "Kita pergi dan cuaca cerah", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Negasi dari P→Q adalah P∧¬Q: cuaca cerah tetapi kita tidak pergi ke pantai."
+  },
+  {
+    "id": "T1-PU16",
+    "subtes": "PU",
+    "topik": "pengambilan keputusan",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Hujan deras turun dan Anda lupa membawa payung sementara jarak ke rumah 5 menit. Keputusan paling logis adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "berlari cepat ke rumah", "skor": 5},
+      {"kunci": "B", "teks": "menunggu hujan berhenti tanpa melakukan apa pun", "skor": 0},
+      {"kunci": "C", "teks": "berjalan santai", "skor": 0},
+      {"kunci": "D", "teks": "tetap berdiri di tempat", "skor": 0},
+      {"kunci": "E", "teks": "meminjam payung dari orang asing", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Karena rumah hanya berjarak 5 menit, berlari adalah cara tercepat untuk mengurangi basah kuyup."
+  },
+  {
+    "id": "T1-PU17",
+    "subtes": "PU",
+    "topik": "pengambilan keputusan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Anda memiliki waktu 2 jam untuk mengerjakan 20 soal, tetapi soal nomor 5 sangat sulit dan memakan waktu 30 menit. Keputusan terbaik adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "mengabaikan soal sulit dan mengerjakan yang mudah dulu", "skor": 5},
+      {"kunci": "B", "teks": "menghabiskan seluruh waktu pada soal sulit", "skor": 0},
+      {"kunci": "C", "teks": "menyerah mengerjakan semua soal", "skor": 0},
+      {"kunci": "D", "teks": "tidur sebentar", "skor": 0},
+      {"kunci": "E", "teks": "menebak semua soal", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Mengerjakan soal mudah lebih dulu memaksimalkan skor; soal sulit dapat dikerjakan jika masih ada sisa waktu."
+  },
+  {
+    "id": "T1-PU18",
+    "subtes": "PU",
+    "topik": "pengambilan keputusan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Dua opsi wisata: A lebih murah tetapi jauh; B lebih mahal tetapi dekat. Jika anggaran terbatas dan waktu longgar, pilihan terbaik adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "A karena lebih murah dan waktu longgar", "skor": 5},
+      {"kunci": "B", "teks": "B karena lebih dekat", "skor": 0},
+      {"kunci": "C", "teks": "tidak pergi ke mana pun", "skor": 0},
+      {"kunci": "D", "teks": "B karena lebih mahal", "skor": 0},
+      {"kunci": "E", "teks": "A karena lebih jauh", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Karena anggaran terbatas dan waktu longgar, opsi A yang lebih murah lebih sesuai dengan kendala utama."
+  },
+  {
+    "id": "T1-PU19",
+    "subtes": "PU",
+    "topik": "perbandingan logis",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "A lebih berat daripada B. B lebih berat daripada C. Manakah yang paling berat?",
+    "opsi": [
+      {"kunci": "A", "teks": "A", "skor": 5},
+      {"kunci": "B", "teks": "B", "skor": 0},
+      {"kunci": "C", "teks": "C", "skor": 0},
+      {"kunci": "D", "teks": "B dan C", "skor": 0},
+      {"kunci": "E", "teks": "tidak dapat ditentukan", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Urutan berat: A > B > C, sehingga A paling berat."
+  },
+  {
+    "id": "T1-PU20",
+    "subtes": "PU",
+    "topik": "perbandingan logis",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Harga buku 25% lebih mahal daripada pensil. Harga pensil 20% lebih murah daripada penghapus. Pernyataan yang benar adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "buku lebih mahal daripada penghapus", "skor": 0},
+      {"kunci": "B", "teks": "penghapus lebih mahal daripada buku", "skor": 0},
+      {"kunci": "C", "teks": "buku dan penghapus sama harga", "skor": 5},
+      {"kunci": "D", "teks": "pensil paling mahal", "skor": 0},
+      {"kunci": "E", "teks": "penghapus paling murah", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Misal pensil=100, maka buku=125. Karena pensil 20% lebih murah daripada penghapus, pensil=0,8×penghapus sehingga penghapus=125. Jadi buku=penghapus=125, artinya keduanya sama harga."
+  },
+  {
+    "id": "T1-PU21",
+    "subtes": "PU",
+    "topik": "logika matematika - implikasi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Jika P maka Q adalah benar dan P benar, maka yang pasti benar adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Q", "skor": 5},
+      {"kunci": "B", "teks": "bukan Q", "skor": 0},
+      {"kunci": "C", "teks": "bukan P", "skor": 0},
+      {"kunci": "D", "teks": "P dan bukan Q", "skor": 0},
+      {"kunci": "E", "teks": "tidak dapat ditentukan", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Modus ponens: jika P→Q dan P benar, maka Q pasti benar."
+  },
+  {
+    "id": "T1-PU22",
+    "subtes": "PU",
+    "topik": "penalaran deduktif - validitas argumen",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Sebagian hewan adalah harimau. Semua harimau adalah karnivora. Jadi, ....",
+    "opsi": [
+      {"kunci": "A", "teks": "semua hewan adalah karnivora", "skor": 0},
+      {"kunci": "B", "teks": "sebagian karnivora adalah harimau", "skor": 0},
+      {"kunci": "C", "teks": "sebagian hewan adalah karnivora", "skor": 5},
+      {"kunci": "D", "teks": "semua harimau bukan karnivora", "skor": 0},
+      {"kunci": "E", "teks": "tidak ada simpulan yang benar", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Karena sebagian hewan adalah harimau dan semua harimau karnivora, maka sebagian hewan adalah karnivora."
+  },
+  {
+    "id": "T1-PU23",
+    "subtes": "PU",
+    "topik": "penalaran induktif - silogisme",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Premis 1: Semua mahasiswa semester akhir mengikuti seminar. Premis 2: Beberapa yang mengikuti seminar adalah pekerja paruh waktu. Simpulan yang benar adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Semua pekerja paruh waktu adalah mahasiswa", "skor": 0},
+      {"kunci": "B", "teks": "Beberapa mahasiswa semester akhir adalah pekerja paruh waktu", "skor": 5},
+      {"kunci": "C", "teks": "Semua mahasiswa adalah pekerja paruh waktu", "skor": 0},
+      {"kunci": "D", "teks": "Tidak ada pekerja paruh waktu yang mengikuti seminar", "skor": 0},
+      {"kunci": "E", "teks": "Semua yang mengikuti seminar adalah mahasiswa", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Karena semua mahasiswa akhir mengikuti seminar dan beberapa peserta seminar adalah pekerja paruh waktu, maka ada mahasiswa akhir yang juga pekerja paruh waktu."
+  },
+  {
+    "id": "T1-PU24",
+    "subtes": "PU",
+    "topik": "penalaran induktif - generalisasi",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Dari pengamatan 5 hari, harga cabai selalu naik pada pagi hari. Pernyataan yang paling tepat adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "harga cabai selalu naik pada pagi hari", "skor": 0},
+      {"kunci": "B", "teks": "harga cabai cenderung naik pada pagi hari", "skor": 5},
+      {"kunci": "C", "teks": "harga cabai tidak pernah turun", "skor": 0},
+      {"kunci": "D", "teks": "harga cabai naik setiap malam", "skor": 0},
+      {"kunci": "E", "teks": "harga cabai stabil", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Sampel 5 hari terlalu kecil untuk menyimpulkan \"selalu\"; simpulan \"cenderung\" lebih aman."
+  },
+  {
+    "id": "T1-PU25",
+    "subtes": "PU",
+    "topik": "penalaran induktif - hubungan kausal",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Semakin banyak waktu belajar, semakin tinggi nilai ujian. Hubungan ini adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "korelasi positif", "skor": 5},
+      {"kunci": "B", "teks": "korelasi negatif", "skor": 0},
+      {"kunci": "C", "teks": "tidak ada hubungan", "skor": 0},
+      {"kunci": "D", "teks": "kausalitas pasti", "skor": 0},
+      {"kunci": "E", "teks": "korelasi nol", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Bertambahnya waktu belajar beriringan dengan bertambahnya nilai, menandakan korelasi positif."
+  },
+  {
+    "id": "T1-PU26",
+    "subtes": "PU",
+    "topik": "logika matematika - negasi",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Negasi dari \"Ada siswa yang tidak membawa buku\" adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Semua siswa membawa buku", "skor": 5},
+      {"kunci": "B", "teks": "Beberapa siswa membawa buku", "skor": 0},
+      {"kunci": "C", "teks": "Tidak ada siswa yang membawa buku", "skor": 0},
+      {"kunci": "D", "teks": "Semua siswa tidak membawa buku", "skor": 0},
+      {"kunci": "E", "teks": "Beberapa siswa tidak membawa buku", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Negasi dari \"ada/sebagian P bukan Q\" adalah \"semua P adalah Q\", yaitu semua siswa membawa buku."
+  },
+  {
+    "id": "T1-PU27",
+    "subtes": "PU",
+    "topik": "pengambilan keputusan",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Suhu tubuh tinggi dan dokter menyarankan minum banyak air. Tindakan yang paling logis adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "minum banyak air", "skor": 5},
+      {"kunci": "B", "teks": "minum air sedikit", "skor": 0},
+      {"kunci": "C", "teks": "tidak minum", "skor": 0},
+      {"kunci": "D", "teks": "minum air panas", "skor": 0},
+      {"kunci": "E", "teks": "menghindari air", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Mengikuti saran dokter untuk minum banyak air merupakan tindakan paling logis untuk membantu pemulihan."
+  },
+  {
+    "id": "T1-PU28",
+    "subtes": "PU",
+    "topik": "perbandingan logis",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Umur Anto dua kali umur Beni. Umur Beni tiga kali umur Cici. Jika Cici berumur 4 tahun, umur Anto adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "18 tahun", "skor": 0},
+      {"kunci": "B", "teks": "20 tahun", "skor": 0},
+      {"kunci": "C", "teks": "24 tahun", "skor": 5},
+      {"kunci": "D", "teks": "12 tahun", "skor": 0},
+      {"kunci": "E", "teks": "16 tahun", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Cici=4, Beni=3×4=12, Anto=2×12=24 tahun."
+  },
+  {
+    "id": "T1-PU29",
+    "subtes": "PU",
+    "topik": "logika matematika - implikasi",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Jika Andi makan pedas maka ia minum air. Andi tidak minum air. Maka ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Andi makan pedas", "skor": 0},
+      {"kunci": "B", "teks": "Andi tidak makan pedas", "skor": 5},
+      {"kunci": "C", "teks": "Andi minum air", "skor": 0},
+      {"kunci": "D", "teks": "tidak dapat ditentukan", "skor": 0},
+      {"kunci": "E", "teks": "Andi makan dan minum", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Modus tollens: jika P→Q dan tidak Q, maka tidak P. Karena Andi tidak minum air, ia tidak makan pedas."
+  },
+  {
+    "id": "T1-PU30",
+    "subtes": "PU",
+    "topik": "penalaran deduktif - validitas argumen",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Semua premis sebuah argumen benar, tetapi kesimpulannya salah. Maka argumen itu ....",
+    "opsi": [
+      {"kunci": "A", "teks": "valid", "skor": 0},
+      {"kunci": "B", "teks": "tidak valid", "skor": 5},
+      {"kunci": "C", "teks": "valid dan benar", "skor": 0},
+      {"kunci": "D", "teks": "tidak dapat dinilai", "skor": 0},
+      {"kunci": "E", "teks": "benar", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Jika premis benar tetapi kesimpulan salah, bentuk argumen pasti tidak valid karena validitas menjamin kebenaran kesimpulan bila premis benar."
+  }
+]

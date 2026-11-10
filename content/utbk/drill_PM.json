@@ -1,0 +1,342 @@
+[
+  {
+    "id": "DU-PM01",
+    "subtes": "PM",
+    "topik": "pola bilangan",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Pola bilangan: 2, 5, 8, 11, ...\n\nSuku ke-10 dari pola tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "28", "skor": 0},
+      {"kunci": "B", "teks": "29", "skor": 5},
+      {"kunci": "C", "teks": "30", "skor": 0},
+      {"kunci": "D", "teks": "31", "skor": 0},
+      {"kunci": "E", "teks": "32", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Pola bertambah 3 setiap suku: Un = 2 + (n-1)x3. Suku ke-10 = 2 + 9x3 = 2 + 27 = 29."
+  },
+  {
+    "id": "DU-PM02",
+    "subtes": "PM",
+    "topik": "aljabar",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Jika 3x + 5 = 20, maka nilai x adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "3", "skor": 0},
+      {"kunci": "B", "teks": "4", "skor": 0},
+      {"kunci": "C", "teks": "5", "skor": 5},
+      {"kunci": "D", "teks": "6", "skor": 0},
+      {"kunci": "E", "teks": "7", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "3x + 5 = 20, kurangi 5 di kedua ruas: 3x = 15, lalu bagi 3: x = 5."
+  },
+  {
+    "id": "DU-PM03",
+    "subtes": "PM",
+    "topik": "pemecahan masalah kontekstual",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Sebuah toko menjual 3 buku seharga Rp45.000. Jika Dina membeli 5 buku yang sama, berapa rupiah yang harus ia bayar?",
+    "opsi": [
+      {"kunci": "A", "teks": "Rp65.000", "skor": 0},
+      {"kunci": "B", "teks": "Rp70.000", "skor": 0},
+      {"kunci": "C", "teks": "Rp75.000", "skor": 5},
+      {"kunci": "D", "teks": "Rp80.000", "skor": 0},
+      {"kunci": "E", "teks": "Rp90.000", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Harga satu buku = Rp45.000 : 3 = Rp15.000. Harga 5 buku = 5 x Rp15.000 = Rp75.000."
+  },
+  {
+    "id": "DU-PM04",
+    "subtes": "PM",
+    "topik": "geometri",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Sebuah persegi panjang memiliki panjang 12 cm dan lebar 8 cm. Luas persegi panjang tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "80 cm²", "skor": 0},
+      {"kunci": "B", "teks": "88 cm²", "skor": 0},
+      {"kunci": "C", "teks": "96 cm²", "skor": 5},
+      {"kunci": "D", "teks": "104 cm²", "skor": 0},
+      {"kunci": "E", "teks": "120 cm²", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Luas persegi panjang = panjang x lebar = 12 x 8 = 96 cm²."
+  },
+  {
+    "id": "DU-PM05",
+    "subtes": "PM",
+    "topik": "peluang & statistika",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Nilai ulangan matematika Andi selama 6 kali adalah 7, 8, 6, 9, 8, 7. Rata-rata nilai Andi adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "7,2", "skor": 0},
+      {"kunci": "B", "teks": "7,5", "skor": 5},
+      {"kunci": "C", "teks": "7,6", "skor": 0},
+      {"kunci": "D", "teks": "7,8", "skor": 0},
+      {"kunci": "E", "teks": "8,0", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Jumlah nilai = 7+8+6+9+8+7 = 45. Rata-rata = 45 : 6 = 7,5."
+  },
+  {
+    "id": "DU-PM06",
+    "subtes": "PM",
+    "topik": "logika matematika",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Premis 1: Jika hujan turun, maka jalan basah.\nPremis 2: Hujan turun.\n\nSimpulan yang sah adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Jalan tidak basah", "skor": 0},
+      {"kunci": "B", "teks": "Jalan basah", "skor": 5},
+      {"kunci": "C", "teks": "Mungkin hujan turun", "skor": 0},
+      {"kunci": "D", "teks": "Hujan tidak turun", "skor": 0},
+      {"kunci": "E", "teks": "Jalan kering", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Ini modus ponens: jika p maka q, dan p benar, maka q benar. Karena hujan turun (p), maka jalan basah (q)."
+  },
+  {
+    "id": "DU-PM07",
+    "subtes": "PM",
+    "topik": "representasi",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Tabel berikut menunjukkan jumlah pengunjung perpustakaan sekolah selama 4 hari.\nSenin: 40, Selasa: 50, Rabu: 35, Kamis: 55\n\nRata-rata pengunjung per hari adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "40", "skor": 0},
+      {"kunci": "B", "teks": "42", "skor": 0},
+      {"kunci": "C", "teks": "45", "skor": 5},
+      {"kunci": "D", "teks": "48", "skor": 0},
+      {"kunci": "E", "teks": "50", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Jumlah pengunjung = 40+50+35+55 = 180. Rata-rata = 180 : 4 = 45."
+  },
+  {
+    "id": "DU-PM08",
+    "subtes": "PM",
+    "topik": "penalaran & pembuktian",
+    "kesulitan": "sukar",
+    "hp": 10,
+    "pertanyaan": "Rudi berumur setengah umur ayahnya. Jika sekarang umur Rudi 20 tahun, berapa umur ayah Rudi 10 tahun yang akan datang?",
+    "opsi": [
+      {"kunci": "A", "teks": "45 tahun", "skor": 0},
+      {"kunci": "B", "teks": "50 tahun", "skor": 5},
+      {"kunci": "C", "teks": "55 tahun", "skor": 0},
+      {"kunci": "D", "teks": "60 tahun", "skor": 0},
+      {"kunci": "E", "teks": "65 tahun", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Umur ayah sekarang = 2 x 20 = 40 tahun. Sepuluh tahun lagi umur ayah = 40 + 10 = 50 tahun."
+  },
+  {
+    "id": "DU-PM09",
+    "subtes": "PM",
+    "topik": "aljabar",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Jika a = 4 dan b = 3, maka nilai dari 2a + 3b adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "15", "skor": 0},
+      {"kunci": "B", "teks": "16", "skor": 0},
+      {"kunci": "C", "teks": "17", "skor": 5},
+      {"kunci": "D", "teks": "18", "skor": 0},
+      {"kunci": "E", "teks": "20", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "2a + 3b = 2(4) + 3(3) = 8 + 9 = 17."
+  },
+  {
+    "id": "DU-PM10",
+    "subtes": "PM",
+    "topik": "logika matematika",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Premis 1: Semua siswa kelas IX mengikuti ujian.\nPremis 2: Budi adalah siswa kelas IX.\n\nSimpulan yang sah adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Budi tidak mengikuti ujian", "skor": 0},
+      {"kunci": "B", "teks": "Budi mengikuti ujian", "skor": 5},
+      {"kunci": "C", "teks": "Beberapa siswa tidak mengikuti ujian", "skor": 0},
+      {"kunci": "D", "teks": "Budi bukan siswa", "skor": 0},
+      {"kunci": "E", "teks": "Ujian tidak diadakan", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Dari premis universal (semua siswa IX ikut ujian) dan premis partikular (Budi siswa IX), dapat disimpulkan Budi mengikuti ujian. Ini penalaran silogisme yang sah."
+  },
+  {
+    "id": "DU-PM11",
+    "subtes": "PM",
+    "topik": "pola bilangan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Pola bilangan: 1, 3, 9, 27, ...\n\nSuku ke-6 dari pola tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "81", "skor": 0},
+      {"kunci": "B", "teks": "162", "skor": 0},
+      {"kunci": "C", "teks": "216", "skor": 0},
+      {"kunci": "D", "teks": "243", "skor": 5},
+      {"kunci": "E", "teks": "729", "skor": 0}
+    ],
+    "kunci_jawaban": "D",
+    "pembahasan": "Pola dikalikan 3 setiap suku: 1, 3, 9, 27, 81, 243. Suku ke-6 = 243."
+  },
+  {
+    "id": "DU-PM12",
+    "subtes": "PM",
+    "topik": "pemecahan masalah kontekstual",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Sebuah mobil menempuh jarak 180 km dalam waktu 3 jam. Kecepatan rata-rata mobil tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "40 km/jam", "skor": 0},
+      {"kunci": "B", "teks": "50 km/jam", "skor": 0},
+      {"kunci": "C", "teks": "60 km/jam", "skor": 5},
+      {"kunci": "D", "teks": "70 km/jam", "skor": 0},
+      {"kunci": "E", "teks": "80 km/jam", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Kecepatan = jarak : waktu = 180 : 3 = 60 km/jam."
+  },
+  {
+    "id": "DU-PM13",
+    "subtes": "PM",
+    "topik": "geometri",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Sebuah segitiga memiliki alas 10 cm dan tinggi 12 cm. Luas segitiga tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "50 cm²", "skor": 0},
+      {"kunci": "B", "teks": "60 cm²", "skor": 5},
+      {"kunci": "C", "teks": "70 cm²", "skor": 0},
+      {"kunci": "D", "teks": "100 cm²", "skor": 0},
+      {"kunci": "E", "teks": "120 cm²", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Luas segitiga = 1/2 x alas x tinggi = 1/2 x 10 x 12 = 60 cm²."
+  },
+  {
+    "id": "DU-PM14",
+    "subtes": "PM",
+    "topik": "peluang & statistika",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Sebuah dadu dilempar satu kali. Peluang munculnya mata dadu bilangan prima adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "1/6", "skor": 0},
+      {"kunci": "B", "teks": "1/3", "skor": 0},
+      {"kunci": "C", "teks": "1/2", "skor": 5},
+      {"kunci": "D", "teks": "2/3", "skor": 0},
+      {"kunci": "E", "teks": "5/6", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Mata dadu prima: 2, 3, 5 (3 kemungkinan). Peluang = 3/6 = 1/2."
+  },
+  {
+    "id": "DU-PM15",
+    "subtes": "PM",
+    "topik": "penalaran & pembuktian",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Arya memiliki 5 lembar uang Rp50.000. Ia membeli buku seharga Rp120.000. Sisa uang Arya adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Rp100.000", "skor": 0},
+      {"kunci": "B", "teks": "Rp110.000", "skor": 0},
+      {"kunci": "C", "teks": "Rp120.000", "skor": 0},
+      {"kunci": "D", "teks": "Rp130.000", "skor": 5},
+      {"kunci": "E", "teks": "Rp150.000", "skor": 0}
+    ],
+    "kunci_jawaban": "D",
+    "pembahasan": "Uang Arya = 5 x Rp50.000 = Rp250.000. Sisa = Rp250.000 - Rp120.000 = Rp130.000."
+  },
+  {
+    "id": "DU-PM16",
+    "subtes": "PM",
+    "topik": "representasi",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Grafik batang menunjukkan penjualan kue: Senin 20, Selasa 30, Rabu 40, Kamis 30, Jumat 50.\n\nTotal kue yang terjual selama lima hari adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "150", "skor": 0},
+      {"kunci": "B", "teks": "160", "skor": 0},
+      {"kunci": "C", "teks": "170", "skor": 5},
+      {"kunci": "D", "teks": "180", "skor": 0},
+      {"kunci": "E", "teks": "190", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Total = 20+30+40+30+50 = 170 kue."
+  },
+  {
+    "id": "DU-PM17",
+    "subtes": "PM",
+    "topik": "aljabar",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Jika x + 7 = 15, maka nilai 2x adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "14", "skor": 0},
+      {"kunci": "B", "teks": "16", "skor": 5},
+      {"kunci": "C", "teks": "18", "skor": 0},
+      {"kunci": "D", "teks": "20", "skor": 0},
+      {"kunci": "E", "teks": "22", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "x + 7 = 15, maka x = 8. Nilai 2x = 2 x 8 = 16."
+  },
+  {
+    "id": "DU-PM18",
+    "subtes": "PM",
+    "topik": "logika matematika",
+    "kesulitan": "sukar",
+    "hp": 10,
+    "pertanyaan": "Premis 1: Jika cuaca cerah, maka Rina bersepeda.\nPremis 2: Rina tidak bersepeda.\n\nSimpulan yang sah adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Cuaca cerah", "skor": 0},
+      {"kunci": "B", "teks": "Cuaca tidak cerah", "skor": 5},
+      {"kunci": "C", "teks": "Rina bersepeda", "skor": 0},
+      {"kunci": "D", "teks": "Mungkin hujan turun", "skor": 0},
+      {"kunci": "E", "teks": "Cuaca mendung", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Ini modus tollens: jika p maka q, dan tidak q, maka tidak p. Karena Rina tidak bersepeda (tidak q), maka cuaca tidak cerah (tidak p)."
+  },
+  {
+    "id": "DU-PM19",
+    "subtes": "PM",
+    "topik": "pola bilangan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Pola bilangan: 2, 6, 12, 20, 30, ...\n\nSuku berikutnya dari pola tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "40", "skor": 0},
+      {"kunci": "B", "teks": "42", "skor": 5},
+      {"kunci": "C", "teks": "44", "skor": 0},
+      {"kunci": "D", "teks": "48", "skor": 0},
+      {"kunci": "E", "teks": "50", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Selisih bertambah 2 setiap kali: +4, +6, +8, +10. Selisih berikutnya +12, sehingga suku berikutnya = 30 + 12 = 42."
+  },
+  {
+    "id": "DU-PM20",
+    "subtes": "PM",
+    "topik": "pemecahan masalah kontekstual",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Di sebuah kelas terdapat 40 siswa. Jika 15 siswa menyukai matematika, 10 siswa menyukai fisika, dan 5 siswa menyukai keduanya, berapa siswa yang tidak menyukai keduanya?",
+    "opsi": [
+      {"kunci": "A", "teks": "15", "skor": 0},
+      {"kunci": "B", "teks": "20", "skor": 5},
+      {"kunci": "C", "teks": "25", "skor": 0},
+      {"kunci": "D", "teks": "30", "skor": 0},
+      {"kunci": "E", "teks": "35", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Siswa yang menyukai salah satu atau keduanya = 15 + 10 - 5 = 20. Siswa yang tidak menyukai keduanya = 40 - 20 = 20."
+  }
+]
