@@ -7,7 +7,7 @@ import { TRACK_META, isLive } from "@/lib/tracks";
 export const metadata: Metadata = {
   title: "Pilih Duniamu — Hub Dunia",
   description:
-    "Satu akun, satu karakter, banyak dunia belajar. Pilih dunia belajarmu: CPNS, Bahasa Inggris, dan lainnya — semuanya dalam satu perjalanan.",
+    "Satu akun, satu karakter, banyak dunia belajar. Jelajahi dunia CPNS & UTBK-SNBT yang sudah hadir, dan Bahasa Inggris yang segera hadir.",
   alternates: { canonical: `${SITE_URL}/dunia` },
   openGraph: {
     title: "Pilih Duniamu",

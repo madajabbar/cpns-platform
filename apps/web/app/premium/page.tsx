@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import PremiumPage from "../../components/PremiumPage";
-import { PRODUCT_NAME } from "../../lib/brand";
+import { SITE_URL } from "../../lib/seo";
 
 export const metadata: Metadata = {
-  title: `Premium · ${PRODUCT_NAME}`,
+  title: "Premium",
   description:
-    "Buka latihan penuh menuju NIP: try out tambahan, drill tanpa batas, dan pembahasan lengkap. Aku SANG CPNS.",
+    "Premium membuka try out tambahan, drill tanpa batas, dan pembahasan lengkap untuk dunia CPNS & UTBK — bebas iklan.",
+  alternates: { canonical: `${SITE_URL}/premium` },
 };
 
 export default function Page() {
