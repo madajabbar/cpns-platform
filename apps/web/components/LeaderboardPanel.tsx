@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { getSession } from "../lib/auth";
 import { loadProgress, saveProgress } from "../lib/progress";
 import { lbList, lbMine, lbSetVisible } from "../lib/leaderboard";
+import { DEFAULT_TRACK } from "../lib/tracks";
 import { putProgressRemote } from "../lib/sync";
 
 const C = {
@@ -32,7 +33,7 @@ export default function LeaderboardPanel() {
 
   async function refreshBoard() {
     try {
-      const data = await lbList(50);
+      const data = await lbList(DEFAULT_TRACK, 50);
       setRows(data);
       setError("");
     } catch {

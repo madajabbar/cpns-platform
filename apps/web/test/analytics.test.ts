@@ -22,6 +22,7 @@ function mkResult(
 ): BattleResult {
   return {
     mode: "drill",
+    track: "cpns",
     questions: [],
     answered: answered.map((a) => ({
       q: q(a.id, a.subtes, a.topik),

@@ -145,7 +145,8 @@ export async function syncAfterLogin(): Promise<SyncReport> {
         report.progressSource = "local";
       } else {
         saveProgress(winner, track);
-        report.progressSource = "server";
+        // lokal lebih signifikan (migrasi naik) — jangan ditimpa 'server'
+        if (report.progressSource !== "local") report.progressSource = "server";
       }
     }
   }
