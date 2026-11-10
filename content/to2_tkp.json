@@ -1,0 +1,137 @@
+[
+{
+"id":"TO2-TKP01","subtes":"TKP","topik":"pelayanan publik","kesulitan":"mudah","hp":10,"pertanyaan":"Warga datang tepat saat jam istirahat dan memerlukan layanan segera. Sikap Anda...","opsi":[{"kunci":"A","teks":"Menyuruhnya menunggu sampai istirahat selesai","skor":2},{"kunci":"B","teks":"Melayani dengan cepat karena bersifat mendesak","skor":5},{"kunci":"C","teks":"Menolak melayani karena di luar jam kerja","skor":1},{"kunci":"D","teks":"Melayani sambil kurang ramah","skor":3},{"kunci":"E","teks":"Melayani setelah menyelesaikan urusan pribadi","skor":4}],"kunci_jawaban":"B","pembahasan":"Melayani keperluan mendesak dengan cepat adalah bentuk pelayanan prima."
+},
+{
+"id":"TO2-TKP02","subtes":"TKP","topik":"pelayanan publik","kesulitan":"mudah","hp":10,"pertanyaan":"Seorang warga lanjut usia kesulitan mengisi formulir. Sikap Anda...","opsi":[{"kunci":"A","teks":"Menyuruhnya mengisi sendiri","skor":1},{"kunci":"B","teks":"Membantu mengisi dengan sabar","skor":5},{"kunci":"C","teks":"Menyuruh keluarga yang menemani","skor":3},{"kunci":"D","teks":"Memberi contoh cara mengisi","skor":4},{"kunci":"E","teks":"Mengabaikan karena bukan tugas Anda","skor":2}],"kunci_jawaban":"B","pembahasan":"Membantu dengan sabar meringankan beban warga lanjut usia."
+},
+{
+"id":"TO2-TKP03","subtes":"TKP","topik":"pelayanan publik","kesulitan":"sedang","hp":20,"pertanyaan":"Anda tidak mengetahui jawaban atas pertanyaan warga. Sikap Anda...","opsi":[{"kunci":"A","teks":"Berpura-pura tahu","skor":1},{"kunci":"B","teks":"Jujur tidak tahu dan menghubungkan ke pihak yang berwenang","skor":5},{"kunci":"C","teks":"Menyuruh warga mencari sendiri","skor":2},{"kunci":"D","teks":"Memberi jawaban yang mengira-ngira","skor":3},{"kunci":"E","teks":"Menjawab dengan tidak pasti","skor":4}],"kunci_jawaban":"B","pembahasan":"Kejujuran dan meneruskan ke pihak berwenang menjaga kualitas pelayanan."
+},
+{
+"id":"TO2-TKP04","subtes":"TKP","topik":"pelayanan publik","kesulitan":"sedang","hp":20,"pertanyaan":"Warga membandingkan pelayanan Anda dengan instansi lain. Sikap Anda...","opsi":[{"kunci":"A","teks":"Membela diri dengan panas","skor":2},{"kunci":"B","teks":"Menjadikan masukan sebagai bahan perbaikan","skor":5},{"kunci":"C","teks":"Mengabaikan masukan","skor":1},{"kunci":"D","teks":"Menjelaskan perbedaan secara tenang","skor":4},{"kunci":"E","teks":"Menolak membandingkan","skor":3}],"kunci_jawaban":"B","pembahasan":"Menerima masukan untuk perbaikan mencerminkan pelayanan yang terus berkembang."
+},
+{
+"id":"TO2-TKP05","subtes":"TKP","topik":"pelayanan publik","kesulitan":"mudah","hp":10,"pertanyaan":"Warga memberi ucapan terima kasih setelah dilayani. Sikap Anda...","opsi":[{"kunci":"A","teks":"Mengabaikannya","skor":1},{"kunci":"B","teks":"Menerima dengan ramah dan senang hati","skor":5},{"kunci":"C","teks":"Kikuk menerima ucapan","skor":3},{"kunci":"D","teks":"Menjawab singkat lalu melanjutkan kerja","skor":4},{"kunci":"E","teks":"Menganggapnya biasa saja","skor":2}],"kunci_jawaban":"B","pembahasan":"Menerima ucapan terima kasih dengan ramah mempererat hubungan baik."
+},
+{
+"id":"TO2-TKP06","subtes":"TKP","topik":"pelayanan publik","kesulitan":"sedang","hp":20,"pertanyaan":"Warga marah karena persyaratannya belum lengkap. Sikap Anda...","opsi":[{"kunci":"A","teks":"Membalas kemarahannya","skor":1},{"kunci":"B","teks":"Menjelaskan persyaratan dengan tenang","skor":5},{"kunci":"C","teks":"Meminta ia datang lagi nanti","skor":3},{"kunci":"D","teks":"Menyalahkan sistem","skor":2},{"kunci":"E","teks":"Menjelaskan setelah ia tenang","skor":4}],"kunci_jawaban":"B","pembahasan":"Menjelaskan persyaratan dengan tenang membantu warga memahami ketentuan."
+},
+{
+"id":"TO2-TKP07","subtes":"TKP","topik":"pelayanan publik","kesulitan":"mudah","hp":10,"pertanyaan":"Anda melihat loket lain mengantre panjang sedangkan loket Anda kosong. Sikap Anda...","opsi":[{"kunci":"A","teks":"Diam saja","skor":2},{"kunci":"B","teks":"Menawarkan warga mengantre di loket Anda","skor":5},{"kunci":"C","teks":"Menyuruh rekan mempercepat","skor":4},{"kunci":"D","teks":"Menutup loket Anda","skor":1},{"kunci":"E","teks":"Menunggu instruksi","skor":3}],"kunci_jawaban":"B","pembahasan":"Menawarkan bantuan mempercepat pelayanan dan mengurangi antrean."
+},
+{
+"id":"TO2-TKP08","subtes":"TKP","topik":"pelayanan publik","kesulitan":"sedang","hp":20,"pertanyaan":"Terdapat kesalahan administrasi pada berkas warga yang bukan kesalahan Anda. Sikap Anda...","opsi":[{"kunci":"A","teks":"Menyalahkan warga","skor":1},{"kunci":"B","teks":"Membantu memperbaiki dengan ramah","skor":5},{"kunci":"C","teks":"Menyuruh warga mengurus sendiri","skor":2},{"kunci":"D","teks":"Menjelaskan kesalahannya lalu berhenti","skor":3},{"kunci":"E","teks":"Memberi tahu prosedur perbaikan","skor":4}],"kunci_jawaban":"B","pembahasan":"Membantu memperbaiki berkas adalah kepedulian terhadap pelayanan."
+},
+{
+"id":"TO2-TKP09","subtes":"TKP","topik":"jejaring kerja","kesulitan":"mudah","hp":10,"pertanyaan":"Rekan baru tampak canggung dengan lingkungan kerja. Sikap Anda...","opsi":[{"kunci":"A","teks":"Mendiamkannya","skor":1},{"kunci":"B","teks":"Mengajaknya berkenalan dengan tim","skor":5},{"kunci":"C","teks":"Menunggu ia aktif duluan","skor":3},{"kunci":"D","teks":"Menyapanya saat diperlukan saja","skor":2},{"kunci":"E","teks":"Memperkenalkan secara singkat","skor":4}],"kunci_jawaban":"B","pembahasan":"Mengajak berkenalan membantu anggota baru beradaptasi."
+},
+{
+"id":"TO2-TKP10","subtes":"TKP","topik":"jejaring kerja","kesulitan":"sedang","hp":20,"pertanyaan":"Sebuah tugas membutuhkan keahlian yang tidak Anda kuasai. Sikap Anda...","opsi":[{"kunci":"A","teks":"Mengerjakannya sendiri walau hasil kurang baik","skor":2},{"kunci":"B","teks":"Berkoordinasi dengan rekan yang ahli","skor":5},{"kunci":"C","teks":"Menolak tugas tersebut","skor":1},{"kunci":"D","teks":"Mengerjakan setengah-setengah","skor":3},{"kunci":"E","teks":"Meminta bantuan hanya saat terdesak","skor":4}],"kunci_jawaban":"B","pembahasan":"Berkoordinasi dengan ahlinya menghasilkan kerja yang baik dan membangun jejaring."
+},
+{
+"id":"TO2-TKP11","subtes":"TKP","topik":"jejaring kerja","kesulitan":"mudah","hp":10,"pertanyaan":"Anda melihat rekan salah dalam melayani warga. Sikap Anda...","opsi":[{"kunci":"A","teks":"Membiarkannya","skor":2},{"kunci":"B","teks":"Membantu meluruskan dengan santun","skor":5},{"kunci":"C","teks":"Mengorek di depan warga","skor":1},{"kunci":"D","teks":"Melapor atasan tanpa memberitahu","skor":3},{"kunci":"E","teks":"Memberi tahu setelah warga pergi","skor":4}],"kunci_jawaban":"B","pembahasan":"Meluruskan dengan santun menjaga kualitas layanan dan hubungan rekan."
+},
+{
+"id":"TO2-TKP12","subtes":"TKP","topik":"jejaring kerja","kesulitan":"sedang","hp":20,"pertanyaan":"Tim Anda dihadapkan pada tenggat yang sangat ketat. Sikap Anda...","opsi":[{"kunci":"A","teks":"Bekerja sendiri sebisanya","skor":2},{"kunci":"B","teks":"Membagi tugas secara adil dan berkolaborasi","skor":5},{"kunci":"C","teks":"Menyerah karena sempitnya waktu","skor":1},{"kunci":"D","teks":"Mengajak lembur tanpa pembagian","skor":3},{"kunci":"E","teks":"Bekerja ekstra di akhir","skor":4}],"kunci_jawaban":"B","pembahasan":"Pembagian tugas yang adil dan kolaborasi adalah kunci menuntaskan tenggat."
+},
+{
+"id":"TO2-TKP13","subtes":"TKP","topik":"jejaring kerja","kesulitan":"mudah","hp":10,"pertanyaan":"Rekan meminta pendapat Anda tentang rencana kerjanya. Sikap Anda...","opsi":[{"kunci":"A","teks":"Memberi pendapat asal-asalan","skor":1},{"kunci":"B","teks":"Memberi masukan yang jujur dan membangun","skor":5},{"kunci":"C","teks":"Menyetujui semua usulannya","skor":2},{"kunci":"D","teks":"Mengomentari tanpa solusi","skor":3},{"kunci":"E","teks":"Memberi masukan setelah diminta berulang kali","skor":4}],"kunci_jawaban":"B","pembahasan":"Masukan jujur dan membangun membantu rekan memperbaiki rencana."
+},
+{
+"id":"TO2-TKP14","subtes":"TKP","topik":"jejaring kerja","kesulitan":"sedang","hp":20,"pertanyaan":"Terjadi salah paham antara Anda dan rekan. Sikap Anda...","opsi":[{"kunci":"A","teks":"Menghindari rekan tersebut","skor":1},{"kunci":"B","teks":"Membicarakannya secara terbuka dan santun","skor":5},{"kunci":"C","teks":"Membiarkan sampai berlalu","skor":2},{"kunci":"D","teks":"Menunggu rekan minta maaf","skor":3},{"kunci":"E","teks":"Membicarakannya lewat pihak ketiga","skor":4}],"kunci_jawaban":"B","pembahasan":"Komunikasi terbuka menyelesaikan salah paham secara sehat."
+},
+{
+"id":"TO2-TKP15","subtes":"TKP","topik":"jejaring kerja","kesulitan":"mudah","hp":10,"pertanyaan":"Anda mendapat penghargaan atas kerja tim. Sikap Anda...","opsi":[{"kunci":"A","teks":"Menerima sendirian","skor":1},{"kunci":"B","teks":"Mengakui kontribusi seluruh tim","skor":5},{"kunci":"C","teks":"Menonjolkan peran sendiri","skor":2},{"kunci":"D","teks":"Mengucapkan terima kasih pada yang hadir","skor":4},{"kunci":"E","teks":"Merasa pantas menerimanya","skor":3}],"kunci_jawaban":"B","pembahasan":"Mengakui kontribusi tim mencerminkan jiwa kerja sama."
+},
+{
+"id":"TO2-TKP16","subtes":"TKP","topik":"sosial budaya","kesulitan":"mudah","hp":10,"pertanyaan":"Di lingkungan kerja terdapat budaya yang berbeda dengan Anda. Sikap Anda...","opsi":[{"kunci":"A","teks":"Menolak budaya tersebut","skor":1},{"kunci":"B","teks":"Menghormati dan menyesuaikan diri","skor":5},{"kunci":"C","teks":"Mengabaikannya","skor":2},{"kunci":"D","teks":"Menyesuaikan saat resmi saja","skor":4},{"kunci":"E","teks":"Menilai budaya itu aneh","skor":3}],"kunci_jawaban":"B","pembahasan":"Menghormati dan menyesuaikan diri menjaga kerukunan."
+},
+{
+"id":"TO2-TKP17","subtes":"TKP","topik":"sosial budaya","kesulitan":"sedang","hp":20,"pertanyaan":"Rekan mengajak diskusi tentang topik sensitif. Sikap Anda...","opsi":[{"kunci":"A","teks":"Memancing perdebatan","skor":1},{"kunci":"B","teks":"Mengarahkan pada hal yang netral dan menyatukan","skor":5},{"kunci":"C","teks":"Menghindari topik tersebut","skor":2},{"kunci":"D","teks":"Menyampaikan pandangan dengan santun","skor":4},{"kunci":"E","teks":"Diam tidak berpendapat","skor":3}],"kunci_jawaban":"B","pembahasan":"Mengarahkan pada hal yang menyatukan mencegah perpecahan."
+},
+{
+"id":"TO2-TKP18","subtes":"TKP","topik":"sosial budaya","kesulitan":"mudah","hp":10,"pertanyaan":"Anda diundang makan bersama rekan yang berbeda latar belakang. Sikap Anda...","opsi":[{"kunci":"A","teks":"Menolak karena berbeda budaya","skor":1},{"kunci":"B","teks":"Menghadiri dan menghargai","skor":5},{"kunci":"C","teks":"Menghadiri singkat lalu pamit","skor":3},{"kunci":"D","teks":"Menghadiri asal diundang","skor":4},{"kunci":"E","teks":"Menganggapnya tidak penting","skor":2}],"kunci_jawaban":"B","pembahasan":"Menghadiri dan menghargai mempererat hubungan lintas budaya."
+},
+{
+"id":"TO2-TKP19","subtes":"TKP","topik":"sosial budaya","kesulitan":"sedang","hp":20,"pertanyaan":"Anda melihat anggota komunitas mengejek budaya kelompok lain. Sikap Anda...","opsi":[{"kunci":"A","teks":"Ikut menertawakan","skor":1},{"kunci":"B","teks":"Meluruskan bahwa ejekan tidak perlu","skor":5},{"kunci":"C","teks":"Diam agar tidak menonjol","skor":2},{"kunci":"D","teks":"Berpindah tempat","skor":3},{"kunci":"E","teks":"Meluruskan dengan nada tegas","skor":4}],"kunci_jawaban":"B","pembahasan":"Meluruskan ejekan menjaga kerukunan lintas budaya."
+},
+{
+"id":"TO2-TKP20","subtes":"TKP","topik":"sosial budaya","kesulitan":"sedang","hp":20,"pertanyaan":"Terdapat perbedaan pendapat soal tradisi di kantor. Sikap Anda...","opsi":[{"kunci":"A","teks":"Memaksakan pendapat Anda","skor":1},{"kunci":"B","teks":"Mencari titik temu yang menghormati semua","skor":5},{"kunci":"C","teks":"Menarik diri dari diskusi","skor":2},{"kunci":"D","teks":"Mengikuti mayoritas saja","skor":3},{"kunci":"E","teks":"Memberi usulan tanpa memaksakan","skor":4}],"kunci_jawaban":"B","pembahasan":"Mencari titik temu menghormati keberagaman."
+},
+{
+"id":"TO2-TKP21","subtes":"TKP","topik":"sosial budaya","kesulitan":"mudah","hp":10,"pertanyaan":"Rekan meminta bantuan Anda dalam kegiatan sosial. Sikap Anda...","opsi":[{"kunci":"A","teks":"Menolak karena sibuk","skor":1},{"kunci":"B","teks":"Membantu sesuai kemampuan","skor":5},{"kunci":"C","teks":"Menyumbang tanpa datang","skor":3},{"kunci":"D","teks":"Membantu setelah tugas utama selesai","skor":4},{"kunci":"E","teks":"Menunggu diminta lagi","skor":2}],"kunci_jawaban":"B","pembahasan":"Membantu kegiatan sosial mencerminkan kepedulian bermasyarakat."
+},
+{
+"id":"TO2-TKP22","subtes":"TKP","topik":"sosial budaya","kesulitan":"sedang","hp":20,"pertanyaan":"Anda mendapat penempatan di wilayah dengan bahasa daerah berbeda. Sikap Anda...","opsi":[{"kunci":"A","teks":"Menolak mempelajarinya","skor":1},{"kunci":"B","teks":"Belajar beberapa istilah untuk memudahkan komunikasi","skor":5},{"kunci":"C","teks":"Berbicara dengan bahasa sendiri saja","skor":2},{"kunci":"D","teks":"Meminta penerjemah selalu","skor":3},{"kunci":"E","teks":"Belajar hanya saat diperlukan","skor":4}],"kunci_jawaban":"B","pembahasan":"Belajar bahasa setempat memudahkan komunikasi dan menghargai budaya."
+},
+{
+"id":"TO2-TKP23","subtes":"TKP","topik":"teknologi informasi dan komunikasi","kesulitan":"mudah","hp":10,"pertanyaan":"Anda menerima email yang meminta kata sandi. Sikap Anda...","opsi":[{"kunci":"A","teks":"Memberikan karena terlihat resmi","skor":1},{"kunci":"B","teks":"Mencurigainya dan tidak memberikan","skor":5},{"kunci":"C","teks":"Memberikan sebagian","skor":2},{"kunci":"D","teks":"Membalas dengan pertanyaan","skor":3},{"kunci":"E","teks":"Memberikan lalu mengubah kata sandi","skor":4}],"kunci_jawaban":"B","pembahasan":"Permintaan kata sandi adalah ciri khas penipuan; jangan pernah diberikan."
+},
+{
+"id":"TO2-TKP24","subtes":"TKP","topik":"teknologi informasi dan komunikasi","kesulitan":"mudah","hp":10,"pertanyaan":"Anda akan mengirim dokumen rahasia melalui surel. Sikap Anda...","opsi":[{"kunci":"A","teks":"Mengirim tanpa perlindungan","skor":1},{"kunci":"B","teks":"Mengirim dengan pengamanan yang tepat","skor":5},{"kunci":"C","teks":"Mengirim ke alamat yang keliru","skor":2},{"kunci":"D","teks":"Mengirim dengan pengamanan seadanya","skor":3},{"kunci":"E","teks":"Mengirim lalu memastikan penerima","skor":4}],"kunci_jawaban":"B","pembahasan":"Pengamanan yang tepat melindungi dokumen rahasia dari kebocoran."
+},
+{
+"id":"TO2-TKP25","subtes":"TKP","topik":"teknologi informasi dan komunikasi","kesulitan":"sedang","hp":20,"pertanyaan":"Anda menemukan file mencurigakan dari media penyimpanan. Sikap Anda...","opsi":[{"kunci":"A","teks":"Membukanya begitu saja","skor":1},{"kunci":"B","teks":"Memindai dengan antivirus sebelum membuka","skor":5},{"kunci":"C","teks":"Menyimpannya tanpa membuka","skor":3},{"kunci":"D","teks":"Membuangnya","skor":2},{"kunci":"E","teks":"Menanyakan ke rekan dulu","skor":4}],"kunci_jawaban":"B","pembahasan":"Memindai dengan antivirus mencegah penyebaran malware."
+},
+{
+"id":"TO2-TKP26","subtes":"TKP","topik":"teknologi informasi dan komunikasi","kesulitan":"mudah","hp":10,"pertanyaan":"Anda perlu mengirim dokumen cepat ke rekan. Cara terbaik...","opsi":[{"kunci":"A","teks":"Mengirim lewat media sosial terbuka","skor":1},{"kunci":"B","teks":"Mengirim melalui jalur resmi yang aman","skor":5},{"kunci":"C","teks":"Mengirim lewat surel pribadi","skor":3},{"kunci":"D","teks":"Meninggalkan di meja","skor":2},{"kunci":"E","teks":"Mengirim lewat surel tanpa lampiran terkunci","skor":4}],"kunci_jawaban":"B","pembahasan":"Jalur resmi yang aman menjaga kerahasiaan dokumen."
+},
+{
+"id":"TO2-TKP27","subtes":"TKP","topik":"teknologi informasi dan komunikasi","kesulitan":"sedang","hp":20,"pertanyaan":"Sistem kantor Anda mengalami gangguan saat Anda butuh data penting. Sikap Anda...","opsi":[{"kunci":"A","teks":"Panik dan menyerah","skor":1},{"kunci":"B","teks":"Menggunakan cadangan dan melapor ke bagian TI","skor":5},{"kunci":"C","teks":"Menunggu sampai pulih","skor":2},{"kunci":"D","teks":"Merestart sendiri tanpa koordinasi","skor":3},{"kunci":"E","teks":"Mencari jalan keluar sendiri","skor":4}],"kunci_jawaban":"B","pembahasan":"Memanfaatkan cadangan dan melapor ke TI adalah penanganan gangguan yang tepat."
+},
+{
+"id":"TO2-TKP28","subtes":"TKP","topik":"teknologi informasi dan komunikasi","kesulitan":"sedang","hp":20,"pertanyaan":"Anda menerima permintaan percakapan dari orang tak dikenal yang menyebut data Anda. Sikap Anda...","opsi":[{"kunci":"A","teks":"Terus berbincang","skor":1},{"kunci":"B","teks":"Tidak memberi data dan memutus komunikasi","skor":5},{"kunci":"C","teks":"Memberi data sebagian","skor":2},{"kunci":"D","teks":"Bertanya-tanya tapi tetap merespons","skor":3},{"kunci":"E","teks":"Menutup telepon","skor":4}],"kunci_jawaban":"B","pembahasan":"Tidak memberi data dan memutus komunikasi adalah antisipasi penipuan."
+},
+{
+"id":"TO2-TKP29","subtes":"TKP","topik":"teknologi informasi dan komunikasi","kesulitan":"mudah","hp":10,"pertanyaan":"Anda melihat orang asing mirip menyebabkan akses ke ruang server. Sikap Anda...","opsi":[{"kunci":"A","teks":"Mengabaikannya","skor":1},{"kunci":"B","teks":"Menegur dan melapor ke petugas keamanan","skor":5},{"kunci":"C","teks":"Menghampiri dan menanyai","skor":4},{"kunci":"D","teks":"Mengambil fotonya","skor":2},{"kunci":"E","teks":"Menunggu orang lain bereaksi","skor":3}],"kunci_jawaban":"B","pembahasan":"Menegur dan melapor menjaga keamanan fisik sistem informasi."
+},
+{
+"id":"TO2-TKP30","subtes":"TKP","topik":"profesionalisme","kesulitan":"mudah","hp":10,"pertanyaan":"Atasan memberi tugas di luar uraian jabatan Anda. Sikap Anda...","opsi":[{"kunci":"A","teks":"Menolak keras","skor":1},{"kunci":"B","teks":"Menerima dengan cepat bila memang dimungkinkan","skor":5},{"kunci":"C","teks":"Menerima dengan setengah hati","skor":2},{"kunci":"D","teks":"Menerima bila ada imbalan","skor":3},{"kunci":"E","teks":"Menerima setelah diminta berulang kali","skor":4}],"kunci_jawaban":"B","pembahasan":"Menerima tugas tambahan menunjukkan profesionalisme."
+},
+{
+"id":"TO2-TKP31","subtes":"TKP","topik":"profesionalisme","kesulitan":"sedang","hp":20,"pertanyaan":"Anda membuat kesalahan dalam pekerjaan. Sikap Anda...","opsi":[{"kunci":"A","teks":"Menyembunyikannya","skor":1},{"kunci":"B","teks":"Mengakui dan segera memperbaiki","skor":5},{"kunci":"C","teks":"Menyalahkan orang lain","skor":2},{"kunci":"D","teks":"Mengakui setelah ketahuan","skor":3},{"kunci":"E","teks":"Mengakui dan minta maaf","skor":4}],"kunci_jawaban":"B","pembahasan":"Mengakui dan memperbaiki kesalahan adalah sikap profesional."
+},
+{
+"id":"TO2-TKP32","subtes":"TKP","topik":"profesionalisme","kesulitan":"mudah","hp":10,"pertanyaan":"Anda berada di kantor dan menerima panggilan pribadi yang mendesak. Sikap Anda...","opsi":[{"kunci":"A","teks":"Mengangkatnya lama","skor":1},{"kunci":"B","teks":"Menjawab singkat lalu kembali bekerja","skor":5},{"kunci":"C","teks":"Mengangkatnya sambil bekerja","skor":3},{"kunci":"D","teks":"Mengabaikannya","skor":2},{"kunci":"E","teks":"Menjawab setelah tugas selesai","skor":4}],"kunci_jawaban":"B","pembahasan":"Menjawab singkat lalu kembali bekerja menjaga fokus dan profesionalisme."
+},
+{
+"id":"TO2-TKP33","subtes":"TKP","topik":"profesionalisme","kesulitan":"sedang","hp":20,"pertanyaan":"Atasan meminta pendapat Anda yang berbeda dengan pendapatnya. Sikap Anda...","opsi":[{"kunci":"A","teks":"Menyetujui saja","skor":1},{"kunci":"B","teks":"Menyampaikan pendapat dengan santun dan data","skor":5},{"kunci":"C","teks":"Diam","skor":2},{"kunci":"D","teks":"Menolak pendapat atasan","skor":3},{"kunci":"E","teks":"Menyampaikan namun ragu","skor":4}],"kunci_jawaban":"B","pembahasan":"Menyampaikan pendapat dengan santun dan data adalah sikap profesional."
+},
+{
+"id":"TO2-TKP34","subtes":"TKP","topik":"profesionalisme","kesulitan":"mudah","hp":10,"pertanyaan":"Anda diminta menjaga kerahasiaan data organisasi. Sikap Anda...","opsi":[{"kunci":"A","teks":"Membagikannya ke kerabat","skor":1},{"kunci":"B","teks":"Menjaganya sesuai aturan","skor":5},{"kunci":"C","teks":"Menyimpannya asal-asalan","skor":2},{"kunci":"D","teks":"Membagikan hanya ke rekan akrab","skor":3},{"kunci":"E","teks":"Menjaganya namun kadang ceroboh","skor":4}],"kunci_jawaban":"B","pembahasan":"Menjaga kerahasiaan data sesuai aturan adalah profesionalisme."
+},
+{
+"id":"TO2-TKP35","subtes":"TKP","topik":"profesionalisme","kesulitan":"sedang","hp":20,"pertanyaan":"Anda menemukan cara yang lebih efisien, tetapi perubahan tidak diterima sebagian rekan. Sikap Anda...","opsi":[{"kunci":"A","teks":"Memaksakan penerapannya","skor":1},{"kunci":"B","teks":"Menjelaskan manfaatnya dan mengajak mencoba","skor":5},{"kunci":"C","teks":"Membatalkan usulan","skor":2},{"kunci":"D","teks":"Menerapkannya diam-diam","skor":3},{"kunci":"E","teks":"Menjelaskan lalu mempersilakan memilih","skor":4}],"kunci_jawaban":"B","pembahasan":"Menjelaskan manfaat dan mengajak mencoba menjaga keberterimaan perubahan."
+},
+{
+"id":"TO2-TKP36","subtes":"TKP","topik":"profesionalisme","kesulitan":"mudah","hp":10,"pertanyaan":"Anda memiliki banyak tugas dan waktunya terbatas. Sikap Anda...","opsi":[{"kunci":"A","teks":"Mengerjakan asal selesai","skor":1},{"kunci":"B","teks":"Memprioritaskan tugas dan mengerjakan dengan baik","skor":5},{"kunci":"C","teks":"Menunda beberapa tugas","skor":2},{"kunci":"D","teks":"Mengerjakan yang mudah dulu","skor":3},{"kunci":"E","teks":"Mengerjakan sembari berganti-ganti","skor":4}],"kunci_jawaban":"B","pembahasan":"Memprioritaskan membantu menyelesaikan tugas dengan mutu baik."
+},
+{
+"id":"TO2-TKP37","subtes":"TKP","topik":"anti radikalisme","kesulitan":"mudah","hp":10,"pertanyaan":"Ada teman yang mengajak membenci kelompok berbeda. Sikap Anda...","opsi":[{"kunci":"A","teks":"Mengikuti ajakannya","skor":1},{"kunci":"B","teks":"Menolak dengan santun","skor":5},{"kunci":"C","teks":"Diam saja","skor":2},{"kunci":"D","teks":"Menolak dengan keras","skor":3},{"kunci":"E","teks":"Menjauhi teman tersebut","skor":4}],"kunci_jawaban":"B","pembahasan":"Menolak dengan santun mencegah penyebaran kebencian."
+},
+{
+"id":"TO2-TKP38","subtes":"TKP","topik":"anti radikalisme","kesulitan":"sedang","hp":20,"pertanyaan":"Anda menemukan selebaran yang berisi provokasi pemecah belah. Sikap Anda...","opsi":[{"kunci":"A","teks":"Menyimpannya","skor":1},{"kunci":"B","teks":"Melapor ke pihak berwenang","skor":5},{"kunci":"C","teks":"Menyebarkannya","skor":2},{"kunci":"D","teks":"Membuangnya","skor":3},{"kunci":"E","teks":"Memberi tahu rekan terdekat","skor":4}],"kunci_jawaban":"B","pembahasan":"Melapor ke pihak berwenang mencegah penyebaran provokasi."
+},
+{
+"id":"TO2-TKP39","subtes":"TKP","topik":"anti radikalisme","kesulitan":"mudah","hp":10,"pertanyaan":"Rekan bercanda tentang kekerasan atas nama agama. Sikap Anda...","opsi":[{"kunci":"A","teks":"Ikut tertawa","skor":1},{"kunci":"B","teks":"Meluruskan bahwa hal itu tidak pantas","skor":5},{"kunci":"C","teks":"Diam","skor":2},{"kunci":"D","teks":"Menegur dengan keras","skor":3},{"kunci":"E","teks":"Menjauhi rekan tersebut","skor":4}],"kunci_jawaban":"B","pembahasan":"Meluruskan lelucon tidak pantas mencegah normalisasi kekerasan."
+},
+{
+"id":"TO2-TKP40","subtes":"TKP","topik":"anti radikalisme","kesulitan":"sedang","hp":20,"pertanyaan":"Anda ditawari bergabung dengan kelompok yang menolak Pancasila. Sikap Anda...","opsi":[{"kunci":"A","teks":"Bergabung karena menarik","skor":1},{"kunci":"B","teks":"Menolak dan tetap pada prinsip kebangsaan","skor":5},{"kunci":"C","teks":"Bergabung untuk melihat-lihat","skor":2},{"kunci":"D","teks":"Menolak namun ragu","skor":3},{"kunci":"E","teks":"Menolak dan menjauhkan diri","skor":4}],"kunci_jawaban":"B","pembahasan":"Menolak kelompok anti-Pancasila menjaga komitmen kebangsaan."
+},
+{
+"id":"TO2-TKP41","subtes":"TKP","topik":"anti radikalisme","kesulitan":"mudah","hp":10,"pertanyaan":"Anda melihat unggahan yang menyebarkan kebencian. Sikap Anda...","opsi":[{"kunci":"A","teks":"Menyebarkannya","skor":1},{"kunci":"B","teks":"Melapor dan tidak menyebarkannya","skor":5},{"kunci":"C","teks":"Berkomentar setuju","skor":2},{"kunci":"D","teks":"Membagikan ke kerabat","skor":3},{"kunci":"E","teks":"Mengabaikannya","skor":4}],"kunci_jawaban":"B","pembahasan":"Melapor tanpa menyebarkan mencegah penyebaran konten kebencian."
+},
+{
+"id":"TO2-TKP42","subtes":"TKP","topik":"anti radikalisme","kesulitan":"sedang","hp":20,"pertanyaan":"Tokoh yang Anda hormati mulai menyebarkan paham eksklusif. Sikap Anda...","opsi":[{"kunci":"A","teks":"Mengikutinya","skor":1},{"kunci":"B","teks":"Tetap menghormati namun tidak mengikuti paham itu","skor":5},{"kunci":"C","teks":"Mendukungnya","skor":2},{"kunci":"D","teks":"Menjauhi tokoh tersebut","skor":3},{"kunci":"E","teks":"Menolak tanpa menghormati","skor":4}],"kunci_jawaban":"B","pembahasan":"Menghormati pribadi namun menolak paham eksklusif adalah sikap moderat."
+},
+{
+"id":"TO2-TKP43","subtes":"TKP","topik":"anti radikalisme","kesulitan":"mudah","hp":10,"pertanyaan":"Ada rekaman yang mengajak memusuhi umat lain. Sikap Anda...","opsi":[{"kunci":"A","teks":"Meneruskannya ke banyak orang","skor":1},{"kunci":"B","teks":"Melapor dan tidak menyebarkannya","skor":5},{"kunci":"C","teks":"Menyimpannya","skor":2},{"kunci":"D","teks":"Mengomentarinya","skor":3},{"kunci":"E","teks":"Mengabaikan","skor":4}],"kunci_jawaban":"B","pembahasan":"Melapor tanpa menyebarkan adalah tindakan anti-radikalisme."
+},
+{
+"id":"TO2-TKP44","subtes":"TKP","topik":"anti radikalisme","kesulitan":"sedang","hp":20,"pertanyaan":"Permusuhan antarkelompok terjadi di lingkungan sekitar. Sikap Anda...","opsi":[{"kunci":"A","teks":"Memihak salah satu kelompok","skor":1},{"kunci":"B","teks":"Mengajak menjaga kerukunan","skor":5},{"kunci":"C","teks":"Menonton saja","skor":2},{"kunci":"D","teks":"Menjauhi lingkungan tersebut","skor":3},{"kunci":"E","teks":"Mengajak menghindar","skor":4}],"kunci_jawaban":"B","pembahasan":"Mengajak menjaga kerukunan meredam permusuhan."
+},
+{
+"id":"TO2-TKP45","subtes":"TKP","topik":"anti radikalisme","kesulitan":"mudah","hp":10,"pertanyaan":"Kerabat mengajak Anda ikut demonstrasi yang berpotensi anarkis. Sikap Anda...","opsi":[{"kunci":"A","teks":"Ikut serta","skor":1},{"kunci":"B","teks":"Menolak karena berpotensi merusak ketertiban","skor":5},{"kunci":"C","teks":"Ikut hanya untuk melihat","skor":2},{"kunci":"D","teks":"Menolak namun tidak memberi alasan","skor":3},{"kunci":"E","teks":"Menolak dengan sopan","skor":4}],"kunci_jawaban":"B","pembahasan":"Menolak aksi berpotensi anarkis menjaga ketertiban dan keamanan."
+}
+]

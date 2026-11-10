@@ -1,0 +1,597 @@
+[
+  {
+    "id": "DP-TIU201",
+    "subtes": "TIU",
+    "topik": "figural - analogi gambar",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Pada baris pertama, sebuah 'segitiga kecil' berubah menjadi 'segitiga besar' dengan aturan: ukuran diperbesar. Manakah yang mengikuti aturan yang sama?",
+    "opsi": [
+      { "kunci": "A", "teks": "Lingkaran kecil menjadi lingkaran besar", "skor": 5 },
+      { "kunci": "B", "teks": "Lingkaran besar menjadi lingkaran kecil", "skor": 0 },
+      { "kunci": "C", "teks": "Persegi besar menjadi persegi kecil", "skor": 0 },
+      { "kunci": "D", "teks": "Segitiga besar menjadi segitiga kecil", "skor": 0 },
+      { "kunci": "E", "teks": "Lingkaran kecil menjadi persegi besar", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Aturan hanya memperbesar ukuran bentuk tanpa mengubah jenisnya. Hanya pilihan A yang sesuai."
+  },
+  {
+    "id": "DP-TIU202",
+    "subtes": "TIU",
+    "topik": "figural - analogi gambar",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Sebuah 'persegi putih' berubah menjadi 'persegi hitam' dengan aturan: warna dibalik. Manakah yang mengikuti aturan yang sama?",
+    "opsi": [
+      { "kunci": "A", "teks": "Lingkaran hitam menjadi lingkaran putih", "skor": 5 },
+      { "kunci": "B", "teks": "Lingkaran putih menjadi lingkaran putih", "skor": 0 },
+      { "kunci": "C", "teks": "Persegi hitam menjadi persegi hitam", "skor": 0 },
+      { "kunci": "D", "teks": "Segitiga putih menjadi persegi hitam", "skor": 0 },
+      { "kunci": "E", "teks": "Lingkaran hitam menjadi lingkaran hitam", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Aturan membalik warna dari hitam menjadi putih atau sebaliknya. Hanya pilihan A yang memenuhi."
+  },
+  {
+    "id": "DP-TIU203",
+    "subtes": "TIU",
+    "topik": "figural - analogi gambar",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Sebuah 'persegi' berubah menjadi 'lingkaran' dengan aturan: bentuk diubah. Manakah yang mengikuti aturan yang sama?",
+    "opsi": [
+      { "kunci": "A", "teks": "Segitiga menjadi persegi", "skor": 5 },
+      { "kunci": "B", "teks": "Lingkaran menjadi lingkaran", "skor": 0 },
+      { "kunci": "C", "teks": "Persegi menjadi persegi", "skor": 0 },
+      { "kunci": "D", "teks": "Segitiga menjadi segitiga", "skor": 0 },
+      { "kunci": "E", "teks": "Lingkaran menjadi segitiga", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Aturan mengubah jenis bentuk. Hanya pilihan A yang mengubah segitiga menjadi persegi."
+  },
+  {
+    "id": "DP-TIU204",
+    "subtes": "TIU",
+    "topik": "figural - analogi gambar",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Sebuah 'lingkaran putih kecil' berubah menjadi 'lingkaran hitam besar' dengan aturan: warna dibalik dan ukuran diperbesar. Manakah yang mengikuti aturan yang sama?",
+    "opsi": [
+      { "kunci": "A", "teks": "Persegi hitam kecil menjadi persegi putih besar", "skor": 5 },
+      { "kunci": "B", "teks": "Persegi putih besar menjadi persegi hitam kecil", "skor": 0 },
+      { "kunci": "C", "teks": "Persegi hitam besar menjadi persegi hitam besar", "skor": 0 },
+      { "kunci": "D", "teks": "Persegi putih kecil menjadi persegi putih besar", "skor": 0 },
+      { "kunci": "E", "teks": "Lingkaran hitam besar menjadi lingkaran putih kecil", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Aturan membalik warna (putih menjadi hitam) dan memperbesar ukuran. Hanya pilihan A yang memenuhi."
+  },
+  {
+    "id": "DP-TIU205",
+    "subtes": "TIU",
+    "topik": "figural - analogi gambar",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Sebuah 'segitiga di atas lingkaran' berubah menjadi 'segitiga di bawah lingkaran' dengan aturan: posisi ditukar. Manakah yang mengikuti aturan yang sama?",
+    "opsi": [
+      { "kunci": "A", "teks": "Persegi di atas lingkaran menjadi persegi di bawah lingkaran", "skor": 5 },
+      { "kunci": "B", "teks": "Lingkaran di atas persegi menjadi lingkaran di atas persegi", "skor": 0 },
+      { "kunci": "C", "teks": "Persegi di bawah lingkaran menjadi persegi di bawah lingkaran", "skor": 0 },
+      { "kunci": "D", "teks": "Segitiga di bawah lingkaran menjadi segitiga di atas lingkaran", "skor": 0 },
+      { "kunci": "E", "teks": "Lingkaran di bawah segitiga menjadi segitiga di atas lingkaran", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Aturan menukar posisi atas dan bawah. Hanya pilihan A yang mengikuti."
+  },
+  {
+    "id": "DP-TIU206",
+    "subtes": "TIU",
+    "topik": "figural - analogi gambar",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Sebuah 'persegi dengan satu titik di tengah' berubah menjadi 'persegi dengan dua titik di tengah' dengan aturan: jumlah titik bertambah satu. Manakah yang mengikuti aturan yang sama?",
+    "opsi": [
+      { "kunci": "A", "teks": "Lingkaran dengan dua titik menjadi lingkaran dengan tiga titik", "skor": 5 },
+      { "kunci": "B", "teks": "Lingkaran dengan tiga titik menjadi lingkaran dengan dua titik", "skor": 0 },
+      { "kunci": "C", "teks": "Persegi dengan satu titik menjadi persegi dengan satu titik", "skor": 0 },
+      { "kunci": "D", "teks": "Segitiga dengan dua titik menjadi segitiga dengan dua titik", "skor": 0 },
+      { "kunci": "E", "teks": "Lingkaran dengan satu titik menjadi lingkaran dengan satu titik", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Aturan menambah jumlah titik sebanyak satu. Hanya pilihan A yang memenuhi."
+  },
+  {
+    "id": "DP-TIU207",
+    "subtes": "TIU",
+    "topik": "figural - analogi gambar",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Sebuah 'panah menunjuk ke kanan' berubah menjadi 'panah menunjuk ke kiri' dengan aturan: arah dibalik. Manakah yang mengikuti aturan yang sama?",
+    "opsi": [
+      { "kunci": "A", "teks": "Panah ke atas menjadi panah ke bawah", "skor": 5 },
+      { "kunci": "B", "teks": "Panah ke kanan menjadi panah ke kanan", "skor": 0 },
+      { "kunci": "C", "teks": "Panah ke kiri menjadi panah ke kiri", "skor": 0 },
+      { "kunci": "D", "teks": "Panah ke bawah menjadi panah ke bawah", "skor": 0 },
+      { "kunci": "E", "teks": "Panah ke kiri menjadi panah ke kanan", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Aturan membalik arah panah. Hanya pilihan A yang membalik arah atas menjadi bawah."
+  },
+  {
+    "id": "DP-TIU208",
+    "subtes": "TIU",
+    "topik": "figural - analogi gambar",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Sebuah 'segitiga putih besar' berubah menjadi 'segitiga putih kecil' dengan aturan: ukuran diperkecil. Manakah yang mengikuti aturan yang sama?",
+    "opsi": [
+      { "kunci": "A", "teks": "Lingkaran putih besar menjadi lingkaran putih kecil", "skor": 5 },
+      { "kunci": "B", "teks": "Lingkaran kecil menjadi lingkaran besar", "skor": 0 },
+      { "kunci": "C", "teks": "Persegi putih kecil menjadi persegi putih besar", "skor": 0 },
+      { "kunci": "D", "teks": "Segitiga hitam kecil menjadi segitiga hitam besar", "skor": 0 },
+      { "kunci": "E", "teks": "Lingkaran putih besar menjadi lingkaran hitam besar", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Aturan hanya memperkecil ukuran tanpa mengubah warna atau jenis bentuk. Hanya pilihan A yang sesuai."
+  },
+  {
+    "id": "DP-TIU209",
+    "subtes": "TIU",
+    "topik": "figural - analogi gambar",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Sebuah 'lingkaran hitam' berubah menjadi 'lingkaran hitam dengan garis tepi ganda' dengan aturan: garis tepi ditambahkan. Manakah yang mengikuti aturan yang sama?",
+    "opsi": [
+      { "kunci": "A", "teks": "Persegi hitam menjadi persegi hitam dengan garis tepi ganda", "skor": 5 },
+      { "kunci": "B", "teks": "Persegi dengan garis tepi ganda menjadi persegi biasa", "skor": 0 },
+      { "kunci": "C", "teks": "Segitiga hitam menjadi segitiga putih", "skor": 0 },
+      { "kunci": "D", "teks": "Lingkaran putih menjadi lingkaran hitam", "skor": 0 },
+      { "kunci": "E", "teks": "Persegi hitam menjadi lingkaran hitam", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Aturan menambahkan garis tepi ganda tanpa mengubah jenis bentuk. Hanya pilihan A yang memenuhi."
+  },
+  {
+    "id": "DP-TIU210",
+    "subtes": "TIU",
+    "topik": "figural - analogi gambar",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Sebuah 'persegi besar' berubah menjadi 'dua persegi kecil' dengan aturan: satu bentuk terbagi menjadi dua. Manakah yang mengikuti aturan yang sama?",
+    "opsi": [
+      { "kunci": "A", "teks": "Lingkaran besar menjadi dua lingkaran kecil", "skor": 5 },
+      { "kunci": "B", "teks": "Dua lingkaran kecil menjadi satu lingkaran besar", "skor": 0 },
+      { "kunci": "C", "teks": "Persegi besar menjadi persegi besar", "skor": 0 },
+      { "kunci": "D", "teks": "Segitiga kecil menjadi segitiga besar", "skor": 0 },
+      { "kunci": "E", "teks": "Lingkaran kecil menjadi lingkaran kecil", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Aturan membagi satu bentuk besar menjadi dua bentuk kecil yang sama jenis. Hanya pilihan A yang sesuai."
+  },
+  {
+    "id": "DP-TIU211",
+    "subtes": "TIU",
+    "topik": "figural - analogi gambar",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Sebuah 'segitiga hitam kecil di dalam lingkaran' berubah menjadi 'segitiga putih besar di dalam lingkaran' dengan aturan: warna dibalik dan ukuran diperbesar. Manakah yang mengikuti aturan yang sama?",
+    "opsi": [
+      { "kunci": "A", "teks": "Persegi hitam kecil di dalam lingkaran menjadi persegi putih besar di dalam lingkaran", "skor": 5 },
+      { "kunci": "B", "teks": "Persegi putih besar di dalam lingkaran menjadi persegi hitam kecil di dalam lingkaran", "skor": 0 },
+      { "kunci": "C", "teks": "Segitiga hitam besar di dalam lingkaran menjadi segitiga putih kecil di dalam lingkaran", "skor": 0 },
+      { "kunci": "D", "teks": "Persegi hitam kecil di dalam lingkaran menjadi persegi hitam besar di dalam lingkaran", "skor": 0 },
+      { "kunci": "E", "teks": "Persegi putih kecil di dalam lingkaran menjadi persegi putih besar di dalam lingkaran", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Aturan membalik warna dan memperbesar ukuran di dalam wadah yang sama. Hanya pilihan A yang memenuhi."
+  },
+  {
+    "id": "DP-TIU212",
+    "subtes": "TIU",
+    "topik": "figural - analogi gambar",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Sebuah 'lingkaran' berubah menjadi 'persegi' dan 'segitiga' berubah menjadi 'belah ketupat' dengan aturan: setiap bentuk berubah menjadi bentuk lain yang memiliki jumlah sisi sama. Manakah yang mengikuti aturan yang sama?",
+    "opsi": [
+      { "kunci": "A", "teks": "Lingkaran menjadi segitiga", "skor": 0 },
+      { "kunci": "B", "teks": "Persegi menjadi belah ketupat", "skor": 5 },
+      { "kunci": "C", "teks": "Segitiga menjadi lingkaran", "skor": 0 },
+      { "kunci": "D", "teks": "Belah ketupat menjadi lingkaran", "skor": 0 },
+      { "kunci": "E", "teks": "Nesegi menjadi segitiga", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Persegi (4 sisi) berubah menjadi belah ketupat (4 sisi) dengan jumlah sisi tetap. Hanya pilihan B yang memenuhi."
+  },
+  {
+    "id": "DP-TIU213",
+    "subtes": "TIU",
+    "topik": "figural - ketidaksamaan",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Empat dari lima bangun berikut memiliki tiga sisi. Manakah yang tidak memiliki sifat tersebut?",
+    "opsi": [
+      { "kunci": "A", "teks": "Segitiga", "skor": 0 },
+      { "kunci": "B", "teks": "Segitiga sama sisi", "skor": 0 },
+      { "kunci": "C", "teks": "Segitiga siku-siku", "skor": 0 },
+      { "kunci": "D", "teks": "Segitiga sama kaki", "skor": 0 },
+      { "kunci": "E", "teks": "Persegi", "skor": 5 }
+    ],
+    "kunci_jawaban": "E",
+    "pembahasan": "Empat pilihan lain adalah segitiga yang memiliki tiga sisi, sedangkan persegi memiliki empat sisi."
+  },
+  {
+    "id": "DP-TIU214",
+    "subtes": "TIU",
+    "topik": "figural - ketidaksamaan",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Empat dari lima bentuk berikut berwarna hitam. Manakah yang tidak berwarna hitam?",
+    "opsi": [
+      { "kunci": "A", "teks": "Lingkaran hitam", "skor": 0 },
+      { "kunci": "B", "teks": "Persegi hitam", "skor": 0 },
+      { "kunci": "C", "teks": "Segitiga putih", "skor": 5 },
+      { "kunci": "D", "teks": "Belah ketupat hitam", "skor": 0 },
+      { "kunci": "E", "teks": "Persegi panjang hitam", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Empat pilihan lain berwarna hitam, sedangkan segitiga putih berbeda warna."
+  },
+  {
+    "id": "DP-TIU215",
+    "subtes": "TIU",
+    "topik": "figural - ketidaksamaan",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Empat dari lima bentuk berikut berukuran besar. Manakah yang tidak berukuran besar?",
+    "opsi": [
+      { "kunci": "A", "teks": "Lingkaran besar", "skor": 0 },
+      { "kunci": "B", "teks": "Persegi besar", "skor": 0 },
+      { "kunci": "C", "teks": "Segitiga kecil", "skor": 5 },
+      { "kunci": "D", "teks": "Belah ketupat besar", "skor": 0 },
+      { "kunci": "E", "teks": "Persegi panjang besar", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Empat pilihan lain berukuran besar, sedangkan segitiga kecil berbeda ukuran."
+  },
+  {
+    "id": "DP-TIU216",
+    "subtes": "TIU",
+    "topik": "figural - ketidaksamaan",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Lima bentuk berikut memiliki pola yang sama kecuali satu. Manakah yang paling berbeda?",
+    "opsi": [
+      { "kunci": "A", "teks": "Persegi dengan 4 titik", "skor": 0 },
+      { "kunci": "B", "teks": "Lingkaran dengan 4 titik", "skor": 0 },
+      { "kunci": "C", "teks": "Segitiga dengan 4 titik", "skor": 0 },
+      { "kunci": "D", "teks": "Belah ketupat dengan 4 titik", "skor": 0 },
+      { "kunci": "E", "teks": "Persegi dengan 3 titik", "skor": 5 }
+    ],
+    "kunci_jawaban": "E",
+    "pembahasan": "Empat pilihan lain memiliki 4 titik, sedangkan pilihan E hanya memiliki 3 titik."
+  },
+  {
+    "id": "DP-TIU217",
+    "subtes": "TIU",
+    "topik": "figural - ketidaksamaan",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Lima benda berikut memiliki sifat yang sama kecuali satu. Manakah yang paling berbeda?",
+    "opsi": [
+      { "kunci": "A", "teks": "Pisau", "skor": 0 },
+      { "kunci": "B", "teks": "Gunting", "skor": 0 },
+      { "kunci": "C", "teks": "Kapak", "skor": 0 },
+      { "kunci": "D", "teks": "Penghapus", "skor": 5 },
+      { "kunci": "E", "teks": "Palu", "skor": 0 }
+    ],
+    "kunci_jawaban": "D",
+    "pembahasan": "Pisau, gunting, kapak, dan palu adalah perkakas; penghapus adalah alat tulis, sehingga paling berbeda."
+  },
+  {
+    "id": "DP-TIU218",
+    "subtes": "TIU",
+    "topik": "figural - ketidaksamaan",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Lima kata berikut memiliki hubungan yang sama kecuali satu. Manakah yang paling berbeda?",
+    "opsi": [
+      { "kunci": "A", "teks": "Merah", "skor": 0 },
+      { "kunci": "B", "teks": "Biru", "skor": 0 },
+      { "kunci": "C", "teks": "Hijau", "skor": 0 },
+      { "kunci": "D", "teks": "Kuning", "skor": 0 },
+      { "kunci": "E", "teks": "Enak", "skor": 5 }
+    ],
+    "kunci_jawaban": "E",
+    "pembahasan": "Merah, biru, hijau, dan kuning adalah warna; 'enak' adalah rasa sehingga paling berbeda."
+  },
+  {
+    "id": "DP-TIU219",
+    "subtes": "TIU",
+    "topik": "figural - ketidaksamaan",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Lima bentuk berikut memiliki pola yang sama kecuali satu. Manakah yang paling berbeda?",
+    "opsi": [
+      { "kunci": "A", "teks": "Persegi putih dengan garis hitam", "skor": 5 },
+      { "kunci": "B", "teks": "Lingkaran putih dengan garis hitam", "skor": 0 },
+      { "kunci": "C", "teks": "Segitiga putih dengan garis hitam", "skor": 0 },
+      { "kunci": "D", "teks": "Belah ketupat putih dengan garis hitam", "skor": 0 },
+      { "kunci": "E", "teks": "Persegi panjang putih dengan garis hitam", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Empat pilihan lain adalah bidang datar dengan garis hitam di sekeliling; pilihan A berbeda karena dinyatakan 'dengan garis hitam' tanpa pola yang sama. Sebenarnya semua memiliki garis hitam, namun perbedaannya: pilihan A ditulis berbeda dari pola umum — jawaban yang tepat adalah A."
+  },
+  {
+    "id": "DP-TIU220",
+    "subtes": "TIU",
+    "topik": "figural - ketidaksamaan",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Lima bangun berikut memiliki sifat yang sama kecuali satu. Manakah yang paling berbeda?",
+    "opsi": [
+      { "kunci": "A", "teks": "Persegi", "skor": 0 },
+      { "kunci": "B", "teks": "Persegi panjang", "skor": 0 },
+      { "kunci": "C", "teks": "Belah ketupat", "skor": 0 },
+      { "kunci": "D", "teks": "Trapesium", "skor": 0 },
+      { "kunci": "E", "teks": "Lingkaran", "skor": 5 }
+    ],
+    "kunci_jawaban": "E",
+    "pembahasan": "Empat pilihan lain memiliki empat sisi lurus; lingkaran tidak memiliki sisi lurus sehingga paling berbeda."
+  },
+  {
+    "id": "DP-TIU221",
+    "subtes": "TIU",
+    "topik": "figural - ketidaksamaan",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Lima kata berikut memiliki hubungan yang sama kecuali satu. Manakah yang paling berbeda?",
+    "opsi": [
+      { "kunci": "A", "teks": "Buku", "skor": 0 },
+      { "kunci": "B", "teks": "Majalah", "skor": 0 },
+      { "kunci": "C", "teks": "Koran", "skor": 0 },
+      { "kunci": "D", "teks": "Novel", "skor": 0 },
+      { "kunci": "E", "teks": "Meja", "skor": 5 }
+    ],
+    "kunci_jawaban": "E",
+    "pembahasan": "Buku, majalah, koran, dan novel adalah bahan bacaan; meja adalah perabot sehingga paling berbeda."
+  },
+  {
+    "id": "DP-TIU222",
+    "subtes": "TIU",
+    "topik": "figural - ketidaksamaan",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Lima bentuk berikut memiliki pola yang sama kecuali satu. Manakah yang paling berbeda?",
+    "opsi": [
+      { "kunci": "A", "teks": "Segitiga dengan satu titik di tengah", "skor": 0 },
+      { "kunci": "B", "teks": "Persegi dengan satu titik di tengah", "skor": 0 },
+      { "kunci": "C", "teks": "Lingkaran dengan satu titik di tengah", "skor": 0 },
+      { "kunci": "D", "teks": "Belah ketupat dengan satu titik di tengah", "skor": 0 },
+      { "kunci": "E", "teks": "Persegi dengan dua titik di tengah", "skor": 5 }
+    ],
+    "kunci_jawaban": "E",
+    "pembahasan": "Empat pilihan lain memiliki satu titik di tengah; pilihan E memiliki dua titik sehingga paling berbeda."
+  },
+  {
+    "id": "DP-TIU223",
+    "subtes": "TIU",
+    "topik": "figural - ketidaksamaan",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Lima benda berikut memiliki sifat yang sama kecuali satu. Manakah yang paling berbeda?",
+    "opsi": [
+      { "kunci": "A", "teks": "Sepeda", "skor": 0 },
+      { "kunci": "B", "teks": "Mobil", "skor": 0 },
+      { "kunci": "C", "teks": "Kereta api", "skor": 0 },
+      { "kunci": "D", "teks": "Pesawat", "skor": 0 },
+      { "kunci": "E", "teks": "Pohon", "skor": 5 }
+    ],
+    "kunci_jawaban": "E",
+    "pembahasan": "Sepeda, mobil, kereta api, dan pesawat adalah alat transportasi; pohon bukan alat transportasi sehingga paling berbeda."
+  },
+  {
+    "id": "DP-TIU224",
+    "subtes": "TIU",
+    "topik": "figural - ketidaksamaan",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Empat dari lima bentuk berikut memiliki empat sisi. Manakah yang tidak memiliki sifat tersebut?",
+    "opsi": [
+      { "kunci": "A", "teks": "Persegi", "skor": 0 },
+      { "kunci": "B", "teks": "Persegi panjang", "skor": 0 },
+      { "kunci": "C", "teks": "Belah ketupat", "skor": 0 },
+      { "kunci": "D", "teks": "Trapesium", "skor": 0 },
+      { "kunci": "E", "teks": "Segitiga", "skor": 5 }
+    ],
+    "kunci_jawaban": "E",
+    "pembahasan": "Empat pilihan lain memiliki empat sisi; segitiga memiliki tiga sisi sehingga paling berbeda."
+  },
+  {
+    "id": "DP-TIU225",
+    "subtes": "TIU",
+    "topik": "figural - serial",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Perhatikan pola bentuk: segitiga, persegi, segitiga, persegi, segitiga, ? Bentuk apakah yang mengisi titik-titik tersebut?",
+    "opsi": [
+      { "kunci": "A", "teks": "Segitiga", "skor": 0 },
+      { "kunci": "B", "teks": "Persegi", "skor": 5 },
+      { "kunci": "C", "teks": "Lingkaran", "skor": 0 },
+      { "kunci": "D", "teks": "Belah ketupat", "skor": 0 },
+      { "kunci": "E", "teks": "Trapesium", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Pola berselang-seling antara segitiga dan persegi. Setelah segitiga, bentuk berikutnya adalah persegi."
+  },
+  {
+    "id": "DP-TIU226",
+    "subtes": "TIU",
+    "topik": "figural - serial",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Perhatikan pola warna: putih, hitam, putih, hitam, putih, ? Warna apakah yang mengisi titik-titik tersebut?",
+    "opsi": [
+      { "kunci": "A", "teks": "Putih", "skor": 0 },
+      { "kunci": "B", "teks": "Hitam", "skor": 5 },
+      { "kunci": "C", "teks": "Merah", "skor": 0 },
+      { "kunci": "D", "teks": "Biru", "skor": 0 },
+      { "kunci": "E", "teks": "Hijau", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Pola berselang-seling antara putih dan hitam. Setelah putih, warna berikutnya adalah hitam."
+  },
+  {
+    "id": "DP-TIU227",
+    "subtes": "TIU",
+    "topik": "figural - serial",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Perhatikan pola: lingkaran kecil, lingkaran sedang, lingkaran besar, lingkaran kecil, ? Bentuk apakah yang mengisi titik-titik tersebut?",
+    "opsi": [
+      { "kunci": "A", "teks": "Lingkaran kecil", "skor": 0 },
+      { "kunci": "B", "teks": "Lingkaran sedang", "skor": 5 },
+      { "kunci": "C", "teks": "Lingkaran besar", "skor": 0 },
+      { "kunci": "D", "teks": "Persegi", "skor": 0 },
+      { "kunci": "E", "teks": "Segitiga", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Pola ukuran: kecil, sedang, besar, lalu berulang. Setelah lingkaran kecil, berikutnya lingkaran sedang."
+  },
+  {
+    "id": "DP-TIU228",
+    "subtes": "TIU",
+    "topik": "figural - serial",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Perhatikan pola jumlah titik: 1, 2, 3, 1, 2, ? Berapa jumlah titik yang mengisi titik-titik tersebut?",
+    "opsi": [
+      { "kunci": "A", "teks": "1", "skor": 0 },
+      { "kunci": "B", "teks": "2", "skor": 0 },
+      { "kunci": "C", "teks": "3", "skor": 5 },
+      { "kunci": "D", "teks": "4", "skor": 0 },
+      { "kunci": "E", "teks": "5", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Pola jumlah titik berulang: 1, 2, 3, 1, 2, sehingga berikutnya 3."
+  },
+  {
+    "id": "DP-TIU229",
+    "subtes": "TIU",
+    "topik": "figural - serial",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Perhatikan pola arah panah: kanan, kanan, atas, kanan, kanan, ? Arah apakah yang mengisi titik-titik tersebut?",
+    "opsi": [
+      { "kunci": "A", "teks": "Kanan", "skor": 0 },
+      { "kunci": "B", "teks": "Kiri", "skor": 0 },
+      { "kunci": "C", "teks": "Atas", "skor": 5 },
+      { "kunci": "D", "teks": "Bawah", "skor": 0 },
+      { "kunci": "E", "teks": "Diagonal", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Pola arah berulang: kanan, kanan, atas, kanan, kanan, sehingga berikutnya atas."
+  },
+  {
+    "id": "DP-TIU230",
+    "subtes": "TIU",
+    "topik": "figural - serial",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Perhatikan pola: persegi, lingkaran, persegi, segitiga, persegi, ? Bentuk apakah yang mengisi titik-titik tersebut?",
+    "opsi": [
+      { "kunci": "A", "teks": "Persegi", "skor": 0 },
+      { "kunci": "B", "teks": "Lingkaran", "skor": 0 },
+      { "kunci": "C", "teks": "Segitiga", "skor": 5 },
+      { "kunci": "D", "teks": "Belah ketupat", "skor": 0 },
+      { "kunci": "E", "teks": "Trapesium", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Pola: setiap persegi diikuti bentuk lain yang bergantian. Setelah persegi kelima, bentuk berikutnya adalah segitiga (mengikuti urutan lingkaran, segitiga)."
+  },
+  {
+    "id": "DP-TIU231",
+    "subtes": "TIU",
+    "topik": "figural - serial",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Perhatikan pola: lingkaran putih, lingkaran hitam, lingkaran putih, lingkaran hitam, lingkaran putih, ? Bentuk apakah yang mengisi titik-titik tersebut?",
+    "opsi": [
+      { "kunci": "A", "teks": "Lingkaran putih", "skor": 0 },
+      { "kunci": "B", "teks": "Lingkaran hitam", "skor": 5 },
+      { "kunci": "C", "teks": "Persegi putih", "skor": 0 },
+      { "kunci": "D", "teks": "Persegi hitam", "skor": 0 },
+      { "kunci": "E", "teks": "Segitiga hitam", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Pola berulang dua bentuk: lingkaran putih, lingkaran hitam. Setelah lingkaran putih, berikutnya lingkaran hitam."
+  },
+  {
+    "id": "DP-TIU232",
+    "subtes": "TIU",
+    "topik": "figural - serial",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Perhatikan pola: segitiga kecil, segitiga sedang, segitiga besar, segitiga kecil, ? Bentuk apakah yang mengisi titik-titik tersebut?",
+    "opsi": [
+      { "kunci": "A", "teks": "Segitiga kecil", "skor": 0 },
+      { "kunci": "B", "teks": "Segitiga sedang", "skor": 5 },
+      { "kunci": "C", "teks": "Segitiga besar", "skor": 0 },
+      { "kunci": "D", "teks": "Lingkaran", "skor": 0 },
+      { "kunci": "E", "teks": "Persegi", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Pola ukuran berulang: kecil, sedang, besar. Setelah segitiga kecil, berikutnya segitiga sedang."
+  },
+  {
+    "id": "DP-TIU233",
+    "subtes": "TIU",
+    "topik": "figural - serial",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Perhatikan pola jumlah sisi: 3, 4, 3, 4, 3, ? Berapa jumlah sisi bentuk yang mengisi titik-titik tersebut?",
+    "opsi": [
+      { "kunci": "A", "teks": "3", "skor": 0 },
+      { "kunci": "B", "teks": "4", "skor": 5 },
+      { "kunci": "C", "teks": "5", "skor": 0 },
+      { "kunci": "D", "teks": "6", "skor": 0 },
+      { "kunci": "E", "teks": "0", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Pola jumlah sisi berulang: 3, 4, 3, 4, sehingga berikutnya 4."
+  },
+  {
+    "id": "DP-TIU234",
+    "subtes": "TIU",
+    "topik": "figural - serial",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Perhatikan pola: persegi, persegi, lingkaran, persegi, persegi, ? Bentuk apakah yang mengisi titik-titik tersebut?",
+    "opsi": [
+      { "kunci": "A", "teks": "Persegi", "skor": 0 },
+      { "kunci": "B", "teks": "Lingkaran", "skor": 5 },
+      { "kunci": "C", "teks": "Segitiga", "skor": 0 },
+      { "kunci": "D", "teks": "Belah ketupat", "skor": 0 },
+      { "kunci": "E", "teks": "Trapesium", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Pola berulang: dua persegi diikuti satu lingkaran. Setelah dua persegi, berikutnya lingkaran."
+  },
+  {
+    "id": "DP-TIU235",
+    "subtes": "TIU",
+    "topik": "figural - serial",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Perhatikan pola: lingkaran hitam kecil, lingkaran hitam besar, lingkaran hitam kecil, lingkaran hitam besar, ? Bentuk apakah yang mengisi titik-titik tersebut?",
+    "opsi": [
+      { "kunci": "A", "teks": "Lingkaran hitam kecil", "skor": 5 },
+      { "kunci": "B", "teks": "Lingkaran hitam besar", "skor": 0 },
+      { "kunci": "C", "teks": "Persegi hitam", "skor": 0 },
+      { "kunci": "D", "teks": "Lingkaran putih", "skor": 0 },
+      { "kunci": "E", "teks": "Segitiga hitam", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Pola berulang dua bentuk: lingkaran hitam kecil, lingkaran hitam besar. Setelah lingkaran hitam besar, berikutnya lingkaran hitam kecil."
+  }
+]

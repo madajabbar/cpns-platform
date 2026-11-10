@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import type { Mode, Question, Subtes } from "../lib/types";
+import type { TryoutId } from "../lib/questions";
 import type { Floor } from "../lib/towers";
 import { isCorrect, chosenScore } from "../lib/questions";
 import {
@@ -38,16 +39,19 @@ export default function BattleRoom({
   initialSubtes,
   plain = false,
   floor,
+  tryoutId,
 }: {
   questions: Question[];
   mode: Mode;
   initialSubtes: Subtes;
   plain?: boolean;
   floor?: (Floor & { subtes: Subtes }) | undefined;
+  tryoutId?: TryoutId;
 }) {
   const router = useRouter();
   const isBoss = mode === "boss";
   const isPlain = plain;
+  const bossLabel = isBoss ? `Try Out #${tryoutId ?? 1}` : "";
 
   const enemyMaxHp = useMemo(() => questions.reduce((s, q) => s + q.hp, 0), [questions]);
 
@@ -80,7 +84,7 @@ export default function BattleRoom({
   const enemyName = floor
     ? floor.musuh
     : isBoss
-      ? "Bos Try Out #1"
+      ? `Bos ${bossLabel}`
       : enemySubtes === "TIU"
         ? "Golem Deret"
         : enemySubtes === "TKP"
@@ -100,7 +104,7 @@ export default function BattleRoom({
   function finish(ans: Answer[]) {
     if (finishedRef.current) return;
     finishedRef.current = true;
-    const result = buildResult(mode, questionsRef.current, ans);
+    const result = buildResult(mode, questionsRef.current, ans, tryoutId);
     try {
       sessionStorage.setItem(RESULT_KEY, JSON.stringify(result));
     } catch {
@@ -147,7 +151,7 @@ export default function BattleRoom({
     const mm = String(Math.floor(timeLeft / 60)).padStart(2, "0");
     const ss = String(timeLeft % 60).padStart(2, "0");
     const title = isBoss
-      ? "Try Out #1"
+      ? bossLabel
       : mode === "remedial"
         ? "Kamp Perbaikan"
         : `Latihan ${enemySubtes}`;
@@ -345,7 +349,7 @@ export default function BattleRoom({
         {/* header */}
         <div className="topbar">
           <div className="mode-title">
-            {mode === "boss" ? "Bos Try Out #1" : mode === "remedial" ? "Remedial" : "Drill"}
+            {mode === "boss" ? `Bos ${bossLabel}` : mode === "remedial" ? "Remedial" : "Drill"}
           </div>
           {isBoss ? (
             <div className="timer">⏱ {mm}:{ss}</div>
