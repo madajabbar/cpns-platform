@@ -1,0 +1,614 @@
+[
+  {
+    "id": "DP-TIU001",
+    "subtes": "TIU",
+    "topik": "verbal - analogi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Kaki : Berjalan :: Mata : ?",
+    "opsi": [
+      { "kunci": "A", "teks": "Mencium", "skor": 0 },
+      { "kunci": "B", "teks": "Mendengar", "skor": 0 },
+      { "kunci": "C", "teks": "Melihat", "skor": 5 },
+      { "kunci": "D", "teks": "Merasakan", "skor": 0 },
+      { "kunci": "E", "teks": "Mengecap", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Kaki digunakan untuk berjalan; mata digunakan untuk melihat. Hubungannya berupa fungsi organ."
+  },
+  {
+    "id": "DP-TIU002",
+    "subtes": "TIU",
+    "topik": "verbal - analogi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Dokter : Rumah Sakit :: Guru : ?",
+    "opsi": [
+      { "kunci": "A", "teks": "Perpustakaan", "skor": 0 },
+      { "kunci": "B", "teks": "Sekolah", "skor": 5 },
+      { "kunci": "C", "teks": "Laboratorium", "skor": 0 },
+      { "kunci": "D", "teks": "Kantor", "skor": 0 },
+      { "kunci": "E", "teks": "Bank", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Dokter bekerja di rumah sakit; guru bekerja di sekolah. Hubungannya berupa profesi dan tempat kerjanya."
+  },
+  {
+    "id": "DP-TIU003",
+    "subtes": "TIU",
+    "topik": "verbal - analogi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Air : Basah :: Api : ?",
+    "opsi": [
+      { "kunci": "A", "teks": "Dingin", "skor": 0 },
+      { "kunci": "B", "teks": "Terang", "skor": 0 },
+      { "kunci": "C", "teks": "Panas", "skor": 5 },
+      { "kunci": "D", "teks": "Cahaya", "skor": 0 },
+      { "kunci": "E", "teks": "Merah", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Air identik dengan sifat basah; api identik dengan sifat panas. Hubungannya berupa sifat utama yang melekat."
+  },
+  {
+    "id": "DP-TIU004",
+    "subtes": "TIU",
+    "topik": "verbal - analogi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Sepatu : Kaki :: Topi : ?",
+    "opsi": [
+      { "kunci": "A", "teks": "Leher", "skor": 0 },
+      { "kunci": "B", "teks": "Tangan", "skor": 0 },
+      { "kunci": "C", "teks": "Kepala", "skor": 5 },
+      { "kunci": "D", "teks": "Mata", "skor": 0 },
+      { "kunci": "E", "teks": "Kaki", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Sepatu dikenakan di kaki; topi dikenakan di kepala. Hubungannya berupa benda dan bagian tubuh yang memakainya."
+  },
+  {
+    "id": "DP-TIU005",
+    "subtes": "TIU",
+    "topik": "verbal - analogi",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Petani : Padi :: Nelayan : ?",
+    "opsi": [
+      { "kunci": "A", "teks": "Buruh", "skor": 0 },
+      { "kunci": "B", "teks": "Ikan", "skor": 5 },
+      { "kunci": "C", "teks": "Kapal", "skor": 0 },
+      { "kunci": "D", "teks": "Jala", "skor": 0 },
+      { "kunci": "E", "teks": "Laut", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Petani menghasilkan padi; nelayan menghasilkan ikan. Hubungannya berupa profesi dan hasil pekerjaannya."
+  },
+  {
+    "id": "DP-TIU006",
+    "subtes": "TIU",
+    "topik": "verbal - analogi",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Gula : Manis :: Jeruk : ?",
+    "opsi": [
+      { "kunci": "A", "teks": "Hijau", "skor": 0 },
+      { "kunci": "B", "teks": "Bulat", "skor": 0 },
+      { "kunci": "C", "teks": "Asam", "skor": 5 },
+      { "kunci": "D", "teks": "Pahit", "skor": 0 },
+      { "kunci": "E", "teks": "Gurih", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Gula berasa manis; jeruk berasa asam. Hubungannya berupa rasa yang menjadi ciri utama."
+  },
+  {
+    "id": "DP-TIU007",
+    "subtes": "TIU",
+    "topik": "verbal - analogi",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Bangunan : Arsitek :: Undang-Undang : ?",
+    "opsi": [
+      { "kunci": "A", "teks": "Hakim", "skor": 0 },
+      { "kunci": "B", "teks": "Pengacara", "skor": 0 },
+      { "kunci": "C", "teks": "Legislator", "skor": 5 },
+      { "kunci": "D", "teks": "Polisi", "skor": 0 },
+      { "kunci": "E", "teks": "Jaksa", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Bangunan dirancang oleh arsitek; undang-undang dirancang oleh legislator (pembuat undang-undang). Hubungannya berupa pencipta dan karyanya."
+  },
+  {
+    "id": "DP-TIU008",
+    "subtes": "TIU",
+    "topik": "verbal - analogi",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Mekanik : Mobil :: Tukang Kayu : ?",
+    "opsi": [
+      { "kunci": "A", "teks": "Rumah", "skor": 0 },
+      { "kunci": "B", "teks": "Besi", "skor": 0 },
+      { "kunci": "C", "teks": "Kursi", "skor": 5 },
+      { "kunci": "D", "teks": "Mesin", "skor": 0 },
+      { "kunci": "E", "teks": "Batu", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Mekanik memperbaiki mobil; tukang kayu mengerjakan benda dari kayu seperti kursi. Hubungannya berupa pekerja dan objek pekerjaannya."
+  },
+  {
+    "id": "DP-TIU009",
+    "subtes": "TIU",
+    "topik": "verbal - analogi",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Kertas : Menulis :: Pisau : ?",
+    "opsi": [
+      { "kunci": "A", "teks": "Makan", "skor": 0 },
+      { "kunci": "B", "teks": "Memotong", "skor": 5 },
+      { "kunci": "C", "teks": "Mengukur", "skor": 0 },
+      { "kunci": "D", "teks": "Membakar", "skor": 0 },
+      { "kunci": "E", "teks": "Menyimpan", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Kertas digunakan untuk menulis; pisau digunakan untuk memotong. Hubungannya berupa benda dan kegunaannya."
+  },
+  {
+    "id": "DP-TIU010",
+    "subtes": "TIU",
+    "topik": "verbal - analogi",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Telinga : Mendengar :: Hidung : ?",
+    "opsi": [
+      { "kunci": "A", "teks": "Melihat", "skor": 0 },
+      { "kunci": "B", "teks": "Mengecap", "skor": 0 },
+      { "kunci": "C", "teks": "Membau", "skor": 5 },
+      { "kunci": "D", "teks": "Menyentuh", "skor": 0 },
+      { "kunci": "E", "teks": "Bernapas", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Telinga berfungsi mendengar; hidung berfungsi membau (mencium). Hubungannya berupa indra dan fungsinya."
+  },
+  {
+    "id": "DP-TIU011",
+    "subtes": "TIU",
+    "topik": "verbal - analogi",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Awan : Hujan :: Uap : ?",
+    "opsi": [
+      { "kunci": "A", "teks": "Angin", "skor": 0 },
+      { "kunci": "B", "teks": "Kabut", "skor": 5 },
+      { "kunci": "C", "teks": "Es", "skor": 0 },
+      { "kunci": "D", "teks": "Dingin", "skor": 0 },
+      { "kunci": "E", "teks": "Panas", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Awan adalah kumpulan uap air yang turun sebagai hujan; uap yang mengembun di dekat permukaan menghasilkan kabut. Hubungannya berupa proses perubahan wujud air."
+  },
+  {
+    "id": "DP-TIU012",
+    "subtes": "TIU",
+    "topik": "verbal - analogi",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Kue : Oven :: Roti : ?",
+    "opsi": [
+      { "kunci": "A", "teks": "Dingin", "skor": 0 },
+      { "kunci": "B", "teks": "Api", "skor": 0 },
+      { "kunci": "C", "teks": "Panggangan", "skor": 5 },
+      { "kunci": "D", "teks": "Tepung", "skor": 0 },
+      { "kunci": "E", "teks": "Ragi", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Kue dipanggang dalam oven; roti dipanggang dengan panggangan (tukang roti memakai oven). Hubungannya berupa makanan dan alat memasaknya."
+  },
+  {
+    "id": "DP-TIU013",
+    "subtes": "TIU",
+    "topik": "verbal - analogi",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Lampu : Terang :: Cermin : ?",
+    "opsi": [
+      { "kunci": "A", "teks": "Pecah", "skor": 0 },
+      { "kunci": "B", "teks": "Bayangan", "skor": 0 },
+      { "kunci": "C", "teks": "Pantulan", "skor": 5 },
+      { "kunci": "D", "teks": "Cahaya", "skor": 0 },
+      { "kunci": "E", "teks": "Putih", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Lampu menghasilkan terang; cermin menghasilkan pantulan bayangan. Hubungannya berupa benda dan efek yang dihasilkannya."
+  },
+  {
+    "id": "DP-TIU014",
+    "subtes": "TIU",
+    "topik": "verbal - silogisme",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Semua mahasiswa memiliki kartu tanda mahasiswa. Andi adalah mahasiswa. Simpulan yang sah adalah...",
+    "opsi": [
+      { "kunci": "A", "teks": "Andi memiliki kartu tanda mahasiswa", "skor": 5 },
+      { "kunci": "B", "teks": "Andi adalah dosen", "skor": 0 },
+      { "kunci": "C", "teks": "Semua pemegang kartu adalah mahasiswa", "skor": 0 },
+      { "kunci": "D", "teks": "Andi tidak memiliki kartu", "skor": 0 },
+      { "kunci": "E", "teks": "Beberapa mahasiswa bukan Andi", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Karena semua mahasiswa memiliki kartu dan Andi adalah mahasiswa, maka Andi pasti memiliki kartu tanda mahasiswa."
+  },
+  {
+    "id": "DP-TIU015",
+    "subtes": "TIU",
+    "topik": "verbal - silogisme",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Semua kucing suka ikan. Beberapa hewan peliharaan adalah kucing. Simpulan yang sah adalah...",
+    "opsi": [
+      { "kunci": "A", "teks": "Semua hewan peliharaan suka ikan", "skor": 0 },
+      { "kunci": "B", "teks": "Beberapa hewan peliharaan suka ikan", "skor": 5 },
+      { "kunci": "C", "teks": "Semua kucing adalah hewan peliharaan", "skor": 0 },
+      { "kunci": "D", "teks": "Tidak ada kucing yang suka ikan", "skor": 0 },
+      { "kunci": "E", "teks": "Semua hewan peliharaan adalah kucing", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Karena semua kucing suka ikan dan sebagian hewan peliharaan adalah kucing, maka sebagian hewan peliharaan suka ikan."
+  },
+  {
+    "id": "DP-TIU016",
+    "subtes": "TIU",
+    "topik": "verbal - silogisme",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Semua bilangan genap habis dibagi dua. Angka 4 adalah bilangan genap. Simpulan yang sah adalah...",
+    "opsi": [
+      { "kunci": "A", "teks": "Angka 4 habis dibagi dua", "skor": 5 },
+      { "kunci": "B", "teks": "Angka 4 tidak habis dibagi dua", "skor": 0 },
+      { "kunci": "C", "teks": "Semua bilangan habis dibagi dua", "skor": 0 },
+      { "kunci": "D", "teks": "Angka 4 bukan bilangan genap", "skor": 0 },
+      { "kunci": "E", "teks": "Semua yang habis dibagi dua adalah bilangan genap", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Karena semua bilangan genap habis dibagi dua dan 4 adalah bilangan genap, maka 4 habis dibagi dua."
+  },
+  {
+    "id": "DP-TIU017",
+    "subtes": "TIU",
+    "topik": "verbal - silogisme",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Jika hujan turun, maka jalan basah. Saat ini jalan tidak basah. Simpulan yang sah adalah...",
+    "opsi": [
+      { "kunci": "A", "teks": "Hujan sedang turun", "skor": 0 },
+      { "kunci": "B", "teks": "Hujan tidak turun", "skor": 5 },
+      { "kunci": "C", "teks": "Jalan selalu basah", "skor": 0 },
+      { "kunci": "D", "teks": "Hujan turun sebentar lagi", "skor": 0 },
+      { "kunci": "E", "teks": "Tidak dapat disimpulkan", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Dari premis 'jika hujan maka jalan basah', jika jalan tidak basah maka hujan pasti tidak turun (modus tollens)."
+  },
+  {
+    "id": "DP-TIU018",
+    "subtes": "TIU",
+    "topik": "verbal - silogisme",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Semua guru adalah pegawai. Sebagian pegawai adalah perempuan. Simpulan yang sah adalah...",
+    "opsi": [
+      { "kunci": "A", "teks": "Semua perempuan adalah guru", "skor": 0 },
+      { "kunci": "B", "teks": "Sebagian guru adalah perempuan", "skor": 0 },
+      { "kunci": "C", "teks": "Semua guru adalah perempuan", "skor": 0 },
+      { "kunci": "D", "teks": "Sebagian pegawai yang merupakan guru bisa berjenis kelamin apa pun", "skor": 5 },
+      { "kunci": "E", "teks": "Tidak ada guru yang perempuan", "skor": 0 }
+    ],
+    "kunci_jawaban": "D",
+    "pembahasan": "Karena semua guru adalah pegawai tetapi hanya sebagian pegawai perempuan, maka tidak dapat dipastikan jenis kelamin guru; simpulan yang sah adalah pernyataan D."
+  },
+  {
+    "id": "DP-TIU019",
+    "subtes": "TIU",
+    "topik": "verbal - silogisme",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Semua unggas bertelur. Ayam adalah unggas. Simpulan yang sah adalah...",
+    "opsi": [
+      { "kunci": "A", "teks": "Semua yang bertelur adalah ayam", "skor": 0 },
+      { "kunci": "B", "teks": "Ayam bertelur", "skor": 5 },
+      { "kunci": "C", "teks": "Ayam tidak bertelur", "skor": 0 },
+      { "kunci": "D", "teks": "Semua unggas adalah ayam", "skor": 0 },
+      { "kunci": "E", "teks": "Beberapa yang bertelur bukan unggas", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Karena semua unggas bertelur dan ayam termasuk unggas, maka ayam bertelur."
+  },
+  {
+    "id": "DP-TIU020",
+    "subtes": "TIU",
+    "topik": "verbal - silogisme",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Jika Andi lulus ujian, maka ia merayakannya. Andi tidak merayakannya. Simpulan yang sah adalah...",
+    "opsi": [
+      { "kunci": "A", "teks": "Andi lulus ujian", "skor": 0 },
+      { "kunci": "B", "teks": "Andi tidak lulus ujian", "skor": 5 },
+      { "kunci": "C", "teks": "Andi tetap lulus", "skor": 0 },
+      { "kunci": "D", "teks": "Andi lulus dan merayakan", "skor": 0 },
+      { "kunci": "E", "teks": "Tidak dapat disimpulkan", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Karena konsekuensi 'merayakan' tidak terjadi, maka anteseden 'lulus' juga tidak terjadi. Jadi Andi tidak lulus (modus tollens)."
+  },
+  {
+    "id": "DP-TIU021",
+    "subtes": "TIU",
+    "topik": "verbal - silogisme",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Sebagian atlet adalah perenang. Semua perenang pandai berenang. Simpulan yang sah adalah...",
+    "opsi": [
+      { "kunci": "A", "teks": "Semua atlet pandai berenang", "skor": 0 },
+      { "kunci": "B", "teks": "Sebagian atlet pandai berenang", "skor": 5 },
+      { "kunci": "C", "teks": "Semua yang pandai berenang adalah atlet", "skor": 0 },
+      { "kunci": "D", "teks": "Tidak ada atlet yang pandai berenang", "skor": 0 },
+      { "kunci": "E", "teks": "Semua perenang adalah atlet", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Karena sebagian atlet adalah perenang dan semua perenang pandai berenang, maka sebagian atlet pandai berenang."
+  },
+  {
+    "id": "DP-TIU022",
+    "subtes": "TIU",
+    "topik": "verbal - silogisme",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Semua hewan berkaki empat adalah mamalia. Semua mamalia bernapas dengan paru-paru. Simpulan yang sah adalah...",
+    "opsi": [
+      { "kunci": "A", "teks": "Semua hewan berkaki empat bernapas dengan paru-paru", "skor": 5 },
+      { "kunci": "B", "teks": "Semua mamalia berkaki empat", "skor": 0 },
+      { "kunci": "C", "teks": "Semua yang bernapas dengan paru-paru berkaki empat", "skor": 0 },
+      { "kunci": "D", "teks": "Beberapa mamalia tidak bernapas dengan paru-paru", "skor": 0 },
+      { "kunci": "E", "teks": "Tidak ada simpulan yang sah", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Karena semua hewan berkaki empat adalah mamalia dan semua mamalia bernapas dengan paru-paru, maka semua hewan berkaki empat bernapas dengan paru-paru."
+  },
+  {
+    "id": "DP-TIU023",
+    "subtes": "TIU",
+    "topik": "verbal - silogisme",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Tidak ada burung yang hidup di dalam air. Merpati adalah burung. Simpulan yang sah adalah...",
+    "opsi": [
+      { "kunci": "A", "teks": "Merpati hidup di dalam air", "skor": 0 },
+      { "kunci": "B", "teks": "Merpati tidak hidup di dalam air", "skor": 5 },
+      { "kunci": "C", "teks": "Semua yang hidup di dalam air adalah merpati", "skor": 0 },
+      { "kunci": "D", "teks": "Merpati bukan burung", "skor": 0 },
+      { "kunci": "E", "teks": "Tidak dapat disimpulkan", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Karena tidak ada burung yang hidup di dalam air dan merpati adalah burung, maka merpati tidak hidup di dalam air."
+  },
+  {
+    "id": "DP-TIU024",
+    "subtes": "TIU",
+    "topik": "verbal - silogisme",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Jika Budi rajin belajar, maka nilai ulangannya tinggi. Nilai ulangan Budi tidak tinggi. Simpulan yang sah adalah...",
+    "opsi": [
+      { "kunci": "A", "teks": "Budi rajin belajar", "skor": 0 },
+      { "kunci": "B", "teks": "Budi tidak rajin belajar", "skor": 5 },
+      { "kunci": "C", "teks": "Nilai tinggi menjamin kerja keras", "skor": 0 },
+      { "kunci": "D", "teks": "Budi pasti lulus", "skor": 0 },
+      { "kunci": "E", "teks": "Tidak dapat disimpulkan", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Karena konsekuensi 'nilai tinggi' tidak terjadi, maka anteseden 'rajin belajar' tidak terjadi. Jadi Budi tidak rajin belajar."
+  },
+  {
+    "id": "DP-TIU025",
+    "subtes": "TIU",
+    "topik": "verbal - silogisme",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Semua burung dapat terbang. Beberapa hewan yang dapat terbang adalah kelelawar. Simpulan yang sah adalah...",
+    "opsi": [
+      { "kunci": "A", "teks": "Semua kelelawar adalah burung", "skor": 0 },
+      { "kunci": "B", "teks": "Semua burung adalah kelelawar", "skor": 0 },
+      { "kunci": "C", "teks": "Beberapa hewan yang dapat terbang adalah burung", "skor": 5 },
+      { "kunci": "D", "teks": "Tidak ada burung yang dapat terbang", "skor": 0 },
+      { "kunci": "E", "teks": "Semua hewan yang dapat terbang adalah burung", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Karena semua burung dapat terbang dan  hewan yang terbang adalah kelelawar, maka sebagian hewan yang dapat terbang adalah burung."
+  },
+  {
+    "id": "DP-TIU026",
+    "subtes": "TIU",
+    "topik": "verbal - analitis",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Empat orang A, B, C, D berdiri berjajar. A paling kiri, C paling kanan, dan B berada di antara A dan D. Urutan dari kiri ke kanan adalah...",
+    "opsi": [
+      { "kunci": "A", "teks": "A-B-D-C", "skor": 5 },
+      { "kunci": "B", "teks": "A-D-B-C", "skor": 0 },
+      { "kunci": "C", "teks": "B-A-D-C", "skor": 0 },
+      { "kunci": "D", "teks": "A-B-C-D", "skor": 0 },
+      { "kunci": "E", "teks": "D-A-B-C", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "A di ujung kiri dan C di ujung kanan. B di antara A dan D, sehingga urutan kiri ke kanan: A-B-D-C."
+  },
+  {
+    "id": "DP-TIU027",
+    "subtes": "TIU",
+    "topik": "verbal - analitis",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Tiga bersaudara: Tono lebih tua daripada Tini, dan Tini lebih tua daripada Toni. Siapa yang paling tua?",
+    "opsi": [
+      { "kunci": "A", "teks": "Toni", "skor": 0 },
+      { "kunci": "B", "teks": "Tini", "skor": 0 },
+      { "kunci": "C", "teks": "Tono", "skor": 5 },
+      { "kunci": "D", "teks": "Tidak dapat ditentukan", "skor": 0 },
+      { "kunci": "E", "teks": "Sama tua", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Karena Tono lebih tua daripada Tini dan Tini lebih tua daripada Toni, maka yang paling tua adalah Tono."
+  },
+  {
+    "id": "DP-TIU028",
+    "subtes": "TIU",
+    "topik": "verbal - analitis",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Andi lebih tinggi daripada Budi. Budi lebih tinggi daripada Cici. Maka, Andi dibandingkan dengan Cici...",
+    "opsi": [
+      { "kunci": "A", "teks": "Andi lebih pendek daripada Cici", "skor": 0 },
+      { "kunci": "B", "teks": "Andi lebih tinggi daripada Cici", "skor": 5 },
+      { "kunci": "C", "teks": "Andi sama tinggi dengan Cici", "skor": 0 },
+      { "kunci": "D", "teks": "Tidak dapat dibandingkan", "skor": 0 },
+      { "kunci": "E", "teks": "Cici lebih tinggi daripada Andi", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Karena Andi lebih tinggi dari Budi dan Budi lebih tinggi dari Cici, maka Andi lebih tinggi dari Cici."
+  },
+  {
+    "id": "DP-TIU029",
+    "subtes": "TIU",
+    "topik": "verbal - analitis",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Lima sahabat duduk melingkar: Ayu duduk di samping Bayu; Citra berseberangan dengan Ayu; Dedi di samping Citra; Elok di samping Bayu. Siapa yang duduk di samping Dedi selain Citra?",
+    "opsi": [
+      { "kunci": "A", "teks": "Ayu", "skor": 0 },
+      { "kunci": "B", "teks": "Bayu", "skor": 0 },
+      { "kunci": "C", "teks": "Elok", "skor": 5 },
+      { "kunci": "D", "teks": "Citra", "skor": 0 },
+      { "kunci": "E", "teks": "Tidak dapat ditentukan", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Dengan menyusun posisi lima orang dalam lingkaran, Dedi berada di samping Citra dan Elok; sehingga selain Citra, tetangga Dedi adalah Elok."
+  },
+  {
+    "id": "DP-TIU030",
+    "subtes": "TIU",
+    "topik": "verbal - analitis",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Dalam suatu lomba, Rudi berada di urutan ke-4 dari depan dan ke-3 dari belakang. Berapa jumlah peserta lomba?",
+    "opsi": [
+      { "kunci": "A", "teks": "6", "skor": 5 },
+      { "kunci": "B", "teks": "7", "skor": 0 },
+      { "kunci": "C", "teks": "8", "skor": 0 },
+      { "kunci": "D", "teks": "5", "skor": 0 },
+      { "kunci": "E", "teks": "9", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Urutan ke-4 dari depan berarti ada 3 orang di depannya; ke-3 dari belakang berarti ada 2 orang di belakangnya. Total = 3 + 1 + 2 = 6 peserta."
+  },
+  {
+    "id": "DP-TIU031",
+    "subtes": "TIU",
+    "topik": "verbal - analitis",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Empat teman memiliki hobi berbeda: membaca, menulis, melukis, dan menyanyi. Sari tidak suka membaca ataupun menyanyi; Tika suka melukis; Umar tidak suka menyanyi; Vina menyukai membaca. Siapa yang hobinya menulis?",
+    "opsi": [
+      { "kunci": "A", "teks": "Sari", "skor": 0 },
+      { "kunci": "B", "teks": "Tika", "skor": 0 },
+      { "kunci": "C", "teks": "Umar", "skor": 5 },
+      { "kunci": "D", "teks": "Vina", "skor": 0 },
+      { "kunci": "E", "teks": "Umar atau Sari", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Vina membaca, Tika melukis. Umar tidak menyanyi, Sari tidak membaca/menyanyi. Karena hanya tersisa menyanyi dan menulis, dan Umar tidak menyanyi, maka Umar menulis dan Sari menyanyi. Jadi penulis adalah Umar."
+  },
+  {
+    "id": "DP-TIU032",
+    "subtes": "TIU",
+    "topik": "verbal - analitis",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Enam orang peserta rapat duduk melingkar. Ketua duduk berseberangan dengan sekretaris. Bendahara duduk di samping ketua. Anggota A di samping sekretaris. Anggota B dan C mengisi posisi tersisa. Siapa yang duduk berseberangan dengan bendahara?",
+    "opsi": [
+      { "kunci": "A", "teks": "Sekretaris", "skor": 0 },
+      { "kunci": "B", "teks": "Anggota A", "skor": 0 },
+      { "kunci": "C", "teks": "Anggota B", "skor": 5 },
+      { "kunci": "D", "teks": "Ketua", "skor": 0 },
+      { "kunci": "E", "teks": "Anggota C", "skor": 0 }
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Dengan menyusun posisi dalam lingkaran, bendahara berseberangan dengan anggota B, sedangkan ketua berseberangan dengan sekretaris."
+  },
+  {
+    "id": "DP-TIU033",
+    "subtes": "TIU",
+    "topik": "verbal - analitis",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Tiga kakak beradik: Kiki lahir sebelum Lala; Lala lahir setelah Mimi; Mimi lahir sebelum Kiki. Urutan kelahiran dari yang paling tua adalah...",
+    "opsi": [
+      { "kunci": "A", "teks": "Kiki, Lala, Mimi", "skor": 0 },
+      { "kunci": "B", "teks": "Mimi, Kiki, Lala", "skor": 5 },
+      { "kunci": "C", "teks": "Lala, Mimi, Kiki", "skor": 0 },
+      { "kunci": "D", "teks": "Kiki, Mimi, Lala", "skor": 0 },
+      { "kunci": "E", "teks": "Mimi, Lala, Kiki", "skor": 0 }
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Kiki lahir sebelum Lala (Kiki lebih tua). Mimi lahir sebelum Kiki (Mimi lebih tua dari Kiki). Jadi urutan paling tua: Mimi, Kiki, Lala."
+  },
+  {
+    "id": "DP-TIU034",
+    "subtes": "TIU",
+    "topik": "verbal - analitis",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Lima orang duduk pada lima kursi bernomor 1 sampai 5 dari kiri ke kanan. Andi duduk di kursi 3. Budi di sebelah kanan Andi. Citra di ujung kiri. Dedi di sebelah kiri Andi. Evi mengisi kursi tersisa. Siapa yang duduk di kursi nomor 4?",
+    "opsi": [
+      { "kunci": "A", "teks": "Budi", "skor": 5 },
+      { "kunci": "B", "teks": "Citra", "skor": 0 },
+      { "kunci": "C", "teks": "Dedi", "skor": 0 },
+      { "kunci": "D", "teks": "Andi", "skor": 0 },
+      { "kunci": "E", "teks": "Evi", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Dengan kursi 1-5 dari kiri ke kanan: Citra di kursi 1, Dedi di kursi 2, Andi di kursi 3, Budi di kursi 4, dan Evi di kursi 5. Jadi kursi 4 diisi Budi."
+  },
+  {
+    "id": "DP-TIU035",
+    "subtes": "TIU",
+    "topik": "verbal - analitis",
+    "kesulitan": "sulit",
+    "hp": 35,
+    "pertanyaan": "Empat siswa mendapat nilai: A lebih tinggi dari B, C lebih rendah dari A tetapi lebih tinggi dari D, dan B lebih tinggi dari C. Siapa yang nilainya paling rendah?",
+    "opsi": [
+      { "kunci": "A", "teks": "A", "skor": 0 },
+      { "kunci": "B", "teks": "B", "skor": 0 },
+      { "kunci": "C", "teks": "C", "skor": 0 },
+      { "kunci": "D", "teks": "D", "skor": 5 },
+      { "kunci": "E", "teks": "B dan C", "skor": 0 }
+    ],
+    "kunci_jawaban": "D",
+    "pembahasan": "A > B > C > D, sehingga nilai paling rendah adalah D."
+  },
+  {
+    "id": "DP-TIU036",
+    "subtes": "TIU",
+    "topik": "verbal - analitis",
+    "kesulitan": "sedang",
+    "hp": 20,
+    "pertanyaan": "Dalam suatu keluarga, Pak Andi lebih tua dari Bu Andi. Anak pertama lahir ketika Bu Andi berusia 25 tahun. Jika sekarang Pak Andi berusia 50 tahun dan Bu Andi 47 tahun, berapa usia anak pertama?",
+    "opsi": [
+      { "kunci": "A", "teks": "22 tahun", "skor": 5 },
+      { "kunci": "B", "teks": "25 tahun", "skor": 0 },
+      { "kunci": "C", "teks": "20 tahun", "skor": 0 },
+      { "kunci": "D", "teks": "23 tahun", "skor": 0 },
+      { "kunci": "E", "teks": "24 tahun", "skor": 0 }
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Anak pertama lahir saat Bu Andi berusia 25 tahun; sekarang Bu Andi 47 tahun, sehingga usia anak pertama = 47 − 25 = 22 tahun."
+  }
+]
