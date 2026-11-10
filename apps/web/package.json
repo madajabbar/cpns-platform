@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "tsc --noEmit",
-    "test": "tsx test/math.test.ts && tsx test/battle.test.ts && tsx test/matcher.test.ts && tsx test/tracker.test.ts && tsx test/sync.test.ts && tsx test/kuota-akun.test.ts && tsx test/music.test.ts && tsx test/results.test.ts && tsx test/quests.test.ts && tsx test/analytics.test.ts && tsx test/tracks.test.ts"
+    "test": "tsx test/math.test.ts && tsx test/battle.test.ts && tsx test/matcher.test.ts && tsx test/tracker.test.ts && tsx test/sync.test.ts && tsx test/kuota-akun.test.ts && tsx test/music.test.ts && tsx test/results.test.ts && tsx test/quests.test.ts && tsx test/analytics.test.ts && tsx test/tracks.test.ts && tsx test/progress-sync.test.ts"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

@@ -3,6 +3,7 @@ import type { QuestState } from "./quests";
 import { levelFromXp } from "./battle";
 import { DEFAULT_TRACK } from "./tracks";
 import { GUEST_NS, currentNs } from "./namespace";
+import { scheduleProgressSync } from "./progress-sync";
 
 const LEGACY_KEY = "misinip_progress_v1";
 
@@ -74,11 +75,16 @@ export function saveProgress(
   p: PlayerProgress,
   track: string = DEFAULT_TRACK,
   ns: string = currentNs(),
+  opts: { push?: boolean } = {},
 ): void {
   if (typeof window === "undefined") return;
   const key = keyFor(ns, track);
   const stamped = { ...p, updatedAt: new Date().toISOString() };
   localStorage.setItem(key, JSON.stringify(stamped));
+  // Terpusat: setiap simpan bermakna menjadwalkan dorongan ke server (debounce).
+  // Penulis internal yang hanya menerapkan hasil sinkronisasi server memakai
+  // { push: false } agar tidak memantulkan ulang data yang baru ditarik.
+  if (opts.push !== false) scheduleProgressSync(track, stamped);
 }
 
 export function markActive(p: PlayerProgress): PlayerProgress {
