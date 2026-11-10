@@ -15,6 +15,7 @@ import {
 import { loadProgress, levelOf } from "../lib/progress";
 import { PlayerPejuang, EnemySprite, BossTryOut } from "./Sprites";
 import Nameplate from "./Nameplate";
+import { sound } from "../lib/sound";
 
 type Answer = { q: Question; chosen: string; correct: boolean };
 type SkillCounts = { petunjuk: number; perisai: number; elixir: number };
@@ -117,6 +118,12 @@ export default function BattleRoom({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [timeLeft]);
 
+  // BGM sesuai konteks (drill vs bos)
+  useEffect(() => {
+    sound.requestMusic(isBoss ? "boss" : "battle");
+    return () => sound.stopMusic();
+  }, [isBoss]);
+
   if (questions.length === 0) {
     return (
       <div className="arena arena-empty">
@@ -157,8 +164,10 @@ export default function BattleRoom({
     const nextAnswered = [...answered, entry];
     setAnswered(nextAnswered);
 
+    sound.sfx("select");
     const score = chosenScore(current, chosen);
     if (correct) {
+      sound.sfx("hit");
       const newCombo = combo + 1;
       setCombo(newCombo);
       const dmg =
@@ -171,7 +180,10 @@ export default function BattleRoom({
       const incoming = counterAttackDamage(current.hp, current.subtes, false, score);
       setAttackAnim("enemy");
       handleIncoming(incoming);
-      if (!shield && incoming > 0) setDmgFx({ id: Date.now(), target: "player", value: incoming });
+      if (!shield && incoming > 0) {
+        sound.sfx("hurt");
+        setDmgFx({ id: Date.now(), target: "player", value: incoming });
+      }
     }
 
     window.setTimeout(() => {
@@ -188,6 +200,7 @@ export default function BattleRoom({
 
   function usePetunjuk() {
     if (skills.petunjuk <= 0 || hintUsed || !current) return;
+    sound.sfx("skill");
     setSkills((s) => ({ ...s, petunjuk: s.petunjuk - 1 }));
     setHintUsed(true);
     if (current.subtes === "TKP") {
@@ -202,12 +215,14 @@ export default function BattleRoom({
 
   function usePerisai() {
     if (skills.perisai <= 0) return;
+    sound.sfx("skill");
     setSkills((s) => ({ ...s, perisai: s.perisai - 1 }));
     setShield(true);
   }
 
   function useElixir() {
     if (skills.elixir <= 0) return;
+    sound.sfx("skill");
     setSkills((s) => ({ ...s, elixir: s.elixir - 1 }));
     setPlayerHp((h) => Math.min(PLAYER_HP, h + 25));
   }

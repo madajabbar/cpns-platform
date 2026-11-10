@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { PRODUCT_NAME, PRODUCT_TAGLINE } from "@/lib/brand";
+import SoundControls from "@/components/SoundControls";
 
 export const metadata: Metadata = {
   title: PRODUCT_NAME,
@@ -13,7 +14,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="id">
-      <body style={{ margin: 0 }}>{children}</body>
+      <body style={{ margin: 0 }}>
+        {children}
+        <SoundControls />
+      </body>
     </html>
   );
 }

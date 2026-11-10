@@ -1,13 +1,16 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import type { BattleResult, Subtes } from "../../lib/types";
 import { loadProgress, levelOf, DEFAULT_PROGRESS } from "../../lib/progress";
 import { AMBANG_TWK, AMBANG_TIU, AMBANG_TKP } from "../../lib/math";
 import { PRODUCT_NAME } from "../../lib/brand";
 import ProgressBar from "../../components/ProgressBar";
 import AuthBar from "../../components/AuthBar";
+import KakNaraDialog from "../../components/KakNaraDialog";
+import { sound } from "../../lib/sound";
 
 const AMBANG: Record<Subtes, number> = {
   TWK: AMBANG_TWK,
@@ -16,6 +19,21 @@ const AMBANG: Record<Subtes, number> = {
 };
 
 const SUBTES_LIST: Subtes[] = ["TWK", "TIU", "TKP"];
+
+const CHAPTER1_KEY = "vidya_chapter1_dialog_seen";
+const CHAPTER1_LINES = [
+  "Halo, Pejuang. Selamat datang di Perjalanan Vidya.",
+  "Aku Kak Nara — teman di perjalananmu menuju NIP.",
+  "Di sini kamu berlatih menembus tiga gerbang SKD.",
+  "Setiap jawaban benar menjadi seranganmu; yang salah menjadi pelajaran.",
+  "Pilih menara mana pun untuk mulai. Aku menemanimu.",
+];
+const BOSS_LINES = [
+  "Inilah dia — Bos Besar: Try Out #1.",
+  "Seratus sepuluh soal dalam seratus menit.",
+  "Lewati semua ambang gerbang, dan kau buka jalan ke puncak.",
+  "Tenangkan napasmu. Kita mulai kapan pun kau siap.",
+];
 
 const C = {
   bg: "#f5f7fa",
@@ -163,6 +181,39 @@ export default function Home() {
   const level = levelOf(p);
   const remedialCount = p.wrongIds.length;
   const name = p.name || DEFAULT_PROGRESS.name;
+  const router = useRouter();
+  const [dialog, setDialog] = useState<null | "chapter1" | "boss">(null);
+
+  // BGM peta/landing
+  useEffect(() => {
+    sound.requestMusic("map");
+    return () => sound.stopMusic();
+  }, []);
+
+  // pembuka Bab 1 — sekali pada kunjungan pertama
+  useEffect(() => {
+    let seen = false;
+    try {
+      seen = localStorage.getItem(CHAPTER1_KEY) === "1";
+    } catch {
+      seen = false;
+    }
+    if (!seen) setDialog("chapter1");
+  }, []);
+
+  function handleDialogDone() {
+    const kind = dialog;
+    setDialog(null);
+    if (kind === "chapter1") {
+      try {
+        localStorage.setItem(CHAPTER1_KEY, "1");
+      } catch {
+        /* abaikan */
+      }
+    } else if (kind === "boss") {
+      router.push("/battle?mode=boss");
+    }
+  }
 
   return (
     <main
@@ -241,7 +292,26 @@ export default function Home() {
           </Node>
 
           <Node title="Bos Besar" subtitle="Try Out #1 · 110 soal · 100 menit">
-            <BattleButton label="Mulai Try Out #1" href="/battle?mode=boss" />
+            <button
+              onClick={() => setDialog("boss")}
+              style={{
+                display: "block",
+                width: "100%",
+                padding: "14px 18px",
+                borderRadius: "14px",
+                background: C.accent,
+                color: "#fff",
+                fontWeight: 700,
+                fontSize: "14px",
+                textAlign: "center",
+                cursor: "pointer",
+                marginBottom: 8,
+                border: "none",
+                fontFamily: "inherit",
+              }}
+            >
+              Mulai Try Out #1
+            </button>
           </Node>
 
           <Node title="Gerbang Formasi" subtitle="Cocokkan jurusan dengan formasi CPNS 2024">
@@ -263,6 +333,13 @@ export default function Home() {
           </Node>
         </div>
       </div>
+
+      {dialog === "chapter1" && (
+        <KakNaraDialog lines={CHAPTER1_LINES} onDone={handleDialogDone} />
+      )}
+      {dialog === "boss" && (
+        <KakNaraDialog lines={BOSS_LINES} onDone={handleDialogDone} />
+      )}
     </main>
   );
 }
