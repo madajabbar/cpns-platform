@@ -37,6 +37,9 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "content")
 DATA = os.path.join(ROOT, "apps", "web", "data")
+# Bundel soal pertempuran disajikan SERVER-side (auth + gerbang kuota/entitlement),
+# sehingga TIDAK ikut terkirim ke browser. Bukan lagi output web.
+SHARED_Q = os.path.join(ROOT, "shared", "questions")
 MANIFEST = os.path.join(ROOT, "shared", "tracks.json")
 
 CPNS_SUB_ORDER = ["TWK", "TIU", "TKP"]
@@ -94,7 +97,7 @@ def build_cpns():
     for p in drill_files:
         drill.extend(load_list(p))
     ensure_unique(drill, "drill cpns")
-    drill_path = os.path.join(DATA, "drill_pool.json")
+    drill_path = os.path.join(SHARED_Q, "drill_pool.json")
     dump(drill_path, drill)
 
     to2_files = [os.path.join(tdir, "to2_twk.json"),
@@ -110,7 +113,7 @@ def build_cpns():
     if len(to2) != 110 or counts != {"TWK": 30, "TIU": 35, "TKP": 45}:
         sys.exit(f"TO2 harus 30/35/45 total 110, dapat {counts} total {len(to2)}")
     ensure_unique(to2, "TO2 cpns")
-    dump(os.path.join(DATA, "tryout_02.json"), to2)
+    dump(os.path.join(SHARED_Q, "tryout_02.json"), to2)
 
     tot_drill = {s: sum(1 for q in drill if q.get("subtes") == s) for s in CPNS_SUB_ORDER}
     return len(drill), tot_drill, counts
@@ -157,8 +160,8 @@ def build_utbk():
     if below:
         sys.exit(f"drill utbk kurang dari 20 soal per subtes: {below}")
 
-    dump(os.path.join(DATA, "utbk_drill_pool.json"), drill)
-    dump(os.path.join(DATA, "utbk_tryout_01.json"), to)
+    dump(os.path.join(SHARED_Q, "utbk_drill_pool.json"), drill)
+    dump(os.path.join(SHARED_Q, "utbk_tryout_01.json"), to)
     dump(os.path.join(DATA, "utbk_spec.json"), spec)
 
     return len(drill), drill_counts, counts
@@ -166,6 +169,7 @@ def build_utbk():
 
 def main():
     os.makedirs(DATA, exist_ok=True)
+    os.makedirs(SHARED_Q, exist_ok=True)
     default, tracks = load_tracks()
     if "cpns" in tracks:
         n_drill, tot_drill, counts = build_cpns()

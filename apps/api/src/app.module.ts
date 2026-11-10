@@ -1,5 +1,6 @@
 import { Module } from "@nestjs/common";
 import { AuthModule } from "./auth/auth.module";
+import { BattleModule } from "./battle/battle.module";
 import { DbModule } from "./db.module";
 import { HealthController } from "./health.controller";
 import { LeaderboardModule } from "./leaderboard/leaderboard.module";
@@ -15,6 +16,7 @@ import { TrackerModule } from "./tracker/tracker.module";
     TrackerModule,
     LeaderboardModule,
     PaymentsModule,
+    BattleModule,
   ],
   controllers: [HealthController],
 })
