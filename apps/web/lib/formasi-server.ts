@@ -27,6 +27,13 @@ export function getTaxonomy(): Prodi[] {
     taxonomyCache = JSON.parse(
       readFileSync(path.join(dataDir(), "jurusan_taxonomy.json"), "utf8"),
     ) as Prodi[];
+    // Data seed tidak konsisten: beberapa jenjang string ("S-1"), beberapa kosong.
+    // Normalisasi di batas baca agar seluruh konsumen mendapat string[].
+    for (const p of taxonomyCache) {
+      if (!Array.isArray(p.jenjang)) {
+        p.jenjang = p.jenjang ? [p.jenjang] : [];
+      }
+    }
   }
   return taxonomyCache;
 }

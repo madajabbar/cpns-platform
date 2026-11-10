@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { Suspense, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { ApiError, apiFetch } from "../../lib/api";
@@ -30,6 +30,14 @@ const input: React.CSSProperties = {
 };
 
 export default function MasukPage() {
+  return (
+    <Suspense fallback={<div style={{ fontFamily: "system-ui,sans-serif", padding: 40, textAlign: "center" }}>Memuat…</div>}>
+      <MasukForm />
+    </Suspense>
+  );
+}
+
+function MasukForm() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const [email, setEmail] = useState("");
