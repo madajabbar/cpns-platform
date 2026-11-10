@@ -1,4 +1,5 @@
 import { NestFactory } from "@nestjs/core";
+import * as express from "express";
 import { AppModule } from "./app.module";
 import { DbService } from "./db";
 
@@ -10,6 +11,10 @@ const CORS_ORIGINS = [
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
+
+  // Callback Duitku dikirim sebagai application/x-www-form-urlencoded.
+  // Pastikan parser urlencoded aktif eksplisit (bukan hanya bergantung default Nest).
+  app.use(express.urlencoded({ extended: true }));
 
   app.enableCors({
     origin: CORS_ORIGINS,

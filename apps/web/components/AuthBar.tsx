@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { clearSession, getSession } from "../lib/auth";
+import { useEntitlement } from "../lib/entitlement";
 
 const C = {
   text: "#1c2333",
@@ -15,6 +16,7 @@ const C = {
 export default function AuthBar() {
   const [session, setSession] = useState(() => getSession());
   const router = useRouter();
+  const ent = useEntitlement();
 
   if (!session) {
     return (
@@ -56,6 +58,21 @@ export default function AuthBar() {
 
   return (
     <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+      {ent.level !== "none" && (
+        <span
+          style={{
+            fontSize: 11,
+            fontWeight: 800,
+            letterSpacing: .5,
+            color: "#231a08",
+            background: "linear-gradient(135deg,#e8c97a,#d9b45b)",
+            borderRadius: 999,
+            padding: "4px 10px",
+          }}
+        >
+          {ent.level === "premium" ? "PREMIUM" : "IKLAN"}
+        </span>
+      )}
       <span style={{ fontSize: 12, color: C.sub }}>
         <span style={{ fontWeight: 700, color: C.text }}>{nama}</span> · tersimpan
       </span>

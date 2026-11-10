@@ -21,6 +21,8 @@ export interface PlayerProgress {
   plainMode?: boolean; // pilihan mode ujian polos
   updatedAt?: string; // stamp waktu tulis terakhir (untuk last-write-wins)
   answers?: Record<string, AnswerRec>; // riwayat jawaban per soal (untuk analitik)
+  drillDay?: string; // YYYY-MM-DD terakhir kali kuota drill dipakai (gratis)
+  drillUsed?: number; // jumlah soal drill yang dipakai pada drillDay
 }
 
 function today(): string {
