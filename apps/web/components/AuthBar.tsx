@@ -1,9 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { clearSession, getSession } from "../lib/auth";
+import { clearSession, getSession, type AuthSession } from "../lib/auth";
 import { clearEntitlementCache, useEntitlement } from "../lib/entitlement";
 
 const C = {
@@ -14,9 +14,16 @@ const C = {
 };
 
 export default function AuthBar() {
-  const [session, setSession] = useState(() => getSession());
+  // Baca sesi HANYA di client. Server merender status tamu (identical dgn
+  // render pertama client) agar hydration bersih; sesi nyata diisi setelah
+  // mounted. Menghilangkan React hydration error #418.
+  const [session, setSession] = useState<AuthSession | null>(null);
   const router = useRouter();
   const ent = useEntitlement();
+
+  useEffect(() => {
+    setSession(getSession());
+  }, []);
 
   if (!session) {
     return (
