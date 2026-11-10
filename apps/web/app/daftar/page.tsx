@@ -52,7 +52,7 @@ export default function DaftarPage() {
       );
       setSession({ token: res.token, user: res.user });
       await syncAfterLogin(); // migrasi sekali: unggah progres lokal
-      router.push("/");
+      router.push("/main");
     } catch (e) {
       setErr(e instanceof ApiError ? e.message : "Gagal daftar. Coba lagi.");
     } finally {

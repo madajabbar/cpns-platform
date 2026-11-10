@@ -492,6 +492,15 @@ export default function BattleRoom({
           .mode-title { font-size: 14.5px; }
         }
 
+        @media (min-width: 1024px) {
+          .stage { padding: 8px 6% 3%; }
+          .sprite { width: clamp(160px, 22vw, 280px); }
+          .enemy-act .sprite { width: clamp(170px, 24vw, 300px); }
+          .cmd-window { max-width: 780px; width: 100%; margin: 0 auto; }
+          .q-text { font-size: 16.5px; }
+          .opt-text { font-size: 14.5px; }
+        }
+
         @media (prefers-reduced-motion: reduce) {
           .sprite, .sprite-act, .q-panel, .dmgfx, .dim-overlay { animation: none !important; }
           .np-hpfill { transition: none !important; }

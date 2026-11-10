@@ -87,7 +87,7 @@ export default function Results() {
           <div style={{ fontSize: "14px", color: C.sub, marginBottom: 20 }}>
             Selesaikan drill, try out, atau kamp perbaikan dulu.
           </div>
-          <Link href="/" style={{ color: C.green, fontWeight: 600 }}>Kembali ke Peta</Link>
+          <Link href="/main" style={{ color: C.green, fontWeight: 600 }}>Kembali ke Peta</Link>
         </div>
       </main>
     );
@@ -199,7 +199,7 @@ export default function Results() {
         })}
 
         <div style={{ marginTop: 24 }}>
-          <Link href="/" style={{ display: "block", textAlign: "center", background: C.accent, color: "#fff", fontWeight: 700, padding: "14px", borderRadius: 14, textDecoration: "none", fontSize: 14 }}>
+          <Link href="/main" style={{ display: "block", textAlign: "center", background: C.accent, color: "#fff", fontWeight: 700, padding: "14px", borderRadius: 14, textDecoration: "none", fontSize: 14 }}>
             Kembali ke Peta
           </Link>
         </div>
