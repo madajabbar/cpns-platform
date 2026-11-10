@@ -1,0 +1,17 @@
+[
+{
+"id":"DP-TIU401","subtes":"TIU","topik":"numerik - soal cerita","kesulitan":"mudah","hp":10,"pertanyaan":"Andi membeli 3 buku seharga Rp12.000 per buku. Berapa total yang harus ia bayar?","opsi":[{"kunci":"A","teks":"Rp30.000","skor":0},{"kunci":"B","teks":"Rp34.000","skor":0},{"kunci":"C","teks":"Rp36.000","skor":5},{"kunci":"D","teks":"Rp40.000","skor":0},{"kunci":"E","teks":"Rp42.000","skor":0}],"kunci_jawaban":"C","pembahasan":"3 x Rp12.000 = Rp36.000."
+},
+{
+"id":"DP-TIU402","subtes":"TIU","topik":"numerik - soal cerita","kesulitan":"sedang","hp":20,"pertanyaan":"Sebuah bus berangkat pukul 07.00 dan tiba pukul 10.00 setelah menempuh jarak 180 km. Kecepatan rata-rata bus adalah...","opsi":[{"kunci":"A","teks":"50 km/jam","skor":0},{"kunci":"B","teks":"60 km/jam","skor":5},{"kunci":"C","teks":"70 km/jam","skor":0},{"kunci":"D","teks":"80 km/jam","skor":0},{"kunci":"E","teks":"90 km/jam","skor":0}],"kunci_jawaban":"B","pembahasan":"Waktu tempuh 3 jam; kecepatan = 180/3 = 60 km/jam."
+},
+{
+"id":"DP-TIU403","subtes":"TIU","topik":"numerik - soal cerita","kesulitan":"sedang","hp":20,"pertanyaan":"Harga sebuah jaket Rp250.000 dan mendapat diskon 20%. Harga setelah diskon adalah...","opsi":[{"kunci":"A","teks":"Rp180.000","skor":0},{"kunci":"B","teks":"Rp190.000","skor":0},{"kunci":"C","teks":"Rp200.000","skor":5},{"kunci":"D","teks":"Rp210.000","skor":0},{"kunci":"E","teks":"Rp220.000","skor":0}],"kunci_jawaban":"C","pembahasan":"Diskon 20% x 250.000 = 50.000; harga akhir 250.000 - 50.000 = 200.000."
+},
+{
+"id":"DP-TIU404","subtes":"TIU","topik":"numerik - soal cerita","kesulitan":"mudah","hp":10,"pertanyaan":"Rani memiliki 45 permen dan membaginya rata kepada 9 teman. Setiap teman menerima...","opsi":[{"kunci":"A","teks":"4 permen","skor":0},{"kunci":"B","teks":"5 permen","skor":5},{"kunci":"C","teks":"6 permen","skor":0},{"kunci":"D","teks":"7 permen","skor":0},{"kunci":"E","teks":"8 permen","skor":0}],"kunci_jawaban":"B","pembahasan":"45 / 9 = 5 permen."
+},
+{
+"id":"DP-TIU405","subtes":"TIU","topik":"numerik - soal cerita","kesulitan":"sedang","hp":20,"pertanyaan":"Sebuah kolam diisi air dengan selang berdebit 5 liter per menit. Waktu yang dibutuhkan untuk mengisi 300 liter adalah...","opsi":[{"kunci":"A","teks":"45 menit","skor":0},{"kunci":"B","teks":"50 menit","skor":0},{"kunci":"C","teks":"55 menit","skor":0},{"kunci":"D","teks":"60 menit","skor":5},{"kunci":"E","teks":"65 menit","skor":0}],"kunci_jawaban":"D","pembahasan":"300 / 5 = 60 menit."
+}
+]

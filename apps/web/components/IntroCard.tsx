@@ -1,6 +1,7 @@
 "use client";
 
 import type { Mode, Subtes } from "../lib/types";
+import type { TryoutId } from "../lib/questions";
 
 /**
  * Kartu intro sebelum battle:
@@ -11,6 +12,7 @@ import type { Mode, Subtes } from "../lib/types";
 export default function IntroCard({
   mode,
   subtes,
+  tryoutId = 1,
   enemyName,
   towerName,
   enemyMeta,
@@ -22,6 +24,7 @@ export default function IntroCard({
 }: {
   mode: Mode;
   subtes: Subtes;
+  tryoutId?: TryoutId;
   enemyName: string;
   towerName: string;
   enemyMeta: string;
@@ -45,7 +48,7 @@ export default function IntroCard({
 
         {isBoss ? (
           <div className="ic-boss">
-            <div className="ic-title">Bos Besar · Try Out #1</div>
+            <div className="ic-title">Bos Besar · Try Out #{tryoutId}</div>
             <div className="ic-sub">Seratus sepuluh soal · seratus menit</div>
             <div className="ic-phases">
               {phases.map((p) => (

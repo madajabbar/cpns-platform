@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import type { Mode, Question, Subtes } from "../lib/types";
-import { bossQuestions, drillQuestions, questionsByIds } from "../lib/questions";
+import { bossQuestions, drillQuestions, questionsByIds, type TryoutId } from "../lib/questions";
 import { findFloor, floorQuestions, floorAvailable } from "../lib/towers";
 import { loadProgress, saveProgress } from "../lib/progress";
 import BattleRoom from "./BattleRoom";
@@ -12,10 +12,12 @@ export default function BattleStart({
   mode,
   subtes,
   topikKey,
+  tryoutId = 1,
 }: {
   mode: Mode;
   subtes: Subtes;
   topikKey?: string;
+  tryoutId?: TryoutId;
 }) {
   const [questions, setQuestions] = useState<Question[] | null>(null);
   const [stage, setStage] = useState<"intro" | "battle">("intro");
@@ -29,7 +31,7 @@ export default function BattleStart({
   useEffect(() => {
     let q: Question[];
     if (mode === "boss") {
-      q = bossQuestions();
+      q = bossQuestions(tryoutId);
     } else if (mode === "remedial") {
       // but soal salah hanya ada di localStorage (klien)
       q = questionsByIds(loadProgress().wrongIds);
@@ -41,7 +43,7 @@ export default function BattleStart({
     }
     setQuestions(q);
     setStage("intro");
-  }, [mode, subtes, floor]);
+  }, [mode, subtes, floor, tryoutId]);
 
   function togglePlain(v: boolean) {
     setPlain(v);
@@ -86,8 +88,9 @@ export default function BattleStart({
   const isRemedial = mode === "remedial";
 
   // identitas kartu intro
+  const bossLabel = `Try Out #${tryoutId}`;
   const enemyName = isBoss
-    ? "Bos Try Out #1"
+    ? `Bos ${bossLabel}`
     : floor
       ? floor.musuh
       : subtes === "TIU"
@@ -119,6 +122,7 @@ export default function BattleStart({
       <IntroCard
         mode={mode}
         subtes={subtes}
+        tryoutId={tryoutId}
         enemyName={enemyName}
         towerName={towerName}
         enemyMeta={enemyMeta}
@@ -138,6 +142,7 @@ export default function BattleStart({
       initialSubtes={subtes}
       plain={plain}
       floor={isRemedial ? undefined : floor}
+      tryoutId={isBoss ? tryoutId : undefined}
     />
   );
 }

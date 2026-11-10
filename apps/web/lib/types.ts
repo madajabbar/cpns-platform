@@ -44,4 +44,5 @@ export interface BattleResult {
   totalSalah: number;
   xp: number;
   bossCleared: boolean;
+  tryoutId?: number;
 }

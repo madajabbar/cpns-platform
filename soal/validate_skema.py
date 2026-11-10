@@ -216,6 +216,37 @@ def main():
             print(f"  (advisory kata kunci — review manual):")
             for w in warns:
                 print(w)
+    # ---- lintas file: id unik global + teks pertanyaan tidak duplikat antar set ----
+    all_ids = {}
+    all_stems = {}
+    for p in paths:
+        try:
+            data = json.load(open(p, encoding="utf-8"))
+        except Exception:
+            continue
+        if not isinstance(data, list):
+            continue
+        for q in data:
+            qid = q.get("id")
+            if qid:
+                if qid in all_ids:
+                    print(f"{p}: id duplikat global '{qid}' (juga di {all_ids[qid]})")
+                    total += 1
+                else:
+                    all_ids[qid] = p
+            stem = q.get("pertanyaan", "").strip()
+            if stem:
+                for op, oid in all_stems.get(stem, []):
+                    if op != p:
+                        print(f"{p}: pertanyaan duplikat antar-set '{oid}'/'{qid}': "
+                              f"{stem[:60]}...")
+                        total += 1
+                        break
+                all_stems.setdefault(stem, []).append((p, qid))
+                # batasi penyimpanan untuk mencegah pertumbuhan tak terbatas
+                if len(all_stems[stem]) > 4:
+                    all_stems[stem] = all_stems[stem][:2]
+
     return 1 if total else 0
 
 

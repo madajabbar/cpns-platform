@@ -34,6 +34,13 @@ const TITLE: Record<string, string> = {
   remedial: "Hasil Kamp Perbaikan",
 };
 
+function titleFor(result: { mode: string; tryoutId?: number }): string {
+  if (result.mode === "boss" && result.tryoutId) {
+    return `Hasil Try Out #${result.tryoutId}`;
+  }
+  return TITLE[result.mode] ?? "Hasil";
+}
+
 const FIRST_LINES_WIN = [
   "Pertempuran pertamamu usai — dan kau berdiri tegak!",
   "Terus asah tiap gerbang; lawan makin kuat.",
@@ -163,7 +170,7 @@ export default function Results() {
     >
       <div className="jr-res" style={{ maxWidth: 520, margin: "0 auto", padding: "28px 20px 56px" }}>
         <div className="jr-head">
-          <div className="jr-title">{TITLE[result.mode] ?? "Hasil"}</div>
+          <div className="jr-title">{titleFor(result)}</div>
           <div className="jr-sub">{win ? "Kemenangan · Rangkuman perjuanganmu" : "Jangan menyerah · Rangkuman perjuanganmu"}</div>
         </div>
 
@@ -279,7 +286,7 @@ export default function Results() {
               <Link href="/battle?mode=remedial" className="jr-btn jr-btn-ghost">
                 Masuk Kamp Perbaikan
               </Link>
-              <Link href="/battle?mode=boss" className="jr-btn jr-btn-ghost">Coba Lagi Try Out</Link>
+              <Link href={result.tryoutId ? "/battle?mode=boss&tryout=2" : "/battle?mode=boss"} className="jr-btn jr-btn-ghost">Coba Lagi Try Out</Link>
             </>
           )}
         </div>

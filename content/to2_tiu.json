@@ -1,0 +1,107 @@
+[
+{
+"id":"TO2-TIU01","subtes":"TIU","topik":"verbal - analogi","kesulitan":"mudah","hp":10,"pertanyaan":"Kaki : Sepatu :: Kepala : ?","opsi":[{"kunci":"A","teks":"Topi","skor":5},{"kunci":"B","teks":"Kaca mata","skor":0},{"kunci":"C","teks":"Sarung tangan","skor":0},{"kunci":"D","teks":"Kalung","skor":0},{"kunci":"E","teks":"Gelang","skor":0}],"kunci_jawaban":"A","pembahasan":"Kaki memakai sepatu; kepala memakai topi."
+},
+{
+"id":"TO2-TIU02","subtes":"TIU","topik":"verbal - analogi","kesulitan":"mudah","hp":10,"pertanyaan":"Burung : Sarang :: Lebah : ?","opsi":[{"kunci":"A","teks":"Madu","skor":0},{"kunci":"B","teks":"Sarang","skor":0},{"kunci":"C","teks":"Lebah ratu","skor":0},{"kunci":"D","teks":"Sarang lebah (sarang)","skor":5},{"kunci":"E","teks":"Bunga","skor":0}],"kunci_jawaban":"D","pembahasan":"Burung tinggal di sarang; lebah pun tinggal di sarang (sarang lebah)."
+},
+{
+"id":"TO2-TIU03","subtes":"TIU","topik":"verbal - analogi","kesulitan":"sedang","hp":20,"pertanyaan":"Buku : Membaca :: Pensil : ?","opsi":[{"kunci":"A","teks":"Menghapus","skor":0},{"kunci":"B","teks":"Menulis","skor":5},{"kunci":"C","teks":"Menggambar","skor":0},{"kunci":"D","teks":"Mengukur","skor":0},{"kunci":"E","teks":"Melukis","skor":0}],"kunci_jawaban":"B","pembahasan":"Buku digunakan untuk membaca; pensil digunakan untuk menulis."
+},
+{
+"id":"TO2-TIU04","subtes":"TIU","topik":"verbal - analogi","kesulitan":"sedang","hp":20,"pertanyaan":"Keras : Batu :: Empuk : ?","opsi":[{"kunci":"A","teks":"Besi","skor":0},{"kunci":"B","teks":"Kaca","skor":0},{"kunci":"C","teks":"Kapas","skor":5},{"kunci":"D","teks":"Kayu","skor":0},{"kunci":"E","teks":"Keramik","skor":0}],"kunci_jawaban":"C","pembahasan":"Batu bersifat keras; kapas bersifat empuk."
+},
+{
+"id":"TO2-TIU05","subtes":"TIU","topik":"verbal - analogi","kesulitan":"mudah","hp":10,"pertanyaan":"Daging : Pisau :: Kayu : ?","opsi":[{"kunci":"A","teks":"Paku","skor":0},{"kunci":"B","teks":"Gergaji","skor":5},{"kunci":"C","teks":"Cat","skor":0},{"kunci":"D","teks":"Lem","skor":0},{"kunci":"E","teks":"Bor","skor":0}],"kunci_jawaban":"B","pembahasan":"Daging dipotong dengan pisau; kayu dipotong dengan gergaji."
+},
+{
+"id":"TO2-TIU06","subtes":"TIU","topik":"verbal - silogisme","kesulitan":"mudah","hp":10,"pertanyaan":"Semua burung terbang. Kiwi adalah burung. Kesimpulan yang tepat adalah...","opsi":[{"kunci":"A","teks":"Kiwi tidak terbang","skor":0},{"kunci":"B","teks":"Kiwi terbang","skor":5},{"kunci":"C","teks":"Kiwi hanya bisa berjalan","skor":0},{"kunci":"D","teks":"Tidak semua burung terbang","skor":0},{"kunci":"E","teks":"Kiwi bukan burung","skor":0}],"kunci_jawaban":"B","pembahasan":"Karena semua burung terbang dan kiwi burung, maka kiwi terbang."
+},
+{
+"id":"TO2-TIU07","subtes":"TIU","topik":"verbal - silogisme","kesulitan":"mudah","hp":10,"pertanyaan":"Semua siswa memakai seragam. Budi adalah siswa. Kesimpulan yang tepat adalah...","opsi":[{"kunci":"A","teks":"Budi tidak memakai seragam","skor":0},{"kunci":"B","teks":"Budi memakai seragam","skor":5},{"kunci":"C","teks":"Budi bukan siswa","skor":0},{"kunci":"D","teks":"Semua yang berseragam adalah siswa","skor":0},{"kunci":"E","teks":"Budi belum memakai seragam","skor":0}],"kunci_jawaban":"B","pembahasan":"Karena semua siswa berseragam dan Budi siswa, maka Budi berseragam."
+},
+{
+"id":"TO2-TIU08","subtes":"TIU","topik":"verbal - silogisme","kesulitan":"sedang","hp":20,"pertanyaan":"Semua guru adalah pegawai. Sebagian pegawai adalah ASN. Kesimpulan yang tepat adalah...","opsi":[{"kunci":"A","teks":"Semua guru adalah ASN","skor":0},{"kunci":"B","teks":"Sebagian guru adalah ASN","skor":5},{"kunci":"C","teks":"Semua ASN adalah guru","skor":0},{"kunci":"D","teks":"Tidak ada guru ASN","skor":0},{"kunci":"E","teks":"Semua pegawai adalah guru","skor":0}],"kunci_jawaban":"B","pembahasan":"Jika semua guru pegawai dan sebagian pegawai ASN, maka sebagian guru adalah ASN."
+},
+{
+"id":"TO2-TIU09","subtes":"TIU","topik":"verbal - silogisme","kesulitan":"sedang","hp":20,"pertanyaan":"Semua ikan hidup di air. Lumba-lumba adalah mamalia laut. Kesimpulan yang tepat adalah...","opsi":[{"kunci":"A","teks":"Lumba-lumba adalah ikan","skor":0},{"kunci":"B","teks":"Lumba-lumba hidup di air","skor":5},{"kunci":"C","teks":"Lumba-lumba bukan mamalia","skor":0},{"kunci":"D","teks":"Semua mamalia laut adalah ikan","skor":0},{"kunci":"E","teks":"Semua ikan adalah mamalia","skor":0}],"kunci_jawaban":"B","pembahasan":"Lumba-lumba sebagai mamalia laut hidup di air, meski bukan ikan."
+},
+{
+"id":"TO2-TIU10","subtes":"TIU","topik":"verbal - silogisme","kesulitan":"sedang","hp":20,"pertanyaan":"Semua buah mengandung vitamin. Apel adalah buah. Kesimpulan yang tepat adalah...","opsi":[{"kunci":"A","teks":"Apel mengandung vitamin","skor":5},{"kunci":"B","teks":"Apel tidak mengandung vitamin","skor":0},{"kunci":"C","teks":"Vitamin hanya pada apel","skor":0},{"kunci":"D","teks":"Semua yang mengandung vitamin adalah apel","skor":0},{"kunci":"E","teks":"Apel bukan buah","skor":0}],"kunci_jawaban":"A","pembahasan":"Karena semua buah mengandung vitamin dan apel buah, maka apel mengandung vitamin."
+},
+{
+"id":"TO2-TIU11","subtes":"TIU","topik":"verbal - analitis","kesulitan":"sedang","hp":20,"pertanyaan":"Empat kakak beradik: A, B, C, dan D. A lebih tua dari B, D lebih muda dari C, dan C lebih tua dari A. Siapa yang paling tua?","opsi":[{"kunci":"A","teks":"A","skor":0},{"kunci":"B","teks":"B","skor":0},{"kunci":"C","teks":"C","skor":5},{"kunci":"D","teks":"D","skor":0},{"kunci":"E","teks":"Tidak dapat ditentukan","skor":0}],"kunci_jawaban":"C","pembahasan":"C > A > B, dan C lebih tua dari D, sehingga C paling tua."
+},
+{
+"id":"TO2-TIU12","subtes":"TIU","topik":"verbal - analitis","kesulitan":"sedang","hp":20,"pertanyaan":"Tiga orang duduk berjajar: Rani di kiri Rudi, dan Rudi di kiri Rina. Siapa yang paling kanan?","opsi":[{"kunci":"A","teks":"Rani","skor":0},{"kunci":"B","teks":"Rudi","skor":0},{"kunci":"C","teks":"Rina","skor":5},{"kunci":"D","teks":"Tidak dapat ditentukan","skor":0},{"kunci":"E","teks":"Semua","skor":0}],"kunci_jawaban":"C","pembahasan":"Urutan kiri ke kanan: Rani, Rudi, Rina. Rina paling kanan."
+},
+{
+"id":"TO2-TIU13","subtes":"TIU","topik":"verbal - analitis","kesulitan":"sedang","hp":20,"pertanyaan":"Lima siswa: nilai mereka berbeda. Nila tertinggi, Oki kedua, Perdi ketiga, dan Qori keempat. Siapa yang nilainya paling rendah?","opsi":[{"kunci":"A","teks":"Nila","skor":0},{"kunci":"B","teks":"Oki","skor":0},{"kunci":"C","teks":"Perdi","skor":0},{"kunci":"D","teks":"Qori","skor":0},{"kunci":"E","teks":"Siswa kelima","skor":5}],"kunci_jawaban":"E","pembahasan":"Empat nama menempati urutan pertama sampai keempat, sehingga siswa kelima nilainya paling rendah."
+},
+{
+"id":"TO2-TIU14","subtes":"TIU","topik":"verbal - analitis","kesulitan":"sedang","hp":20,"pertanyaan":"Ani lebih tinggi dari Bimo. Caca lebih tinggi dari Ani. Dewi lebih pendek dari Bimo. Siapa yang paling tinggi?","opsi":[{"kunci":"A","teks":"Ani","skor":0},{"kunci":"B","teks":"Bimo","skor":0},{"kunci":"C","teks":"Caca","skor":5},{"kunci":"D","teks":"Dewi","skor":0},{"kunci":"E","teks":"Tidak dapat ditentukan","skor":0}],"kunci_jawaban":"C","pembahasan":"Caca > Ani > Bimo > Dewi, sehingga Caca paling tinggi."
+},
+{
+"id":"TO2-TIU15","subtes":"TIU","topik":"verbal - analitis","kesulitan":"mudah","hp":10,"pertanyaan":"Enam orang antre. Edi di depan Fajar, Fajar di depan Galih, dan Galih di depan Hana. Siapa yang paling belakang?","opsi":[{"kunci":"A","teks":"Edi","skor":0},{"kunci":"B","teks":"Fajar","skor":0},{"kunci":"C","teks":"Galih","skor":0},{"kunci":"D","teks":"Hana","skor":5},{"kunci":"E","teks":"Salah satu dari yang lain","skor":0}],"kunci_jawaban":"D","pembahasan":"Edi < Fajar < Galih < Hana, sehingga Hana paling belakang."
+},
+{
+"id":"TO2-TIU16","subtes":"TIU","topik":"numerik - berhitung","kesulitan":"mudah","hp":10,"pertanyaan":"Hasil dari 25 + 37 - 12 adalah...","opsi":[{"kunci":"A","teks":"48","skor":0},{"kunci":"B","teks":"50","skor":5},{"kunci":"C","teks":"52","skor":0},{"kunci":"D","teks":"54","skor":0},{"kunci":"E","teks":"56","skor":0}],"kunci_jawaban":"B","pembahasan":"25 + 37 = 62; 62 - 12 = 50."
+},
+{
+"id":"TO2-TIU17","subtes":"TIU","topik":"numerik - berhitung","kesulitan":"mudah","hp":10,"pertanyaan":"Hasil dari 7 x 8 adalah...","opsi":[{"kunci":"A","teks":"54","skor":0},{"kunci":"B","teks":"56","skor":5},{"kunci":"C","teks":"58","skor":0},{"kunci":"D","teks":"60","skor":0},{"kunci":"E","teks":"48","skor":0}],"kunci_jawaban":"B","pembahasan":"7 x 8 = 56."
+},
+{
+"id":"TO2-TIU18","subtes":"TIU","topik":"numerik - berhitung","kesulitan":"sedang","hp":20,"pertanyaan":"Hasil dari 3/4 + 2/4 adalah...","opsi":[{"kunci":"A","teks":"5/8","skor":0},{"kunci":"B","teks":"5/4","skor":5},{"kunci":"C","teks":"1/4","skor":0},{"kunci":"D","teks":"6/4","skor":0},{"kunci":"E","teks":"1","skor":0}],"kunci_jawaban":"B","pembahasan":"3/4 + 2/4 = 5/4."
+},
+{
+"id":"TO2-TIU19","subtes":"TIU","topik":"numerik - berhitung","kesulitan":"sedang","hp":20,"pertanyaan":"Sebuah keranjang berisi 40 apel. Seperempat bagian busuk. Berapa apel yang masih baik?","opsi":[{"kunci":"A","teks":"10","skor":0},{"kunci":"B","teks":"20","skor":0},{"kunci":"C","teks":"25","skor":0},{"kunci":"D","teks":"30","skor":5},{"kunci":"E","teks":"35","skor":0}],"kunci_jawaban":"D","pembahasan":"Busuk 1/4 x 40 = 10; baik 40 - 10 = 30."
+},
+{
+"id":"TO2-TIU20","subtes":"TIU","topik":"numerik - berhitung","kesulitan":"mudah","hp":10,"pertanyaan":"Hasil dari 100 - 45 adalah...","opsi":[{"kunci":"A","teks":"55","skor":5},{"kunci":"B","teks":"54","skor":0},{"kunci":"C","teks":"65","skor":0},{"kunci":"D","teks":"45","skor":0},{"kunci":"E","teks":"35","skor":0}],"kunci_jawaban":"A","pembahasan":"100 - 45 = 55."
+},
+{
+"id":"TO2-TIU21","subtes":"TIU","topik":"numerik - deret angka","kesulitan":"mudah","hp":10,"pertanyaan":"Lanjutkan deret: 2, 6, 10, 14, ?","opsi":[{"kunci":"A","teks":"16","skor":0},{"kunci":"B","teks":"17","skor":0},{"kunci":"C","teks":"18","skor":5},{"kunci":"D","teks":"19","skor":0},{"kunci":"E","teks":"20","skor":0}],"kunci_jawaban":"C","pembahasan":"Deret bertambah 4: 14 + 4 = 18."
+},
+{
+"id":"TO2-TIU22","subtes":"TIU","topik":"numerik - deret angka","kesulitan":"mudah","hp":10,"pertanyaan":"Lanjutkan deret: 50, 45, 40, 35, ?","opsi":[{"kunci":"A","teks":"28","skor":0},{"kunci":"B","teks":"30","skor":5},{"kunci":"C","teks":"32","skor":0},{"kunci":"D","teks":"25","skor":0},{"kunci":"E","teks":"33","skor":0}],"kunci_jawaban":"B","pembahasan":"Deret berkurang 5: 35 - 5 = 30."
+},
+{
+"id":"TO2-TIU23","subtes":"TIU","topik":"numerik - deret angka","kesulitan":"sedang","hp":20,"pertanyaan":"Lanjutkan deret: 1, 2, 4, 8, ?","opsi":[{"kunci":"A","teks":"10","skor":0},{"kunci":"B","teks":"12","skor":0},{"kunci":"C","teks":"14","skor":0},{"kunci":"D","teks":"16","skor":5},{"kunci":"E","teks":"18","skor":0}],"kunci_jawaban":"D","pembahasan":"Deret dikalikan 2: 8 x 2 = 16."
+},
+{
+"id":"TO2-TIU24","subtes":"TIU","topik":"numerik - deret angka","kesulitan":"sedang","hp":20,"pertanyaan":"Lanjutkan deret: 3, 6, 12, 24, ?","opsi":[{"kunci":"A","teks":"36","skor":0},{"kunci":"B","teks":"42","skor":0},{"kunci":"C","teks":"48","skor":5},{"kunci":"D","teks":"40","skor":0},{"kunci":"E","teks":"44","skor":0}],"kunci_jawaban":"C","pembahasan":"Deret dikalikan 2: 24 x 2 = 48."
+},
+{
+"id":"TO2-TIU25","subtes":"TIU","topik":"numerik - deret angka","kesulitan":"mudah","hp":10,"pertanyaan":"Lanjutkan deret: 5, 10, 15, 20, ?","opsi":[{"kunci":"A","teks":"22","skor":0},{"kunci":"B","teks":"24","skor":0},{"kunci":"C","teks":"25","skor":5},{"kunci":"D","teks":"26","skor":0},{"kunci":"E","teks":"28","skor":0}],"kunci_jawaban":"C","pembahasan":"Deret bertambah 5: 20 + 5 = 25."
+},
+{
+"id":"TO2-TIU26","subtes":"TIU","topik":"numerik - perbandingan kuantitatif","kesulitan":"mudah","hp":10,"pertanyaan":"x = 6 + 4 dan y = 3 x 5. Simpulan yang tepat adalah...","opsi":[{"kunci":"A","teks":"x > y","skor":0},{"kunci":"B","teks":"x < y","skor":5},{"kunci":"C","teks":"x = y","skor":0},{"kunci":"D","teks":"Tidak dapat ditentukan","skor":0},{"kunci":"E","teks":"Tidak ada jawaban yang benar","skor":0}],"kunci_jawaban":"B","pembahasan":"x = 10 dan y = 15, sehingga x < y."
+},
+{
+"id":"TO2-TIU27","subtes":"TIU","topik":"numerik - perbandingan kuantitatif","kesulitan":"mudah","hp":10,"pertanyaan":"x = 8 dan y = 2^3. Simpulan yang tepat adalah...","opsi":[{"kunci":"A","teks":"x > y","skor":0},{"kunci":"B","teks":"x < y","skor":0},{"kunci":"C","teks":"x = y","skor":5},{"kunci":"D","teks":"Tidak dapat ditentukan","skor":0},{"kunci":"E","teks":"Tidak ada jawaban yang benar","skor":0}],"kunci_jawaban":"C","pembahasan":"2^3 = 8, sehingga x = y."
+},
+{
+"id":"TO2-TIU28","subtes":"TIU","topik":"numerik - perbandingan kuantitatif","kesulitan":"sedang","hp":20,"pertanyaan":"x = 15% dari 200 dan y = 25. Simpulan yang tepat adalah...","opsi":[{"kunci":"A","teks":"x > y","skor":5},{"kunci":"B","teks":"x < y","skor":0},{"kunci":"C","teks":"x = y","skor":0},{"kunci":"D","teks":"Tidak dapat ditentukan","skor":0},{"kunci":"E","teks":"Tidak ada jawaban yang benar","skor":0}],"kunci_jawaban":"A","pembahasan":"15% dari 200 = 30, sehingga x > y."
+},
+{
+"id":"TO2-TIU29","subtes":"TIU","topik":"numerik - perbandingan kuantitatif","kesulitan":"sedang","hp":20,"pertanyaan":"x = 12 dan y = 3 x 4. Simpulan yang tepat adalah...","opsi":[{"kunci":"A","teks":"x > y","skor":0},{"kunci":"B","teks":"x < y","skor":0},{"kunci":"C","teks":"x = y","skor":5},{"kunci":"D","teks":"Tidak dapat ditentukan","skor":0},{"kunci":"E","teks":"Tidak ada jawaban yang benar","skor":0}],"kunci_jawaban":"C","pembahasan":"3 x 4 = 12, sehingga x = y."
+},
+{
+"id":"TO2-TIU30","subtes":"TIU","topik":"numerik - perbandingan kuantitatif","kesulitan":"mudah","hp":10,"pertanyaan":"x = 7 + 3 dan y = 10. Simpulan yang tepat adalah...","opsi":[{"kunci":"A","teks":"x > y","skor":0},{"kunci":"B","teks":"x < y","skor":0},{"kunci":"C","teks":"x = y","skor":5},{"kunci":"D","teks":"Tidak dapat ditentukan","skor":0},{"kunci":"E","teks":"Tidak ada jawaban yang benar","skor":0}],"kunci_jawaban":"C","pembahasan":"7 + 3 = 10, sehingga x = y."
+},
+{
+"id":"TO2-TIU31","subtes":"TIU","topik":"figural - analogi gambar","kesulitan":"mudah","hp":10,"pertanyaan":"Gambar lingkaran kecil berubah menjadi lingkaran besar. Bila segitiga kecil berubah, hasilnya adalah...","opsi":[{"kunci":"A","teks":"Segitiga besar","skor":5},{"kunci":"B","teks":"Segitiga kecil","skor":0},{"kunci":"C","teks":"Lingkaran besar","skor":0},{"kunci":"D","teks":"Persegi besar","skor":0},{"kunci":"E","teks":"Segitiga terbalik","skor":0}],"kunci_jawaban":"A","pembahasan":"Konsisten dengan transformasi skala: kecil menjadi besar."
+},
+{
+"id":"TO2-TIU32","subtes":"TIU","topik":"figural - analogi gambar","kesulitan":"sedang","hp":20,"pertanyaan":"Gambar persegi hitam berubah menjadi persegi putih. Bila lingkaran hitam berubah, hasilnya adalah...","opsi":[{"kunci":"A","teks":"Lingkaran hitam","skor":0},{"kunci":"B","teks":"Lingkaran putih","skor":5},{"kunci":"C","teks":"Persegi putih","skor":0},{"kunci":"D","teks":"Lingkaran besar","skor":0},{"kunci":"E","teks":"Persegi hitam","skor":0}],"kunci_jawaban":"B","pembahasan":"Transformasi membalik warna: hitam menjadi putih."
+},
+{
+"id":"TO2-TIU33","subtes":"TIU","topik":"figural - analogi gambar","kesulitan":"sedang","hp":20,"pertanyaan":"Gambar dua segitiga kecil tersusun menjadi satu segitiga besar. Bila dua lingkaran kecil tersusun, hasilnya adalah...","opsi":[{"kunci":"A","teks":"Dua lingkaran besar","skor":0},{"kunci":"B","teks":"Satu lingkaran besar","skor":5},{"kunci":"C","teks":"Dua segitiga besar","skor":0},{"kunci":"D","teks":"Satu persegi besar","skor":0},{"kunci":"E","teks":"Tetap dua lingkaran kecil","skor":0}],"kunci_jawaban":"B","pembahasan":"Pola menggabungkan bentuk yang sama menjadi satu bentuk lebih besar."
+},
+{
+"id":"TO2-TIU34","subtes":"TIU","topik":"figural - analogi gambar","kesulitan":"sedang","hp":20,"pertanyaan":"Gambar panah ke kanan berubah menjadi panah ke kiri. Bila panah ke atas berubah, hasilnya adalah...","opsi":[{"kunci":"A","teks":"Panah ke kanan","skor":0},{"kunci":"B","teks":"Panah ke bawah","skor":5},{"kunci":"C","teks":"Panah ke atas","skor":0},{"kunci":"D","teks":"Panah diagonal","skor":0},{"kunci":"E","teks":"Panah ganda","skor":0}],"kunci_jawaban":"B","pembahasan":"Pola membalik arah: kanan menjadi kiri, sehingga atas menjadi bawah."
+},
+{
+"id":"TO2-TIU35","subtes":"TIU","topik":"figural - analogi gambar","kesulitan":"mudah","hp":10,"pertanyaan":"Gambar garis tebal berubah menjadi garis tipis. Bila garis putus-putus berubah, hasilnya adalah...","opsi":[{"kunci":"A","teks":"Garis tebal","skor":0},{"kunci":"B","teks":"Garis tipis","skor":0},{"kunci":"C","teks":"Garis lurus","skor":5},{"kunci":"D","teks":"Garis lengkung","skor":0},{"kunci":"E","teks":"Garis bergelombang","skor":0}],"kunci_jawaban":"C","pembahasan":"Pola mengubah gaya garis menjadi garis lurus biasa."
+}
+]

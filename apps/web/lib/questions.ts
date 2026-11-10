@@ -1,9 +1,15 @@
 import seed from "../data/seed_questions_v1.json";
 import tryout from "../data/tryout_01.json";
+import drillPool from "../data/drill_pool.json";
+import tryout2 from "../data/tryout_02.json";
 import type { Question, Subtes } from "./types";
 
 const SEED = seed as Question[];
 const TRYOUT = tryout as Question[];
+const DRILL = drillPool as Question[];
+const TRYOUT2 = tryout2 as Question[];
+
+export type TryoutId = 1 | 2;
 
 export const SUBTES_ORDER: Subtes[] = ["TWK", "TIU", "TKP"];
 
@@ -16,28 +22,28 @@ export function shuffle<T>(arr: T[]): T[] {
   return a;
 }
 
-// Drill: 10 soal acak dari gabungan tryout_01 + seed subtes tsb.
+// Drill: 10 soal acak dari pool drill (content/drill_*).
 export function drillQuestions(subtes: Subtes): Question[] {
-  const pool = [
-    ...TRYOUT.filter((q) => q.subtes === subtes),
-    ...SEED.filter((q) => q.subtes === subtes),
-  ];
-  return shuffle(pool).slice(0, 10);
+  return shuffle(DRILL.filter((q) => q.subtes === subtes)).slice(0, 10);
 }
 
-// Bos Try Out #1: 110 soal urut TWK -> TIU -> TKP dari tryout_01.
-export function bossQuestions(): Question[] {
-  return SUBTES_ORDER.flatMap((st) => TRYOUT.filter((q) => q.subtes === st));
+function ordered(qs: Question[]): Question[] {
+  return SUBTES_ORDER.flatMap((st) => qs.filter((q) => q.subtes === st));
+}
+
+// Bos Try Out: 110 soal urut TWK -> TIU -> TKP.
+export function bossQuestions(tryoutId: TryoutId = 1): Question[] {
+  return ordered(tryoutId === 2 ? TRYOUT2 : TRYOUT);
 }
 
 export function questionsByIds(ids: string[]): Question[] {
-  const all = [...SEED, ...TRYOUT];
+  const all = [...SEED, ...TRYOUT, ...DRILL, ...TRYOUT2];
   const map = new Map(all.map((q) => [q.id, q]));
   return ids.map((id) => map.get(id)!).filter(Boolean);
 }
 
 export function allQuestions(): Question[] {
-  return [...SEED, ...TRYOUT];
+  return [...SEED, ...TRYOUT, ...DRILL];
 }
 
 export function isCorrect(q: Question, chosen: string): boolean {

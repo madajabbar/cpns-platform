@@ -41,6 +41,7 @@ export function buildResult(
   mode: Mode,
   questions: Question[],
   answered: AnsweredEntry[],
+  tryoutId?: number,
 ): BattleResult {
   const map = new Map(answered.map((a) => [a.q.id, a]));
   const totalBenar = answered.filter((a) => a.correct).length;
@@ -85,5 +86,6 @@ export function buildResult(
     totalSalah,
     xp,
     bossCleared,
+    tryoutId,
   };
 }

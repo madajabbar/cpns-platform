@@ -405,7 +405,7 @@ export default function Home() {
             })}
           </Node>
 
-          <Node title="Bos Besar" subtitle="Try Out #1 · 110 soal · 100 menit">
+          <Node title="Bos Besar" subtitle="Try Out #1 & #2 · 110 soal · 100 menit">
             <button
               onClick={() => setDialog("boss")}
               style={{
@@ -425,6 +425,25 @@ export default function Home() {
               }}
             >
               Mulai Try Out #1
+            </button>
+            <button
+              onClick={() => go("/battle?mode=boss&tryout=2")}
+              style={{
+                display: "block",
+                width: "100%",
+                padding: "14px 18px",
+                borderRadius: "14px",
+                background: "transparent",
+                color: C.accent,
+                fontWeight: 700,
+                fontSize: "14px",
+                textAlign: "center",
+                cursor: "pointer",
+                border: `1px solid ${C.accent}`,
+                fontFamily: "inherit",
+              }}
+            >
+              Mulai Try Out #2
             </button>
           </Node>
 

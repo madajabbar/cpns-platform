@@ -1,0 +1,14 @@
+[
+{
+"id":"DP-TIU501","subtes":"TIU","topik":"figural - ketidaksamaan","kesulitan":"mudah","hp":10,"pertanyaan":"Empat gambar adalah lingkaran berwarna berbeda, satu gambar lainnya adalah persegi. Gambar yang tidak sama adalah...","opsi":[{"kunci":"A","teks":"Lingkaran merah","skor":0},{"kunci":"B","teks":"Lingkaran biru","skor":0},{"kunci":"C","teks":"Lingkaran hijau","skor":0},{"kunci":"D","teks":"Lingkaran kuning","skor":0},{"kunci":"E","teks":"Persegi besar","skor":5}],"kunci_jawaban":"E","pembahasan":"Persegi berbeda bentuk dari lingkaran-lingkaran lain."
+},
+{
+"id":"DP-TIU502","subtes":"TIU","topik":"figural - ketidaksamaan","kesulitan":"mudah","hp":10,"pertanyaan":"Empat gambar adalah segitiga berukuran sama, satu gambar lainnya adalah segitiga yang jauh lebih kecil. Gambar yang tidak sama adalah...","opsi":[{"kunci":"A","teks":"Segitiga besar 1","skor":0},{"kunci":"B","teks":"Segitiga besar 2","skor":0},{"kunci":"C","teks":"Segitiga besar 3","skor":0},{"kunci":"D","teks":"Segitiga besar 4","skor":0},{"kunci":"E","teks":"Segitiga kecil","skor":5}],"kunci_jawaban":"E","pembahasan":"Segitiga kecil berbeda ukuran dari segitiga-segitiga besar."
+},
+{
+"id":"DP-TIU503","subtes":"TIU","topik":"figural - ketidaksamaan","kesulitan":"sedang","hp":20,"pertanyaan":"Empat gambar memiliki bayangan cermin yang simetris, satu gambar lainnya tidak simetris. Gambar yang tidak sama adalah...","opsi":[{"kunci":"A","teks":"Persegi simetris","skor":0},{"kunci":"B","teks":"Lingkaran simetris","skor":0},{"kunci":"C","teks":"Segitiga sama kaki","skor":0},{"kunci":"D","teks":"Bintang simetris","skor":0},{"kunci":"E","teks":"Bentuk tak beraturan","skor":5}],"kunci_jawaban":"E","pembahasan":"Bentuk tak beraturan tidak memiliki simetri seperti gambar lainnya."
+},
+{
+"id":"DP-TIU504","subtes":"TIU","topik":"figural - ketidaksamaan","kesulitan":"sedang","hp":20,"pertanyaan":"Empat gambar adalah pola dengan jumlah goresan genap, satu gambar lainnya berjumlah ganjil. Gambar yang tidak sama adalah...","opsi":[{"kunci":"A","teks":"Pola 2 goresan","skor":0},{"kunci":"B","teks":"Pola 4 goresan","skor":0},{"kunci":"C","teks":"Pola 6 goresan","skor":0},{"kunci":"D","teks":"Pola 8 goresan","skor":0},{"kunci":"E","teks":"Pola 5 goresan","skor":5}],"kunci_jawaban":"E","pembahasan":"5 goresan ganjil, berbeda dari pola genap lainnya."
+}
+]
