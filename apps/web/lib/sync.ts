@@ -16,6 +16,7 @@ import {
   isMigrated,
   markMigrated,
 } from "./namespace";
+import { progressUrl, putProgressRemote } from "./progress-remote";
 
 const TRACKER_MAX = 3;
 
@@ -74,18 +75,6 @@ export interface SyncReport {
   progressSource: "none" | "local" | "server";
   trackerCreated: number;
   trackerPatched: number;
-}
-
-// PUT progres server utk sebuah track — lib menyebut track eksplisit.
-const progressUrl = (track: string) =>
-  `/me/progress?track=${encodeURIComponent(track)}`;
-
-export async function putProgressRemote(
-  token: string,
-  p: PlayerProgress,
-  track: string = DEFAULT_TRACK,
-): Promise<void> {
-  await apiFetch(progressUrl(track), { method: "PUT", token, body: p });
 }
 
 function readLocalTrackers(ns: string): TrackerEntry[] {
@@ -160,7 +149,7 @@ export async function syncAfterLogin(): Promise<SyncReport> {
         await putProgressRemote(token, winner, track);
         report.progressSource = "local";
       } else {
-        saveProgress(winner, track, ns);
+        saveProgress(winner, track, ns, { push: false });
         // lokal lebih signifikan (migrasi naik) — jangan ditimpa 'server'
         if (report.progressSource !== "local") report.progressSource = "server";
       }

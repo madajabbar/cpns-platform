@@ -5,7 +5,6 @@ import { getSession, type AuthSession } from "../lib/auth";
 import { loadProgress, saveProgress } from "../lib/progress";
 import { lbList, lbMine, lbSetVisible } from "../lib/leaderboard";
 import { DEFAULT_TRACK } from "../lib/tracks";
-import { putProgressRemote } from "../lib/sync";
 
 const C = {
   text: "#1c2333",
@@ -81,7 +80,6 @@ export default function LeaderboardPanel() {
     try {
       const p = loadProgress();
       saveProgress({ ...p, name });
-      await putProgressRemote(session.token, { ...loadProgress(), name });
       await refreshBoard();
     } catch {
       // biarkan — pengguna bisa coba lagi
