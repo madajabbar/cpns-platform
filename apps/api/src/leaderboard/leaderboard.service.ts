@@ -1,5 +1,6 @@
 import { Injectable } from "@nestjs/common";
 import { DbService, LeaderboardRow } from "../db";
+import { resolveTrack } from "../tracks";
 
 export interface LeaderboardView {
   userId: string;
@@ -38,13 +39,14 @@ export class LeaderboardService {
   }
 
   /** Hitung ulang baris leaderboard dari progres tersinkron. */
-  async syncFromProgress(userId: string, data: unknown): Promise<void> {
+  async syncFromProgress(userId: string, track: string, data: unknown): Promise<void> {
     const p = (data ?? {}) as Record<string, unknown>;
     const nama = typeof p.name === "string" && p.name.trim() ? p.name : null;
     const xp = Math.max(0, Number(p.xp) || 0);
     const level = Math.floor(xp / 100) + 1;
     await this.db.leaderboardUpsert({
       userId,
+      track,
       nama,
       xp,
       level,
@@ -52,21 +54,25 @@ export class LeaderboardService {
     });
   }
 
-  async list(limit: number): Promise<LeaderboardView[]> {
-    const rows = await this.db.leaderboardList(limit);
+  async list(limit: number, track?: string): Promise<LeaderboardView[]> {
+    const t = resolveTrack(track);
+    const rows = await this.db.leaderboardList(limit, t);
     return rows.map(toView);
   }
 
-  async mine(userId: string): Promise<LeaderboardView | null> {
-    const row = await this.db.leaderboardByUserId(userId);
+  async mine(userId: string, track?: string): Promise<LeaderboardView | null> {
+    const t = resolveTrack(track);
+    const row = await this.db.leaderboardByUserId(userId, t);
     return row ? toView(row) : null;
   }
 
   async setVisible(
     userId: string,
+    track: string | undefined,
     visible: boolean,
   ): Promise<LeaderboardView | null> {
-    const row = await this.db.setLeaderboardVisible(userId, visible);
+    const t = resolveTrack(track);
+    const row = await this.db.setLeaderboardVisible(userId, t, visible);
     return row ? toView(row) : null;
   }
 }

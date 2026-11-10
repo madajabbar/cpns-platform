@@ -1,9 +1,10 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { apiFetch } from "../lib/api";
 import { getSession } from "../lib/auth";
 import { loadProgress, saveProgress } from "../lib/progress";
+import { lbList, lbMine, lbSetVisible } from "../lib/leaderboard";
+import { putProgressRemote } from "../lib/sync";
 
 const C = {
   text: "#1c2333",
@@ -31,7 +32,7 @@ export default function LeaderboardPanel() {
 
   async function refreshBoard() {
     try {
-      const data = await apiFetch<LBRow[]>("/leaderboard?limit=50");
+      const data = await lbList(50);
       setRows(data);
       setError("");
     } catch {
@@ -44,9 +45,7 @@ export default function LeaderboardPanel() {
       await refreshBoard();
       if (session) {
         try {
-          const me = await apiFetch<{ visible: boolean }>("/me/leaderboard", {
-            token: session.token,
-          });
+          const me = await lbMine(session.token);
           if (me) setVisible(me.visible);
         } catch {
           /* belum ada baris — default visible */
@@ -61,11 +60,7 @@ export default function LeaderboardPanel() {
     if (!session) return;
     setVisible(v);
     try {
-      await apiFetch("/me/leaderboard", {
-        method: "PATCH",
-        token: session.token,
-        body: { visible: v },
-      });
+      await lbSetVisible(session.token, v);
       await refreshBoard();
     } catch {
       setVisible(!v);
@@ -80,11 +75,7 @@ export default function LeaderboardPanel() {
     try {
       const p = loadProgress();
       saveProgress({ ...p, name });
-      await apiFetch("/me/progress", {
-        method: "PUT",
-        token: session.token,
-        body: { ...loadProgress(), name },
-      });
+      await putProgressRemote(session.token, { ...loadProgress(), name });
       await refreshBoard();
     } catch {
       // biarkan — pengguna bisa coba lagi

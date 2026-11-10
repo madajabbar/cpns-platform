@@ -40,14 +40,14 @@ class FakeDb {
   async userById(id: string) {
     return this.users.find((u) => u.id === id);
   }
-  async progressByUserId(userId: string) {
-    return this.progress.find((p) => p.user_id === userId);
+  async progressByUserId(userId: string, track: string) {
+    return this.progress.find((p) => p.user_id === userId && p.track === track);
   }
-  async upsertProgress(userId: string, data: unknown) {
-    let p = this.progress.find((x) => x.user_id === userId);
+  async upsertProgress(userId: string, track: string, data: unknown) {
+    let p = this.progress.find((x) => x.user_id === userId && x.track === track);
     const now = new Date();
     if (!p) {
-      p = { user_id: userId, data, updated_at: now };
+      p = { user_id: userId, track, data, updated_at: now };
       this.progress.push(p);
     } else {
       p.data = data;
@@ -88,12 +88,13 @@ class FakeDb {
     this.trackers.splice(i, 1);
     return true;
   }
-  async leaderboardUpsert(entry: { userId: string; nama: string | null; xp: number; level: number; bossScore: number }) {
+  async leaderboardUpsert(entry: { userId: string; track: string; nama: string | null; xp: number; level: number; bossScore: number }) {
     const now = new Date();
-    const existing = this.lb.find((x) => x.user_id === entry.userId);
+    const existing = this.lb.find((x) => x.user_id === entry.userId && x.track === entry.track);
     if (!existing) {
       const row = {
         user_id: entry.userId,
+        track: entry.track,
         nama: entry.nama,
         xp: entry.xp,
         level: entry.level,
@@ -113,17 +114,17 @@ class FakeDb {
     });
     return existing;
   }
-  async leaderboardList(limit: number) {
+  async leaderboardList(limit: number, track: string) {
     return this.lb
-      .filter((x) => x.visible)
+      .filter((x) => x.visible && x.track === track)
       .sort((a, b) => (b.xp as number) - (a.xp as number))
       .slice(0, limit);
   }
-  async leaderboardByUserId(userId: string) {
-    return this.lb.find((x) => x.user_id === userId);
+  async leaderboardByUserId(userId: string, track: string) {
+    return this.lb.find((x) => x.user_id === userId && x.track === track);
   }
-  async setLeaderboardVisible(userId: string, visible: boolean) {
-    const row = this.lb.find((x) => x.user_id === userId);
+  async setLeaderboardVisible(userId: string, track: string, visible: boolean) {
+    const row = this.lb.find((x) => x.user_id === userId && x.track === track);
     if (!row) return undefined;
     row.visible = visible;
     row.updated_at = new Date();
@@ -456,6 +457,84 @@ describe("API alur akun & progres (fake DB)", () => {
       res = await request(app.getHttpServer()).get("/leaderboard").expect(200);
       expect(res.body).toHaveLength(2);
       expect(res.body[0].nama).toBe("Petarung");
+    });
+  });
+
+  describe("Dunia/track migrasi", () => {
+    let tToken = "";
+    beforeAll(async () => {
+      const res = await request(app.getHttpServer())
+        .post("/auth/register")
+        .send({ email: "track@example.com", password: "rahasia123", nama: "Track" })
+        .expect(201);
+      tToken = res.body.token;
+    });
+
+    it("payload lama (tanpa ?track) terbaca sebagai track cpns", async () => {
+      const payload = { name: "Track", xp: 55, streak: 1, wrongIds: [] };
+      await request(app.getHttpServer())
+        .put("/me/progress")
+        .set("Authorization", `Bearer ${tToken}`)
+        .send(payload)
+        .expect(200);
+
+      const gotDefault = await request(app.getHttpServer())
+        .get("/me/progress")
+        .set("Authorization", `Bearer ${tToken}`)
+        .expect(200);
+      expect(gotDefault.body.data).toEqual(payload);
+
+      const gotCpns = await request(app.getHttpServer())
+        .get("/me/progress?track=cpns")
+        .set("Authorization", `Bearer ${tToken}`)
+        .expect(200);
+      expect(gotCpns.body.data).toEqual(payload);
+    });
+
+    it("tulis dengan ?track=cpns → terbaca kembali", async () => {
+      const payload = { name: "Track", xp: 80, streak: 3, wrongIds: ["q1"] };
+      await request(app.getHttpServer())
+        .put("/me/progress?track=cpns")
+        .set("Authorization", `Bearer ${tToken}`)
+        .send(payload)
+        .expect(200);
+      const got = await request(app.getHttpServer())
+        .get("/me/progress?track=cpns")
+        .set("Authorization", `Bearer ${tToken}`)
+        .expect(200);
+      expect(got.body.data.xp).toBe(80);
+    });
+
+    it("track tidak terdaftar → 400", async () => {
+      return request(app.getHttpServer())
+        .put("/me/progress?track=bogus")
+        .set("Authorization", `Bearer ${tToken}`)
+        .send({ name: "X" })
+        .expect(400);
+    });
+
+    it("leaderboard default (tanpa ?track) tetap berfungsi", async () => {
+      await request(app.getHttpServer())
+        .put("/me/progress?track=cpns")
+        .set("Authorization", `Bearer ${tToken}`)
+        .send({
+          name: "Track",
+          xp: 120,
+          streak: 1,
+          lastBoss: { subtes: [{ skor: 70 }, { skor: 85 }, { skor: 170 }] },
+          wrongIds: [],
+        })
+        .expect(200);
+      const lb = await request(app.getHttpServer())
+        .get("/leaderboard?limit=50")
+        .expect(200);
+      expect(Array.isArray(lb.body)).toBe(true);
+      expect(
+        lb.body.some(
+          (r: { nama: string | null; xp: number }) =>
+            r.nama === "Track" && r.xp === 120,
+        ),
+      ).toBe(true);
     });
   });
 });

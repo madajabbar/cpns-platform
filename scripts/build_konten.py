@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Impor konten soal dari content/ ke bundle aplikasi (apps/web/data/).
+"""Impor konten soal dari content/<track>/ ke bundle aplikasi (apps/web/data/).
 
-Sumber (source of truth) konten baru ada di content/:
-  drill_*.json  -> pool drill (battle & lantai menara)
-  to2_*.json    -> Try Out #2 (TWK + TIU + TKP)
+Sumber (source of truth) konten di-namespace per track (Dunia/Materi):
+  content/<track>/drill_*.json  -> pool drill (battle & lantai menara)
+  content/<track>/to2_*.json    -> Try Out #2 (TWK + TIU + TKP)
 
-Skrip ini menggabungkan sumber menjadi bundel JSON yang diimpor oleh
-apps/web/lib/questions.ts:
+Daftar track tunggal dibaca dari shared/tracks.json (satu tempat; API & web
+memakai nilai yang sama). Untuk setiap track terdaftar, skrip menggabungkan
+sumber menjadi bundel JSON yang diimpor oleh apps/web/lib/questions.ts
+(web memuat pool track 'cpns' secara eksplisit):
   apps/web/data/drill_pool.json    (semua drill, urut nama file)
   apps/web/data/tryout_02.json    (TO2 urut TWK -> TIU -> TKP)
+
+Output akhir untuk web TIDAK berubah bentuknya (nama & struktur file sama).
 
 Dijalankan otomatis sebelum `npm run build` (lihat package.json). Idempotent.
 
@@ -17,6 +21,7 @@ Pemeriksaan bawaan:
   - tiap file sumber JSON valid & berupa list
   - TO2 harus tepat 110 soal: TWK 30 / TIU 35 / TKP 45
   - id unik dalam bundel
+  - slug track yang diproses hanya dari manifest (bukan tebakan)
 
 Usage: python3 scripts/build_konten.py
 """
@@ -28,8 +33,21 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "content")
 DATA = os.path.join(ROOT, "apps", "web", "data")
+MANIFEST = os.path.join(ROOT, "shared", "tracks.json")
 
 SUB_ORDER = ["TWK", "TIU", "TKP"]
+
+
+def load_tracks():
+    if not os.path.exists(MANIFEST):
+        sys.exit(f"manifest track tidak ada: {MANIFEST}")
+    with open(MANIFEST, encoding="utf-8") as f:
+        manifest = json.load(f)
+    default = manifest.get("default")
+    tracks = manifest.get("tracks", [])
+    if not isinstance(tracks, list) or not tracks or default not in tracks:
+        sys.exit("manifest track invalid: shared/tracks.json")
+    return default, tracks
 
 
 def load_list(path):
@@ -40,13 +58,15 @@ def load_list(path):
     return data
 
 
-def main():
-    os.makedirs(DATA, exist_ok=True)
+def build_track(track):
+    tdir = os.path.join(CONTENT, track)
+    if not os.path.isdir(tdir):
+        sys.exit(f"folder konten track tidak ada: {tdir}")
 
     # ---- drill pool -----------------------------------------------------
-    drill_files = sorted(glob.glob(os.path.join(CONTENT, "drill_*.json")))
+    drill_files = sorted(glob.glob(os.path.join(tdir, "drill_*.json")))
     if not drill_files:
-        sys.exit("tidak ada file drill_*.json di content/")
+        sys.exit(f"tidak ada file drill_*.json di {tdir}")
     drill = []
     for p in drill_files:
         drill.extend(load_list(p))
@@ -58,9 +78,9 @@ def main():
         json.dump(drill, f, ensure_ascii=False, indent=1)
 
     # ---- Try Out #2 ------------------------------------------------------
-    to2_files = [os.path.join(CONTENT, "to2_twk.json"),
-                 os.path.join(CONTENT, "to2_tiu.json"),
-                 os.path.join(CONTENT, "to2_tkp.json")]
+    to2_files = [os.path.join(tdir, "to2_twk.json"),
+                 os.path.join(tdir, "to2_tiu.json"),
+                 os.path.join(tdir, "to2_tkp.json")]
     for p in to2_files:
         if not os.path.exists(p):
             sys.exit(f"kurang file TO2: {p}")
@@ -77,9 +97,17 @@ def main():
         json.dump(to2, f, ensure_ascii=False, indent=1)
 
     tot_drill = {s: sum(1 for q in drill if q.get("subtes") == s) for s in SUB_ORDER}
-    print(f"drill_pool.json : {len(drill)} soal {tot_drill}")
-    print(f"tryout_02.json  : {len(to2)} soal {counts}")
-    print("build_konten OK")
+    return len(drill), tot_drill, counts
+
+
+def main():
+    os.makedirs(DATA, exist_ok=True)
+    default, tracks = load_tracks()
+    for track in tracks:
+        n_drill, tot_drill, counts = build_track(track)
+        print(f"[{track}] drill_pool.json : {n_drill} soal {tot_drill}")
+        print(f"[{track}] tryout_02.json  : {sum(counts.values())} soal {counts}")
+    print(f"build_konten OK (default track={default})")
 
 
 if __name__ == "__main__":

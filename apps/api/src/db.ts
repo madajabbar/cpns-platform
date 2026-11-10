@@ -14,6 +14,7 @@ export interface UserRow {
 
 export interface ProgressRow {
   user_id: string;
+  track: string;
   data: unknown;
   updated_at: Date;
 }
@@ -37,6 +38,7 @@ export interface NewTracker {
 
 export interface LeaderboardRow {
   user_id: string;
+  track: string;
   nama: string | null;
   xp: number;
   level: number;
@@ -47,6 +49,7 @@ export interface LeaderboardRow {
 
 export interface NewLeaderboard {
   userId: string;
+  track: string;
   nama: string | null;
   xp: number;
   level: number;
@@ -110,9 +113,11 @@ export class DbService {
         created_at TIMESTAMPTZ NOT NULL DEFAULT now()
       );
       CREATE TABLE IF NOT EXISTS user_progress (
-        user_id UUID PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+        user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+        track TEXT NOT NULL DEFAULT 'cpns',
         data JSONB NOT NULL,
-        updated_at TIMESTAMPTZ NOT NULL DEFAULT now()
+        updated_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+        PRIMARY KEY (user_id, track)
       );
       CREATE TABLE IF NOT EXISTS tracker_entries (
         id TEXT NOT NULL,
@@ -126,13 +131,15 @@ export class DbService {
       CREATE INDEX IF NOT EXISTS idx_tracker_user_saved
         ON tracker_entries(user_id, saved_at);
       CREATE TABLE IF NOT EXISTS leaderboard (
-        user_id UUID PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+        user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+        track TEXT NOT NULL DEFAULT 'cpns',
         nama TEXT,
         xp INTEGER NOT NULL DEFAULT 0,
         level INTEGER NOT NULL DEFAULT 1,
         boss_score INTEGER NOT NULL DEFAULT 0,
         visible BOOLEAN NOT NULL DEFAULT true,
-        updated_at TIMESTAMPTZ NOT NULL DEFAULT now()
+        updated_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+        PRIMARY KEY (user_id, track)
       );
       CREATE INDEX IF NOT EXISTS idx_leaderboard_xp
         ON leaderboard(xp DESC);
@@ -175,6 +182,18 @@ export class DbService {
       ALTER TABLE users ALTER COLUMN password_hash DROP NOT NULL;
       CREATE UNIQUE INDEX IF NOT EXISTS idx_users_google_sub
         ON users(google_sub);
+
+      -- G1 Dunia/Track: progres & leaderboard menjadi per (user, track).
+      -- Baris lama otomatis menjadi track 'cpns' (DEFAULT 'cpns').
+      -- DROP+ADD PRIMARY KEY idempoten untuk tabel lama yang masih PK user_id.
+      ALTER TABLE user_progress ADD COLUMN IF NOT EXISTS track TEXT NOT NULL DEFAULT 'cpns';
+      ALTER TABLE user_progress DROP CONSTRAINT IF EXISTS user_progress_pkey;
+      ALTER TABLE user_progress ADD PRIMARY KEY (user_id, track);
+      ALTER TABLE leaderboard ADD COLUMN IF NOT EXISTS track TEXT NOT NULL DEFAULT 'cpns';
+      ALTER TABLE leaderboard DROP CONSTRAINT IF EXISTS leaderboard_pkey;
+      ALTER TABLE leaderboard ADD PRIMARY KEY (user_id, track);
+      CREATE INDEX IF NOT EXISTS idx_leaderboard_track_xp
+        ON leaderboard(track, xp DESC);
     `;
     await this.pool.query(sql);
   }
@@ -234,21 +253,28 @@ export class DbService {
     return r.rows[0];
   }
 
-  async progressByUserId(userId: string): Promise<ProgressRow | undefined> {
+  async progressByUserId(
+    userId: string,
+    track: string,
+  ): Promise<ProgressRow | undefined> {
     const r = await this.pool.query<ProgressRow>(
-      "SELECT * FROM user_progress WHERE user_id = $1",
-      [userId],
+      "SELECT * FROM user_progress WHERE user_id = $1 AND track = $2",
+      [userId, track],
     );
     return r.rows[0];
   }
 
-  async upsertProgress(userId: string, data: unknown): Promise<ProgressRow> {
+  async upsertProgress(
+    userId: string,
+    track: string,
+    data: unknown,
+  ): Promise<ProgressRow> {
     const r = await this.pool.query<ProgressRow>(
-      `INSERT INTO user_progress (user_id, data) VALUES ($1, $2)
-       ON CONFLICT (user_id) DO UPDATE
+      `INSERT INTO user_progress (user_id, track, data) VALUES ($1, $2, $3)
+       ON CONFLICT (user_id, track) DO UPDATE
          SET data = EXCLUDED.data, updated_at = now()
        RETURNING *`,
-      [userId, JSON.stringify(data)],
+      [userId, track, JSON.stringify(data)],
     );
     return r.rows[0];
   }
@@ -309,49 +335,53 @@ export class DbService {
 
   async leaderboardUpsert(entry: NewLeaderboard): Promise<LeaderboardRow> {
     const r = await this.pool.query<LeaderboardRow>(
-      `INSERT INTO leaderboard (user_id, nama, xp, level, boss_score)
-       VALUES ($1, $2, $3, $4, $5)
-       ON CONFLICT (user_id) DO UPDATE
+      `INSERT INTO leaderboard (user_id, track, nama, xp, level, boss_score)
+       VALUES ($1, $2, $3, $4, $5, $6)
+       ON CONFLICT (user_id, track) DO UPDATE
         SET nama = EXCLUDED.nama,
             xp = EXCLUDED.xp,
             level = EXCLUDED.level,
             boss_score = GREATEST(EXCLUDED.boss_score, leaderboard.boss_score),
             updated_at = now()
        RETURNING *`,
-      [entry.userId, entry.nama, entry.xp, entry.level, entry.bossScore],
+      [entry.userId, entry.track, entry.nama, entry.xp, entry.level, entry.bossScore],
     );
     return r.rows[0];
   }
 
-  async leaderboardList(limit: number): Promise<LeaderboardRow[]> {
+  async leaderboardList(limit: number, track: string): Promise<LeaderboardRow[]> {
     const r = await this.pool.query<LeaderboardRow>(
-      `SELECT user_id, nama, xp, level, boss_score, visible, updated_at
+      `SELECT user_id, track, nama, xp, level, boss_score, visible, updated_at
        FROM leaderboard
-       WHERE visible = true
+       WHERE track = $2 AND visible = true
        ORDER BY xp DESC, updated_at ASC
        LIMIT $1`,
-      [limit],
+      [limit, track],
     );
     return r.rows;
   }
 
-  async leaderboardByUserId(userId: string): Promise<LeaderboardRow | undefined> {
+  async leaderboardByUserId(
+    userId: string,
+    track: string,
+  ): Promise<LeaderboardRow | undefined> {
     const r = await this.pool.query<LeaderboardRow>(
-      `SELECT user_id, nama, xp, level, boss_score, visible, updated_at
-       FROM leaderboard WHERE user_id = $1`,
-      [userId],
+      `SELECT user_id, track, nama, xp, level, boss_score, visible, updated_at
+       FROM leaderboard WHERE user_id = $1 AND track = $2`,
+      [userId, track],
     );
     return r.rows[0];
   }
 
   async setLeaderboardVisible(
     userId: string,
+    track: string,
     visible: boolean,
   ): Promise<LeaderboardRow | undefined> {
     const r = await this.pool.query<LeaderboardRow>(
-      `UPDATE leaderboard SET visible = $2, updated_at = now()
-       WHERE user_id = $1 RETURNING *`,
-      [userId, visible],
+      `UPDATE leaderboard SET visible = $3, updated_at = now()
+       WHERE user_id = $1 AND track = $2 RETURNING *`,
+      [userId, track, visible],
     );
     return r.rows[0];
   }

@@ -194,10 +194,10 @@ async function main(): Promise<void> {
   );
 
   const { calls } = makeFetch((call) => {
-    if (call.url.endsWith("/me/progress") && call.method === "GET") {
+    if (call.url.includes("/me/progress") && call.method === "GET") {
       return { status: 404 };
     }
-    if (call.url.endsWith("/me/progress") && call.method === "PUT") {
+    if (call.url.includes("/me/progress") && call.method === "PUT") {
       assert.deepEqual(call.body, local);
       return { status: 200, body: call.body };
     }
@@ -209,7 +209,7 @@ async function main(): Promise<void> {
 
   const report = await syncAfterLogin();
   assert.equal(report.progressSource, "local");
-  assert.ok(calls.some((c) => c.method === "PUT" && c.url.endsWith("/me/progress")));
+  assert.ok(calls.some((c) => c.method === "PUT" && c.url.includes("/me/progress")));
 }
 
 // server lebih baru → lokal disinkron dari server
@@ -228,7 +228,7 @@ async function main(): Promise<void> {
   };
 
   const { calls } = makeFetch((call) => {
-    if (call.url.endsWith("/me/progress") && call.method === "GET") {
+    if (call.url.includes("/me/progress") && call.method === "GET") {
       return { status: 200, body: serverProg };
     }
     if (call.url.endsWith("/me/tracker")) {
@@ -255,13 +255,13 @@ async function main(): Promise<void> {
   );
 
   const { calls } = makeFetch((call) => {
-    if (call.url.endsWith("/me/progress") && call.method === "GET") {
+    if (call.url.includes("/me/progress") && call.method === "GET") {
       return {
         status: 200,
         body: { data: p({ xp: 10, updatedAt: "2026-01-01T00:00:00Z" }), updatedAt: "2026-01-01T00:00:00Z" },
       };
     }
-    if (call.url.endsWith("/me/progress") && call.method === "PUT") {
+    if (call.url.includes("/me/progress") && call.method === "PUT") {
       assert.equal((call.body as PlayerProgress).xp, 90);
       return { status: 200, body: call.body };
     }
