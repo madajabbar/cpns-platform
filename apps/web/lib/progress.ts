@@ -10,6 +10,7 @@ export interface PlayerProgress {
   lastActiveDate: string; // YYYY-MM-DD
   wrongIds: string[];
   lastBoss: BattleResult | null;
+  updatedAt?: string; // stamp waktu tulis terakhir (untuk last-write-wins)
 }
 
 function today(): string {
@@ -45,7 +46,8 @@ export function loadProgress(): PlayerProgress {
 
 export function saveProgress(p: PlayerProgress): void {
   if (typeof window === "undefined") return;
-  localStorage.setItem(KEY, JSON.stringify(p));
+  const stamped = { ...p, updatedAt: new Date().toISOString() };
+  localStorage.setItem(KEY, JSON.stringify(stamped));
 }
 
 export function markActive(p: PlayerProgress): PlayerProgress {

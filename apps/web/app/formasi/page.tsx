@@ -22,6 +22,7 @@ import {
   type TrackerEntry,
   type StatusTracker,
 } from "@/lib/tracker";
+import AuthBar from "@/components/AuthBar";
 
 const C = {
   bg: "#f5f7fa",
@@ -198,8 +199,18 @@ export default function FormasiPage() {
       <div style={{ maxWidth: 720, margin: "0 auto", padding: "24px 20px 64px" }}>
         {/* === Header jujur === */}
         <div style={{ ...card, marginBottom: 20 }}>
-          <div style={{ fontSize: "22px", fontWeight: 800, lineHeight: 1.25 }}>
-            Data formasi CPNS 2024
+          <div
+            style={{
+              display: "flex",
+              justifyContent: "space-between",
+              alignItems: "flex-start",
+              gap: 12,
+            }}
+          >
+            <div style={{ fontSize: "22px", fontWeight: 800, lineHeight: 1.25 }}>
+              Data formasi CPNS 2024
+            </div>
+            <AuthBar />
           </div>
           <div style={{ fontSize: "14px", color: C.sub, marginTop: 6 }}>
             Peta awal dari data tahun lalu, <b style={{ color: C.red }}>BUKAN</b> formasi 2026.

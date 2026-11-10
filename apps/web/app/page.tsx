@@ -6,6 +6,7 @@ import type { BattleResult, Subtes } from "../lib/types";
 import { loadProgress, levelOf, DEFAULT_PROGRESS } from "../lib/progress";
 import { AMBANG_TWK, AMBANG_TIU, AMBANG_TKP } from "../lib/math";
 import ProgressBar from "../components/ProgressBar";
+import AuthBar from "../components/AuthBar";
 
 const AMBANG: Record<Subtes, number> = {
   TWK: AMBANG_TWK,
@@ -186,15 +187,25 @@ export default function Home() {
           </div>
           <div
             style={{
-              background: C.card,
-              borderRadius: "999px",
-              padding: "8px 16px",
-              border: `1px solid ${C.border}`,
-              fontWeight: 700,
-              fontSize: "14px",
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "flex-end",
+              gap: 8,
             }}
           >
-            Level {level}
+            <div
+              style={{
+                background: C.card,
+                borderRadius: "999px",
+                padding: "8px 16px",
+                border: `1px solid ${C.border}`,
+                fontWeight: 700,
+                fontSize: "14px",
+              }}
+            >
+              Level {level}
+            </div>
+            <AuthBar />
           </div>
         </div>
 
