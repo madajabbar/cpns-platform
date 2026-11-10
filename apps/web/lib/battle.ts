@@ -1,13 +1,16 @@
 import type { BattleResult, Mode, Question, ResultSubtes, Subtes } from "./types";
 import { chosenScore, isCorrect } from "./questions";
+import { subtesFor, TRACK_CONFIG } from "./trackconfig";
 import {
   ambangFor,
   counterAttackDamage,
   damageToEnemy,
   levelFromXp,
   tkpDamage,
+  utbkScaled,
   xpForResult,
 } from "./math";
+import { DEFAULT_TRACK } from "./tracks";
 
 export {
   PLAYER_HP,
@@ -42,43 +45,51 @@ export function buildResult(
   questions: Question[],
   answered: AnsweredEntry[],
   tryoutId?: number,
+  track: string = DEFAULT_TRACK,
 ): BattleResult {
   const map = new Map(answered.map((a) => [a.q.id, a]));
   const totalBenar = answered.filter((a) => a.correct).length;
   const totalSalah = answered.length - totalBenar;
+  const scaled = TRACK_CONFIG[track]?.scoring === "scaled";
+  const order = subtesFor(track);
 
-  const subtes: ResultSubtes[] = (["TWK", "TIU", "TKP"] as Subtes[]).map(
-    (st) => {
-      const subQs = questions.filter((q) => q.subtes === st);
-      let benar = 0;
-      let salah = 0;
-      let skor = 0;
-      for (const q of subQs) {
-        const a = map.get(q.id);
-        if (!a) continue;
-        if (a.correct) {
-          benar++;
-          skor += st === "TKP" ? chosenScore(q, a.chosen) : 5;
-        } else {
-          salah++;
-          if (st === "TKP") skor += chosenScore(q, a.chosen);
-        }
+  const subtes: ResultSubtes[] = order.map((st) => {
+    const subQs = questions.filter((q) => q.subtes === st);
+    let benar = 0;
+    let salah = 0;
+    let skor = 0;
+    for (const q of subQs) {
+      const a = map.get(q.id);
+      if (!a) continue;
+      if (a.correct) {
+        benar++;
+        skor += st === "TKP" ? chosenScore(q, a.chosen) : 5;
+      } else {
+        salah++;
+        if (st === "TKP") skor += chosenScore(q, a.chosen);
       }
-      return {
-        subtes: st,
-        benar,
-        salah,
-        skor,
-        lolos: skor >= ambangFor(st),
-      };
-    },
-  );
+    }
+    const answeredCount = benar + salah;
+    // utbk: skor skala estimasi 200-800 (bukan skor resmi IRT); lolos =
+    // menuntaskan seluruh soal subtes (simulasi selesai).
+    const lolos = scaled
+      ? subQs.length > 0 && answeredCount === subQs.length
+      : skor >= ambangFor(st);
+    return {
+      subtes: st,
+      benar,
+      salah,
+      skor: scaled ? utbkScaled(subQs.length ? benar / subQs.length : 0) : skor,
+      lolos,
+    };
+  });
 
   const bossCleared = mode === "boss" && subtes.every((s) => s.lolos);
   const xp = xpForResult(totalBenar, bossCleared);
 
   return {
     mode,
+    track,
     questions,
     answered,
     subtes,

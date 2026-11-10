@@ -1,0 +1,342 @@
+[
+  {
+    "id": "DU-LBIng01",
+    "subtes": "LBIng",
+    "topik": "reading - main idea",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Passage: Regular exercise strengthens the heart and improves blood circulation. It also helps control body weight. As a result, active people tend to stay healthier.\n\nWhat is the main idea of the passage?",
+    "opsi": [
+      {"kunci":"A","teks":"Exercise brings many health benefits","skor":5},
+      {"kunci":"B","teks":"People should avoid exercise entirely","skor":0},
+      {"kunci":"C","teks":"Exercise is only for athletes","skor":0},
+      {"kunci":"D","teks":"Weight control is impossible","skor":0},
+      {"kunci":"E","teks":"The heart needs no care","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Kalimat pertama menyatakan manfaat umum olahraga; kalimat lain sebagai rincian."
+  },
+  {
+    "id": "DU-LBIng02",
+    "subtes": "LBIng",
+    "topik": "reading - vocabulary in context",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Passage: The old bridge was deemed unsafe after the flood. Engineers decided to replace it with a more robust structure that could withstand strong currents.\n\nThe word robust is closest in meaning to...",
+    "opsi": [
+      {"kunci":"A","teks":"fragile","skor":0},
+      {"kunci":"B","teks":"strong and durable","skor":5},
+      {"kunci":"C","teks":"decorative","skor":0},
+      {"kunci":"D","teks":"outdated","skor":0},
+      {"kunci":"E","teks":"narrow","skor":0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Robust = kokoh dan tahan lama; konteks menahan arus kuat mendukung."
+  },
+  {
+    "id": "DU-LBIng03",
+    "subtes": "LBIng",
+    "topik": "reading - inference",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Passage: Sinta packed her umbrella, rain jacket, and waterproof boots this morning. She also checked the weather app twice before leaving for school.\n\nWhich of the following is most likely true?",
+    "opsi": [
+      {"kunci":"A","teks":"Rain is expected today","skor":5},
+      {"kunci":"B","teks":"The weather is perfectly sunny","skor":0},
+      {"kunci":"C","teks":"Sinta is going on a desert trip","skor":0},
+      {"kunci":"D","teks":"Sinta dislikes rain gear","skor":0},
+      {"kunci":"E","teks":"School was canceled","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Menyiapkan perlengkapan hujan dan cek ramalan berulang mengindikasikan hujan."
+  },
+  {
+    "id": "DU-LBIng04",
+    "subtes": "LBIng",
+    "topik": "reading - reference",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Passage: The committee reviewed all proposals carefully. After long discussion, it finally approved the plan that best matched the budget.\n\nWhat does the word it refer to?",
+    "opsi": [
+      {"kunci":"A","teks":"the committee","skor":5},
+      {"kunci":"B","teks":"the proposals","skor":0},
+      {"kunci":"C","teks":"the budget","skor":0},
+      {"kunci":"D","teks":"the plan","skor":0},
+      {"kunci":"E","teks":"the discussion","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "It merujuk pada the committee yang menjadi subjek dan satu-satunya yang 'approved'."
+  },
+  {
+    "id": "DU-LBIng05",
+    "subtes": "LBIng",
+    "topik": "reading - detail",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Passage: The library opens at eight in the morning and closes at nine at night. It offers a quiet reading room and free internet access on the second floor.\n\nAccording to the passage, the library...",
+    "opsi": [
+      {"kunci":"A","teks":"opens at eight in the morning","skor":5},
+      {"kunci":"B","teks":"never offers internet access","skor":0},
+      {"kunci":"C","teks":"closes at noon","skor":0},
+      {"kunci":"D","teks":"is only for members","skor":0},
+      {"kunci":"E","teks":"has no reading room","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Detail eksplisit: perpustakaan buka pukul delapan pagi."
+  },
+  {
+    "id": "DU-LBIng06",
+    "subtes": "LBIng",
+    "topik": "reading - purpose of text",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Passage: To keep your laptop fast, clear unused files regularly. Update your software often. Also avoid opening too many programs at once.\n\nWhat is the purpose of the text?",
+    "opsi": [
+      {"kunci":"A","teks":"To give tips on maintaining a laptop","skor":5},
+      {"kunci":"B","teks":"To advertise a new laptop brand","skor":0},
+      {"kunci":"C","teks":"To explain how laptops are made","skor":0},
+      {"kunci":"D","teks":"To criticize laptop users","skor":0},
+      {"kunci":"E","teks":"To compare laptops and phones","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Teks memberi saran perawatan laptop — bertujuan memberikan tips."
+  },
+  {
+    "id": "DU-LBIng07",
+    "subtes": "LBIng",
+    "topik": "reading - tone",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Passage: It is truly wonderful how a single smile from a stranger can brighten an entire gloomy day. How fortunate we are to share such small, warm gestures!\n\nWhat is the tone of the passage?",
+    "opsi": [
+      {"kunci":"A","teks":"appreciative and warm","skor":5},
+      {"kunci":"B","teks":"angry and bitter","skor":0},
+      {"kunci":"C","teks":"sarcastic and mocking","skor":0},
+      {"kunci":"D","teks":"formal and dry","skor":0},
+      {"kunci":"E","teks":"fearful and anxious","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Pilihan kata 'wonderful', 'fortunate', 'warm' menunjukkan nada apresiatif dan hangat."
+  },
+  {
+    "id": "DU-LBIng08",
+    "subtes": "LBIng",
+    "topik": "reading - main idea",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Passage: Clean water is essential for a healthy community. Polluted water spreads diseases. Therefore, protecting water sources should be everyone's priority.\n\nWhat is the main idea of the passage?",
+    "opsi": [
+      {"kunci":"A","teks":"Clean water is vital and must be protected","skor":5},
+      {"kunci":"B","teks":"Polluted water is harmless","skor":0},
+      {"kunci":"C","teks":"Only governments should care about water","skor":0},
+      {"kunci":"D","teks":"Diseases are unrelated to water","skor":0},
+      {"kunci":"E","teks":"Water sources are unlimited","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Tesis pada kalimat pertama dan ketiga: air bersih vital dan perlu dilindungi."
+  },
+  {
+    "id": "DU-LBIng09",
+    "subtes": "LBIng",
+    "topik": "reading - inference",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Passage: Budi prepared his presentation slides all night and practiced his speech in front of the mirror. On the day of the meeting, he looked calm and confident.\n\nWhat can be inferred about Budi?",
+    "opsi": [
+      {"kunci":"A","teks":"He was well-prepared for the presentation","skor":5},
+      {"kunci":"B","teks":"He forgot to prepare anything","skor":0},
+      {"kunci":"C","teks":"He was nervous and panicked","skor":0},
+      {"kunci":"D","teks":"He canceled the meeting","skor":0},
+      {"kunci":"E","teks":"He dislikes public speaking","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Persiapan semalaman dan latihan berujung pada kepercayaan diri saat maju."
+  },
+  {
+    "id": "DU-LBIng10",
+    "subtes": "LBIng",
+    "topik": "reading - vocabulary in context",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Passage: The town built a new dam to manage its water supply. During the dry season, the reservoir stored enough water to last for months.\n\nThe word reservoir is closest in meaning to...",
+    "opsi": [
+      {"kunci":"A","teks":"a storage place for water","skor":5},
+      {"kunci":"B","teks":"a type of vehicle","skor":0},
+      {"kunci":"C","teks":"a cooking tool","skor":0},
+      {"kunci":"D","teks":"a type of plant","skor":0},
+      {"kunci":"E","teks":"a kind of bridge","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Reservoir = waduk/tempat menyimpan air; konteks menyimpan air mendukung."
+  },
+  {
+    "id": "DU-LBIng11",
+    "subtes": "LBIng",
+    "topik": "reading - detail",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Passage: The art exhibition runs from Monday to Friday at the city gallery. Admission is free for students, while adults pay a small fee.\n\nAccording to the passage, students...",
+    "opsi": [
+      {"kunci":"A","teks":"enter the exhibition for free","skor":5},
+      {"kunci":"B","teks":"must pay a high fee","skor":0},
+      {"kunci":"C","teks":"are not allowed to enter","skor":0},
+      {"kunci":"D","teks":"can only visit on weekends","skor":0},
+      {"kunci":"E","teks":"must bring an adult","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Detail eksplisit: 'Admission is free for students'."
+  },
+  {
+    "id": "DU-LBIng12",
+    "subtes": "LBIng",
+    "topik": "reading - reference",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Passage: Farmers harvest the crops in early summer. They then dry them under the sun before storing them in silos.\n\nThe word They in the passage refers to...",
+    "opsi": [
+      {"kunci":"A","teks":"farmers","skor":5},
+      {"kunci":"B","teks":"crops","skor":0},
+      {"kunci":"C","teks":"silos","skor":0},
+      {"kunci":"D","teks":"sun","skor":0},
+      {"kunci":"E","teks":"summer","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "They merujuk pada farmers yang melakukan tindakan mengeringkan dan menyimpan."
+  },
+  {
+    "id": "DU-LBIng13",
+    "subtes": "LBIng",
+    "topik": "reading - purpose of text",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Passage: Please arrive at least fifteen minutes early for your appointment. Bring your valid ID card. If you need to reschedule, contact our office before noon.\n\nWhat is the purpose of the text?",
+    "opsi": [
+      {"kunci":"A","teks":"To give instructions for a visit","skor":5},
+      {"kunci":"B","teks":"To advertise a new product","skor":0},
+      {"kunci":"C","teks":"To describe office decoration","skor":0},
+      {"kunci":"D","teks":"To compare two offices","skor":0},
+      {"kunci":"E","teks":"To complain about service","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Teks memberi petunjuk/persyaratan kunjungan."
+  },
+  {
+    "id": "DU-LBIng14",
+    "subtes": "LBIng",
+    "topik": "reading - tone",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Passage: How disappointing that the promised park was replaced by endless concrete and noise. The city seems to care more for cars than for people.\n\nWhat is the tone of the passage?",
+    "opsi": [
+      {"kunci":"A","teks":"disappointed and critical","skor":5},
+      {"kunci":"B","teks":"joyful and cheerful","skor":0},
+      {"kunci":"C","teks":"neutral and factual only","skor":0},
+      {"kunci":"D","teks":"excited and hopeful","skor":0},
+      {"kunci":"E","teks":"grateful and proud","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Kata 'How disappointing' dan kritik terhadap kota menunjukkan nada kecewa dan kritis."
+  },
+  {
+    "id": "DU-LBIng15",
+    "subtes": "LBIng",
+    "topik": "reading - inference",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Passage: The restaurant had only two customers at noon. By evening, however, the place was full and people were waiting outside for a table.\n\nWhat can be inferred about the restaurant?",
+    "opsi": [
+      {"kunci":"A","teks":"It becomes more popular in the evening","skor":5},
+      {"kunci":"B","teks":"It is always empty","skor":0},
+      {"kunci":"C","teks":"It never accepts customers","skor":0},
+      {"kunci":"D","teks":"It closes at noon","skor":0},
+      {"kunci":"E","teks":"It serves only breakfast","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Sepi siang, penuh malam → popularitas meningkat di malam hari."
+  },
+  {
+    "id": "DU-LBIng16",
+    "subtes": "LBIng",
+    "topik": "reading - main idea",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Passage: Reading before bed helps many people relax. It shifts attention away from daily worries. As a result, they fall asleep more easily.\n\nWhat is the main idea of the passage?",
+    "opsi": [
+      {"kunci":"A","teks":"Reading before bed can improve sleep","skor":5},
+      {"kunci":"B","teks":"Reading causes insomnia","skor":0},
+      {"kunci":"C","teks":"People should never read","skor":0},
+      {"kunci":"D","teks":"Worries help people sleep","skor":0},
+      {"kunci":"E","teks":"Sleep is not important","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Gagasan utama: membaca sebelum tidur membantu relaksasi dan tidur lebih mudah."
+  },
+  {
+    "id": "DU-LBIng17",
+    "subtes": "LBIng",
+    "topik": "reading - vocabulary in context",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Passage: The small business faced a sudden shortage of raw materials. To survive, they had to be economical with every roll of fabric they used.\n\nThe word economical is closest in meaning to...",
+    "opsi": [
+      {"kunci":"A","teks":"wasteful","skor":0},
+      {"kunci":"B","teks":"frugal and careful with resources","skor":5},
+      {"kunci":"C","teks":"expensive","skor":0},
+      {"kunci":"D","teks":"careless","skor":0},
+      {"kunci":"E","teks":"ornamental","skor":0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Economical = hemat; konteks krisis bahan baku mendukung penghematan."
+  },
+  {
+    "id": "DU-LBIng18",
+    "subtes": "LBIng",
+    "topik": "reading - detail",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Passage: The national park is home to more than 300 species of birds. Visitors can explore hiking trails that range from easy to challenging.\n\nAccording to the passage, the park...",
+    "opsi": [
+      {"kunci":"A","teks":"houses over 300 bird species","skor":5},
+      {"kunci":"B","teks":"has no hiking trails","skor":0},
+      {"kunci":"C","teks":"is closed to visitors","skor":0},
+      {"kunci":"D","teks":"only has easy trails","skor":0},
+      {"kunci":"E","teks":"is located in a city","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Detail eksplisit: 'more than 300 species of birds'."
+  },
+  {
+    "id": "DU-LBIng19",
+    "subtes": "LBIng",
+    "topik": "reading - reference",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Passage: The coach praised the players after the match. He said their teamwork had made all the difference.\n\nWhat does the word He refer to?",
+    "opsi": [
+      {"kunci":"A","teks":"the coach","skor":5},
+      {"kunci":"B","teks":"the players","skor":0},
+      {"kunci":"C","teks":"the match","skor":0},
+      {"kunci":"D","teks":"the team's rival","skor":0},
+      {"kunci":"E","teks":"the referee","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "He merujuk pada the coach yang memberi pujian dan berbicara setelah pertandingan."
+  },
+  {
+    "id": "DU-LBIng20",
+    "subtes": "LBIng",
+    "topik": "reading - inference",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Passage: The flowers in Maya's garden wilted quickly. She realized she had forgotten to water them for several days under the blazing sun.\n\nWhat can be inferred from the passage?",
+    "opsi": [
+      {"kunci":"A","teks":"The flowers lacked water and care","skor":5},
+      {"kunci":"B","teks":"The flowers grew unusually fast","skor":0},
+      {"kunci":"C","teks":"Maya watered the flowers daily","skor":0},
+      {"kunci":"D","teks":"The sun was mild all week","skor":0},
+      {"kunci":"E","teks":"The garden is always vibrant","skor":0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Lupa menyiram berhari-hari di bawah sinar matahari → bunga layu karena kurang air."
+  }
+]

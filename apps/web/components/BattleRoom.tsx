@@ -18,13 +18,14 @@ import { loadProgress, levelOf } from "../lib/progress";
 import { PlayerPejuang, EnemySprite, BossTryOut } from "./Sprites";
 import Nameplate from "./Nameplate";
 import { sound } from "../lib/sound";
+import { DEFAULT_TRACK } from "../lib/tracks";
+import { bossMinutes, subtesNama } from "../lib/trackconfig";
 
 type Answer = { q: Question; chosen: string; correct: boolean };
 type SkillCounts = { petunjuk: number; perisai: number; elixir: number };
 type DmgFx = { id: number; target: "player" | "enemy"; value: number };
 
 const ADVANCE_MS = 900;
-const BOSS_SECONDS = 100 * 60;
 const RESULT_KEY = "misinip_result_pending";
 
 const SKILL_LABEL: Record<keyof SkillCounts, string> = {
@@ -34,11 +35,13 @@ const SKILL_LABEL: Record<keyof SkillCounts, string> = {
 };
 
 // Latar arena per subtes — gradien lama tetap jadi fallback bila gambar gagal dimuat.
-const ARENA_ART: Record<Subtes, string> = {
+const ARENA_ART: Record<string, string> = {
   TWK: "/art/battle-twk-arsip.jpg",
   TIU: "/art/battle-tiu-golem.jpg",
   TKP: "/art/battle-tkp-cermin.jpg",
 };
+// Subtes utbk (belum ada art sendiri) memakai golem generik.
+const ARENA_FALLBACK = "/art/battle-tiu-golem.jpg";
 
 export default function BattleRoom({
   questions,
@@ -47,6 +50,7 @@ export default function BattleRoom({
   plain = false,
   floor,
   tryoutId,
+  track = DEFAULT_TRACK,
 }: {
   questions: Question[];
   mode: Mode;
@@ -54,6 +58,7 @@ export default function BattleRoom({
   plain?: boolean;
   floor?: (Floor & { subtes: Subtes }) | undefined;
   tryoutId?: TryoutId;
+  track?: string;
 }) {
   const router = useRouter();
   const isBoss = mode === "boss";
@@ -62,7 +67,7 @@ export default function BattleRoom({
 
   const enemyMaxHp = useMemo(() => questions.reduce((s, q) => s + q.hp, 0), [questions]);
 
-  const [playerLevel] = useState(() => levelOf(loadProgress()));
+  const [playerLevel] = useState(() => levelOf(loadProgress(track)));
   const [idx, setIdx] = useState(0);
   const [playerHp, setPlayerHp] = useState(PLAYER_HP);
   const [enemyHp, setEnemyHp] = useState(enemyMaxHp);
@@ -77,7 +82,9 @@ export default function BattleRoom({
   const [attackAnim, setAttackAnim] = useState<"player" | "enemy" | null>(null);
   const [dmgFx, setDmgFx] = useState<DmgFx | null>(null);
   const [enemyDefeated, setEnemyDefeated] = useState(false);
-  const [timeLeft, setTimeLeft] = useState(BOSS_SECONDS);
+  const [timeLeft, setTimeLeft] = useState(() =>
+    isBoss ? bossMinutes(track) * 60 : 0,
+  );
 
   const finishedRef = useRef(false);
   const questionsRef = useRef(questions);
@@ -94,7 +101,9 @@ export default function BattleRoom({
         ? "Golem Deret"
         : enemySubtes === "TKP"
           ? "Cermin Watak"
-          : "Penjaga Arsip";
+          : enemySubtes === "TWK"
+            ? "Penjaga Arsip"
+            : subtesNama(track, enemySubtes);
 
   const enemyMeta = floor
     ? floor.menara
@@ -104,12 +113,14 @@ export default function BattleRoom({
         ? "Golem · Arsitek Angka"
         : enemySubtes === "TKP"
           ? "Cermin · Pantulan Watak"
-          : "Arsiparis · Batu Garuda";
+          : enemySubtes === "TWK"
+            ? "Arsiparis · Batu Garuda"
+            : "Latihan · Subtes";
 
   function finish(ans: Answer[]) {
     if (finishedRef.current) return;
     finishedRef.current = true;
-    const result = buildResult(mode, questionsRef.current, ans, tryoutId);
+    const result = buildResult(mode, questionsRef.current, ans, tryoutId, track);
     try {
       sessionStorage.setItem(RESULT_KEY, JSON.stringify(result));
     } catch {
@@ -346,7 +357,7 @@ export default function BattleRoom({
       <div className="arena-scene">
         {/* latar adegan */}
         <div className={`bg bg-${enemySubtes.toLowerCase()}`}>
-          <div className="bg-art" style={{ backgroundImage: `url(${ARENA_ART[enemySubtes]})` }} />
+          <div className="bg-art" style={{ backgroundImage: `url(${ARENA_ART[enemySubtes] ?? ARENA_FALLBACK})` }} />
         </div>
         <div className="vignette" />
 

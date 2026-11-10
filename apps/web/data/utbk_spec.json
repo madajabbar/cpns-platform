@@ -1,0 +1,51 @@
+{
+ "slug": "utbk",
+ "nama": "UTBK-SNBT",
+ "tryoutId": 1,
+ "scoring": "scaled",
+ "disclaimer": "Platform latihan independen, bukan afiliasi SNPMB/BP3. Soal adalah soal latihan orisinal, bukan soal resmi tahun sebelumnya.",
+ "subtes": [
+  {
+   "slug": "PU",
+   "nama": "Penalaran Umum",
+   "jumlah": 30,
+   "durasiMenit": 30
+  },
+  {
+   "slug": "PPU",
+   "nama": "Pengetahuan & Pemahaman Umum",
+   "jumlah": 20,
+   "durasiMenit": 15
+  },
+  {
+   "slug": "PBM",
+   "nama": "Pemahaman Bacaan & Menulis",
+   "jumlah": 20,
+   "durasiMenit": 25
+  },
+  {
+   "slug": "PK",
+   "nama": "Pengetahuan Kuantitatif",
+   "jumlah": 15,
+   "durasiMenit": 20
+  },
+  {
+   "slug": "LBI",
+   "nama": "Literasi Bahasa Indonesia",
+   "jumlah": 30,
+   "durasiMenit": 42
+  },
+  {
+   "slug": "LBIng",
+   "nama": "Literasi Bahasa Inggris",
+   "jumlah": 20,
+   "durasiMenit": 30
+  },
+  {
+   "slug": "PM",
+   "nama": "Penalaran Matematika",
+   "jumlah": 20,
+   "durasiMenit": 30
+  }
+ ]
+}

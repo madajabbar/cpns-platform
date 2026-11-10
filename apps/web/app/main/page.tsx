@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import type { BattleResult, Subtes } from "../../lib/types";
+import type { BattleResult, CPNSSubtes, Subtes } from "../../lib/types";
 import { loadProgress, levelOf, DEFAULT_PROGRESS } from "../../lib/progress";
 import { AMBANG_TWK, AMBANG_TIU, AMBANG_TKP } from "../../lib/math";
 import { PRODUCT_NAME } from "../../lib/brand";
@@ -19,13 +19,13 @@ import { TOWERS, floorAvailable, type Floor } from "../../lib/towers";
 import ContentGate from "../../components/ContentGate";
 import { useEntitlement } from "../../lib/entitlement";
 
-const AMBANG: Record<Subtes, number> = {
+const AMBANG: Record<CPNSSubtes, number> = {
   TWK: AMBANG_TWK,
   TIU: AMBANG_TIU,
   TKP: AMBANG_TKP,
 };
 
-const SUBTES_LIST: Subtes[] = ["TWK", "TIU", "TKP"];
+const SUBTES_LIST: CPNSSubtes[] = ["TWK", "TIU", "TKP"];
 
 const CHAPTER1_KEY = "vidya_chapter1_dialog_seen";
 const CHAPTER1_LINES = [

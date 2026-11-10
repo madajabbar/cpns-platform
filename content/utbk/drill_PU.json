@@ -1,0 +1,342 @@
+[
+  {
+    "id": "DU-PU01",
+    "subtes": "PU",
+    "topik": "penalaran induktif - analogi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Hubungan pada pasangan kata \"mata : melihat\" setara dengan hubungan pada pasangan kata ....",
+    "opsi": [
+      {"kunci": "A", "teks": "telinga : mendengar", "skor": 5},
+      {"kunci": "B", "teks": "kaki : sepatu", "skor": 0},
+      {"kunci": "C", "teks": "tangan : jari", "skor": 0},
+      {"kunci": "D", "teks": "mulut : makanan", "skor": 0},
+      {"kunci": "E", "teks": "hidung : wajah", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Mata adalah alat indra untuk melihat, sebagaimana telinga adalah alat indra untuk mendengar. Keduanya hubungan alat-organ fungsi."
+  },
+  {
+    "id": "DU-PU02",
+    "subtes": "PU",
+    "topik": "penalaran induktif - analogi",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Analoginya \"petani : sawah :: nelayan : ....\"",
+    "opsi": [
+      {"kunci": "A", "teks": "laut", "skor": 5},
+      {"kunci": "B", "teks": "perahu", "skor": 0},
+      {"kunci": "C", "teks": "jaring", "skor": 0},
+      {"kunci": "D", "teks": "ikan", "skor": 0},
+      {"kunci": "E", "teks": "pasar", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Petani bekerja di sawah, nelayan bekerja di laut. Keduanya hubungan profesi-tempat kerja."
+  },
+  {
+    "id": "DU-PU03",
+    "subtes": "PU",
+    "topik": "penalaran induktif - silogisme",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Premis 1: Semua dosen adalah sarjana. Premis 2: Sebagian dosen adalah penulis. Simpulan yang benar adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Semua penulis adalah sarjana", "skor": 0},
+      {"kunci": "B", "teks": "Sebagian sarjana adalah penulis", "skor": 5},
+      {"kunci": "C", "teks": "Semua sarjana adalah dosen", "skor": 0},
+      {"kunci": "D", "teks": "Sebagian penulis bukan sarjana", "skor": 0},
+      {"kunci": "E", "teks": "Tidak ada dosen yang bukan sarjana", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Karena semua dosen adalah sarjana dan sebagian dosen adalah penulis, maka sebagian sarjana (yang juga dosen) adalah penulis."
+  },
+  {
+    "id": "DU-PU04",
+    "subtes": "PU",
+    "topik": "penalaran induktif - silogisme",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Premis 1: Semua mamalia bernapas dengan paru-paru. Premis 2: Paus adalah mamalia. Simpulan yang benar adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Paus bernapas dengan paru-paru", "skor": 5},
+      {"kunci": "B", "teks": "Paus bernapas dengan insang", "skor": 0},
+      {"kunci": "C", "teks": "Semua yang bernapas dengan paru-paru adalah mamalia", "skor": 0},
+      {"kunci": "D", "teks": "Paus bukan mamalia", "skor": 0},
+      {"kunci": "E", "teks": "Mamalia selalu hidup di laut", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Silogisme: semua mamalia bernapas dengan paru-paru; paus adalah mamalia; maka paus bernapas dengan paru-paru."
+  },
+  {
+    "id": "DU-PU05",
+    "subtes": "PU",
+    "topik": "penalaran induktif - generalisasi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Hasil pengamatan menunjukkan tiga ekor kucing pertama yang diperiksa memiliki empat kaki. Anak pertama yang paling tepat adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Semua kucing memiliki empat kaki", "skor": 0},
+      {"kunci": "B", "teks": "Sebagian besar kucing memiliki empat kaki", "skor": 5},
+      {"kunci": "C", "teks": "Kucing tidak pernah memiliki tiga kaki", "skor": 0},
+      {"kunci": "D", "teks": "Hanya kucing yang memiliki empat kaki", "skor": 0},
+      {"kunci": "E", "teks": "Semua hewan berkaki empat adalah kucing", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Generalisasi dari sampel kecil (tiga ekor) tidak bisa menyimpulkan \"semua\"; simpulan yang paling aman adalah \"sebagian besar\"."
+  },
+  {
+    "id": "DU-PU06",
+    "subtes": "PU",
+    "topik": "penalaran induktif - generalisasi",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Dari 50 sampel buah apel yang diuji, 48 berasa manis. Pernyataan yang paling tepat adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Semua apel berasa manis", "skor": 0},
+      {"kunci": "B", "teks": "Sebagian besar apel berasa manis", "skor": 5},
+      {"kunci": "C", "teks": "Apel tidak ada yang asam", "skor": 0},
+      {"kunci": "D", "teks": "Apel manis pasti berasal dari sampel itu", "skor": 0},
+      {"kunci": "E", "teks": "Semua buah berasa manis", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "48 dari 50 (96%) menunjukkan mayoritas, bukan keseluruhan, sehingga simpulan \"sebagian besar\" yang tepat."
+  },
+  {
+    "id": "DU-PU07",
+    "subtes": "PU",
+    "topik": "penalaran induktif - hubungan kausal",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Meningkatnya penjualan es krim selalu beriringan dengan meningkatnya kasus tenggelam. Hubungan ini paling mungkin ....",
+    "opsi": [
+      {"kunci": "A", "teks": "es krim menyebabkan orang tenggelam", "skor": 0},
+      {"kunci": "B", "teks": "keduanya berhubungan karena faktor musim panas", "skor": 5},
+      {"kunci": "C", "teks": "tenggelam menyebabkan penjualan es krim naik", "skor": 0},
+      {"kunci": "D", "teks": "tidak ada hubungan apa pun", "skor": 0},
+      {"kunci": "E", "teks": "es krim mencegah tenggelam", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Korelasi tidak selalu berarti kausalitas. Keduanya dipicu oleh musim panas (variabel ketiga)."
+  },
+  {
+    "id": "DU-PU08",
+    "subtes": "PU",
+    "topik": "penalaran deduktif - validitas argumen",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Argumen: Semua atlet berlatih keras. Budi berlatih keras. Jadi, Budi adalah atlet. Argumen ini ....",
+    "opsi": [
+      {"kunci": "A", "teks": "valid dan benar", "skor": 0},
+      {"kunci": "B", "teks": "valid tetapi tidak benar", "skor": 0},
+      {"kunci": "C", "teks": "tidak valid karena menegaskan konsekuen", "skor": 5},
+      {"kunci": "D", "teks": "tidak valid karena menyangkal anteseden", "skor": 0},
+      {"kunci": "E", "teks": "valid karena semua atlet berlatih", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Dari \"semua atlet berlatih keras\" dan \"Budi berlatih keras\" tidak bisa disimpulkan Budi atlet; ini kekeliruan menegaskan konsekuen."
+  },
+  {
+    "id": "DU-PU09",
+    "subtes": "PU",
+    "topik": "penalaran deduktif - validitas argumen",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Argumen: Jika hujan, tanah basah. Tanah tidak basah. Jadi, tidak hujan. Bentuk argumen ini adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "modus ponens", "skor": 0},
+      {"kunci": "B", "teks": "modus tollens", "skor": 5},
+      {"kunci": "C", "teks": "menegaskan konsekuen", "skor": 0},
+      {"kunci": "D", "teks": "menyangkal anteseden", "skor": 0},
+      {"kunci": "E", "teks": "silogisme hipotetis", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Modus tollens: jika P maka Q; tidak Q; maka tidak P. Di sini P=hujan, Q=tanah basah."
+  },
+  {
+    "id": "DU-PU10",
+    "subtes": "PU",
+    "topik": "logika matematika - implikasi dan kontraposisi",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Kontraposisi dari pernyataan \"Jika hari cerah maka kita piknik\" adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Jika kita piknik maka hari cerah", "skor": 0},
+      {"kunci": "B", "teks": "Jika hari tidak cerah maka kita tidak piknik", "skor": 5},
+      {"kunci": "C", "teks": "Jika kita tidak piknik maka hari tidak cerah", "skor": 0},
+      {"kunci": "D", "teks": "Jika hari cerah maka kita tidak piknik", "skor": 0},
+      {"kunci": "E", "teks": "Kita piknik hanya jika tidak hujan", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Kontraposisi dari P→Q adalah ¬Q→¬P: jika hari tidak cerah maka kita tidak piknik."
+  },
+  {
+    "id": "DU-PU11",
+    "subtes": "PU",
+    "topik": "logika matematika - negasi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Negasi dari pernyataan \"Semua siswa hadir\" adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Semua siswa tidak hadir", "skor": 0},
+      {"kunci": "B", "teks": "Sebagian siswa tidak hadir", "skor": 5},
+      {"kunci": "C", "teks": "Tidak ada siswa yang hadir", "skor": 0},
+      {"kunci": "D", "teks": "Beberapa siswa hadir", "skor": 0},
+      {"kunci": "E", "teks": "Semua siswa hadir", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Negasi dari \"semua P adalah Q\" adalah \"sebagian P bukan Q\", yaitu ada siswa yang tidak hadir."
+  },
+  {
+    "id": "DU-PU12",
+    "subtes": "PU",
+    "topik": "logika matematika - negasi implikasi",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Negasi dari pernyataan \"Jika nilai bagus maka ia lulus\" adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Jika nilai tidak bagus maka ia tidak lulus", "skor": 0},
+      {"kunci": "B", "teks": "Nilai bagus tetapi ia tidak lulus", "skor": 5},
+      {"kunci": "C", "teks": "Nilai tidak bagus tetapi ia lulus", "skor": 0},
+      {"kunci": "D", "teks": "Jika ia lulus maka nilai bagus", "skor": 0},
+      {"kunci": "E", "teks": "Ia lulus dan nilai bagus", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Negasi dari P→Q adalah P∧¬Q: nilai bagus tetapi ia tidak lulus."
+  },
+  {
+    "id": "DU-PU13",
+    "subtes": "PU",
+    "topik": "pengambilan keputusan",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Rina butuh buku untuk ujian besok, tetapi toko buku tutup pukul 21.00 dan sekarang pukul 20.30 dengan jarak 20 menit. Keputusan paling logis adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "pergi sekarang dan berharap toko masih buka", "skor": 5},
+      {"kunci": "B", "teks": "menunggu sampai besok pagi", "skor": 0},
+      {"kunci": "C", "teks": "tidak membeli buku", "skor": 0},
+      {"kunci": "D", "teks": "menelepon toko besok siang", "skor": 0},
+      {"kunci": "E", "teks": "meminjam buku dari teman yang jauh", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Dengan 20 menit perjalanan, Rina dapat tiba sebelum toko tutup, jadi keputusan paling logis adalah berangkat sekarang."
+  },
+  {
+    "id": "DU-PU14",
+    "subtes": "PU",
+    "topik": "pengambilan keputusan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Dua orang kandidat: A berpengalaman sepuluh tahun dengan laporan kinerja baik; B berpengalaman dua tahun tetapi memilki pelatihan khusus. Kriteria utama adalah pengalaman. Kandidat terbaik adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "A karena lebih berpengalaman", "skor": 5},
+      {"kunci": "B", "teks": "B karena memiliki pelatihan khusus", "skor": 0},
+      {"kunci": "C", "teks": "A karena masih muda", "skor": 0},
+      {"kunci": "D", "teks": "B karena memiliki sertifikat", "skor": 0},
+      {"kunci": "E", "teks": "keduanya sama baik", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Karena kriteria utama adalah pengalaman, kandidat A yang memiliki pengalaman lebih lama dan kinerja baik lebih unggul."
+  },
+  {
+    "id": "DU-PU15",
+    "subtes": "PU",
+    "topik": "perbandingan logis",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Andi lebih tinggi daripada Budi. Cici lebih pendek daripada Budi. Pernyataan yang pasti benar adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Andi lebih tinggi daripada Cici", "skor": 5},
+      {"kunci": "B", "teks": "Cici lebih tinggi daripada Andi", "skor": 0},
+      {"kunci": "C", "teks": "Budi lebih tinggi daripada Andi", "skor": 0},
+      {"kunci": "D", "teks": "Andi sama tinggi dengan Cici", "skor": 0},
+      {"kunci": "E", "teks": "Cici lebih tinggi daripada Budi", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Karena Andi > Budi > Cici, maka Andi pasti lebih tinggi daripada Cici."
+  },
+  {
+    "id": "DU-PU16",
+    "subtes": "PU",
+    "topik": "perbandingan logis",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Harga barang X 20% lebih mahal daripada barang Y. Harga barang Y 10% lebih murah daripada barang Z. Pernyataan yang benar adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "X lebih mahal daripada Z", "skor": 5},
+      {"kunci": "B", "teks": "Z lebih mahal daripada X", "skor": 0},
+      {"kunci": "C", "teks": "X dan Z sama harga", "skor": 0},
+      {"kunci": "D", "teks": "Y paling mahal", "skor": 0},
+      {"kunci": "E", "teks": "X lebih murah daripada Y", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Misal Y=100, maka X=120. Karena Y 10% lebih murah daripada Z, Y=0,9Z sehingga Z≈111. Jadi X=120 > Z=111, artinya X lebih mahal daripada Z."
+  },
+  {
+    "id": "DU-PU17",
+    "subtes": "PU",
+    "topik": "penalaran induktif - hubungan kausal",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Setiap kali arus listrik padam, lilin dinyalakan. Setelah lilin menyala, ruangan menjadi terang. Penyebab ruangan terang yang paling logis adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "arus listrik padam", "skor": 0},
+      {"kunci": "B", "teks": "lilin menyala", "skor": 5},
+      {"kunci": "C", "teks": "ruangan gelap", "skor": 0},
+      {"kunci": "D", "teks": "pemadaman listrik", "skor": 0},
+      {"kunci": "E", "teks": "malam hari", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Cahaya berasal dari lilin yang menyala, sehingga penyebab ruangan terang adalah lilin menyala."
+  },
+  {
+    "id": "DU-PU18",
+    "subtes": "PU",
+    "topik": "logika matematika - implikasi",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Jika Rina rajin belajar maka ia lulus ujian. Rina lulus ujian. Maka ....",
+    "opsi": [
+      {"kunci": "A", "teks": "Rina pasti rajin belajar", "skor": 0},
+      {"kunci": "B", "teks": "Rina belum tentu rajin belajar", "skor": 5},
+      {"kunci": "C", "teks": "Rina tidak rajin belajar", "skor": 0},
+      {"kunci": "D", "teks": "Rina pasti gagal", "skor": 0},
+      {"kunci": "E", "teks": "Rina tidak lulus", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Menegaskan konsekuen (Rina lulus) tidak menjamin anteseden. Rina bisa lulus karena sebab lain, jadi belum tentu rajin belajar."
+  },
+  {
+    "id": "DU-PU19",
+    "subtes": "PU",
+    "topik": "penalaran deduktif - validitas argumen",
+    "kesulitan": "sulit",
+    "hp": 10,
+    "pertanyaan": "Argumen: Jika hujan maka jalan becek. Jalan becek. Jadi, hujan. Argumen ini ....",
+    "opsi": [
+      {"kunci": "A", "teks": "valid", "skor": 0},
+      {"kunci": "B", "teks": "tidak valid karena menegaskan konsekuen", "skor": 5},
+      {"kunci": "C", "teks": "tidak valid karena menyangkal anteseden", "skor": 0},
+      {"kunci": "D", "teks": "valid karena jalan becek", "skor": 0},
+      {"kunci": "E", "teks": "valid karena modus tollens", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Jalan becek dapat terjadi karena sebab lain, sehingga menyimpulkan hujan dari jalan becek adalah menegaskan konsekuen (tidak valid)."
+  },
+  {
+    "id": "DU-PU20",
+    "subtes": "PU",
+    "topik": "perbandingan logis",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Budi lebih tua daripada Cici. Cici lebih tua daripada Dodi. Siapa yang paling muda?",
+    "opsi": [
+      {"kunci": "A", "teks": "Budi", "skor": 0},
+      {"kunci": "B", "teks": "Cici", "skor": 0},
+      {"kunci": "C", "teks": "Dodi", "skor": 5},
+      {"kunci": "D", "teks": "Budi dan Cici", "skor": 0},
+      {"kunci": "E", "teks": "tidak dapat ditentukan", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Urutan usia: Budi > Cici > Dodi, sehingga Dodi adalah yang paling muda."
+  }
+]

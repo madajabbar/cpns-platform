@@ -1,0 +1,342 @@
+[
+  {
+    "id": "T1-PPU01",
+    "subtes": "PPU",
+    "topik": "ide pokok",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "\"Kebiasaan menabung sejak dini membentuk pribadi yang disiplin. Selain itu, menabung membantu kita menghadapi kebutuhan mendadak. Karena itu, menabung harus dibiasakan.\" Ide pokok paragraf tersebut adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "kebiasaan menabung harus dibiasakan", "skor": 5},
+      {"kunci": "B", "teks": "menabung membentuk pribadi disiplin", "skor": 0},
+      {"kunci": "C", "teks": "menabung untuk kebutuhan mendadak", "skor": 0},
+      {"kunci": "D", "teks": "menabung membuang waktu", "skor": 0},
+      {"kunci": "E", "teks": "menabung hanya untuk orang dewasa", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Kalimat terakhir \"menabung harus dibiasakan\" merupakan kalimat utama yang memuat ide pokok."
+  },
+  {
+    "id": "T1-PPU02",
+    "subtes": "PPU",
+    "topik": "ide pokok",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Pernyataan yang benar tentang paragraf deduktif adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "ide pokok di akhir paragraf", "skor": 0},
+      {"kunci": "B", "teks": "ide pokok di awal paragraf", "skor": 5},
+      {"kunci": "C", "teks": "ide pokok di tengah", "skor": 0},
+      {"kunci": "D", "teks": "tidak memiliki ide pokok", "skor": 0},
+      {"kunci": "E", "teks": "terdiri atas satu kalimat", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Paragraf deduktif menempatkan kalimat utama atau ide pokok di awal paragraf."
+  },
+  {
+    "id": "T1-PPU03",
+    "subtes": "PPU",
+    "topik": "simpulan",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Membaca keseluruhan paragraf sebelum menyimpulkan berguna untuk ....",
+    "opsi": [
+      {"kunci": "A", "teks": "mendapatkan simpulan yang utuh dan akurat", "skor": 5},
+      {"kunci": "B", "teks": "membuat paragraf lebih panjang", "skor": 0},
+      {"kunci": "C", "teks": "menghafal kata", "skor": 0},
+      {"kunci": "D", "teks": "mencari judul", "skor": 0},
+      {"kunci": "E", "teks": "mengubah isi paragraf", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Simpulan yang baik memerlukan pemahaman seluruh isi paragraf agar tidak keliru."
+  },
+  {
+    "id": "T1-PPU04",
+    "subtes": "PPU",
+    "topik": "simpulan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "\"Di banyak kota besar, transportasi umum mulai dialihkan ke tenaga listrik. Kebijakan ini bertujuan mengurangi polusi udara. Selain itu, biaya operasionalnya lebih hemat.\" Simpulan yang tepat adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "transportasi listrik ramah lingkungan dan hemat", "skor": 5},
+      {"kunci": "B", "teks": "transportasi umum mahal", "skor": 0},
+      {"kunci": "C", "teks": "polusi udara meningkat", "skor": 0},
+      {"kunci": "D", "teks": "transportasi listrik tidak efektif", "skor": 0},
+      {"kunci": "E", "teks": "bahan bakar fosil lebih baik", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Paragraf menjelaskan transportasi listrik mengurangi polusi dan hemat, sehingga simpulan yang tepat menggabungkan keduanya."
+  },
+  {
+    "id": "T1-PPU05",
+    "subtes": "PPU",
+    "topik": "makna kata dalam konteks",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Dalam kalimat \"Mereka berhasil menembus pasar ekspor\", kata menembus bermakna ....",
+    "opsi": [
+      {"kunci": "A", "teks": "masuk/mencapai", "skor": 5},
+      {"kunci": "B", "teks": "meninggalkan", "skor": 0},
+      {"kunci": "C", "teks": "menutup", "skor": 0},
+      {"kunci": "D", "teks": "menghindari", "skor": 0},
+      {"kunci": "E", "teks": "mengurangi", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Dalam konteks ini, \"menembus\" berarti berhasil masuk atau mencapai pasar ekspor."
+  },
+  {
+    "id": "T1-PPU06",
+    "subtes": "PPU",
+    "topik": "makna kata dalam konteks",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Kata \"mengakomodasi\" dalam kalimat \"Ruang rapat itu dapat mengakomodasi seratus peserta\" bermakna ....",
+    "opsi": [
+      {"kunci": "A", "teks": "menampung", "skor": 5},
+      {"kunci": "B", "teks": "menolak", "skor": 0},
+      {"kunci": "C", "teks": "mengurangi", "skor": 0},
+      {"kunci": "D", "teks": "menambah", "skor": 0},
+      {"kunci": "E", "teks": "memindahkan", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Mengakomodasi berarti menampung atau menyediakan tempat bagi sesuatu."
+  },
+  {
+    "id": "T1-PPU07",
+    "subtes": "PPU",
+    "topik": "struktur teks",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Teks yang menceritakan kejadian urut waktu dengan tokoh dan alur disebut ....",
+    "opsi": [
+      {"kunci": "A", "teks": "teks narasi", "skor": 5},
+      {"kunci": "B", "teks": "teks eksposisi", "skor": 0},
+      {"kunci": "C", "teks": "teks prosedur", "skor": 0},
+      {"kunci": "D", "teks": "teks persuasi", "skor": 0},
+      {"kunci": "E", "teks": "teks laporan", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Teks narasi menceritakan peristiwa secara urut dengan tokoh, alur, dan latar."
+  },
+  {
+    "id": "T1-PPU08",
+    "subtes": "PPU",
+    "topik": "struktur teks",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Struktur teks narasi yang tepat adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "orientasi, komplikasi, resolusi", "skor": 5},
+      {"kunci": "B", "teks": "tesis, argumen, penegasan", "skor": 0},
+      {"kunci": "C", "teks": "tujuan, bahan, langkah", "skor": 0},
+      {"kunci": "D", "teks": "saran, ajakan, larangan", "skor": 0},
+      {"kunci": "E", "teks": "klasifikasi, deskripsi, simpulan", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Teks narasi berstruktur orientasi, komplikasi, dan resolusi."
+  },
+  {
+    "id": "T1-PPU09",
+    "subtes": "PPU",
+    "topik": "kohesi/koherensi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Konjungsi yang menyatakan pertentangan adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "tetapi", "skor": 5},
+      {"kunci": "B", "teks": "dan", "skor": 0},
+      {"kunci": "C", "teks": "karena", "skor": 0},
+      {"kunci": "D", "teks": "lalu", "skor": 0},
+      {"kunci": "E", "teks": "sehingga", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "\"Tetapi\" adalah konjungsi perlawanan atau pertentangan."
+  },
+  {
+    "id": "T1-PPU10",
+    "subtes": "PPU",
+    "topik": "kohesi/koherensi",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Koherensi dalam paragraf mengacu pada ....",
+    "opsi": [
+      {"kunci": "A", "teks": "keterkaitan makna antar kalimat", "skor": 5},
+      {"kunci": "B", "teks": "pemakaian kata baku", "skor": 0},
+      {"kunci": "C", "teks": "jumlah kalimat", "skor": 0},
+      {"kunci": "D", "teks": "keindahan ejaan", "skor": 0},
+      {"kunci": "E", "teks": "ukuran huruf", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Koherensi adalah kesatuan makna, yaitu keterkaitan logis antar kalimat dalam satu paragraf."
+  },
+  {
+    "id": "T1-PPU11",
+    "subtes": "PPU",
+    "topik": "kosakata",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Sinonim kata \"akomodatif\" adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "fleksibel/mudah menyesuaikan", "skor": 5},
+      {"kunci": "B", "teks": "kaku", "skor": 0},
+      {"kunci": "C", "teks": "keras kepala", "skor": 0},
+      {"kunci": "D", "teks": "tertutup", "skor": 0},
+      {"kunci": "E", "teks": "acuh", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Akomodatif berarti mudah menyesuaikan diri atau menampung kepentingan orang lain."
+  },
+  {
+    "id": "T1-PPU12",
+    "subtes": "PPU",
+    "topik": "kosakata",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Antonim kata \"otonom\" dalam konteks pengelolaan daerah adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "mandiri", "skor": 0},
+      {"kunci": "B", "teks": "bergantung", "skor": 5},
+      {"kunci": "C", "teks": "bebas", "skor": 0},
+      {"kunci": "D", "teks": "berdaulat", "skor": 0},
+      {"kunci": "E", "teks": "berwenang", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Otonom berarti berdiri sendiri atau mandiri; antonimnya adalah bergantung."
+  },
+  {
+    "id": "T1-PPU13",
+    "subtes": "PPU",
+    "topik": "gagasan utama paragraf",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Gagasan pendukung berfungsi untuk ....",
+    "opsi": [
+      {"kunci": "A", "teks": "memperjelas gagasan utama", "skor": 5},
+      {"kunci": "B", "teks": "mengganti judul", "skor": 0},
+      {"kunci": "C", "teks": "memperpanjang teks tanpa makna", "skor": 0},
+      {"kunci": "D", "teks": "membingungkan pembaca", "skor": 0},
+      {"kunci": "E", "teks": "menghapus ide utama", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Gagasan pendukung berupa penjelasan, contoh, atau rincian yang memperjelas gagasan utama."
+  },
+  {
+    "id": "T1-PPU14",
+    "subtes": "PPU",
+    "topik": "gagasan utama paragraf",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "\"Olahraga teratur sangat bermanfaat. Ia memperkuat jantung, menjaga berat badan, dan meningkatkan suasana hati. Dengan demikian, olahraga mendukung hidup sehat.\" Gagasan utama paragraf tersebut adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "manfaat olahraga teratur", "skor": 5},
+      {"kunci": "B", "teks": "olahraga memperkuat jantung", "skor": 0},
+      {"kunci": "C", "teks": "olahraga menjaga berat badan", "skor": 0},
+      {"kunci": "D", "teks": "olahraga meningkatkan suasana hati", "skor": 0},
+      {"kunci": "E", "teks": "olahraga menghabiskan waktu", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Paragraf menguraikan berbagai manfaat olahraga, sehingga gagasan utamanya adalah manfaat olahraga teratur."
+  },
+  {
+    "id": "T1-PPU15",
+    "subtes": "PPU",
+    "topik": "makna kata dalam konteks",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Dalam kalimat \"Pemerintah menggalakkan program literasi\", kata menggalakkan bermakna ....",
+    "opsi": [
+      {"kunci": "A", "teks": "menggenjot/menyemarakkan", "skor": 5},
+      {"kunci": "B", "teks": "menghentikan", "skor": 0},
+      {"kunci": "C", "teks": "memperlambat", "skor": 0},
+      {"kunci": "D", "teks": "menghapus", "skor": 0},
+      {"kunci": "E", "teks": "menyembunyikan", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Menggalakkan berarti menggiatkan atau menyemarakkan suatu program/gerakan."
+  },
+  {
+    "id": "T1-PPU16",
+    "subtes": "PPU",
+    "topik": "simpulan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "\"Harga bahan pokok cenderung naik menjelang hari raya. Pemerintah pun menambah pasokan dan mengadakan pasar murah.\" Simpulan yang tepat adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "pemerintah berupaya meredam kenaikan harga", "skor": 5},
+      {"kunci": "B", "teks": "harga bahan pokok turun", "skor": 0},
+      {"kunci": "C", "teks": "pemerintah tidak peduli", "skor": 0},
+      {"kunci": "D", "teks": "pasar murah menurunkan mutu", "skor": 0},
+      {"kunci": "E", "teks": "harga selalu stabil", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Tindakan menambah pasokan dan pasar murah menunjukkan upaya pemerintah meredam kenaikan harga."
+  },
+  {
+    "id": "T1-PPU17",
+    "subtes": "PPU",
+    "topik": "kohesi/koherensi",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Kalimat \"Ia pandai bernyanyi, tetapi tidak pandai menari\" menggunakan konjungsi ....",
+    "opsi": [
+      {"kunci": "A", "teks": "pertentangan", "skor": 5},
+      {"kunci": "B", "teks": "penambahan", "skor": 0},
+      {"kunci": "C", "teks": "sebab-akibat", "skor": 0},
+      {"kunci": "D", "teks": "urutan waktu", "skor": 0},
+      {"kunci": "E", "teks": "pilihan", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Konjungsi \"tetapi\" menyatakan hubungan pertentangan antara dua klausa."
+  },
+  {
+    "id": "T1-PPU18",
+    "subtes": "PPU",
+    "topik": "kosakata",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Padanan kata \"alternatif\" adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "pilihan lain", "skor": 5},
+      {"kunci": "B", "teks": "satu-satunya", "skor": 0},
+      {"kunci": "C", "teks": "kegagalan", "skor": 0},
+      {"kunci": "D", "teks": "larangan", "skor": 0},
+      {"kunci": "E", "teks": "keharusan", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Alternatif berarti pilihan lain atau kemungkinan yang berbeda."
+  },
+  {
+    "id": "T1-PPU19",
+    "subtes": "PPU",
+    "topik": "ide pokok",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Paragraf yang menempatkan ide pokok di tengah disebut ....",
+    "opsi": [
+      {"kunci": "A", "teks": "paragraf deduktif", "skor": 0},
+      {"kunci": "B", "teks": "paragraf induktif", "skor": 0},
+      {"kunci": "C", "teks": "paragraf campuran", "skor": 5},
+      {"kunci": "D", "teks": "paragraf deskriptif", "skor": 0},
+      {"kunci": "E", "teks": "paragraf persuasif", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Paragraf campuran menempatkan ide pokok di tengah-tengah paragraf."
+  },
+  {
+    "id": "T1-PPU20",
+    "subtes": "PPU",
+    "topik": "struktur teks",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Tujuan teks prosedur adalah ....",
+    "opsi": [
+      {"kunci": "A", "teks": "memberi panduan melakukan sesuatu", "skor": 5},
+      {"kunci": "B", "teks": "menghibur pembaca", "skor": 0},
+      {"kunci": "C", "teks": "menggambarkan benda", "skor": 0},
+      {"kunci": "D", "teks": "meyakinkan orang membeli", "skor": 0},
+      {"kunci": "E", "teks": "melaporkan data", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Teks prosedur bertujuan memberikan panduan/langkah untuk melakukan atau membuat sesuatu."
+  }
+]

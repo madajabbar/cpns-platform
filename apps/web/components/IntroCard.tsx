@@ -2,17 +2,20 @@
 
 import type { Mode, Subtes } from "../lib/types";
 import type { TryoutId } from "../lib/questions";
+import { DEFAULT_TRACK } from "../lib/tracks";
+import { TRACK_CONFIG } from "../lib/trackconfig";
 
 /**
  * Kartu intro sebelum battle:
  * - drill lantai: nama musuh + menara + jumlah soal/HP + tombol Mulai.
- * - boss: kartu intro 3 fase (TWK→TIU→TKP).
+ * - boss: kartu intro fase per subtes resmi track.
  * Termasuk toggle mode ujian polos (pilihan tersimpan di progres).
  */
 export default function IntroCard({
   mode,
   subtes,
   tryoutId = 1,
+  track = DEFAULT_TRACK,
   enemyName,
   towerName,
   enemyMeta,
@@ -25,6 +28,7 @@ export default function IntroCard({
   mode: Mode;
   subtes: Subtes;
   tryoutId?: TryoutId;
+  track?: string;
   enemyName: string;
   towerName: string;
   enemyMeta: string;
@@ -35,11 +39,16 @@ export default function IntroCard({
   onStart: () => void;
 }) {
   const isBoss = mode === "boss";
-  const phases = [
-    { sub: "TWK", label: "Fase 1 · Wawasan Kebangsaan" },
-    { sub: "TIU", label: "Fase 2 · Intelegensia Umum" },
-    { sub: "TKP", label: "Fase 3 · Karakteristik Pribadi" },
-  ];
+  const cfg = TRACK_CONFIG[track] ?? TRACK_CONFIG.cpns;
+  const phases = cfg.subtes.map((s, i) => ({
+    sub: s.slug,
+    label: `Fase ${i + 1} · ${s.nama} · ${s.count} soal`,
+  }));
+  const bossTotal = cfg.subtes.reduce((n, s) => n + s.count, 0);
+  const bossMinutesTotal = cfg.subtes.reduce((n, s) => n + s.minutes, 0);
+  const bossSub = track === "utbk"
+    ? `${bossTotal} soal · ${bossMinutesTotal} menit · skor latihan (estimasi)`
+    : "Seratus sepuluh soal · seratus menit";
 
   return (
     <div className="ic-root">
@@ -49,7 +58,7 @@ export default function IntroCard({
         {isBoss ? (
           <div className="ic-boss">
             <div className="ic-title">Bos Besar · Try Out #{tryoutId}</div>
-            <div className="ic-sub">Seratus sepuluh soal · seratus menit</div>
+            <div className="ic-sub">{bossSub}</div>
             <div className="ic-phases">
               {phases.map((p) => (
                 <div key={p.sub} className="ic-phase">

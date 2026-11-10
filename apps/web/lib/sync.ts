@@ -5,7 +5,7 @@ import {
   saveProgress,
   type PlayerProgress,
 } from "./progress";
-import { DEFAULT_TRACK } from "./tracks";
+import { DEFAULT_TRACK, TRACK_META, isLive } from "./tracks";
 import {
   TRACKER_KEY,
   type TrackerEntry,
@@ -30,6 +30,7 @@ export function mergeProgress(
   local: PlayerProgress,
   serverData: unknown,
   serverUpdatedAt?: string,
+  track: string = DEFAULT_TRACK,
 ): { winner: PlayerProgress; source: "local" | "server" } {
   const server = (serverData ?? {}) as Partial<PlayerProgress>;
   const serverTs = ts(server.updatedAt ?? serverUpdatedAt);
@@ -37,7 +38,7 @@ export function mergeProgress(
   if (localTs > serverTs) {
     return { winner: local, source: "local" };
   }
-  return { winner: { ...loadProgress(), ...server }, source: "server" };
+  return { winner: { ...loadProgress(track), ...server }, source: "server" };
 }
 
 /**
@@ -69,14 +70,16 @@ export interface SyncReport {
   trackerPatched: number;
 }
 
-// PUT progres server utk track default — salah satu tempat (lib) track disebut.
-const PROGRESS_URL = `/me/progress?track=${encodeURIComponent(DEFAULT_TRACK)}`;
+// PUT progres server utk sebuah track — lib menyebut track eksplisit.
+const progressUrl = (track: string) =>
+  `/me/progress?track=${encodeURIComponent(track)}`;
 
 export async function putProgressRemote(
   token: string,
   p: PlayerProgress,
+  track: string = DEFAULT_TRACK,
 ): Promise<void> {
-  await apiFetch(PROGRESS_URL, { method: "PUT", token, body: p });
+  await apiFetch(progressUrl(track), { method: "PUT", token, body: p });
 }
 
 function readLocalTrackers(): TrackerEntry[] {
@@ -111,34 +114,40 @@ export async function syncAfterLogin(): Promise<SyncReport> {
   };
   if (!token) return report;
 
-  // ---- PROGRESS ----
-  const local = loadProgress();
-  let serverProgress: ServerProgress | null = null;
-  let serverEmpty = false;
-  try {
-    serverProgress = await apiFetch<ServerProgress>(PROGRESS_URL, { token });
-  } catch (e) {
-    if (e instanceof ApiError && e.status === 404) serverEmpty = true;
-    else throw e;
-  }
-
-  if (serverEmpty) {
-    if (hasLocalProgress(local)) {
-      await putProgressRemote(token, local);
-      report.progressSource = "local";
+  // ---- PROGRESS (loop tiap track live) ----
+  const liveTracks = TRACK_META.filter(isLive).map((t) => t.slug);
+  for (const track of liveTracks) {
+    const url = progressUrl(track);
+    const local = loadProgress(track);
+    let serverProgress: ServerProgress | null = null;
+    let serverEmpty = false;
+    try {
+      serverProgress = await apiFetch<ServerProgress>(url, { token });
+    } catch (e) {
+      if (e instanceof ApiError && e.status === 404) serverEmpty = true;
+      else throw e;
     }
-  } else if (serverProgress) {
-    const { winner, source } = mergeProgress(
-      local,
-      serverProgress.data,
-      serverProgress.updatedAt,
-    );
-    if (source === "local") {
-      await putProgressRemote(token, winner);
-      report.progressSource = "local";
-    } else {
-      saveProgress(winner);
-      report.progressSource = "server";
+
+    if (serverEmpty) {
+      if (hasLocalProgress(local)) {
+        await putProgressRemote(token, local, track);
+        report.progressSource = "local";
+      }
+    } else if (serverProgress) {
+      const { winner, source } = mergeProgress(
+        local,
+        serverProgress.data,
+        serverProgress.updatedAt,
+        track,
+      );
+      if (source === "local") {
+        await putProgressRemote(token, winner, track);
+        report.progressSource = "local";
+      } else {
+        saveProgress(winner, track);
+        // lokal lebih signifikan (migrasi naik) — jangan ditimpa 'server'
+        if (report.progressSource !== "local") report.progressSource = "server";
+      }
     }
   }
 

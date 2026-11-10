@@ -1,6 +1,7 @@
 import { type PlayerProgress } from "./progress";
 import type { BattleResult } from "./types";
-import { TOWERS, normalizeTag } from "./towers";
+import { towersFor, normalizeTag } from "./towers";
+import { DEFAULT_TRACK } from "./tracks";
 
 // Ambang data cukup: minimal 10 soal terjawab sebelum menampilkan angka.
 export const ENOUGH_TOTAL = 10;
@@ -32,14 +33,17 @@ export interface Analytics {
   weakest: TopicWeakness[];
 }
 
-// Reverse index topik ternormalisasi → lantai (key + subtes + nama).
-const tagToFloor: Record<string, { key: string; subtes: string; nama: string }> = {};
-for (const tw of TOWERS) {
-  for (const f of tw.floors) {
-    for (const ex of [f.key, ...f.exact]) {
-      tagToFloor[normalizeTag(ex)] = { key: f.key, subtes: tw.subtes, nama: f.nama };
+// Reverse index topik ternormalisasi → lantai (key + subtes + nama), per track.
+function floorIndexFor(track: string): Record<string, { key: string; subtes: string; nama: string }> {
+  const idx: Record<string, { key: string; subtes: string; nama: string }> = {};
+  for (const tw of towersFor(track)) {
+    for (const f of tw.floors) {
+      for (const ex of [f.key, ...f.exact]) {
+        idx[normalizeTag(ex)] = { key: f.key, subtes: tw.subtes, nama: f.nama };
+      }
     }
   }
+  return idx;
 }
 
 /** Gabungkan hasil pertempuran ke riwayat jawaban (per soal, simpan hasil terbaru). */
@@ -61,7 +65,8 @@ export function recordAnswers(p: PlayerProgress, r: BattleResult): PlayerProgres
  * akurasi per subtes + 3 topik terlemah (minimal MIN_TOPIC_ATTEMPTS percobaan).
  * `enough` false bila total < ENOUGH_TOTAL → tampilkan ajakan berlatih.
  */
-export function computeAnalytics(p: PlayerProgress): Analytics {
+export function computeAnalytics(p: PlayerProgress, track: string = DEFAULT_TRACK): Analytics {
+  const tagToFloor = floorIndexFor(track);
   const entries = Object.values(p.answers ?? {});
   const total = entries.length;
   const enough = total >= ENOUGH_TOTAL;

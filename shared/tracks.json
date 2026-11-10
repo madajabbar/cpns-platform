@@ -10,6 +10,14 @@
       "chips": ["Cek Formasi 8.401", "Try Out SKD ala JRPG", "Tracker Formasi"]
     },
     {
+      "slug": "utbk",
+      "nama": "UTBK-SNBT",
+      "tagline": "Perjalanan Menuju Kampus Impian",
+      "deskripsi": "Latihan soal UTBK-SNBT bergaya JRPG: 7 subtes resmi, simulasi UTBK penuh, dan drill per subtes.",
+      "status": "live",
+      "chips": ["7 Subtes Resmi", "Simulasi UTBK Penuh", "Drill per Subtes"]
+    },
+    {
       "slug": "inggris",
       "nama": "Bahasa Inggris",
       "tagline": "Tes Bahasa Inggris — IELTS/PTE/TOEFL",

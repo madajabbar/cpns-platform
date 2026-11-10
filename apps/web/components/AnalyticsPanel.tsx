@@ -2,7 +2,8 @@
 
 import type { PlayerProgress } from "../lib/progress";
 import { computeAnalytics, ENOUGH_TOTAL } from "../lib/analytics";
-import { SUBTES_ORDER } from "../lib/questions";
+import { subtesFor } from "../lib/trackconfig";
+import { DEFAULT_TRACK } from "../lib/tracks";
 import ProgressBar from "./ProgressBar";
 
 const C = {
@@ -65,7 +66,7 @@ export default function AnalyticsPanel({
       ) : (
         <>
           <div style={{ fontSize: 12, color: C.sub, marginBottom: 10 }}>Akurasi per gerbang</div>
-          {SUBTES_ORDER.map((st) => {
+          {subtesFor(DEFAULT_TRACK).map((st) => {
             const s = a.perSubtes.find((x) => x.subtes === st);
             if (!s) return null;
             const pct = Math.round(s.akurasi * 100);

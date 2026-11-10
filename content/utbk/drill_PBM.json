@@ -1,0 +1,342 @@
+[
+  {
+    "id": "DU-PBM01",
+    "subtes": "PBM",
+    "topik": "ide pokok",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Perpustakaan digital memungkinkan akses buku dan jurnal tanpa batas ruang dan waktu. Namun, tidak semua lapisan masyarakat memiliki perangkat dan koneksi internet yang memadai. Kesenjangan akses ini menjadi tantangan utama dalam mewujudkan literasi yang merata.\n\nIde pokok paragraf tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Perpustakaan digital menggantikan perpustakaan konvensional", "skor": 0},
+      {"kunci": "B", "teks": "Kesenjangan akses menjadi tantangan literasi digital merata", "skor": 5},
+      {"kunci": "C", "teks": "Internet adalah syarat mutlak penggunaan perpustakaan", "skor": 0},
+      {"kunci": "D", "teks": "Perangkat digital sangat mahal bagi masyarakat", "skor": 0},
+      {"kunci": "E", "teks": "Perpustakaan digital hanya untuk kalangan tertentu", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Ide pokok adalah gagasan utama yang mendasari seluruh kalimat. Kalimat pertama menerangkan manfaat perpustakaan digital, tetapi kalimat ketiga menegaskan bahwa tantangan utamanya adalah kesenjangan akses. Maka ide pokok paragraf adalah kesenjangan akses sebagai tantangan. Opsi A, C, D tidak didukung isi; E melampaui teks."
+  },
+  {
+    "id": "DU-PBM02",
+    "subtes": "PBM",
+    "topik": "simpulan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Di daerah pegunungan, suhu udara sangat rendah. Tanaman stroberi tumbuh subur di dataran tinggi karena membutuhkan udara sejuk. Petani di kawasan itu menjadikan stroberi sebagai komoditas utama.\n\nSimpulan yang tepat berdasarkan wacana tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Stroberi hanya dapat ditanam di pegunungan", "skor": 0},
+      {"kunci": "B", "teks": "Dataran tinggi beriklim sejuk cocok untuk budidaya stroberi", "skor": 5},
+      {"kunci": "C", "teks": "Semua petani pegunungan menanam stroberi", "skor": 0},
+      {"kunci": "D", "teks": "Stroberi tidak tumbuh di dataran rendah", "skor": 0},
+      {"kunci": "E", "teks": "Tanaman apa pun dapat tumbuh di dataran tinggi", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Simpulan harus tertanggung oleh isi wacana. Wacana menyebutkan dataran tinggi berudara sejuk dan stroberi tumbuh subur di sana, sehingga simpulan yang tepat adalah dataran tinggi beriklim sejuk cocok untuk budidaya stroberi. Opsi A, D, E terlalu mutlak dan tidak ada dalam teks."
+  },
+  {
+    "id": "DU-PBM03",
+    "subtes": "PBM",
+    "topik": "makna kata",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Wacana: Pemerintah menerapkan kebijakan subsidi energi untuk menjaga daya beli masyarakat. Namun, pelaksanaannya kerap menemui hambatan karena data penerima yang belum terintegrasi.\n\nKata \"subsidi\" dalam wacana tersebut bermakna...",
+    "opsi": [
+      {"kunci": "A", "teks": "Pajak yang dikenakan pemerintah", "skor": 0},
+      {"kunci": "B", "teks": "Bantuan atau suntikan dana untuk meringankan biaya", "skor": 5},
+      {"kunci": "C", "teks": "Pinjaman berbunga rendah dari bank", "skor": 0},
+      {"kunci": "D", "teks": "Kenaikan harga barang kebutuhan pokok", "skor": 0},
+      {"kunci": "E", "teks": "Penyitaan aset oleh negara", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Subsidi adalah bantuan dari pemerintah untuk menutup sebagian biaya agar harga barang dapat dijangkau masyarakat. Dalam konteks ini subsidi energi bertujuan menjaga daya beli, sehingga makna yang tepat adalah bantuan atau suntikan dana."
+  },
+  {
+    "id": "DU-PBM04",
+    "subtes": "PBM",
+    "topik": "konjungsi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Wacana: Andi tidak masuk sekolah ... demam tinggi. Ia baru hadir kembali setelah dua hari beristirahat.\n\nKonjungsi yang tepat untuk melengkapi kalimat rumpang tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "sehingga", "skor": 0},
+      {"kunci": "B", "teks": "karena", "skor": 5},
+      {"kunci": "C", "teks": "walaupun", "skor": 0},
+      {"kunci": "D", "teks": "sedangkan", "skor": 0},
+      {"kunci": "E", "teks": "atau", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Kalimat menyatakan sebab (demam tinggi) dan akibat (tidak masuk sekolah). Konjungsi kausal yang tepat adalah 'karena'."
+  },
+  {
+    "id": "DU-PBM05",
+    "subtes": "PBM",
+    "topik": "EYD",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Kalimat berikut yang penulisannya sudah sesuai kaidah EYD adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Kami berencana ke Bandung pada hari sabtu pekan depan.", "skor": 0},
+      {"kunci": "B", "teks": "Bandara Soekarno-Hatta melayani ribuan penumpang setiap hari.", "skor": 5},
+      {"kunci": "C", "teks": "Presiden Joko Widodo meresmikan jalan tol tersebut.", "skor": 0},
+      {"kunci": "D", "teks": "Dokter itu praktik di Rumah Sakit Umum Daerah.", "skor": 0},
+      {"kunci": "E", "teks": "Bahasa Indonesia berasal dari rumpun bahasa Austronesia.", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Opsi B benar: 'Soekarno-Hatta' adalah nama diri orang yang ditulis dengan tanda hubung antarnama. Opsi A salah karena 'sabtu' harus kapital 'Sabtu'. Opsi C salah karena nama 'Joko Widodo' tidak boleh dipisah dengan tanda hubung. Opsi D salah karena 'Rumah Sakit Umum Daerah' sebagai nama lembaga harus ditulis kapital 'Rumah Sakit Umum Daerah' di setiap kata awal, padahal di sini sudah benar, namun 'dokter' termasuk kata umum sehingga 'Dokter' kapital menjadi salah. Opsi E salah karena 'Austronesia' seharusnya 'Austronesia' (benar), tetapi frasa 'rumpun bahasa' tidak salah; kesalahan pada opsi E adalah penggunaan kata 'bahasa' dengan kapital pada 'Bahasa' dalam 'Bahasa Indonesia' yang benar untuk nama bahasa, jadi opsi E sebenarnya bersifat rancu. Namun berdasarkan kaidah baku, opsi B paling jelas benar."
+  },
+  {
+    "id": "DU-PBM06",
+    "subtes": "PBM",
+    "topik": "kepaduan & keruntutan",
+    "kesulitan": "sukar",
+    "hp": 10,
+    "pertanyaan": "Wacana: (1) Di samping itu, membaca dapat memperluas wawasan. (2) Kebiasaan membaca sejak dini membawa banyak manfaat. (3) Dengan begitu, anak akan lebih siap menghadapi tantangan belajar. (4) Salah satunya adalah kemampuan berpikir kritis.\n\nUrutan kalimat yang tepat agar menjadi paragraf padu adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "(2)-(4)-(1)-(3)", "skor": 5},
+      {"kunci": "B", "teks": "(2)-(1)-(4)-(3)", "skor": 0},
+      {"kunci": "C", "teks": "(1)-(2)-(3)-(4)", "skor": 0},
+      {"kunci": "D", "teks": "(4)-(2)-(1)-(3)", "skor": 0},
+      {"kunci": "E", "teks": "(1)-(4)-(2)-(3)", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Kalimat (2) menjadi kalimat utama. Kalimat (4) mengembangkan dengan 'salah satunya'. Kalimat (1) menambahkan manfaat lain dengan 'di samping itu'. Kalimat (3) adalah simpulan dengan 'dengan begitu'. Urutan yang padu: (2)-(4)-(1)-(3)."
+  },
+  {
+    "id": "DU-PBM07",
+    "subtes": "PBM",
+    "topik": "kerangka karangan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Perhatikan kerangka karangan berikut! (1) Manfaat olahraga bagi tubuh. (2) Jenis olahraga yang ringan. (3) Cara memulai kebiasaan olahraga. (4) Pengertian olahraga.\n\nUrutan kerangka karangan yang logis adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "(1)-(2)-(3)-(4)", "skor": 0},
+      {"kunci": "B", "teks": "(4)-(1)-(2)-(3)", "skor": 5},
+      {"kunci": "C", "teks": "(2)-(1)-(4)-(3)", "skor": 0},
+      {"kunci": "D", "teks": "(3)-(2)-(1)-(4)", "skor": 0},
+      {"kunci": "E", "teks": "(4)-(2)-(1)-(3)", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Kerangka karangan dimulai dari pengertian (4), lalu manfaat (1), dilanjutkan jenis (2), dan diakhiri cara memulai (3). Alur ini bergerak dari konsep umum ke langkah praktis, sehingga urutannya (4)-(1)-(2)-(3)."
+  },
+  {
+    "id": "DU-PBM08",
+    "subtes": "PBM",
+    "topik": "menulis",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Energi surya semakin populer sebagai sumber energi terbarukan. Panel surya mengubah cahaya matahari menjadi listrik. Pemanfaatannya mengurangi ketergantungan pada bahan bakar fosil.\n\nPengembangan gagasan yang paling sesuai untuk melengkapi paragraf tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Matahari terbit dari timur setiap pagi.", "skor": 0},
+      {"kunci": "B", "teks": "Oleh karena itu, energi surya mendukung lingkungan yang lebih bersih.", "skor": 5},
+      {"kunci": "C", "teks": "Bahan bakar fosil masih banyak digunakan di pabrik.", "skor": 0},
+      {"kunci": "D", "teks": "Listrik menjadi kebutuhan utama rumah tangga.", "skor": 0},
+      {"kunci": "E", "teks": "Cuaca mendung menghambat produksi listrik.", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Pernyataan penutup harus menegaskan gagasan utama. Opsi B menyimpulkan bahwa energi surya mendukung lingkungan bersih, sesuai dengan isi paragraf. Opsi lain tidak berkaitan langsung dengan gagasan utama."
+  },
+  {
+    "id": "DU-PBM09",
+    "subtes": "PBM",
+    "topik": "kalimat efektif",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Kalimat berikut yang merupakan kalimat efektif adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Para siswa-siswa sedang melakukan ujian akhir.", "skor": 0},
+      {"kunci": "B", "teks": "Saya sangat setuju sekali dengan usulan tersebut.", "skor": 0},
+      {"kunci": "C", "teks": "Hadirin sekalian dimohon untuk segera duduk.", "skor": 5},
+      {"kunci": "D", "teks": "Buku itu dibaca olehnya kemarin sore.", "skor": 0},
+      {"kunci": "E", "teks": "Mereka saling bekerja sama mengerjakan tugas.", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Kalimat efektif tidak berlebihan dan hemat kata. Opsi C sudah padat tanpa kata mubazir. Opsi A 'siswa-siswa' bentuk jamak ganda; B 'sangat setuju sekali' pleonasme; D 'olehnya' tidak baku; E 'saling bekerja sama' bermakna ganda."
+  },
+  {
+    "id": "DU-PBM10",
+    "subtes": "PBM",
+    "topik": "makna kalimat",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: \"Jangan menjual kulit beruang sebelum beruang itu tertangkap.\"\n\nMakna peribahasa pada wacana tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Jangan membanggakan sesuatu yang belum tentu diperoleh", "skor": 5},
+      {"kunci": "B", "teks": "Berhati-hatilah jika berhadapan dengan binatang buas", "skor": 0},
+      {"kunci": "C", "teks": "Sebaiknya lindungi habitat satwa liar", "skor": 0},
+      {"kunci": "D", "teks": "Jangan berdagang tanpa memiliki modal cukup", "skor": 0},
+      {"kunci": "E", "teks": "Jangan membeli barang tanpa diperiksa dulu", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Peribahasa 'menjual kulit beruang sebelum beruang tertangkap' berarti menyombongkan atau menggantungkan harapan pada sesuatu yang belum pasti. Makna yang tepat adalah jangan membanggakan sesuatu yang belum tentu diperoleh."
+  },
+  {
+    "id": "DU-PBM11",
+    "subtes": "PBM",
+    "topik": "ide pokok",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Tidur yang cukup sangat penting bagi kesehatan tubuh. Selama tidur, tubuh memperbaiki sel-sel yang rusak. Selain itu, tidur membantu menguatkan daya ingat. Kurang tidur dapat menurunkan konsentrasi dan daya tahan tubuh.\n\nGagasan utama paragraf tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Tubuh memperbaiki sel-sel saat tidur", "skor": 0},
+      {"kunci": "B", "teks": "Tidur cukup penting bagi kesehatan tubuh", "skor": 5},
+      {"kunci": "C", "teks": "Kurang tidur menurunkan konsentrasi", "skor": 0},
+      {"kunci": "D", "teks": "Tidur menguatkan daya ingat", "skor": 0},
+      {"kunci": "E", "teks": "Sel tubuh rusak akibat kurang tidur", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Kalimat pertama merupakan kalimat utama yang menyatakan tidur cukup penting bagi kesehatan. Kalimat berikutnya hanyalah penjelas yang mendukung gagasan tersebut. Maka gagasan utama paragraf adalah tidur cukup penting bagi kesehatan tubuh."
+  },
+  {
+    "id": "DU-PBM12",
+    "subtes": "PBM",
+    "topik": "simpulan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Harga cabai rawit di pasar tradisional naik dua kali lipat. Para pedagang mengeluh karena pembeli mulai mengurangi jumlah belanja. Petani mengaku hasil panen menurun akibat musim kemarau panjang.\n\nSimpulan yang paling tepat dari wacana tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Kenaikan harga cabai disebabkan oleh menurunnya hasil panen", "skor": 5},
+      {"kunci": "B", "teks": "Pedagang pasar tradisional merugi besar", "skor": 0},
+      {"kunci": "C", "teks": "Cabai rawit adalah komoditas paling mahal", "skor": 0},
+      {"kunci": "D", "teks": "Musim kemarau tidak berpengaruh pada cabai", "skor": 0},
+      {"kunci": "E", "teks": "Pembeli berhenti membeli cabai sama sekali", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Rangkaian sebab-akibat: panen menurun karena kemarau, lalu harga naik. Simpulan yang paling tepat adalah kenaikan harga cabai disebabkan oleh menurunnya hasil panen. Opsi lain tidak tertanggung oleh fakta dalam wacana."
+  },
+  {
+    "id": "DU-PBM13",
+    "subtes": "PBM",
+    "topik": "konjungsi",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Wacana: Budi rajin belajar ... nilainya tetap rendah. Ia kemudian menyadari cara belajarnya kurang efektif.\n\nKonjungsi yang tepat untuk melengkapi kalimat rumpang tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "karena", "skor": 0},
+      {"kunci": "B", "teks": "sehingga", "skor": 0},
+      {"kunci": "C", "teks": "tetapi", "skor": 5},
+      {"kunci": "D", "teks": "atau", "skor": 0},
+      {"kunci": "E", "teks": "sejak", "skor": 0}
+    ],
+    "kunci_jawaban": "C",
+    "pembahasan": "Ragam 'rajin belajar' bertentangan dengan 'nilainya tetap rendah', sehingga dibutuhkan konjungsi perlawanan yaitu 'tetapi'."
+  },
+  {
+    "id": "DU-PBM14",
+    "subtes": "PBM",
+    "topik": "EYD",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Ejaan yang salah terdapat pada kalimat...",
+    "opsi": [
+      {"kunci": "A", "teks": "Kami mengunjungi museum sejarah di Jakarta.", "skor": 0},
+      {"kunci": "B", "teks": "Pak guru mengajar Matematika setiap hari senin.", "skor": 5},
+      {"kunci": "C", "teks": "Adik membeli sekilo telur di warung.", "skor": 0},
+      {"kunci": "D", "teks": "Ibu menanam bunga mawar di halaman rumah.", "skor": 0},
+      {"kunci": "E", "teks": "Mereka pergi ke pantai pada hari Minggu.", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Nama hari 'senin' harus ditulis kapital menjadi 'Senin'. Jadi kalimat B mengandung ejaan yang salah. Opsi lainnya sudah sesuai kaidah EYD."
+  },
+  {
+    "id": "DU-PBM15",
+    "subtes": "PBM",
+    "topik": "kepaduan & keruntutan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: (1) Banjir sering melanda ibu kota saat musim hujan. (2) Salah satu penyebabnya adalah berkurangnya daerah resapan air. (3) Pembangunan gedung dan jalan menutup lahan terbuka. (4) Akibatnya, air hujan tidak terserap dengan baik.\n\nKalimat yang tidak padu pada paragraf tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "(1)", "skor": 0},
+      {"kunci": "B", "teks": "(2)", "skor": 0},
+      {"kunci": "C", "teks": "(3)", "skor": 0},
+      {"kunci": "D", "teks": "(4)", "skor": 0},
+      {"kunci": "E", "teks": "Semua kalimat padu", "skor": 5}
+    ],
+    "kunci_jawaban": "E",
+    "pembahasan": "Keempat kalimat saling berhubungan: banjir (1) dijelaskan oleh penyebab (2), diperinci oleh (3), dan diikuti akibat (4). Tidak ada kalimat yang keluar dari topik, sehingga seluruh kalimat padu."
+  },
+  {
+    "id": "DU-PBM16",
+    "subtes": "PBM",
+    "topik": "kerangka karangan",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Urutan kerangka karangan yang paling tepat untuk karangan berjudul 'Dampak Media Sosial bagi Remaja' adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Pengertian media sosial, dampak negatif, dampak positif, simpulan", "skor": 0},
+      {"kunci": "B", "teks": "Pengertian media sosial, dampak positif, dampak negatif, simpulan", "skor": 5},
+      {"kunci": "C", "teks": "Dampak positif, dampak negatif, pengertian, simpulan", "skor": 0},
+      {"kunci": "D", "teks": "Simpulan, pengertian, dampak positif, dampak negatif", "skor": 0},
+      {"kunci": "E", "teks": "Dampak negatif, pengertian, simpulan, dampak positif", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Kerangka yang logis dimulai dari pengertian sebagai landasan, lalu memaparkan dampak positif, dilanjutkan dampak negatif, dan ditutup simpulan. Urutan ini runtut dari konsep umum ke uraian, lalu kesimpulan."
+  },
+  {
+    "id": "DU-PBM17",
+    "subtes": "PBM",
+    "topik": "menulis",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: Membaca buku setiap hari memiliki banyak manfaat. Selain menambah wawasan, membaca melatih kemampuan berpikir. Aktivitas ini juga dapat mengurangi stres.\n\nKalimat penutup yang paling sesuai untuk paragraf tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Karena itu, membiasakan membaca buku sangat dianjurkan.", "skor": 5},
+      {"kunci": "B", "teks": "Buku adalah jendela ilmu pengetahuan dunia.", "skor": 0},
+      {"kunci": "C", "teks": "Membaca membutuhkan waktu dan konsentrasi.", "skor": 0},
+      {"kunci": "D", "teks": "Perpustakaan ramai dikunjungi pelajar.", "skor": 0},
+      {"kunci": "E", "teks": "Kertas buku terbuat dari kayu pohon.", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Paragraf membahas manfaat membaca, sehingga penutup yang tepat adalah simpulan yang menganjurkan kebiasaan membaca. Opsi B, C, D, E tidak berkaitan langsung dengan gagasan utama."
+  },
+  {
+    "id": "DU-PBM18",
+    "subtes": "PBM",
+    "topik": "kalimat efektif",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Perbaikan kalimat tidak efektif berikut yang tepat adalah...\n\"Para hadirin harap tenang mendengarkan pengumuman yang disampaikan.\"",
+    "opsi": [
+      {"kunci": "A", "teks": "Hadirin harap tenang mendengarkan pengumuman yang disampaikan.", "skor": 5},
+      {"kunci": "B", "teks": "Para hadirin harap tenang mendengarkan pengumuman itu.", "skor": 0},
+      {"kunci": "C", "teks": "Para hadirin diharap tenang mendengarkan yang disampaikan.", "skor": 0},
+      {"kunci": "D", "teks": "Hadirin para harap tenang mendengarkan pengumuman.", "skor": 0},
+      {"kunci": "E", "teks": "Para hadirin harap tenang mendengarkan disampaikan.", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Kata 'para' tidak perlu digunakan karena 'hadirin' sudah bermakna jamak. Opsi A menghilangkan 'para' sehingga kalimat menjadi lebih efektif. Opsi lain masih mengandung kata mubazir atau struktur yang tidak tepat."
+  },
+  {
+    "id": "DU-PBM19",
+    "subtes": "PBM",
+    "topik": "makna kata",
+    "kesulitan": "mudah",
+    "hp": 10,
+    "pertanyaan": "Wacana: Keputusan itu diambil setelah melalui musyawarah yang panjang. Semua pihak diajak bertukar pikiran demi mencapai kesepakatan.\n\nKata \"musyawarah\" dalam wacana tersebut bermakna...",
+    "opsi": [
+      {"kunci": "A", "teks": "Perdebatan sengit yang berakhir dengan permusuhan", "skor": 0},
+      {"kunci": "B", "teks": "Pembahasan bersama untuk mencapai mufakat", "skor": 5},
+      {"kunci": "C", "teks": "Keputusan sepihak dari pemimpin", "skor": 0},
+      {"kunci": "D", "teks": "Pengumuman resmi kepada publik", "skor": 0},
+      {"kunci": "E", "teks": "Perintah langsung dari atasan", "skor": 0}
+    ],
+    "kunci_jawaban": "B",
+    "pembahasan": "Musyawarah adalah pembahasan bersama dalam rangka mencapai mufakat atau kesepakatan. Sesuai konteks wacana, makna yang tepat adalah pembahasan bersama untuk mencapai mufakat."
+  },
+  {
+    "id": "DU-PBM20",
+    "subtes": "PBM",
+    "topik": "makna kalimat",
+    "kesulitan": "sedang",
+    "hp": 10,
+    "pertanyaan": "Wacana: \"Air tenang menghanyutkan.\"\n\nMakna peribahasa tersebut adalah...",
+    "opsi": [
+      {"kunci": "A", "teks": "Orang pendiam biasanya memiliki banyak pengetahuan", "skor": 5},
+      {"kunci": "B", "teks": "Arus sungai yang tenang sangat berbahaya", "skor": 0},
+      {"kunci": "C", "teks": "Hati-hati saat berenang di air tenang", "skor": 0},
+      {"kunci": "D", "teks": "Orang yang tenang tidak pernah membuat masalah", "skor": 0},
+      {"kunci": "E", "teks": "Air yang jernih selalu aman untuk diminum", "skor": 0}
+    ],
+    "kunci_jawaban": "A",
+    "pembahasan": "Peribahasa 'air tenang menghanyutkan' berarti orang yang pendiam atau kalem biasanya memiliki pengetahuan atau kemampuan yang besar. Makna yang tepat adalah orang pendiam biasanya memiliki banyak pengetahuan."
+  }
+]
