@@ -1,6 +1,7 @@
 import type { Mode, Subtes } from "../../lib/types";
 import type { TryoutId } from "../../lib/questions";
 import BattleStart from "../../components/BattleStart";
+import { DEFAULT_TRACK } from "../../lib/tracks";
 
 type SearchParams = Promise<Record<string, string | string[] | undefined>>;
 
@@ -21,8 +22,16 @@ export default async function Page({
     Array.isArray(sp.tryout) ? sp.tryout[0] : sp.tryout ?? "1"
   );
   const tryoutId: TryoutId = tryout === "2" ? 2 : 1;
+  const track =
+    (Array.isArray(sp.track) ? sp.track[0] : sp.track) ?? DEFAULT_TRACK;
 
   return (
-    <BattleStart mode={mode} subtes={subtes} topikKey={topikKey} tryoutId={tryoutId} />
+    <BattleStart
+      mode={mode}
+      subtes={subtes}
+      topikKey={topikKey}
+      tryoutId={tryoutId}
+      track={track}
+    />
   );
 }

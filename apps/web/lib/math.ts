@@ -61,3 +61,10 @@ export function ambangFor(subtes: string): number {
   if (subtes === "TIU") return AMBANG_TIU;
   return AMBANG_TKP;
 }
+
+// Skor skala estimasi UTBK (200-800) dari persentase benar per subtes.
+// Bukan skor resmi — UTBK resmi memakai IRT. Label "skor latihan (estimasi)".
+export function utbkScaled(percentCorrect: number): number {
+  const p = Math.max(0, Math.min(1, percentCorrect));
+  return Math.round(200 + p * 600);
+}

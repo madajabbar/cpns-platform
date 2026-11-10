@@ -13,6 +13,8 @@ import {
   levelOf,
 } from "../../lib/progress";
 import { AMBANG_TWK, AMBANG_TIU, AMBANG_TKP } from "../../lib/math";
+import { subtesFor } from "../../lib/trackconfig";
+import { DEFAULT_TRACK } from "../../lib/tracks";
 import ProgressBar from "../../components/ProgressBar";
 import KakNaraDialog from "../../components/KakNaraDialog";
 import { sound } from "../../lib/sound";
@@ -21,12 +23,11 @@ import { recordAnswers } from "../../lib/analytics";
 import { currentQuests, applyBattleToQuests } from "../../lib/quests";
 import { useEntitlement } from "../../lib/entitlement";
 
-const AMBANG: Record<Subtes, number> = {
+const AMBANG: Record<string, number> = {
   TWK: AMBANG_TWK,
   TIU: AMBANG_TIU,
   TKP: AMBANG_TKP,
 };
-const SUBTES_LIST: Subtes[] = ["TWK", "TIU", "TKP"];
 const KEY = "misinip_result_pending";
 const FIRST_BATTLE_KEY = "vidya_first_battle_done";
 
@@ -167,6 +168,7 @@ export default function Results() {
   }
 
   const win = isVictory(result);
+  const track = result.track ?? DEFAULT_TRACK;
   const byId = new Map(result.answered.map((a) => [a.q.id, a]));
 
   return (
@@ -238,9 +240,25 @@ export default function Results() {
         {/* Gerbang subtes */}
         <div className="jr-card">
           <div className="jr-card-title">Hasil per Gerbang</div>
-          {SUBTES_LIST.map((st) => {
+          {subtesFor(track).map((st) => {
             const s = result.subtes.find((x) => x.subtes === st);
             if (!s) return null;
+            if (track === "utbk") {
+              return (
+                <div key={st} style={{ marginBottom: 14 }}>
+                  <div style={{ display: "flex", justifyContent: "space-between", fontSize: 13, marginBottom: 6 }}>
+                    <span style={{ fontWeight: 600 }}>{st}</span>
+                    <span style={{ fontWeight: 700, color: "#d9b45b" }}>
+                      {Math.round((s.benar / Math.max(1, s.benar + s.salah)) * 100)}% benar · skor {s.skor}
+                    </span>
+                  </div>
+                  <ProgressBar value={s.skor} max={800} color="#d9b45b" />
+                  <div style={{ fontSize: 11, color: "#8a7a5c", marginTop: 4 }}>
+                    Skor latihan (estimasi) 200–800 · bukan skor resmi (IRT)
+                  </div>
+                </div>
+              );
+            }
             const threshold = AMBANG[st];
             return (
               <div key={st} style={{ marginBottom: 14 }}>
@@ -305,13 +323,15 @@ export default function Results() {
 
         {/* Aksi */}
         <div style={{ marginTop: 24, display: "flex", flexDirection: "column", gap: 10 }}>
-          <Link href="/main" className="jr-btn jr-btn-primary">Kembali ke Peta</Link>
+          <Link href={track === "utbk" ? "/dunia/utbk" : "/main"} className="jr-btn jr-btn-primary">
+            {track === "utbk" ? "Kembali ke Dunia UTBK" : "Kembali ke Peta"}
+          </Link>
           {!win && (
             <>
-              <Link href="/battle?mode=remedial" className="jr-btn jr-btn-ghost">
+              <Link href={`/battle?mode=remedial&track=${track}`} className="jr-btn jr-btn-ghost">
                 Masuk Kamp Perbaikan
               </Link>
-              <Link href={result.tryoutId ? "/battle?mode=boss&tryout=2" : "/battle?mode=boss"} className="jr-btn jr-btn-ghost">Coba Lagi Try Out</Link>
+              <Link href={result.tryoutId ? `/battle?mode=boss&tryout=2&track=${track}` : `/battle?mode=boss&track=${track}`} className="jr-btn jr-btn-ghost">Coba Lagi Try Out</Link>
             </>
           )}
         </div>

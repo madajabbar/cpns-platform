@@ -12,37 +12,41 @@ import BattleRoom from "./BattleRoom";
 import IntroCard from "./IntroCard";
 import ContentGate from "./ContentGate";
 import AuthPrompt from "./AuthPrompt";
+import { DEFAULT_TRACK } from "../lib/tracks";
+import { subtesNama } from "../lib/trackconfig";
 
 export default function BattleStart({
   mode,
   subtes,
   topikKey,
   tryoutId = 1,
+  track = DEFAULT_TRACK,
 }: {
   mode: Mode;
   subtes: Subtes;
   topikKey?: string;
   tryoutId?: TryoutId;
+  track?: string;
 }) {
   const [questions, setQuestions] = useState<Question[] | null>(null);
   const [stage, setStage] = useState<"intro" | "battle">("intro");
-  const [plain, setPlain] = useState(() => loadProgress().plainMode ?? false);
+  const [plain, setPlain] = useState(() => loadProgress(track).plainMode ?? false);
   const [gate, setGate] = useState<null | { title: string; desc: string }>(null);
   const [authPrompt, setAuthPrompt] = useState(false);
   const ent = useEntitlement();
 
-  const floor = useMemo(() => findFloor(topikKey), [topikKey]);
+  const floor = useMemo(() => findFloor(topikKey, track), [topikKey, track]);
 
   // Tujuan kembali pasca-login = battle dengan konfigurasi saat ini.
   const battleTarget = useMemo(() => {
-    const p = new URLSearchParams({ mode, subtes });
+    const p = new URLSearchParams({ mode, subtes, track });
     if (topikKey) p.set("topik", topikKey);
     p.set("tryout", String(tryoutId));
     return `/battle?${p.toString()}`;
-  }, [mode, subtes, topikKey, tryoutId]);
+  }, [mode, subtes, topikKey, tryoutId, track]);
 
   // Lantai tanpa tag topik tersedia (pool jujur tidak mengarang soal).
-  const floorPreparing = !!floor && !floorAvailable(floor);
+  const floorPreparing = !!floor && !floorAvailable(floor, track);
 
   useEffect(() => {
     if (!ent.loaded) return;
@@ -57,20 +61,20 @@ export default function BattleStart({
         });
         return;
       }
-      q = bossQuestions(tryoutId);
+      q = bossQuestions(track, tryoutId);
     } else if (mode === "remedial") {
       // but soal salah hanya ada di localStorage (klien)
-      q = questionsByIds(loadProgress().wrongIds);
+      q = questionsByIds(loadProgress(track).wrongIds, track);
     } else if (floor) {
       // drill terfokus lantai — filter pool by topik
-      q = floorQuestions(floor);
+      q = floorQuestions(floor, track);
     } else {
-      q = drillQuestions(subtes);
+      q = drillQuestions(subtes, track);
     }
 
     // Kuota drill harian untuk pengguna gratis.
     if (mode === "drill" && ent.level === "none") {
-      const p = loadProgress();
+      const p = loadProgress(track);
       const d = new Date();
       const today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
       const used = p.drillDay === today ? (p.drillUsed ?? 0) : 0;
@@ -84,17 +88,17 @@ export default function BattleStart({
         return;
       }
       q = q.slice(0, remaining);
-      saveProgress({ ...p, drillDay: today, drillUsed: used + q.length });
+      saveProgress({ ...p, drillDay: today, drillUsed: used + q.length }, track);
     }
 
     setQuestions(q);
     setStage("intro");
-  }, [mode, subtes, floor, tryoutId, ent.loaded, ent.level]);
+  }, [mode, subtes, floor, tryoutId, track, ent.loaded, ent.level]);
 
   function togglePlain(v: boolean) {
     setPlain(v);
     try {
-      saveProgress({ ...loadProgress(), plainMode: v });
+      saveProgress({ ...loadProgress(track), plainMode: v }, track);
     } catch {
       /* abaikan */
     }
@@ -145,6 +149,7 @@ export default function BattleStart({
 
   // identitas kartu intro
   const bossLabel = `Try Out #${tryoutId}`;
+  const isUtbkSub = !["TWK", "TIU", "TKP"].includes(subtes);
   const enemyName = isBoss
     ? `Bos ${bossLabel}`
     : floor
@@ -153,25 +158,31 @@ export default function BattleStart({
         ? "Golem Deret"
         : subtes === "TKP"
           ? "Cermin Watak"
-          : "Penjaga Arsip";
+          : subtes === "TWK"
+            ? "Penjaga Arsip"
+            : subtesNama(track, subtes);
   const towerName = isBoss
-    ? "Puncak Perjalanan"
+    ? isUtbkSub ? "Puncak Simulasi UTBK" : "Puncak Perjalanan"
     : floor
       ? floor.menara
       : subtes === "TIU"
         ? "Menara Aritmetika"
         : subtes === "TKP"
           ? "Menara Watak"
-          : "Menara Cinta Tanah Air";
+          : subtes === "TWK"
+            ? "Menara Cinta Tanah Air"
+            : "Menara Subtes";
   const enemyMeta = isBoss
-    ? "Tiga fase · 110 soal"
+    ? isUtbkSub ? "Tujuh fase · simulasi penuh" : "Tiga fase · 110 soal"
     : floor
       ? floor.deskripsi
       : subtes === "TIU"
         ? "Golem · Arsitek Angka"
         : subtes === "TKP"
           ? "Cermin · Pantulan Watak"
-          : "Arsiparis · Batu Garuda";
+          : subtes === "TWK"
+            ? "Arsiparis · Batu Garuda"
+            : isUtbkSub ? "Latihan · Subtes" : "Arsiparis";
 
   if (authPrompt) {
     return (
@@ -189,6 +200,7 @@ export default function BattleStart({
         mode={mode}
         subtes={subtes}
         tryoutId={tryoutId}
+        track={track}
         enemyName={enemyName}
         towerName={towerName}
         enemyMeta={enemyMeta}
@@ -215,6 +227,7 @@ export default function BattleStart({
       plain={plain}
       floor={isRemedial ? undefined : floor}
       tryoutId={isBoss ? tryoutId : undefined}
+      track={track}
     />
   );
 }

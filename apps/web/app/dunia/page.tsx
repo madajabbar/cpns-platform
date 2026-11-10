@@ -98,7 +98,7 @@ export default function DuniaPage() {
                 </ul>
               )}
               <div className="hub-actions">
-                <Link href="/main" className="hub-cta">Masuki Dunia</Link>
+                <Link href={t.slug === "utbk" ? "/dunia/utbk" : "/main"} className="hub-cta">Masuki Dunia</Link>
                 {t.slug === "cpns" && (
                   <Link href="/formasi" className="hub-link2">Cek Formasi</Link>
                 )}
