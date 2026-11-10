@@ -5,6 +5,7 @@ import {
   saveProgress,
   type PlayerProgress,
 } from "./progress";
+import { DEFAULT_TRACK } from "./tracks";
 import {
   TRACKER_KEY,
   type TrackerEntry,
@@ -68,6 +69,16 @@ export interface SyncReport {
   trackerPatched: number;
 }
 
+// PUT progres server utk track default — salah satu tempat (lib) track disebut.
+const PROGRESS_URL = `/me/progress?track=${encodeURIComponent(DEFAULT_TRACK)}`;
+
+export async function putProgressRemote(
+  token: string,
+  p: PlayerProgress,
+): Promise<void> {
+  await apiFetch(PROGRESS_URL, { method: "PUT", token, body: p });
+}
+
 function readLocalTrackers(): TrackerEntry[] {
   if (typeof window === "undefined") return [];
   try {
@@ -105,7 +116,7 @@ export async function syncAfterLogin(): Promise<SyncReport> {
   let serverProgress: ServerProgress | null = null;
   let serverEmpty = false;
   try {
-    serverProgress = await apiFetch<ServerProgress>("/me/progress", { token });
+    serverProgress = await apiFetch<ServerProgress>(PROGRESS_URL, { token });
   } catch (e) {
     if (e instanceof ApiError && e.status === 404) serverEmpty = true;
     else throw e;
@@ -113,11 +124,7 @@ export async function syncAfterLogin(): Promise<SyncReport> {
 
   if (serverEmpty) {
     if (hasLocalProgress(local)) {
-      await apiFetch("/me/progress", {
-        method: "PUT",
-        token,
-        body: local,
-      });
+      await putProgressRemote(token, local);
       report.progressSource = "local";
     }
   } else if (serverProgress) {
@@ -127,11 +134,7 @@ export async function syncAfterLogin(): Promise<SyncReport> {
       serverProgress.updatedAt,
     );
     if (source === "local") {
-      await apiFetch("/me/progress", {
-        method: "PUT",
-        token,
-        body: winner,
-      });
+      await putProgressRemote(token, winner);
       report.progressSource = "local";
     } else {
       saveProgress(winner);

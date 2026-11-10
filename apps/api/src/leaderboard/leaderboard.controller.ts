@@ -6,8 +6,8 @@ export class LeaderboardController {
   constructor(private lb: LeaderboardService) {}
 
   @Get()
-  list(@Query("limit") limit?: string): Promise<LeaderboardView[]> {
+  list(@Query("limit") limit?: string, @Query("track") track?: string): Promise<LeaderboardView[]> {
     const n = Math.min(Math.max(Number.parseInt(limit ?? "", 10) || 50, 1), 200);
-    return this.lb.list(n);
+    return this.lb.list(n, track);
   }
 }

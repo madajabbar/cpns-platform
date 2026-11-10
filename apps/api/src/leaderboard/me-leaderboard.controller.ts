@@ -4,6 +4,7 @@ import {
   Controller,
   Get,
   Patch,
+  Query,
   Req,
   UseGuards,
 } from "@nestjs/common";
@@ -17,18 +18,22 @@ export class MeLeaderboardController {
   constructor(private lb: LeaderboardService) {}
 
   @Get()
-  mine(@Req() req: Request & { user: JwtPayload }): Promise<LeaderboardView | null> {
-    return this.lb.mine(req.user.sub);
+  mine(
+    @Req() req: Request & { user: JwtPayload },
+    @Query("track") track?: string,
+  ): Promise<LeaderboardView | null> {
+    return this.lb.mine(req.user.sub, track);
   }
 
   @Patch()
   set(
     @Req() req: Request & { user: JwtPayload },
+    @Query("track") track: string | undefined,
     @Body() body: { visible?: unknown },
   ): Promise<LeaderboardView | null> {
     if (typeof body?.visible !== "boolean") {
       throw new BadRequestException("visible wajib boolean");
     }
-    return this.lb.setVisible(req.user.sub, body.visible);
+    return this.lb.setVisible(req.user.sub, track, body.visible);
   }
 }

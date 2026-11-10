@@ -3,11 +3,16 @@ import tryout from "../data/tryout_01.json";
 import drillPool from "../data/drill_pool.json";
 import tryout2 from "../data/tryout_02.json";
 import type { Question, Subtes } from "./types";
+import { DEFAULT_TRACK } from "./tracks";
 
 const SEED = seed as Question[];
 const TRYOUT = tryout as Question[];
 const DRILL = drillPool as Question[];
 const TRYOUT2 = tryout2 as Question[];
+
+// Seluruh pool di modul ini milik track aktif (cpns) — muat eksplisit dari
+// registry bersama. Output/bentuk data tidak berubah.
+const ACTIVE_TRACK = DEFAULT_TRACK;
 
 export type TryoutId = 1 | 2;
 
