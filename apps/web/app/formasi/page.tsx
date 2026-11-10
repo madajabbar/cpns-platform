@@ -196,7 +196,7 @@ export default function FormasiPage() {
         color: C.text,
       }}
     >
-      <div style={{ maxWidth: 720, margin: "0 auto", padding: "24px 20px 64px" }}>
+      <div style={{ maxWidth: "min(1080px, 100%)", margin: "0 auto", padding: "24px 20px 64px" }}>
         {/* === Header jujur === */}
         <div style={{ ...card, marginBottom: 20 }}>
           <div
@@ -378,7 +378,9 @@ export default function FormasiPage() {
                     Tidak ada hasil untuk kelompok ini.
                   </div>
                 ) : (
-                  grp.items.map((item) => <Kartu key={item.row.id} item={item} onSimpan={() => saveEntry(item)} />)
+                  <div className="formasi-grid">
+                    {grp.items.map((item) => <Kartu key={item.row.id} item={item} onSimpan={() => saveEntry(item)} />)}
+                  </div>
                 )}
                 {grp.items.length < grp.total && (
                   <button
@@ -475,6 +477,12 @@ export default function FormasiPage() {
           <b>bukan prediksi lolos</b>. Tetap verifikasi syarat asli di sumber resmi.
         </div>
       </div>
+
+      <style>{`
+        .formasi-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+        @media (min-width: 640px) { .formasi-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1024px) { .formasi-grid { grid-template-columns: repeat(3, 1fr); } }
+      `}</style>
     </main>
   );
 }

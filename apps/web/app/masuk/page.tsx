@@ -47,7 +47,7 @@ export default function MasukPage() {
       );
       setSession({ token: res.token, user: res.user });
       await syncAfterLogin(); // migrasi + LWW
-      router.push("/");
+      router.push("/main");
     } catch (e) {
       setErr(e instanceof ApiError ? e.message : "Gagal masuk. Coba lagi.");
     } finally {
