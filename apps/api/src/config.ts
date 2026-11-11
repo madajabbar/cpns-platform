@@ -25,7 +25,6 @@ export interface PaymentConfig {
   baseUrl: string;
   seasonEndDate: Date;
   premiumPrice: number;
-  rewardedAdHours: number;
   apiPublicUrl: string;
 }
 
@@ -37,7 +36,6 @@ const DUITKU_PRODUCTION =
 export function paymentConfig(): PaymentConfig {
   const enabled = process.env.PAYMENTS_ENABLED === "true";
   const premiumPrice = Number(process.env.PREMIUM_PRICE ?? 29000);
-  const rewardedAdHours = Number(process.env.REWARDED_AD_HOURS ?? 24);
   const apiPublicUrl = (
     process.env.API_PUBLIC_URL ??
     "http://localhost:3001"
@@ -51,7 +49,6 @@ export function paymentConfig(): PaymentConfig {
       baseUrl: DUITKU_SANDBOX,
       seasonEndDate: new Date(),
       premiumPrice,
-      rewardedAdHours,
       apiPublicUrl,
     };
   }
@@ -80,7 +77,6 @@ export function paymentConfig(): PaymentConfig {
     baseUrl: production ? DUITKU_PRODUCTION : DUITKU_SANDBOX,
     seasonEndDate,
     premiumPrice,
-    rewardedAdHours,
     apiPublicUrl,
   };
 }

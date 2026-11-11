@@ -291,7 +291,7 @@ export default function Home() {
     if (s.level === "none") {
       setGate({
         title: "Try Out #2",
-        desc: "Gerbang kedua hanya terbuka untuk Premium atau akses iklan 24 jam.",
+        desc: "Gerbang kedua hanya terbuka untuk Premium.",
       });
     } else {
       go("/battle?mode=boss&tryout=2");

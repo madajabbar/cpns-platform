@@ -90,6 +90,14 @@ class FakeDb {
   async logPaymentCallback(merchantOrderId: string | null, verified: boolean, payload: unknown) {
     this.callbacks.push({ merchantOrderId, verified, payload });
   }
+  // Kuota sesi — hanya yang dibutuhkan grantRewardedAd (kredit +1 sesi).
+  bonus = new Map<string, number>();
+  async quotaAddBonus(userId: string, track: string, day: string, n = 1): Promise<number> {
+    const key = `${userId}|${track}|${day}`;
+    const next = (this.bonus.get(key) ?? 0) + n;
+    this.bonus.set(key, next);
+    return next;
+  }
 }
 
 class FakeDuitku {
@@ -279,18 +287,23 @@ describe("API pembayaran & entitlement (fake DB + fake Duitku)", () => {
     return request(app.getHttpServer()).get("/me/entitlements").expect(401);
   });
 
-  it("rewarded ad → akses sementara aktif; grant kedua saat masih aktif → 409", async () => {
+  it("rewarded ad → kredit +1 sesi (track default cpns); grant berulang bertambah", async () => {
     const first = await request(app.getHttpServer())
       .post("/me/entitlements/rewarded-ad")
       .set("Authorization", `Bearer ${token}`)
+      .send({})
       .expect(201);
-    expect(first.body.sumber).toBe("rewarded_ad");
-    expect(first.body.aktifSampai).toBeTruthy();
+    expect(first.body.granted).toBe(true);
+    expect(first.body.track).toBe("cpns");
+    expect(first.body.creditedSessions).toBe(1);
 
-    await request(app.getHttpServer())
+    const second = await request(app.getHttpServer())
       .post("/me/entitlements/rewarded-ad")
       .set("Authorization", `Bearer ${token}`)
-      .expect(409);
+      .send({ track: "utbk" })
+      .expect(201);
+    expect(second.body.track).toBe("utbk");
+    expect(second.body.creditedSessions).toBe(1);
   });
 });
 

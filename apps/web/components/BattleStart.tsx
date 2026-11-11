@@ -122,7 +122,11 @@ export default function BattleStart({
       <ContentGate
         title={gate.title}
         desc={gate.desc}
-        onClose={() => setGate(null)}
+        track={track}
+        onClose={() => {
+          setGate(null);
+          setRetry((n) => n + 1);
+        }}
       />
     );
   }

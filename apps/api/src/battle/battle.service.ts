@@ -1,5 +1,5 @@
 import { BadRequestException, ForbiddenException, Injectable, NotFoundException } from "@nestjs/common";
-import { DbService } from "../db";
+import { DbService, jakartaDayKey } from "../db";
 import { PaymentsService } from "../payments/payments.service";
 import { resolveTrack } from "../tracks";
 import {
@@ -15,17 +15,13 @@ import {
   type Question,
 } from "./questions.data";
 
-/** Jatah gratis drill per hari (soal). Otoritatif — bukan dari klien. */
-export const FREE_DRILL_DAILY = Number(process.env.FREE_DRILL_DAILY ?? 10);
-/** Panjang satu set drill yang dilayani. */
+/** Jatah gratis sesi battle per hari per track. Otoritatif — bukan dari klien. */
+export const FREE_SESSIONS_DAILY = Number(process.env.FREE_SESSIONS_DAILY ?? 3);
+/** Panjang satu set drill yang dilayani per sesi. */
 const DRILL_SET_SIZE = 10;
-
-function todayLocal(): string {
-  const d = new Date();
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(
-    d.getDate(),
-  ).padStart(2, "0")}`;
-}
+/** Pesan gerbang saat kuota sesi gratis habis. */
+const SESSION_GATE_MSG =
+  "Kuota hari ini habis. Tonton iklan untuk +1 kali main, atau upgrade Premium Rp29.000/musim.";
 
 export interface BattleServeParams {
   mode: string;
@@ -67,12 +63,30 @@ export class BattleService {
       case "drill":
         return this.serveDrill(userId, t, params, active);
       case "boss":
-        return this.serveBoss(t, params, active);
+        return this.serveBoss(userId, t, params, active);
       case "remedial":
         return this.serveRemedial(t, params, active);
       default:
         throw new ForbiddenException("mode battle tidak dikenal");
     }
+  }
+
+  /**
+   * Gerbang kuota sesi — dipanggil SEKALI saat sesi battle baru (drill/boss)
+   * dilayani. Gratis: 3 sesi/hari/track. Premium: tanpa batas. Kamp
+   * Perbaikan (remedial) TIDAK lewat sini. Pemakaian dicatat atomik di
+   * server (D-SIT-6: klien tidak bisa mereset).
+   */
+  private async consumeSession(userId: string, track: string, active: boolean): Promise<void> {
+    if (active) return;
+    const day = jakartaDayKey();
+    const used = await this.db.quotaSessionsUsed(userId, track, day);
+    const bonus = await this.db.quotaBonus(userId, track, day);
+    const consumed = Math.max(0, used - bonus);
+    if (consumed >= FREE_SESSIONS_DAILY) {
+      throw new ForbiddenException(SESSION_GATE_MSG);
+    }
+    await this.db.quotaAddSession(userId, track, day, 1);
   }
 
   private async serveDrill(
@@ -81,40 +95,34 @@ export class BattleService {
     params: BattleServeParams,
     active: boolean,
   ): Promise<Question[]> {
-    const day = todayLocal();
-    const used = await this.db.quotaDrillUsed(userId, track, day);
-    const remaining = Math.max(0, FREE_DRILL_DAILY - used);
-
-    if (!active && remaining === 0) {
-      throw new ForbiddenException("Kuota latihan habis. Buka Premium atau tonton iklan.");
-    }
-
-    // Jumlah yang boleh dilayani: gratis dibatasi sisa kuota; premium tanpa batas.
-    const limit = active ? DRILL_SET_SIZE : Math.min(DRILL_SET_SIZE, remaining);
-    if (limit <= 0) {
-      throw new ForbiddenException("Kuota latihan habis. Buka Premium atau tonton iklan.");
-    }
-
     let qs: Question[];
     if (params.topik) {
       const floor = findFloor(params.topik, track);
       if (!floor) throw new ForbiddenException("lantai tidak dikenal");
-      qs = floorQuestions(floor, track, limit);
+      qs = floorQuestions(floor, track, DRILL_SET_SIZE);
     } else {
-      qs = drillQuestions(params.subtes ?? "TIU", track, limit);
+      qs = drillQuestions(params.subtes ?? "TIU", track, DRILL_SET_SIZE);
     }
 
-    // Catat pemakaian di server (atomik, tidak bisa direset klien).
-    await this.db.quotaAddDrill(userId, track, day, qs.length);
+    if (qs.length > 0) {
+      await this.consumeSession(userId, track, active);
+    }
     return qs;
   }
 
-  private serveBoss(track: string, params: BattleServeParams, active: boolean): Question[] {
+  private async serveBoss(
+    userId: string,
+    track: string,
+    params: BattleServeParams,
+    active: boolean,
+  ): Promise<Question[]> {
     const tryoutId = Number(params.tryout ?? 1) === 2 ? 2 : 1;
     if (tryoutId === 2 && !active) {
-      throw new ForbiddenException("Gerbang kedua hanya terbuka untuk Premium atau akses iklan 24 jam.");
+      throw new ForbiddenException("Gerbang kedua hanya terbuka untuk Premium.");
     }
-    return bossQuestions(track, tryoutId);
+    const qs = bossQuestions(track, tryoutId);
+    await this.consumeSession(userId, track, active);
+    return qs;
   }
 
   private serveRemedial(track: string, params: BattleServeParams, active: boolean): Question[] {
@@ -123,7 +131,7 @@ export class BattleService {
     if (!active) {
       const gated = gatedQuestionIds(track);
       if (ids.some((id) => gated.has(id))) {
-        throw new ForbiddenException("Gerbang kedua hanya terbuka untuk Premium atau akses iklan 24 jam.");
+        throw new ForbiddenException("Gerbang kedua hanya terbuka untuk Premium.");
       }
     }
     return questionsByIds(ids, track);
@@ -146,7 +154,7 @@ export class BattleService {
       const entitlement = await this.payments.entitlementsForUser(userId);
       const active = entitlement.premium.active || entitlement.temporary.active;
       if (!active) {
-        throw new ForbiddenException("Gerbang kedua hanya terbuka untuk Premium atau akses iklan 24 jam.");
+        throw new ForbiddenException("Gerbang kedua hanya terbuka untuk Premium.");
       }
     }
     const opt = q.opsi.find((o) => o.kunci === kunci);

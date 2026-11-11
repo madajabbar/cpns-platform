@@ -6,7 +6,7 @@ import { AuthService } from "../src/auth/auth.service";
 import { JwtAuthGuard } from "../src/auth/jwt.guard";
 import { BattleController } from "../src/battle/battle.controller";
 import { BattleService } from "../src/battle/battle.service";
-import { DbService } from "../src/db";
+import { DbService, jakartaDayKey } from "../src/db";
 import { DuitkuClient } from "../src/payments/duitku.client";
 import { PaymentsController } from "../src/payments/payments.controller";
 import { PaymentsService, SEASON_JENIS, SOURCE_DUITKU } from "../src/payments/payments.service";
@@ -19,7 +19,8 @@ import { allQuestions } from "../src/battle/questions.data";
 class FakeDb {
   users: Array<Record<string, unknown>> = [];
   entitlements: Array<Record<string, unknown>> = [];
-  quota = new Map<string, number>(); // key `${userId}|${track}|${day}`
+  quota = new Map<string, number>(); // key `${userId}|${track}|${day}` (sessions_used)
+  bonus = new Map<string, number>(); // key sama (sessions_bonus)
   idSeq = 0;
 
   async userByEmail(email: string) {
@@ -60,14 +61,22 @@ class FakeDb {
     this.entitlements.push(row);
     return row;
   }
-  async quotaDrillUsed(userId: string, track: string, day: string): Promise<number> {
+  async quotaSessionsUsed(userId: string, track: string, day: string): Promise<number> {
     return this.quota.get(`${userId}|${track}|${day}`) ?? 0;
   }
-  async quotaAddDrill(userId: string, track: string, day: string, n: number): Promise<number> {
+  async quotaBonus(userId: string, track: string, day: string): Promise<number> {
+    return this.bonus.get(`${userId}|${track}|${day}`) ?? 0;
+  }
+  async quotaAddSession(userId: string, track: string, day: string, n = 1): Promise<number> {
     const key = `${userId}|${track}|${day}`;
-    const cur = this.quota.get(key) ?? 0;
-    const next = cur + n;
+    const next = (this.quota.get(key) ?? 0) + n;
     this.quota.set(key, next);
+    return next;
+  }
+  async quotaAddBonus(userId: string, track: string, day: string, n = 1): Promise<number> {
+    const key = `${userId}|${track}|${day}`;
+    const next = (this.bonus.get(key) ?? 0) + n;
+    this.bonus.set(key, next);
     return next;
   }
 }
@@ -93,7 +102,7 @@ class FakeDuitku {
 }
 
 function dayKey(d = new Date()): string {
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  return jakartaDayKey(d);
 }
 
 describe("API battle gerbang server-side (kuota & entitlement)", () => {
@@ -338,6 +347,113 @@ describe("API battle gerbang server-side (kuota & entitlement)", () => {
       .post("/battle/check")
       .send({ questionId: gated.id, kunci: "A" })
       .set("Authorization", `Bearer ${tok2}`)
+      .expect(403);
+  });
+
+  // ── KUOTA SESI (PR-A): 3/hari/track, premium bebas, kamp gratis ──
+  async function regFresh(email: string) {
+    const r = await request(app.getHttpServer())
+      .post("/auth/register")
+      .send({ email, password: "rahasia123" })
+      .expect(201);
+    const u = fake.users.find((x) => x.email === email)!;
+    return { token: r.body.token as string, userId: u.id as string };
+  }
+
+  it("kuota per-sesi: 3 sesi/hari/track, serve ke-4 tanpa grant -> 403", async () => {
+    const { token: t } = await regFresh("sesi@example.com");
+    for (let i = 0; i < 3; i++) {
+      const r = await request(app.getHttpServer())
+        .get("/battle/questions")
+        .query({ mode: "drill", subtes: "TIU" })
+        .set("Authorization", `Bearer ${t}`)
+        .expect(200);
+      expect(r.body.length).toBeGreaterThan(0);
+    }
+    const blocked = await request(app.getHttpServer())
+      .get("/battle/questions")
+      .query({ mode: "drill", subtes: "TIU" })
+      .set("Authorization", `Bearer ${t}`)
+      .expect(403);
+    expect(blocked.body.message).toContain("Kuota");
+  });
+
+  it("premium: bebas kuota sesi (sesi tak dihitung)", async () => {
+    const { token: t, userId: uid } = await regFresh("prem@example.com");
+    const now = new Date();
+    await fake.insertEntitlement({
+      userId: uid,
+      jenis: SEASON_JENIS,
+      sumber: SOURCE_DUITKU,
+      aktifDari: new Date(now.getTime() - 1000),
+      aktifSampai: new Date(now.getTime() + 86400000),
+    });
+    for (let i = 0; i < 6; i++) {
+      await request(app.getHttpServer())
+        .get("/battle/questions")
+        .query({ mode: "drill", subtes: "TIU" })
+        .set("Authorization", `Bearer ${t}`)
+        .expect(200);
+    }
+  });
+
+  it("kamp perbaikan (remedial) gratis — tidak memakan kuota sesi", async () => {
+    const { token: t } = await regFresh("rem@example.com");
+    for (let i = 0; i < 3; i++) {
+      await request(app.getHttpServer())
+        .get("/battle/questions")
+        .query({ mode: "drill", subtes: "TIU" })
+        .set("Authorization", `Bearer ${t}`)
+        .expect(200);
+    }
+    // kuota sudah habis, tapi remedial non-gated tetap terlayani
+    const ids = allQuestions("cpns")
+      .filter((q) => !q.id.startsWith("TO2-"))
+      .slice(0, 3)
+      .map((q) => q.id);
+    const r = await request(app.getHttpServer())
+      .get("/battle/questions")
+      .query({ mode: "remedial", qids: ids.join(",") })
+      .set("Authorization", `Bearer ${t}`)
+      .expect(200);
+    expect(r.body.length).toBe(ids.length);
+  });
+
+  it("iklan +1 sesi: setelah 3 sesi habis, grant buka lagi, lalu habis kembali", async () => {
+    const { token: t } = await regFresh("ad@example.com");
+    for (let i = 0; i < 3; i++) {
+      await request(app.getHttpServer())
+        .get("/battle/questions")
+        .query({ mode: "drill", subtes: "TIU" })
+        .set("Authorization", `Bearer ${t}`)
+        .expect(200);
+    }
+    await request(app.getHttpServer())
+      .get("/battle/questions")
+      .query({ mode: "drill", subtes: "TIU" })
+      .set("Authorization", `Bearer ${t}`)
+      .expect(403);
+
+    const g = await request(app.getHttpServer())
+      .post("/me/entitlements/rewarded-ad")
+      .set("Authorization", `Bearer ${t}`)
+      .send({ track: "cpns" })
+      .expect(201);
+    expect(g.body.granted).toBe(true);
+    expect(g.body.track).toBe("cpns");
+    expect(g.body.creditedSessions).toBe(1);
+
+    const again = await request(app.getHttpServer())
+      .get("/battle/questions")
+      .query({ mode: "drill", subtes: "TIU" })
+      .set("Authorization", `Bearer ${t}`)
+      .expect(200);
+    expect(again.body.length).toBeGreaterThan(0);
+
+    await request(app.getHttpServer())
+      .get("/battle/questions")
+      .query({ mode: "drill", subtes: "TIU" })
+      .set("Authorization", `Bearer ${t}`)
       .expect(403);
   });
 });
