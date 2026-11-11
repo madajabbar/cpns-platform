@@ -6,7 +6,9 @@ on:
     paths:
       - 'apps/api/**'
       - 'worker/**'
+      - 'shared/**'
       - 'docker-compose.prod.yml'
+  workflow_dispatch:
 
 env:
   COMPOSE_FILE: docker-compose.prod.yml
