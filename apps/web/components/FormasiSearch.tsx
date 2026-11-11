@@ -23,6 +23,7 @@ import {
   type TrackerEntry,
   type StatusTracker,
 } from "@/lib/tracker";
+import BackButton from "@/components/BackButton";
 import { currentNs } from "@/lib/namespace";
 import AuthBar from "@/components/AuthBar";
 import AuthPrompt from "@/components/AuthPrompt";
@@ -208,6 +209,7 @@ export default function FormasiSearch() {
       }}
     >
       <div style={{ maxWidth: "min(1080px, 100%)", margin: "0 auto", padding: "24px 20px 64px" }}>
+        <BackButton fallback="/" style={{ marginBottom: 16 }} />
         {/* === Header jujur === */}
         <div style={{ ...card, marginBottom: 20 }}>
           <div

@@ -1,11 +1,11 @@
 "use client";
 import { useState } from "react";
-import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ApiError, apiFetch } from "../lib/api";
 import { getSession } from "../lib/auth";
 import { useEntitlement } from "../lib/entitlement";
 import AuthPrompt from "./AuthPrompt";
+import BackButton from "./BackButton";
 import {
   MONETIZATION,
   currentPriceDisplay,
@@ -104,12 +104,7 @@ export default function PremiumPage() {
       }}
     >
       <div style={{ maxWidth: 620, margin: "0 auto", padding: "40px 20px 64px" }}>
-        <Link
-          href="/main"
-          style={{ color: C.accent, fontSize: 14, textDecoration: "none" }}
-        >
-          ← Kembali
-        </Link>
+        <BackButton fallback="/main" />
 
         {/* Hero */}
         <div style={{ margin: "28px 0 20px" }}>

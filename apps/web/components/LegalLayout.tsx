@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import Link from "next/link";
 import { PRODUCT_NAME } from "@/lib/brand";
+import BackButton from "@/components/BackButton";
 
 // Shell konsisten untuk halaman legal (Apple HIG): artikel tengah, max-width sempit,
 // tipografi sistem, breadcrumb balik ke beranda.
@@ -35,9 +35,7 @@ export default function LegalLayout({
         }}
       >
         <header>
-          <Link href="/" style={{ fontSize: 13, fontWeight: 600, color: C.accent, textDecoration: "none" }}>
-            ← {PRODUCT_NAME}
-          </Link>
+          <BackButton fallback="/" label={PRODUCT_NAME} style={{ padding: "8px 12px", minHeight: 40 }} />
           <h1 style={{ fontSize: 30, fontWeight: 800, letterSpacing: "-0.5px", margin: "20px 0 6px" }}>
             {title}
           </h1>

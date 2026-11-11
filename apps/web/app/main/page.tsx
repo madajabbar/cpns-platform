@@ -9,6 +9,7 @@ import { AMBANG_TWK, AMBANG_TIU, AMBANG_TKP } from "../../lib/math";
 import { PRODUCT_NAME } from "../../lib/brand";
 import ProgressBar from "../../components/ProgressBar";
 import AuthBar from "../../components/AuthBar";
+import BackButton from "../../components/BackButton";
 import KakNaraDialog from "../../components/KakNaraDialog";
 import TravelOverlay from "../../components/TravelOverlay";
 import AnalyticsPanel from "../../components/AnalyticsPanel";
@@ -338,6 +339,7 @@ export default function Home() {
       }}
     >
       <div style={{ maxWidth: "min(760px, 100%)", margin: "0 auto", padding: "24px 20px 48px" }}>
+        <BackButton fallback="/dunia" style={{ marginBottom: 16 }} />
         {/* Header */}
         <div
           style={{

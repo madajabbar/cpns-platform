@@ -4,6 +4,7 @@ import { towersFor } from "@/lib/towers";
 import { TRACK_CONFIG } from "@/lib/trackconfig";
 import { SITE_URL } from "@/lib/seo";
 import { PRODUCT_NAME } from "@/lib/brand";
+import BackButton from "@/components/BackButton";
 import UtbkAnalytics from "@/components/UtbkAnalytics";
 
 export const metadata: Metadata = {
@@ -25,7 +26,7 @@ export default function UtbkWorldPage() {
   return (
     <main className="uw">
       <header className="uw-nav">
-        <Link href="/dunia" className="uw-home">← Hub Dunia</Link>
+        <BackButton fallback="/dunia" label="Hub Dunia" invert />
       </header>
 
       <section className="uw-hero">
