@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PRODUCT_NAME } from "@/lib/brand";
+import BackButton from "@/components/BackButton";
 import { SITE_URL } from "@/lib/seo";
 import { TRACK_META, isLive } from "@/lib/tracks";
 
@@ -71,7 +72,7 @@ export default function DuniaPage() {
           <img src="/art/vidya-icon.png" alt="" className="hub-brand-icon" />
           {PRODUCT_NAME}
         </Link>
-        <Link href="/" className="hub-home">← Kembali ke Beranda</Link>
+        <BackButton fallback="/" label="Kembali ke Beranda" style={{ marginLeft: "auto" }} />
       </header>
 
       <section className="hub-hero">

@@ -6,6 +6,7 @@ import {
   SITE_URL,
 } from "@/lib/seo";
 import LegalFooter from "@/components/LegalFooter";
+import BackButton from "@/components/BackButton";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -62,6 +63,7 @@ export default async function JurusanPage({ params }: Props) {
       }}
     >
       <div style={{ maxWidth: "min(900px, 100%)", margin: "0 auto", padding: "32px 20px 64px" }}>
+        <BackButton fallback="/formasi" style={{ marginBottom: 14 }} />
         {/* breadcrumb */}
         <div style={{ fontSize: 13, color: C.sub, marginBottom: 16 }}>
           <Link href="/formasi" style={{ color: C.accent, textDecoration: "none" }}>

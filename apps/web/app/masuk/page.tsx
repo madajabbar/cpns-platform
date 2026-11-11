@@ -7,6 +7,7 @@ import { ApiError, apiFetch } from "../../lib/api";
 import { setSession } from "../../lib/auth";
 import { syncAfterLogin } from "../../lib/sync";
 import GoogleLoginButton from "../../components/google-login-button";
+import BackButton from "../../components/BackButton";
 
 const C = {
   bg: "#f5f7fa",
@@ -86,8 +87,10 @@ function MasukForm() {
         alignItems: "center",
         justifyContent: "center",
         padding: "24px",
+        position: "relative",
       }}
     >
+      <BackButton fallback="/" style={{ position: "absolute", top: 16, left: 16 }} />
       <div
         style={{
           background: C.card,

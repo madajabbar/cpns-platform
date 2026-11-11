@@ -16,6 +16,7 @@ import { AMBANG_TWK, AMBANG_TIU, AMBANG_TKP } from "../../lib/math";
 import { subtesFor } from "../../lib/trackconfig";
 import { DEFAULT_TRACK } from "../../lib/tracks";
 import ProgressBar from "../../components/ProgressBar";
+import BackButton from "../../components/BackButton";
 import KakNaraDialog from "../../components/KakNaraDialog";
 import { sound } from "../../lib/sound";
 import { isVictory, didLevelUp } from "../../lib/results";
@@ -182,6 +183,11 @@ export default function Results() {
       }}
     >
       <div className="jr-res" style={{ maxWidth: 520, margin: "0 auto", padding: "28px 20px 56px" }}>
+        <BackButton
+          fallback={result.track === "utbk" ? "/dunia/utbk" : "/main"}
+          invert
+          style={{ marginBottom: 18 }}
+        />
         <div className="jr-head">
           <div className="jr-title">{titleFor(result)}</div>
           <div className="jr-sub">{win ? "Kemenangan · Rangkuman perjuanganmu" : "Jangan menyerah · Rangkuman perjuanganmu"}</div>
