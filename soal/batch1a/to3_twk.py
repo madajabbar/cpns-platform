@@ -357,7 +357,7 @@ ITEMS = [
     {
         "id": "TO3-TWK26", "subtes": "TWK", "topik": "pilar negara",
         "kesulitan": "sulit", "hp": 35,
-        "pertanyaan": "Hubungan antara Pancasila dan UUD NRI Tahun 1945 adalah…",
+        "pertanyaan": "Dalam hierarki peraturan perundang-undangan, kedudukan Pancasila terhadap UUD NRI Tahun 1945 adalah…",
         "opsi": [
             {"kunci": "A", "teks": "Pancasila menjadi sumber norma dan UUD memuat perwujudan nilai-nilainya", "skor": 5},
             {"kunci": "B", "teks": "UUD lebih tinggi kedudukannya daripada Pancasila", "skor": 0},
@@ -371,7 +371,7 @@ ITEMS = [
     {
         "id": "TO3-TWK27", "subtes": "TWK", "topik": "bahasa negara",
         "kesulitan": "mudah", "hp": 10,
-        "pertanyaan": "Fungsi utama bahasa Indonesia sebagai bahasa negara adalah…",
+        "pertanyaan": "Sebagai bahasa negara, bahasa Indonesia berfungsi sebagai…",
         "opsi": [
             {"kunci": "A", "teks": "bahasa komunikasi resmi dalam penyelenggaraan pemerintahan dan pendidikan", "skor": 5},
             {"kunci": "B", "teks": "bahasa pengantar di rumah tangga seluruh warga", "skor": 0},

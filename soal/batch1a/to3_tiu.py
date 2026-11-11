@@ -408,16 +408,16 @@ ITEMS = [
     {
         "id": "TO3-TIU29", "subtes": "TIU", "topik": "figural - ketidaksamaan",
         "kesulitan": "mudah", "hp": 10,
-        "pertanyaan": "Empat dari lima bangun berikut memiliki empat sisi. Manakah yang tidak memiliki sifat tersebut?",
+        "pertanyaan": "Empat dari lima bangun berikut merupakan segi banyak (poligon). Manakah yang bukan poligon?",
         "opsi": [
             {"kunci": "A", "teks": "Persegi", "skor": 0},
-            {"kunci": "B", "teks": "Persegi panjang", "skor": 0},
-            {"kunci": "C", "teks": "Belah ketupat", "skor": 0},
+            {"kunci": "B", "teks": "Segitiga", "skor": 0},
+            {"kunci": "C", "teks": "Segi lima", "skor": 0},
             {"kunci": "D", "teks": "Trapesium", "skor": 0},
-            {"kunci": "E", "teks": "Segitiga", "skor": 5},
+            {"kunci": "E", "teks": "Lingkaran", "skor": 5},
         ],
         "kunci_jawaban": "E",
-        "pembahasan": "Persegi, persegi panjang, belah ketupat, dan trapesium memiliki empat sisi, sedangkan segitiga memiliki tiga sisi.",
+        "pembahasan": "Persegi, segitiga, segi lima, dan trapesium adalah poligon (segi banyak). Lingkaran bukan poligon karena dibentuk garis lengkung tanpa sisi lurus.",
     },
     {
         "id": "TO3-TIU30", "subtes": "TIU", "topik": "figural - ketidaksamaan",

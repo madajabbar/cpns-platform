@@ -1,2410 +1,5 @@
 [
  {
-  "id": "TO3-TWK01",
-  "subtes": "TWK",
-  "topik": "nasionalisme",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Ketika produk dalam negeri kalah bersaing dengan barang impor di pasar, sikap yang paling mencerminkan cinta tanah air adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "menghindari produk lokal karena mutunya dianggap rendah",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "mengajak masyarakat memboikot semua barang impor tanpa kecuali",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "mengutamakan produk lokal sambil terus mendorong perbaikan kualitasnya",
-    "skor": 5
-   },
-   {
-    "kunci": "D",
-    "teks": "menyerahkan sepenuhnya persoalan ini kepada pengusaha",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "menganggap penggunaan produk impor sebagai wujud kemajuan",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "E",
-  "pembahasan": "Cinta tanah air tidak berarti menutup diri dari produk asing, tetapi mengutamakan dan mendukung produk dalam negeri sekaligus mendorong peningkatan kualitasnya agar mampu bersaing. Sikap inilah yang memperkuat kemandirian ekonomi bangsa."
- },
- {
-  "id": "TO3-TWK02",
-  "subtes": "TWK",
-  "topik": "nasionalisme",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Penggunaan bahasa Indonesia yang baik dan benar di ruang digital merupakan wujud…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "pemenuhan tuntutan dunia kerja semata",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "bangga sebagai bangsa Indonesia dan menjaga identitas nasional",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "kepatuhan terhadap aturan media sosial asing",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "usaha menghindari sanksi administratif",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "tindakan meniru gaya komunikasi warganet",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "E",
-  "pembahasan": "Memakai bahasa Indonesia yang benar di ruang digital adalah salah satu bentuk kebanggaan dan aktualisasi identitas nasional. Hal ini menjaga bahasa persatuan tetap hidup di tengah arus globalisasi dan media sosial."
- },
- {
-  "id": "TO3-TWK03",
-  "subtes": "TWK",
-  "topik": "nasionalisme",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Wawasan Nusantara, sebagai cara pandang bangsa Indonesia, menegaskan bahwa seluruh wilayah kepulauan harus dipandang sebagai satu kesatuan. Pernyataan yang paling sesuai dengan asas tersebut adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "setiap pulau berdiri sendiri dan mengatur urusan dalam negerinya secara otonom",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "keutuhan wilayah, bangsa, dan negara menjadi dasar dalam menata kehidupan berbangsa",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "potensi sumber daya laut hanya dimanfaatkan oleh daerah pesisir",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "pertahanan diserahkan sepenuhnya kepada organisasi kewilayahan",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "hubungan luar negeri dikelola sendiri oleh setiap provinsi",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "D",
-  "pembahasan": "Wawasan Nusantara menempatkan seluruh kepulauan sebagai satu kesatuan politik, ekonomi, sosial budaya, dan pertahanan keamanan. Keutuhan wilayah, bangsa, dan negara menjadi landasan dalam menata kehidupan berbangsa dan bernegara."
- },
- {
-  "id": "TO3-TWK04",
-  "subtes": "TWK",
-  "topik": "nasionalisme",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Di tengah merebaknya berita bohong yang memecah belah, contoh bela negara non-militer yang paling nyata bagi warga negara adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "ikut menyebarkan berita agar cepat viral di masyarakat",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "memverifikasi informasi sebelum menyebarkannya dan melawan hoaks",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "diam saja agar tidak terlibat perselisihan",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "menyalahkan pihak lain yang menyebarkan informasi",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "menutup akses internet di lingkungan sekitar",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "C",
-  "pembahasan": "Bela negara tidak selalu berbentuk militer. Melawan hoaks dan menyebarkan informasi yang terverifikasi adalah kontribusi nyata menjaga persatuan dan keutuhan bangsa di era digital."
- },
- {
-  "id": "TO3-TWK05",
-  "subtes": "TWK",
-  "topik": "nasionalisme",
-  "kesulitan": "sulit",
-  "hp": 35,
-  "pertanyaan": "Faktor yang paling menentukan kokohnya persatuan bangsa Indonesia yang majemuk adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "keseragaman suku, agama, dan budaya seluruh penduduk",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "kekuatan militer yang besar di setiap daerah",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "kesadaran bersama terhadap nilai-nilai kebangsaan dan Pancasila",
-    "skor": 5
-   },
-   {
-    "kunci": "D",
-    "teks": "pengelolaan sumber daya alam oleh pemerintah daerah",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "bantuan internasional untuk pembangunan daerah",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "C",
-  "pembahasan": "Persatuan bangsa yang majemuk ditopang oleh kesadaran bersama menjunjung nilai-nilai kebangsaan dan Pancasila, bukan oleh keseragaman. Kesadaran inilah yang menjembatani perbedaan dalam bingkai Bhinneka Tunggal Ika."
- },
- {
-  "id": "TO3-TWK06",
-  "subtes": "TWK",
-  "topik": "nasionalisme",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Menghargai jasa para pahlawan pada masa kini paling tepat diwujudkan dengan…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "mengadakan upacara untuk mengenang perjuangan masa lalu",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "menjadikan perjuangan mereka sebagai inspirasi untuk berkarya bagi bangsa",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "menggantung foto pahlawan di setiap sudut kota",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "memutihkan nama mereka dari sejarah karena masa lalu",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "mewajibkan seluruh warga menghafal nama pahlawan",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "B",
-  "pembahasan": "Menghargai jasa pahlawan bukan sekadar seremoni, melainkan meneladani dan menjadikan perjuangan mereka sebagai inspirasi untuk terus berkarya dan mengisi kemerdekaan bagi bangsa."
- },
- {
-  "id": "TO3-TWK07",
-  "subtes": "TWK",
-  "topik": "integritas",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Anda menemukan dompet berisi uang dan identitas pemilik di halaman kantor. Tindakan yang paling mencerminkan integritas adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "menyimpannya untuk kepentingan pribadi",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "menyerahkannya kepada pengelola kantor agar dikembalikan kepada pemilik",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "memberikannya kepada rekan yang membutuhkan",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "membiarkannya karena bukan urusan Anda",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "menelpon nomor yang ada di dompet lalu meminta imbalan",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "D",
-  "pembahasan": "Integritas diwujudkan dengan bertindak jujur dan amanah meski tidak diawasi. Menyerahkan barang temuan kepada pengelola agar kembali ke pemilik adalah tindakan yang tepat."
- },
- {
-  "id": "TO3-TWK08",
-  "subtes": "TWK",
-  "topik": "integritas",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Seorang pengusaha menawarkan hadiah kepada Anda agar pengurusan perizinannya dipercepat. Sikap yang paling tepat adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "menerima hadiah karena itu bukan uang",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "menolak hadiah dan tetap melayani sesuai prosedur",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "menerima hadiah lalu memproses lebih lambat",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "menolak hadiah tetapi mengabaikan pengurusannya",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "menyuruhnya datang kembali bersama rekan lain",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "C",
-  "pembahasan": "Menolak pemberian yang berpotensi menjadi gratifikasi dan tetap melayani sesuai prosedur adalah wujud integritas dan kepatuhan pada aturan. Tindakan ini menjaga kepercayaan publik terhadap penyelenggara layanan."
- },
- {
-  "id": "TO3-TWK09",
-  "subtes": "TWK",
-  "topik": "integritas",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Anda mengetahui rekan kerja menerima suap dari vendor proyek. Langkah yang paling sesuai dengan integritas adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "turut menutup-nutupi agar tidak merusak suasana kerja",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "melaporkan dugaan tersebut melalui saluran resmi yang tersedia",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "meminta bagian keuntungan agar ikut terdiam",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "menyebarkan kepada seluruh karyawan agar segera diketahui",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "mengabaikannya karena bukan tanggung jawab Anda",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "B",
-  "pembahasan": "Integritas menuntut keberanian melaporkan pelanggaran melalui saluran resmi, bukan menutup-nutupi atau menyebarkannya sembarangan. Pelaporan yang benar melindungi kepentingan publik."
- },
- {
-  "id": "TO3-TWK10",
-  "subtes": "TWK",
-  "topik": "integritas",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Seorang pejabat menghindari penggunaan fasilitas dinas untuk kepentingan pribadi. Perilaku ini merupakan perwujudan…",
-  "opsi": [
-   {
-    "kunci": "B",
-    "teks": "disiplin kerja yang berlebihan",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "integritas dalam memegang amanah dan harta negara",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "kerendahan hati di hadapan staf",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "kepatuhan pada gaya hidup sederhana",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "upaya menjaga citra di mata publik",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "A",
-  "pembahasan": "Tidak menggunakan fasilitas dinas untuk kepentingan pribadi adalah bentuk integritas dan kesetiaan dalam memegang amanah atas harta negara, bukan sekadar menjaga citra."
- },
- {
-  "id": "TO3-TWK11",
-  "subtes": "TWK",
-  "topik": "integritas",
-  "kesulitan": "sulit",
-  "hp": 35,
-  "pertanyaan": "Seorang pejabat ditawari jabatan oleh kerabatnya dengan imbalan kemudahan bisnis keluarganya. Tindakan yang paling berintegritas adalah…",
-  "opsi": [
-   {
-    "kunci": "B",
-    "teks": "menerima tawaran karena jabatan itu haknya",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "menolak karena terdapat konflik kepentingan yang nyata",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "menerima tawaran lalu mengundurkan diri dari bisnis",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "menunda keputusan hingga kerabatnya tidak mendesak",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "menawarkan jabatan lain kepada kerabatnya",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "A",
-  "pembahasan": "Menolak tawaran yang sarat konflik kepentingan adalah wujud integritas dan profesionalisme. Keputusan yang diwarnai kepentingan keluarga berpotensi merusak netralitas dan kepercayaan publik."
- },
- {
-  "id": "TO3-TWK12",
-  "subtes": "TWK",
-  "topik": "integritas",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Ketika terjadi perbedaan pendapat antara atasan dan bawahan mengenai data laporan, pegawai yang berintegritas akan…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "mengikuti pendapat atasan meski data menunjukkan sebaliknya",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "menyajikan data yang benar dan menyampaikan pertimbangannya secara profesional",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "mengubah data agar sesuai kehendak atasan",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "diam agar tidak menimbulkan konflik",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "melaporkan atasan ke pihak yang lebih tinggi",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "D",
-  "pembahasan": "Integritas menuntut kejujuran terhadap data. Menyajikan data yang benar dan menyampaikan pertimbangan secara profesional lebih utama daripada sekadar menyenangkan atasan."
- },
- {
-  "id": "TO3-TWK13",
-  "subtes": "TWK",
-  "topik": "bela negara",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Ancaman yang tergolong non-militer terhadap keutuhan bangsa adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "agresi militer negara lain ke wilayah Indonesia",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "peredaran narkoba dan degradasi moral generasi muda",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "invasi pasukan asing ke perbatasan",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "serangan bersenjata terhadap instalasi militer",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "pendaratan pasukan para di wilayah kepulauan",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "B",
-  "pembahasan": "Ancaman non-militer bersifat tidak menggunakan kekuatan senjata, misalnya narkoba, terorisme ideologis, perang siber, dan degradasi moral. Narkoba menggerus ketahanan bangsa dari dalam."
- },
- {
-  "id": "TO3-TWK14",
-  "subtes": "TWK",
-  "topik": "bela negara",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Bagi seorang pelajar, bentuk bela negara yang paling mungkin dilakukan adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "ikut bertempur ke medan perang",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "belajar sungguh-sungguh dan menaati norma bangsa",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "mengorbankan nyawa di garis depan",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "membentuk milisi bersenjata di sekolah",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "menolak mengikuti upacara kemerdekaan",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "C",
-  "pembahasan": "Bela negara dapat diwujudkan sesuai peran masing-masing. Pelajar membela negara melalui belajar sungguh-sungguh, menaati peraturan, dan menumbuhkan rasa cinta tanah air."
- },
- {
-  "id": "TO3-TWK15",
-  "subtes": "TWK",
-  "topik": "bela negara",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Nilai rela berkorban dalam bela negara tampak pada tindakan…",
-  "opsi": [
-   {
-    "kunci": "E",
-    "teks": "mengorbankan kepentingan pribadi demi kepentingan bangsa dan negara",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "memperjuangkan kepentingan golongan sendiri",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "menuntut imbalan besar atas setiap pengabdian",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "menghindari tugas yang dianggap berat",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "mementingkan rasa aman pribadi di atas segalanya",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "E",
-  "pembahasan": "Rela berkorban berarti siap mengorbankan kepentingan pribadi demi kepentingan bangsa dan negara. Ini merupakan salah satu dari lima nilai dasar bela negara."
- },
- {
-  "id": "TO3-TWK16",
-  "subtes": "TWK",
-  "topik": "bela negara",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Sistem pertahanan dan keamanan rakyat semesta (sishankamrata) menekankan bahwa…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "pertahanan hanya menjadi tanggung jawab TNI dan Polri",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "seluruh warga negara turut serta dalam upaya bela negara",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "pertahanan diserahkan kepada kekuatan asing",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "kewajiban bela negara hanya berlaku saat perang",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "setiap daerah membentuk pasukan bersenjata sendiri",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "B",
-  "pembahasan": "Sishankamrata menempatkan seluruh warga negara sebagai komponen pertahanan. Upaya bela negara bukan hanya tugas aparat, melainkan hak dan kewajiban tiap warga negara."
- },
- {
-  "id": "TO3-TWK17",
-  "subtes": "TWK",
-  "topik": "bela negara",
-  "kesulitan": "sulit",
-  "hp": 35,
-  "pertanyaan": "Ancaman ideologi yang paling membahayakan kelangsungan NKRI adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "masuknya budaya asing yang populer di kalangan muda",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "paham yang berupaya mengganti Pancasila dengan ideologi lain",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "lambatnya pembangunan di daerah terpencil",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "tingginya harga kebutuhan pokok di pasaran",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "perpindahan penduduk dari desa ke kota",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "D",
-  "pembahasan": "Ancaman ideologi berupa gerakan yang berupaya mengganti Pancasila sebagai dasar negara sangat membahayakan karena menyasar sendi paling fundamental kehidupan berbangsa dan bernegara."
- },
- {
-  "id": "TO3-TWK18",
-  "subtes": "TWK",
-  "topik": "bela negara",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Kemampuan awal bela negara paling erat kaitannya dengan…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "penguasaan keterampilan fisik dan mental dasar serta wawasan kebangsaan",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "kemampuan mengoperasikan senjata modern",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "keahlian berdiplomasi di kancah internasional",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "kekayaan harta benda yang dimiliki seseorang",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "kedudukan sosial yang tinggi di masyarakat",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "A",
-  "pembahasan": "Kemampuan awal bela negara mencakup keterampilan fisik dan mental dasar serta memiliki wawasan kebangsaan. Ini menjadi modal dasar setiap warga untuk turut menjaga keutuhan negara."
- },
- {
-  "id": "TO3-TWK19",
-  "subtes": "TWK",
-  "topik": "pilar negara",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Kedudukan Pancasila sebagai dasar negara berarti Pancasila menjadi…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "sumber dari segala sumber hukum dan pandangan hidup bangsa",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "dokumen sejarah yang tidak lagi mengikat",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "simbol negara yang hanya diletakkan di kantor pemerintahan",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "aturan yang berlaku hanya bagi aparatur negara",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "salah satu ideologi yang boleh ditawar-tawar",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "A",
-  "pembahasan": "Sebagai dasar negara, Pancasila menjadi sumber dari segala sumber hukum serta pandangan hidup bangsa. Kedudukannya fundamental dan tidak dapat diganti dengan ideologi lain."
- },
- {
-  "id": "TO3-TWK20",
-  "subtes": "TWK",
-  "topik": "pilar negara",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "UUD NRI Tahun 1945 berkedudukan sebagai…",
-  "opsi": [
-   {
-    "kunci": "D",
-    "teks": "hukum dasar tertulis yang menjadi landasan peraturan perundang-undangan",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "kumpulan adat istiadat bangsa",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "pedoman hidup yang tidak mengikat warga negara",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "ketetapan yang dapat diubah kapan pun oleh siapa pun",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "peraturan pelaksana yang dibuat pemerintah",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "D",
-  "pembahasan": "UUD NRI Tahun 1945 adalah hukum dasar tertulis yang menjadi landasan tertinggi peraturan perundang-undangan di Indonesia. Semua peraturan di bawahnya tidak boleh bertentangan dengan UUD."
- },
- {
-  "id": "TO3-TWK21",
-  "subtes": "TWK",
-  "topik": "pilar negara",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Konsep Negara Kesatuan Republik Indonesia menegaskan bahwa…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "pemerintah pusat adalah pemegang kekuasaan tertinggi, dengan daerah menjalankan otonomi",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "setiap provinsi berhak memisahkan diri dari NKRI",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "daerah-daerah memiliki konstitusi dan kepala negara sendiri",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "kekuasaan sepenuhnya berada di tangan pemerintah daerah",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "hubungan pusat dan daerah bersifat konfederatif",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "A",
-  "pembahasan": "Dalam negara kesatuan, pemerintah pusat memegang kekuasaan tertinggi, sedangkan daerah menjalankan otonomi seluas-luasnya dalam kerangka NKRI. Tidak ada daerah yang berhak memisahkan diri."
- },
- {
-  "id": "TO3-TWK22",
-  "subtes": "TWK",
-  "topik": "pilar negara",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Semboyan Bhinneka Tunggal Ika mengandung makna…",
-  "opsi": [
-   {
-    "kunci": "B",
-    "teks": "perbedaan tetap ada tetapi harus disatukan oleh semangat persatuan",
-    "skor": 5
-   },
-   {
-    "kunci": "A",
-    "teks": "perbedaan budaya harus dihilangkan demi keseragaman",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "hanya satu suku yang boleh menjadi pemimpin",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "setiap kelompok boleh memaksakan budayanya",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "persatuan hanya berlaku bagi yang beragama sama",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "B",
-  "pembahasan": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu. Keberagaman suku, agama, dan budaya tidak menjadi penghalang selama ada semangat persatuan yang menyatukannya."
- },
- {
-  "id": "TO3-TWK23",
-  "subtes": "TWK",
-  "topik": "pilar negara",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Hasil amandemen UUD NRI Tahun 1945 antara lain menegaskan bahwa…",
-  "opsi": [
-   {
-    "kunci": "D",
-    "teks": "MPR tidak lagi memilih presiden, melainkan presiden dipilih langsung oleh rakyat",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "presiden dapat menjabat tanpa batas waktu",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "kekuasaan yudikatif sepenuhnya berada di tangan presiden",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "DPR tidak memiliki fungsi legislasi",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "gubernur diangkat langsung oleh presiden tanpa pemilihan",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "D",
-  "pembahasan": "Salah satu hasil amandemen UUD NRI Tahun 1945 adalah presiden dan wakil presiden dipilih langsung oleh rakyat, bukan lagi oleh MPR. Hal ini memperkuat demokrasi dan kedaulatan rakyat."
- },
- {
-  "id": "TO3-TWK24",
-  "subtes": "TWK",
-  "topik": "pilar negara",
-  "kesulitan": "sulit",
-  "hp": 35,
-  "pertanyaan": "Dalam hierarki peraturan perundang-undangan, kedudukan Peraturan Pemerintah berada di bawah…",
-  "opsi": [
-   {
-    "kunci": "B",
-    "teks": "Undang-Undang Dasar dan Undang-Undang",
-    "skor": 5
-   },
-   {
-    "kunci": "A",
-    "teks": "Peraturan Presiden dan Peraturan Daerah",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "Instruksi Presiden dan Keputusan Menteri",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "Peraturan Menteri dan Peraturan Kepala Daerah",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "Keputusan Presiden dan Peraturan Pemerintah Pengganti UU",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "B",
-  "pembahasan": "Hierarki peraturan perundang-undangan menempatkan UUD NRI 1945 paling tinggi, disusul Ketetapan MPR, Undang-Undang/Perppu, lalu Peraturan Pemerintah. PP berada di bawah UUD dan UU."
- },
- {
-  "id": "TO3-TWK25",
-  "subtes": "TWK",
-  "topik": "pilar negara",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Prinsip demokrasi Pancasila menekankan bahwa pengambilan keputusan diwujudkan melalui…",
-  "opsi": [
-   {
-    "kunci": "B",
-    "teks": "kemenangan mayoritas tanpa menghargai suara minoritas",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "musyawarah untuk mufakat dengan menghargai pendapat semua pihak",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "keputusan sepihak dari pemimpin",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "paksaan kekuasaan terhadap warga",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "intimidasi agar semua sepakat dengan satu pendapat",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "A",
-  "pembahasan": "Demokrasi Pancasila mengedepankan musyawarah untuk mufakat, menghargai keberagaman pendapat, dan menjunjung kepentingan bersama di atas kepentingan pribadi atau golongan."
- },
- {
-  "id": "TO3-TWK26",
-  "subtes": "TWK",
-  "topik": "pilar negara",
-  "kesulitan": "sulit",
-  "hp": 35,
-  "pertanyaan": "Hubungan antara Pancasila dan UUD NRI Tahun 1945 adalah…",
-  "opsi": [
-   {
-    "kunci": "E",
-    "teks": "Pancasila menjadi sumber norma dan UUD memuat perwujudan nilai-nilainya",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "UUD lebih tinggi kedudukannya daripada Pancasila",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "keduanya berdiri sendiri tanpa ada keterkaitan",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "Pancasila hanya termuat dalam pembukaan, tidak mengikat pasal",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "UUD dapat mengganti Pancasila kapan pun",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "E",
-  "pembahasan": "Pancasila merupakan sumber dari segala sumber hukum, sedangkan UUD NRI 1945 adalah hukum dasar tertulis yang memuat dan mewujudkan nilai-nilai Pancasila dalam pasal-pasalnya. Keduanya saling berkaitan erat."
- },
- {
-  "id": "TO3-TWK27",
-  "subtes": "TWK",
-  "topik": "bahasa negara",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Fungsi utama bahasa Indonesia sebagai bahasa negara adalah…",
-  "opsi": [
-   {
-    "kunci": "E",
-    "teks": "bahasa komunikasi resmi dalam penyelenggaraan pemerintahan dan pendidikan",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "bahasa pengantar di rumah tangga seluruh warga",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "bahasa yang hanya dipakai dalam upacara adat",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "bahasa sastra yang tidak dipakai sehari-hari",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "bahasa asing yang dipakai dalam dunia usaha",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "E",
-  "pembahasan": "Sebagai bahasa negara, bahasa Indonesia berfungsi sebagai bahasa resmi kenegaraan, komunikasi dalam penyelenggaraan pemerintahan, pendidikan, dan pengembangan kebudayaan nasional."
- },
- {
-  "id": "TO3-TWK28",
-  "subtes": "TWK",
-  "topik": "bahasa negara",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Penulisan kata yang paling baku adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "aktifitas, jadual, apotik",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "aktivitas, jadwal, apotek",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "aktipitas, jaduwal, apotik",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "aktivitas, jadual, apotik",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "aktifitas, jadwal, apotek",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "C",
-  "pembahasan": "Bentuk baku menurut Kamus Besar Bahasa Indonesia adalah aktivitas, jadwal, dan apotek. Pilihan lain menggunakan ejaan yang tidak baku."
- },
- {
-  "id": "TO3-TWK29",
-  "subtes": "TWK",
-  "topik": "bahasa negara",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Kalimat efektif yang paling tepat adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "Para pegawai-pegawai mengikuti pelatihan di aula kantor",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "Pegawai mengikuti pelatihan di aula kantor",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "Pegawai-pegawai mengikuti pelatihan di aula kantor",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "Pegawai pada mengikuti pelatihan di aula kantor",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "Pegawai mengikuti pelatihan-pelatihan di aula kantor",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "C",
-  "pembahasan": "Kalimat efektif menghindari pemborosan kata. Bentuk 'pegawai' sudah mengandung makna jamak sehingga tidak perlu diulang menjadi 'pegawai-pegawai'."
- },
- {
-  "id": "TO3-TWK30",
-  "subtes": "TWK",
-  "topik": "bahasa negara",
-  "kesulitan": "sulit",
-  "hp": 35,
-  "pertanyaan": "Di era globalisasi, sikap yang paling tepat terhadap pengembangan bahasa Indonesia adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "membiarkan bahasa Indonesia tergerus oleh bahasa asing",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "menolak keras semua serapan kata asing",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "memperkaya bahasa Indonesia dengan serapan yang teratur tanpa kehilangan jati diri",
-    "skor": 5
-   },
-   {
-    "kunci": "D",
-    "teks": "mengganti seluruh istilah Indonesia dengan istilah asing",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "membatasi pemakaian bahasa Indonesia hanya untuk upacara resmi",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "E",
-  "pembahasan": "Pengembangan bahasa Indonesia di era global dilakukan dengan menyerap kosakata asing secara teratur dan terkendali, tetap memelihara kaidah dan jati diri bahasa Indonesia sebagai bahasa persatuan."
- },
- {
-  "id": "TO3-TIU01",
-  "subtes": "TIU",
-  "topik": "verbal - analogi",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Pisau : Memotong :: Pensil : …",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "menghapus",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "menulis",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "mewarnai",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "mengukur",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "mengasah",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "D",
-  "pembahasan": "Pisau digunakan untuk memotong; pensil digunakan untuk menulis. Hubungannya berupa fungsi alat."
- },
- {
-  "id": "TO3-TIU02",
-  "subtes": "TIU",
-  "topik": "verbal - analogi",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Dokter : Rumah sakit :: Guru : …",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "perpustakaan",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "klinik",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "sekolah",
-    "skor": 5
-   },
-   {
-    "kunci": "D",
-    "teks": "ruang praktik",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "laboratorium",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "E",
-  "pembahasan": "Dokter bekerja di rumah sakit; guru bekerja di sekolah. Hubungannya berupa tempat bekerja."
- },
- {
-  "id": "TO3-TIU03",
-  "subtes": "TIU",
-  "topik": "verbal - analogi",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Burung : Terbang :: Ikan : …",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "melompat",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "merayap",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "berenang",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "berjalan",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "menyelam",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "D",
-  "pembahasan": "Burung bergerak dengan terbang; ikan bergerak dengan berenang. Hubungannya berupa cara bergerak."
- },
- {
-  "id": "TO3-TIU04",
-  "subtes": "TIU",
-  "topik": "verbal - analogi",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Air : Haus :: Makanan : …",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "lelah",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "ngantuk",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "lapar",
-    "skor": 5
-   },
-   {
-    "kunci": "D",
-    "teks": "haus",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "sakit",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "B",
-  "pembahasan": "Air diminum untuk menghilangkan rasa haus; makanan dimakan untuk menghilangkan rasa lapar."
- },
- {
-  "id": "TO3-TIU05",
-  "subtes": "TIU",
-  "topik": "verbal - silogisme",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Semua pegawai negeri sipil adalah pegawai. Budi adalah pegawai negeri sipil. Simpulan yang sah adalah…",
-  "opsi": [
-   {
-    "kunci": "C",
-    "teks": "Budi adalah pegawai",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "Semua pegawai adalah pegawai negeri sipil",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "Budi bukan pegawai",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "Sebagian pegawai negeri sipil bukan pegawai",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "Budi adalah PNS yang bukan pegawai",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "C",
-  "pembahasan": "Karena seluruh PNS adalah pegawai dan Budi seorang PNS, maka Budi pasti pegawai."
- },
- {
-  "id": "TO3-TIU06",
-  "subtes": "TIU",
-  "topik": "verbal - silogisme",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Tidak ada reptil yang berdarah panas. Buaya adalah reptil. Simpulan yang sah adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "Buaya berdarah panas",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "Sebagian reptil berdarah panas",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "Buaya tidak berdarah panas",
-    "skor": 5
-   },
-   {
-    "kunci": "D",
-    "teks": "Semua yang berdarah panas adalah buaya",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "Buaya bukan reptil",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "B",
-  "pembahasan": "Karena tidak ada reptil yang berdarah panas dan buaya termasuk reptil, maka buaya tidak berdarah panas."
- },
- {
-  "id": "TO3-TIU07",
-  "subtes": "TIU",
-  "topik": "verbal - silogisme",
-  "kesulitan": "sulit",
-  "hp": 35,
-  "pertanyaan": "Semua sarjana lulus ujian. Sebagian yang lulus ujian adalah pekerja. Simpulan yang sah adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "Semua pekerja adalah sarjana",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "Sebagian pekerja adalah sarjana",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "Tidak ada sarjana yang pekerja",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "Semua sarjana adalah pekerja",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "Sebagian yang lulus ujian bukan pekerja",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "D",
-  "pembahasan": "Semua sarjana lulus ujian, dan sebagian yang lulus ujian adalah pekerja. Maka sebagian pekerja (yang lulus ujian) adalah sarjana."
- },
- {
-  "id": "TO3-TIU08",
-  "subtes": "TIU",
-  "topik": "verbal - analitis",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Lima orang A, B, C, D, E duduk berjajar. B tepat di sebelah kanan A, C paling kiri, dan D tepat di sebelah kiri E. Jika A berada di posisi kedua dari kiri, maka urutan dari kiri ke kanan adalah…",
-  "opsi": [
-   {
-    "kunci": "D",
-    "teks": "C, A, B, D, E",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "C, A, D, B, E",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "C, B, A, E, D",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "A, C, B, D, E",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "C, D, E, A, B",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "D",
-  "pembahasan": "C paling kiri dan A di posisi kedua, sehingga A di kanan C. B tepat di kanan A. Sisa D dan E dengan D tepat di kiri E: urutan C-A-B-D-E."
- },
- {
-  "id": "TO3-TIU09",
-  "subtes": "TIU",
-  "topik": "verbal - analitis",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Andi lebih tua daripada Budi, tetapi lebih muda daripada Candra. Dedi lebih tua daripada Andi. Siapa yang paling tua?",
-  "opsi": [
-   {
-    "kunci": "E",
-    "teks": "Andi",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "Budi",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "Candra",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "Dedi",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "Tidak dapat ditentukan",
-    "skor": 5
-   }
-  ],
-  "kunci_jawaban": "A",
-  "pembahasan": "Dedi lebih tua daripada Andi dan Candra lebih tua daripada Andi, tetapi tidak ada pembanding antara usia Dedi dan Candra. Karena itu orang paling tua tidak dapat ditentukan pasti."
- },
- {
-  "id": "TO3-TIU10",
-  "subtes": "TIU",
-  "topik": "verbal - analitis",
-  "kesulitan": "sulit",
-  "hp": 35,
-  "pertanyaan": "Tiga tim X, Y, Z mengikuti tiga lomba. Tim X menang dalam lomba 1 dan kalah dalam lomba 2. Tim Y menang dalam lomba 3. Tim Z tidak pernah menang. Pernyataan yang pasti benar adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "Tim X juara umum",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "Tim Y menang dalam lomba 1",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "Pemenang lomba 2 adalah tim Y atau Z",
-    "skor": 5
-   },
-   {
-    "kunci": "D",
-    "teks": "Tim Z menang dalam lomba 2",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "Tim X menang dalam lomba 3",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "C",
-  "pembahasan": "Tim X kalah di lomba 2 dan tim Z tidak pernah menang, sehingga pemenang lomba 2 pasti tim Y. Maka pernyataan pemenang lomba 2 adalah Y atau Z tetap benar (karena Y memenangkannya)."
- },
- {
-  "id": "TO3-TIU11",
-  "subtes": "TIU",
-  "topik": "numerik - berhitung",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "15% dari 240 adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "30",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "34",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "36",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "40",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "42",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "D",
-  "pembahasan": "15% × 240 = 0,15 × 240 = 36."
- },
- {
-  "id": "TO3-TIU12",
-  "subtes": "TIU",
-  "topik": "numerik - berhitung",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Hasil dari 3/4 ÷ 1/2 adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "3/8",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "3/2",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "1/2",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "2/3",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "4/3",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "C",
-  "pembahasan": "3/4 ÷ 1/2 = 3/4 × 2/1 = 6/4 = 3/2."
- },
- {
-  "id": "TO3-TIU13",
-  "subtes": "TIU",
-  "topik": "numerik - berhitung",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Nilai dari 7² + 24² adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "500",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "576",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "625",
-    "skor": 5
-   },
-   {
-    "kunci": "D",
-    "teks": "649",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "676",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "B",
-  "pembahasan": "7² = 49 dan 24² = 576, sehingga 49 + 576 = 625 (= 25²)."
- },
- {
-  "id": "TO3-TIU14",
-  "subtes": "TIU",
-  "topik": "numerik - berhitung",
-  "kesulitan": "sulit",
-  "hp": 35,
-  "pertanyaan": "Hasil dari −8 + 5 × (−3) adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "9",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "−9",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "−23",
-    "skor": 5
-   },
-   {
-    "kunci": "D",
-    "teks": "23",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "7",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "B",
-  "pembahasan": "Perkalian dikerjakan lebih dahulu: 5 × (−3) = −15, lalu −8 + (−15) = −23."
- },
- {
-  "id": "TO3-TIU15",
-  "subtes": "TIU",
-  "topik": "numerik - deret angka",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Lanjutkan deret: 2, 6, 18, 54, …",
-  "opsi": [
-   {
-    "kunci": "C",
-    "teks": "108",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "144",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "162",
-    "skor": 5
-   },
-   {
-    "kunci": "D",
-    "teks": "216",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "180",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "A",
-  "pembahasan": "Setiap suku dikali 3: 54 × 3 = 162."
- },
- {
-  "id": "TO3-TIU16",
-  "subtes": "TIU",
-  "topik": "numerik - deret angka",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Lanjutkan deret: 1, 4, 9, 16, …",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "20",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "24",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "25",
-    "skor": 5
-   },
-   {
-    "kunci": "D",
-    "teks": "27",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "30",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "C",
-  "pembahasan": "Deret ini adalah kuadrat: 1², 2², 3², 4², maka suku berikutnya 5² = 25."
- },
- {
-  "id": "TO3-TIU17",
-  "subtes": "TIU",
-  "topik": "numerik - deret angka",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Lanjutkan deret: 3, 5, 9, 17, …",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "25",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "27",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "31",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "33",
-    "skor": 5
-   },
-   {
-    "kunci": "E",
-    "teks": "35",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "B",
-  "pembahasan": "Pola selisih bertambah dua kali lipat: +2, +4, +8, maka berikutnya +16 sehingga 17 + 16 = 33."
- },
- {
-  "id": "TO3-TIU18",
-  "subtes": "TIU",
-  "topik": "numerik - deret angka",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Lanjutkan deret: 100, 81, 64, 49, …",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "32",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "36",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "40",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "42",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "44",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "B",
-  "pembahasan": "Deret adalah kuadrat menurun: 10², 9², 8², 7², maka berikutnya 6² = 36."
- },
- {
-  "id": "TO3-TIU19",
-  "subtes": "TIU",
-  "topik": "numerik - perbandingan kuantitatif",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "x = 2³ dan y = 3². Simpulan yang tepat adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "x > y",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "x < y",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "x = y",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "hubungan tidak dapat ditentukan",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "x + y = 15",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "C",
-  "pembahasan": "x = 8 dan y = 9, sehingga x < y."
- },
- {
-  "id": "TO3-TIU20",
-  "subtes": "TIU",
-  "topik": "numerik - perbandingan kuantitatif",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "A = 25% dari 80 dan B = 1/4 dari 60. Simpulan yang tepat adalah…",
-  "opsi": [
-   {
-    "kunci": "C",
-    "teks": "A > B",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "A < B",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "A = B",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "A = 2B",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "hubungan tidak dapat ditentukan",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "C",
-  "pembahasan": "A = 25% × 80 = 20 dan B = 1/4 × 60 = 15, sehingga A > B."
- },
- {
-  "id": "TO3-TIU21",
-  "subtes": "TIU",
-  "topik": "numerik - perbandingan kuantitatif",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "p = √144 dan q = 3 × 4. Simpulan yang tepat adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "p > q",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "p < q",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "p = q",
-    "skor": 5
-   },
-   {
-    "kunci": "D",
-    "teks": "p = 2q",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "hubungan tidak dapat ditentukan",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "E",
-  "pembahasan": "p = 12 dan q = 12, sehingga p = q."
- },
- {
-  "id": "TO3-TIU22",
-  "subtes": "TIU",
-  "topik": "numerik - soal cerita",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Sebuah toko memberi diskon 20% untuk barang seharga Rp250.000,00. Harga setelah diskon adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "Rp190.000,00",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "Rp200.000,00",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "Rp210.000,00",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "Rp220.000,00",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "Rp230.000,00",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "E",
-  "pembahasan": "Diskon = 20% × 250.000 = 50.000, sehingga harga akhir = 250.000 − 50.000 = 200.000."
- },
- {
-  "id": "TO3-TIU23",
-  "subtes": "TIU",
-  "topik": "numerik - soal cerita",
-  "kesulitan": "sulit",
-  "hp": 35,
-  "pertanyaan": "Pekerja A dapat menyelesaikan pekerjaan dalam 15 hari, sedangkan pekerja A dan B bersama-sama hanya membutuhkan 6 hari. Berapa hari yang dibutuhkan pekerja B untuk menyelesaikan pekerjaan yang sama seorang diri?",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "8 hari",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "9 hari",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "10 hari",
-    "skor": 5
-   },
-   {
-    "kunci": "D",
-    "teks": "11 hari",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "12 hari",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "E",
-  "pembahasan": "Kecepatan A = 1/15, gabungan = 1/6. Kecepatan B = 1/6 − 1/15 = (5 − 2)/30 = 3/30 = 1/10, sehingga B menuntaskan dalam 10 hari."
- },
- {
-  "id": "TO3-TIU24",
-  "subtes": "TIU",
-  "topik": "numerik - soal cerita",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Rata-rata empat bilangan adalah 18. Setelah satu bilangan baru ditambahkan, rata-ratanya menjadi 20. Bilangan baru tersebut adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "24",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "26",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "28",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "30",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "32",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "D",
-  "pembahasan": "Jumlah empat bilangan = 4 × 18 = 72. Setelah ditambah satu bilangan, jumlah lima bilangan = 5 × 20 = 100. Bilangan baru = 100 − 72 = 28."
- },
- {
-  "id": "TO3-TIU25",
-  "subtes": "TIU",
-  "topik": "figural - analogi gambar",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Pada baris pertama, sebuah 'persegi kecil' berubah menjadi 'persegi besar' dengan aturan: ukuran diperbesar. Manakah yang mengikuti aturan yang sama?",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "Lingkaran kecil menjadi lingkaran besar",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "Lingkaran besar menjadi lingkaran kecil",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "Persegi besar menjadi segitiga kecil",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "Segitiga besar menjadi segitiga kecil",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "Lingkaran kecil menjadi persegi besar",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "A",
-  "pembahasan": "Aturan hanya memperbesar ukuran tanpa mengubah jenis bentuk. Pilihan A sesuai karena lingkaran kecil menjadi lingkaran besar."
- },
- {
-  "id": "TO3-TIU26",
-  "subtes": "TIU",
-  "topik": "figural - analogi gambar",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Sebuah 'anak panah menghadap ke atas' berputar 90° searah jarum jam menjadi 'menghadap ke kanan'. Jika 'anak panah menghadap ke kiri' diberi perlakuan yang sama, hasilnya menghadap ke…",
-  "opsi": [
-   {
-    "kunci": "E",
-    "teks": "atas",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "bawah",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "kanan",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "kiri",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "atas lalu ke kanan",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "E",
-  "pembahasan": "Aturan adalah putaran 90° searah jarum jam (kanan → bawah → kiri → atas). Panah menghadap kiri diputar 90° searah jarum jam menjadi menghadap ke atas."
- },
- {
-  "id": "TO3-TIU27",
-  "subtes": "TIU",
-  "topik": "figural - analogi gambar",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Sebuah 'segitiga' (3 sisi) berubah menjadi 'persegi' (4 sisi) dengan aturan: jumlah sisi bertambah satu. Bentuk yang mengikuti aturan yang sama dari 'segi lima' adalah…",
-  "opsi": [
-   {
-    "kunci": "B",
-    "teks": "segi empat",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "segi enam",
-    "skor": 5
-   },
-   {
-    "kunci": "C",
-    "teks": "segi tiga",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "lingkaran",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "belah ketupat",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "A",
-  "pembahasan": "Aturan menambah satu sisi. Segi lima (5 sisi) menjadi segi enam (6 sisi)."
- },
- {
-  "id": "TO3-TIU28",
-  "subtes": "TIU",
-  "topik": "figural - analogi gambar",
-  "kesulitan": "sulit",
-  "hp": 35,
-  "pertanyaan": "Sebuah 'lingkaran terbagi dua' berubah menjadi 'lingkaran terbagi empat' dengan aturan: jumlah bagian berlipat dua. Bentuk yang mengikuti aturan yang sama dari 'lingkaran terbagi tiga' adalah…",
-  "opsi": [
-   {
-    "kunci": "C",
-    "teks": "terbagi tiga",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "terbagi lima",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "terbagi enam",
-    "skor": 5
-   },
-   {
-    "kunci": "D",
-    "teks": "terbagi dua",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "terbagi delapan",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "A",
-  "pembahasan": "Aturan melipatduakan jumlah bagian. Tiga bagian menjadi enam bagian (belum delapan karena aturan hanya sekali lipat dua)."
- },
- {
-  "id": "TO3-TIU29",
-  "subtes": "TIU",
-  "topik": "figural - ketidaksamaan",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Empat dari lima bangun berikut memiliki empat sisi. Manakah yang tidak memiliki sifat tersebut?",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "Persegi",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "Persegi panjang",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "Belah ketupat",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "Trapesium",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "Segitiga",
-    "skor": 5
-   }
-  ],
-  "kunci_jawaban": "B",
-  "pembahasan": "Persegi, persegi panjang, belah ketupat, dan trapesium memiliki empat sisi, sedangkan segitiga memiliki tiga sisi."
- },
- {
-  "id": "TO3-TIU30",
-  "subtes": "TIU",
-  "topik": "figural - ketidaksamaan",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Empat dari lima bangun berikut tersusun dari garis lurus. Manakah yang tidak memiliki sifat tersebut?",
-  "opsi": [
-   {
-    "kunci": "E",
-    "teks": "Persegi",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "Segitiga",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "Belah ketupat",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "Trapesium",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "Lingkaran",
-    "skor": 5
-   }
-  ],
-  "kunci_jawaban": "A",
-  "pembahasan": "Lingkaran tersusun dari garis lengkung, sedangkan bangun lainnya terbentuk dari garis lurus."
- },
- {
-  "id": "TO3-TIU31",
-  "subtes": "TIU",
-  "topik": "figural - ketidaksamaan",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Empat dari lima bangun berikut memiliki sumbu simetri lebih dari satu. Manakah yang tidak memiliki sifat tersebut?",
-  "opsi": [
-   {
-    "kunci": "E",
-    "teks": "Lingkaran",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "Persegi",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "Persegi panjang",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "Segitiga sama sisi",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "Trapesium sembarang",
-    "skor": 5
-   }
-  ],
-  "kunci_jawaban": "A",
-  "pembahasan": "Lingkaran, persegi, persegi panjang, dan segitiga sama sisi memiliki lebih dari satu sumbu simetri, sedangkan trapesium sembarang biasanya tidak memiliki sumbu simetri."
- },
- {
-  "id": "TO3-TIU32",
-  "subtes": "TIU",
-  "topik": "figural - ketidaksamaan",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Empat dari lima bangun berikut memiliki sudut siku-siku. Manakah yang tidak memiliki sifat tersebut?",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "Persegi",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "Persegi panjang",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "Segitiga siku-siku",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "Trapesium siku-siku",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "Segitiga sama kaki",
-    "skor": 5
-   }
-  ],
-  "kunci_jawaban": "C",
-  "pembahasan": "Persegi, persegi panjang, segitiga siku-siku, dan trapesium siku-siku memiliki sudut siku-siku, sedangkan segitiga sama kaki belum tentu memilikinya."
- },
- {
-  "id": "TO3-TIU33",
-  "subtes": "TIU",
-  "topik": "figural - serial",
-  "kesulitan": "mudah",
-  "hp": 10,
-  "pertanyaan": "Perhatikan pola bentuk: segitiga, persegi, segi lima, segitiga, persegi, segi lima, segitiga, … Bentuk yang mengisi titik-titik adalah…",
-  "opsi": [
-   {
-    "kunci": "E",
-    "teks": "persegi",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "segi lima",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "segitiga",
-    "skor": 0
-   },
-   {
-    "kunci": "D",
-    "teks": "lingkaran",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "persegi panjang",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "E",
-  "pembahasan": "Pola berulang segitiga–persegi–segi lima. Setelah segitiga (suku ke-7), berikutnya persegi."
- },
- {
-  "id": "TO3-TIU34",
-  "subtes": "TIU",
-  "topik": "figural - serial",
-  "kesulitan": "sedang",
-  "hp": 20,
-  "pertanyaan": "Perhatikan pola: lingkaran kecil, lingkaran sedang, lingkaran besar, lingkaran kecil, lingkaran sedang, … Bentuk yang mengisi titik-titik adalah…",
-  "opsi": [
-   {
-    "kunci": "A",
-    "teks": "lingkaran kecil",
-    "skor": 0
-   },
-   {
-    "kunci": "B",
-    "teks": "lingkaran sedang",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "lingkaran besar",
-    "skor": 5
-   },
-   {
-    "kunci": "D",
-    "teks": "lingkaran terkecil",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "lingkaran sangat besar",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "E",
-  "pembahasan": "Pola ukuran naik: kecil–sedang–besar lalu berulang. Setelah sedang, berikutnya besar."
- },
- {
-  "id": "TO3-TIU35",
-  "subtes": "TIU",
-  "topik": "figural - serial",
-  "kesulitan": "sulit",
-  "hp": 35,
-  "pertanyaan": "Perhatikan pola: segitiga menghadap atas, persegi, segitiga menghadap bawah, persegi, segitiga menghadap atas, … Bentuk yang mengisi titik-titik adalah…",
-  "opsi": [
-   {
-    "kunci": "D",
-    "teks": "persegi",
-    "skor": 5
-   },
-   {
-    "kunci": "B",
-    "teks": "segitiga menghadap atas",
-    "skor": 0
-   },
-   {
-    "kunci": "C",
-    "teks": "segitiga menghadap bawah",
-    "skor": 0
-   },
-   {
-    "kunci": "A",
-    "teks": "segitiga menghadap kiri",
-    "skor": 0
-   },
-   {
-    "kunci": "E",
-    "teks": "lingkaran",
-    "skor": 0
-   }
-  ],
-  "kunci_jawaban": "D",
-  "pembahasan": "Pola bergantian: segitiga (arah berganti atas-bawah-atas-bawah) diselingi persegi. Suku ke-6 adalah persegi."
- },
- {
   "id": "TO3-TKP01",
   "subtes": "TKP",
   "topik": "pelayanan publik",
@@ -4068,5 +1663,2410 @@
   ],
   "kunci_jawaban": "B",
   "pembahasan": "Menyepakati waktu yang wajar sambil menyampaikan prioritas menyeimbangkan profesionalisme dan kehidupan pribadi secara sehat."
+ },
+ {
+  "id": "TO3-TWK01",
+  "subtes": "TWK",
+  "topik": "nasionalisme",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Ketika produk dalam negeri kalah bersaing dengan barang impor di pasar, sikap yang paling mencerminkan cinta tanah air adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "menghindari produk lokal karena mutunya dianggap rendah",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "mengajak masyarakat memboikot semua barang impor tanpa kecuali",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "mengutamakan produk lokal sambil terus mendorong perbaikan kualitasnya",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "menyerahkan sepenuhnya persoalan ini kepada pengusaha",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "menganggap penggunaan produk impor sebagai wujud kemajuan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Cinta tanah air tidak berarti menutup diri dari produk asing, tetapi mengutamakan dan mendukung produk dalam negeri sekaligus mendorong peningkatan kualitasnya agar mampu bersaing. Sikap inilah yang memperkuat kemandirian ekonomi bangsa."
+ },
+ {
+  "id": "TO3-TWK02",
+  "subtes": "TWK",
+  "topik": "nasionalisme",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Penggunaan bahasa Indonesia yang baik dan benar di ruang digital merupakan wujud…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "pemenuhan tuntutan dunia kerja semata",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "bangga sebagai bangsa Indonesia dan menjaga identitas nasional",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "kepatuhan terhadap aturan media sosial asing",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "usaha menghindari sanksi administratif",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "tindakan meniru gaya komunikasi warganet",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Memakai bahasa Indonesia yang benar di ruang digital adalah salah satu bentuk kebanggaan dan aktualisasi identitas nasional. Hal ini menjaga bahasa persatuan tetap hidup di tengah arus globalisasi dan media sosial."
+ },
+ {
+  "id": "TO3-TWK03",
+  "subtes": "TWK",
+  "topik": "nasionalisme",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Wawasan Nusantara, sebagai cara pandang bangsa Indonesia, menegaskan bahwa seluruh wilayah kepulauan harus dipandang sebagai satu kesatuan. Pernyataan yang paling sesuai dengan asas tersebut adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "setiap pulau berdiri sendiri dan mengatur urusan dalam negerinya secara otonom",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "keutuhan wilayah, bangsa, dan negara menjadi dasar dalam menata kehidupan berbangsa",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "potensi sumber daya laut hanya dimanfaatkan oleh daerah pesisir",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "pertahanan diserahkan sepenuhnya kepada organisasi kewilayahan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "hubungan luar negeri dikelola sendiri oleh setiap provinsi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Wawasan Nusantara menempatkan seluruh kepulauan sebagai satu kesatuan politik, ekonomi, sosial budaya, dan pertahanan keamanan. Keutuhan wilayah, bangsa, dan negara menjadi landasan dalam menata kehidupan berbangsa dan bernegara."
+ },
+ {
+  "id": "TO3-TWK04",
+  "subtes": "TWK",
+  "topik": "nasionalisme",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Di tengah merebaknya berita bohong yang memecah belah, contoh bela negara non-militer yang paling nyata bagi warga negara adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "ikut menyebarkan berita agar cepat viral di masyarakat",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "memverifikasi informasi sebelum menyebarkannya dan melawan hoaks",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "diam saja agar tidak terlibat perselisihan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menyalahkan pihak lain yang menyebarkan informasi",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menutup akses internet di lingkungan sekitar",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Bela negara tidak selalu berbentuk militer. Melawan hoaks dan menyebarkan informasi yang terverifikasi adalah kontribusi nyata menjaga persatuan dan keutuhan bangsa di era digital."
+ },
+ {
+  "id": "TO3-TWK05",
+  "subtes": "TWK",
+  "topik": "nasionalisme",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Faktor yang paling menentukan kokohnya persatuan bangsa Indonesia yang majemuk adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "keseragaman suku, agama, dan budaya seluruh penduduk",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "kekuatan militer yang besar di setiap daerah",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "kesadaran bersama terhadap nilai-nilai kebangsaan dan Pancasila",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "pengelolaan sumber daya alam oleh pemerintah daerah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "bantuan internasional untuk pembangunan daerah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Persatuan bangsa yang majemuk ditopang oleh kesadaran bersama menjunjung nilai-nilai kebangsaan dan Pancasila, bukan oleh keseragaman. Kesadaran inilah yang menjembatani perbedaan dalam bingkai Bhinneka Tunggal Ika."
+ },
+ {
+  "id": "TO3-TWK06",
+  "subtes": "TWK",
+  "topik": "nasionalisme",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Menghargai jasa para pahlawan pada masa kini paling tepat diwujudkan dengan…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "mengadakan upacara untuk mengenang perjuangan masa lalu",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "menjadikan perjuangan mereka sebagai inspirasi untuk berkarya bagi bangsa",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "menggantung foto pahlawan di setiap sudut kota",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "memutihkan nama mereka dari sejarah karena masa lalu",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "mewajibkan seluruh warga menghafal nama pahlawan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menghargai jasa pahlawan bukan sekadar seremoni, melainkan meneladani dan menjadikan perjuangan mereka sebagai inspirasi untuk terus berkarya dan mengisi kemerdekaan bagi bangsa."
+ },
+ {
+  "id": "TO3-TWK07",
+  "subtes": "TWK",
+  "topik": "integritas",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Anda menemukan dompet berisi uang dan identitas pemilik di halaman kantor. Tindakan yang paling mencerminkan integritas adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "menyimpannya untuk kepentingan pribadi",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menyerahkannya kepada pengelola kantor agar dikembalikan kepada pemilik",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "memberikannya kepada rekan yang membutuhkan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "membiarkannya karena bukan urusan Anda",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menelpon nomor yang ada di dompet lalu meminta imbalan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Integritas diwujudkan dengan bertindak jujur dan amanah meski tidak diawasi. Menyerahkan barang temuan kepada pengelola agar kembali ke pemilik adalah tindakan yang tepat."
+ },
+ {
+  "id": "TO3-TWK08",
+  "subtes": "TWK",
+  "topik": "integritas",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Seorang pengusaha menawarkan hadiah kepada Anda agar pengurusan perizinannya dipercepat. Sikap yang paling tepat adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "menerima hadiah karena itu bukan uang",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "menolak hadiah dan tetap melayani sesuai prosedur",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "menerima hadiah lalu memproses lebih lambat",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menolak hadiah tetapi mengabaikan pengurusannya",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menyuruhnya datang kembali bersama rekan lain",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Menolak pemberian yang berpotensi menjadi gratifikasi dan tetap melayani sesuai prosedur adalah wujud integritas dan kepatuhan pada aturan. Tindakan ini menjaga kepercayaan publik terhadap penyelenggara layanan."
+ },
+ {
+  "id": "TO3-TWK09",
+  "subtes": "TWK",
+  "topik": "integritas",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Anda mengetahui rekan kerja menerima suap dari vendor proyek. Langkah yang paling sesuai dengan integritas adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "turut menutup-nutupi agar tidak merusak suasana kerja",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "melaporkan dugaan tersebut melalui saluran resmi yang tersedia",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "meminta bagian keuntungan agar ikut terdiam",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menyebarkan kepada seluruh karyawan agar segera diketahui",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "mengabaikannya karena bukan tanggung jawab Anda",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Integritas menuntut keberanian melaporkan pelanggaran melalui saluran resmi, bukan menutup-nutupi atau menyebarkannya sembarangan. Pelaporan yang benar melindungi kepentingan publik."
+ },
+ {
+  "id": "TO3-TWK10",
+  "subtes": "TWK",
+  "topik": "integritas",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Seorang pejabat menghindari penggunaan fasilitas dinas untuk kepentingan pribadi. Perilaku ini merupakan perwujudan…",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "disiplin kerja yang berlebihan",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "integritas dalam memegang amanah dan harta negara",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "kerendahan hati di hadapan staf",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "kepatuhan pada gaya hidup sederhana",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "upaya menjaga citra di mata publik",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Tidak menggunakan fasilitas dinas untuk kepentingan pribadi adalah bentuk integritas dan kesetiaan dalam memegang amanah atas harta negara, bukan sekadar menjaga citra."
+ },
+ {
+  "id": "TO3-TWK11",
+  "subtes": "TWK",
+  "topik": "integritas",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Seorang pejabat ditawari jabatan oleh kerabatnya dengan imbalan kemudahan bisnis keluarganya. Tindakan yang paling berintegritas adalah…",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "menerima tawaran karena jabatan itu haknya",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "menolak karena terdapat konflik kepentingan yang nyata",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "menerima tawaran lalu mengundurkan diri dari bisnis",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menunda keputusan hingga kerabatnya tidak mendesak",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menawarkan jabatan lain kepada kerabatnya",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Menolak tawaran yang sarat konflik kepentingan adalah wujud integritas dan profesionalisme. Keputusan yang diwarnai kepentingan keluarga berpotensi merusak netralitas dan kepercayaan publik."
+ },
+ {
+  "id": "TO3-TWK12",
+  "subtes": "TWK",
+  "topik": "integritas",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Ketika terjadi perbedaan pendapat antara atasan dan bawahan mengenai data laporan, pegawai yang berintegritas akan…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "mengikuti pendapat atasan meski data menunjukkan sebaliknya",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menyajikan data yang benar dan menyampaikan pertimbangannya secara profesional",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "mengubah data agar sesuai kehendak atasan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "diam agar tidak menimbulkan konflik",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "melaporkan atasan ke pihak yang lebih tinggi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Integritas menuntut kejujuran terhadap data. Menyajikan data yang benar dan menyampaikan pertimbangan secara profesional lebih utama daripada sekadar menyenangkan atasan."
+ },
+ {
+  "id": "TO3-TWK13",
+  "subtes": "TWK",
+  "topik": "bela negara",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Ancaman yang tergolong non-militer terhadap keutuhan bangsa adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "agresi militer negara lain ke wilayah Indonesia",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "peredaran narkoba dan degradasi moral generasi muda",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "invasi pasukan asing ke perbatasan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "serangan bersenjata terhadap instalasi militer",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "pendaratan pasukan para di wilayah kepulauan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Ancaman non-militer bersifat tidak menggunakan kekuatan senjata, misalnya narkoba, terorisme ideologis, perang siber, dan degradasi moral. Narkoba menggerus ketahanan bangsa dari dalam."
+ },
+ {
+  "id": "TO3-TWK14",
+  "subtes": "TWK",
+  "topik": "bela negara",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Bagi seorang pelajar, bentuk bela negara yang paling mungkin dilakukan adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "ikut bertempur ke medan perang",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "belajar sungguh-sungguh dan menaati norma bangsa",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "mengorbankan nyawa di garis depan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "membentuk milisi bersenjata di sekolah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menolak mengikuti upacara kemerdekaan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Bela negara dapat diwujudkan sesuai peran masing-masing. Pelajar membela negara melalui belajar sungguh-sungguh, menaati peraturan, dan menumbuhkan rasa cinta tanah air."
+ },
+ {
+  "id": "TO3-TWK15",
+  "subtes": "TWK",
+  "topik": "bela negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Nilai rela berkorban dalam bela negara tampak pada tindakan…",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "mengorbankan kepentingan pribadi demi kepentingan bangsa dan negara",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "memperjuangkan kepentingan golongan sendiri",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "menuntut imbalan besar atas setiap pengabdian",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menghindari tugas yang dianggap berat",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "mementingkan rasa aman pribadi di atas segalanya",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Rela berkorban berarti siap mengorbankan kepentingan pribadi demi kepentingan bangsa dan negara. Ini merupakan salah satu dari lima nilai dasar bela negara."
+ },
+ {
+  "id": "TO3-TWK16",
+  "subtes": "TWK",
+  "topik": "bela negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Sistem pertahanan dan keamanan rakyat semesta (sishankamrata) menekankan bahwa…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "pertahanan hanya menjadi tanggung jawab TNI dan Polri",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "seluruh warga negara turut serta dalam upaya bela negara",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "pertahanan diserahkan kepada kekuatan asing",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "kewajiban bela negara hanya berlaku saat perang",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "setiap daerah membentuk pasukan bersenjata sendiri",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Sishankamrata menempatkan seluruh warga negara sebagai komponen pertahanan. Upaya bela negara bukan hanya tugas aparat, melainkan hak dan kewajiban tiap warga negara."
+ },
+ {
+  "id": "TO3-TWK17",
+  "subtes": "TWK",
+  "topik": "bela negara",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Ancaman ideologi yang paling membahayakan kelangsungan NKRI adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "masuknya budaya asing yang populer di kalangan muda",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "paham yang berupaya mengganti Pancasila dengan ideologi lain",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "lambatnya pembangunan di daerah terpencil",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "tingginya harga kebutuhan pokok di pasaran",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "perpindahan penduduk dari desa ke kota",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Ancaman ideologi berupa gerakan yang berupaya mengganti Pancasila sebagai dasar negara sangat membahayakan karena menyasar sendi paling fundamental kehidupan berbangsa dan bernegara."
+ },
+ {
+  "id": "TO3-TWK18",
+  "subtes": "TWK",
+  "topik": "bela negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Kemampuan awal bela negara paling erat kaitannya dengan…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "penguasaan keterampilan fisik dan mental dasar serta wawasan kebangsaan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "kemampuan mengoperasikan senjata modern",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "keahlian berdiplomasi di kancah internasional",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "kekayaan harta benda yang dimiliki seseorang",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "kedudukan sosial yang tinggi di masyarakat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kemampuan awal bela negara mencakup keterampilan fisik dan mental dasar serta memiliki wawasan kebangsaan. Ini menjadi modal dasar setiap warga untuk turut menjaga keutuhan negara."
+ },
+ {
+  "id": "TO3-TWK19",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Kedudukan Pancasila sebagai dasar negara berarti Pancasila menjadi…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "sumber dari segala sumber hukum dan pandangan hidup bangsa",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "dokumen sejarah yang tidak lagi mengikat",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "simbol negara yang hanya diletakkan di kantor pemerintahan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "aturan yang berlaku hanya bagi aparatur negara",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "salah satu ideologi yang boleh ditawar-tawar",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Sebagai dasar negara, Pancasila menjadi sumber dari segala sumber hukum serta pandangan hidup bangsa. Kedudukannya fundamental dan tidak dapat diganti dengan ideologi lain."
+ },
+ {
+  "id": "TO3-TWK20",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "UUD NRI Tahun 1945 berkedudukan sebagai…",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "hukum dasar tertulis yang menjadi landasan peraturan perundang-undangan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "kumpulan adat istiadat bangsa",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "pedoman hidup yang tidak mengikat warga negara",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "ketetapan yang dapat diubah kapan pun oleh siapa pun",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "peraturan pelaksana yang dibuat pemerintah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "UUD NRI Tahun 1945 adalah hukum dasar tertulis yang menjadi landasan tertinggi peraturan perundang-undangan di Indonesia. Semua peraturan di bawahnya tidak boleh bertentangan dengan UUD."
+ },
+ {
+  "id": "TO3-TWK21",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Konsep Negara Kesatuan Republik Indonesia menegaskan bahwa…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "pemerintah pusat adalah pemegang kekuasaan tertinggi, dengan daerah menjalankan otonomi",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "setiap provinsi berhak memisahkan diri dari NKRI",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "daerah-daerah memiliki konstitusi dan kepala negara sendiri",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "kekuasaan sepenuhnya berada di tangan pemerintah daerah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "hubungan pusat dan daerah bersifat konfederatif",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Dalam negara kesatuan, pemerintah pusat memegang kekuasaan tertinggi, sedangkan daerah menjalankan otonomi seluas-luasnya dalam kerangka NKRI. Tidak ada daerah yang berhak memisahkan diri."
+ },
+ {
+  "id": "TO3-TWK22",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Semboyan Bhinneka Tunggal Ika mengandung makna…",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "perbedaan tetap ada tetapi harus disatukan oleh semangat persatuan",
+    "skor": 5
+   },
+   {
+    "kunci": "A",
+    "teks": "perbedaan budaya harus dihilangkan demi keseragaman",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "hanya satu suku yang boleh menjadi pemimpin",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "setiap kelompok boleh memaksakan budayanya",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "persatuan hanya berlaku bagi yang beragama sama",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu. Keberagaman suku, agama, dan budaya tidak menjadi penghalang selama ada semangat persatuan yang menyatukannya."
+ },
+ {
+  "id": "TO3-TWK23",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Hasil amandemen UUD NRI Tahun 1945 antara lain menegaskan bahwa…",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "MPR tidak lagi memilih presiden, melainkan presiden dipilih langsung oleh rakyat",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "presiden dapat menjabat tanpa batas waktu",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "kekuasaan yudikatif sepenuhnya berada di tangan presiden",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "DPR tidak memiliki fungsi legislasi",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "gubernur diangkat langsung oleh presiden tanpa pemilihan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Salah satu hasil amandemen UUD NRI Tahun 1945 adalah presiden dan wakil presiden dipilih langsung oleh rakyat, bukan lagi oleh MPR. Hal ini memperkuat demokrasi dan kedaulatan rakyat."
+ },
+ {
+  "id": "TO3-TWK24",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Dalam hierarki peraturan perundang-undangan, kedudukan Peraturan Pemerintah berada di bawah…",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "Undang-Undang Dasar dan Undang-Undang",
+    "skor": 5
+   },
+   {
+    "kunci": "A",
+    "teks": "Peraturan Presiden dan Peraturan Daerah",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Instruksi Presiden dan Keputusan Menteri",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Peraturan Menteri dan Peraturan Kepala Daerah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Keputusan Presiden dan Peraturan Pemerintah Pengganti UU",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Hierarki peraturan perundang-undangan menempatkan UUD NRI 1945 paling tinggi, disusul Ketetapan MPR, Undang-Undang/Perppu, lalu Peraturan Pemerintah. PP berada di bawah UUD dan UU."
+ },
+ {
+  "id": "TO3-TWK25",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Prinsip demokrasi Pancasila menekankan bahwa pengambilan keputusan diwujudkan melalui…",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "kemenangan mayoritas tanpa menghargai suara minoritas",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "musyawarah untuk mufakat dengan menghargai pendapat semua pihak",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "keputusan sepihak dari pemimpin",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "paksaan kekuasaan terhadap warga",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "intimidasi agar semua sepakat dengan satu pendapat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Demokrasi Pancasila mengedepankan musyawarah untuk mufakat, menghargai keberagaman pendapat, dan menjunjung kepentingan bersama di atas kepentingan pribadi atau golongan."
+ },
+ {
+  "id": "TO3-TWK26",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Dalam hierarki peraturan perundang-undangan, kedudukan Pancasila terhadap UUD NRI Tahun 1945 adalah…",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "Pancasila menjadi sumber norma dan UUD memuat perwujudan nilai-nilainya",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "UUD lebih tinggi kedudukannya daripada Pancasila",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "keduanya berdiri sendiri tanpa ada keterkaitan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Pancasila hanya termuat dalam pembukaan, tidak mengikat pasal",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "UUD dapat mengganti Pancasila kapan pun",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Pancasila merupakan sumber dari segala sumber hukum, sedangkan UUD NRI 1945 adalah hukum dasar tertulis yang memuat dan mewujudkan nilai-nilai Pancasila dalam pasal-pasalnya. Keduanya saling berkaitan erat."
+ },
+ {
+  "id": "TO3-TWK27",
+  "subtes": "TWK",
+  "topik": "bahasa negara",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Sebagai bahasa negara, bahasa Indonesia berfungsi sebagai…",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "bahasa komunikasi resmi dalam penyelenggaraan pemerintahan dan pendidikan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "bahasa pengantar di rumah tangga seluruh warga",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "bahasa yang hanya dipakai dalam upacara adat",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "bahasa sastra yang tidak dipakai sehari-hari",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "bahasa asing yang dipakai dalam dunia usaha",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Sebagai bahasa negara, bahasa Indonesia berfungsi sebagai bahasa resmi kenegaraan, komunikasi dalam penyelenggaraan pemerintahan, pendidikan, dan pengembangan kebudayaan nasional."
+ },
+ {
+  "id": "TO3-TWK28",
+  "subtes": "TWK",
+  "topik": "bahasa negara",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Penulisan kata yang paling baku adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "aktifitas, jadual, apotik",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "aktivitas, jadwal, apotek",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "aktipitas, jaduwal, apotik",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "aktivitas, jadual, apotik",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "aktifitas, jadwal, apotek",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Bentuk baku menurut Kamus Besar Bahasa Indonesia adalah aktivitas, jadwal, dan apotek. Pilihan lain menggunakan ejaan yang tidak baku."
+ },
+ {
+  "id": "TO3-TWK29",
+  "subtes": "TWK",
+  "topik": "bahasa negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Kalimat efektif yang paling tepat adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Para pegawai-pegawai mengikuti pelatihan di aula kantor",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Pegawai mengikuti pelatihan di aula kantor",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Pegawai-pegawai mengikuti pelatihan di aula kantor",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Pegawai pada mengikuti pelatihan di aula kantor",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Pegawai mengikuti pelatihan-pelatihan di aula kantor",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Kalimat efektif menghindari pemborosan kata. Bentuk 'pegawai' sudah mengandung makna jamak sehingga tidak perlu diulang menjadi 'pegawai-pegawai'."
+ },
+ {
+  "id": "TO3-TWK30",
+  "subtes": "TWK",
+  "topik": "bahasa negara",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Di era globalisasi, sikap yang paling tepat terhadap pengembangan bahasa Indonesia adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "membiarkan bahasa Indonesia tergerus oleh bahasa asing",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "menolak keras semua serapan kata asing",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "memperkaya bahasa Indonesia dengan serapan yang teratur tanpa kehilangan jati diri",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "mengganti seluruh istilah Indonesia dengan istilah asing",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "membatasi pemakaian bahasa Indonesia hanya untuk upacara resmi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Pengembangan bahasa Indonesia di era global dilakukan dengan menyerap kosakata asing secara teratur dan terkendali, tetap memelihara kaidah dan jati diri bahasa Indonesia sebagai bahasa persatuan."
+ },
+ {
+  "id": "TO3-TIU01",
+  "subtes": "TIU",
+  "topik": "verbal - analogi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Pisau : Memotong :: Pensil : …",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "menghapus",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menulis",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "mewarnai",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "mengukur",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "mengasah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Pisau digunakan untuk memotong; pensil digunakan untuk menulis. Hubungannya berupa fungsi alat."
+ },
+ {
+  "id": "TO3-TIU02",
+  "subtes": "TIU",
+  "topik": "verbal - analogi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Dokter : Rumah sakit :: Guru : …",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "perpustakaan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "klinik",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "sekolah",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "ruang praktik",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "laboratorium",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Dokter bekerja di rumah sakit; guru bekerja di sekolah. Hubungannya berupa tempat bekerja."
+ },
+ {
+  "id": "TO3-TIU03",
+  "subtes": "TIU",
+  "topik": "verbal - analogi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Burung : Terbang :: Ikan : …",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "melompat",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "merayap",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "berenang",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "berjalan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menyelam",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Burung bergerak dengan terbang; ikan bergerak dengan berenang. Hubungannya berupa cara bergerak."
+ },
+ {
+  "id": "TO3-TIU04",
+  "subtes": "TIU",
+  "topik": "verbal - analogi",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Air : Haus :: Makanan : …",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "lelah",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "ngantuk",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "lapar",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "haus",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "sakit",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Air diminum untuk menghilangkan rasa haus; makanan dimakan untuk menghilangkan rasa lapar."
+ },
+ {
+  "id": "TO3-TIU05",
+  "subtes": "TIU",
+  "topik": "verbal - silogisme",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Semua pegawai negeri sipil adalah pegawai. Budi adalah pegawai negeri sipil. Simpulan yang sah adalah…",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "Budi adalah pegawai",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Semua pegawai adalah pegawai negeri sipil",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Budi bukan pegawai",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Sebagian pegawai negeri sipil bukan pegawai",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Budi adalah PNS yang bukan pegawai",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Karena seluruh PNS adalah pegawai dan Budi seorang PNS, maka Budi pasti pegawai."
+ },
+ {
+  "id": "TO3-TIU06",
+  "subtes": "TIU",
+  "topik": "verbal - silogisme",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Tidak ada reptil yang berdarah panas. Buaya adalah reptil. Simpulan yang sah adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Buaya berdarah panas",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Sebagian reptil berdarah panas",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Buaya tidak berdarah panas",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Semua yang berdarah panas adalah buaya",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Buaya bukan reptil",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Karena tidak ada reptil yang berdarah panas dan buaya termasuk reptil, maka buaya tidak berdarah panas."
+ },
+ {
+  "id": "TO3-TIU07",
+  "subtes": "TIU",
+  "topik": "verbal - silogisme",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Semua sarjana lulus ujian. Sebagian yang lulus ujian adalah pekerja. Simpulan yang sah adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Semua pekerja adalah sarjana",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Sebagian pekerja adalah sarjana",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Tidak ada sarjana yang pekerja",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Semua sarjana adalah pekerja",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Sebagian yang lulus ujian bukan pekerja",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Semua sarjana lulus ujian, dan sebagian yang lulus ujian adalah pekerja. Maka sebagian pekerja (yang lulus ujian) adalah sarjana."
+ },
+ {
+  "id": "TO3-TIU08",
+  "subtes": "TIU",
+  "topik": "verbal - analitis",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Lima orang A, B, C, D, E duduk berjajar. B tepat di sebelah kanan A, C paling kiri, dan D tepat di sebelah kiri E. Jika A berada di posisi kedua dari kiri, maka urutan dari kiri ke kanan adalah…",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "C, A, B, D, E",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "C, A, D, B, E",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "C, B, A, E, D",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "A, C, B, D, E",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "C, D, E, A, B",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "C paling kiri dan A di posisi kedua, sehingga A di kanan C. B tepat di kanan A. Sisa D dan E dengan D tepat di kiri E: urutan C-A-B-D-E."
+ },
+ {
+  "id": "TO3-TIU09",
+  "subtes": "TIU",
+  "topik": "verbal - analitis",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Andi lebih tua daripada Budi, tetapi lebih muda daripada Candra. Dedi lebih tua daripada Andi. Siapa yang paling tua?",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "Andi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Budi",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Candra",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Dedi",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Tidak dapat ditentukan",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Dedi lebih tua daripada Andi dan Candra lebih tua daripada Andi, tetapi tidak ada pembanding antara usia Dedi dan Candra. Karena itu orang paling tua tidak dapat ditentukan pasti."
+ },
+ {
+  "id": "TO3-TIU10",
+  "subtes": "TIU",
+  "topik": "verbal - analitis",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Tiga tim X, Y, Z mengikuti tiga lomba. Tim X menang dalam lomba 1 dan kalah dalam lomba 2. Tim Y menang dalam lomba 3. Tim Z tidak pernah menang. Pernyataan yang pasti benar adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Tim X juara umum",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Tim Y menang dalam lomba 1",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Pemenang lomba 2 adalah tim Y atau Z",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Tim Z menang dalam lomba 2",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Tim X menang dalam lomba 3",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Tim X kalah di lomba 2 dan tim Z tidak pernah menang, sehingga pemenang lomba 2 pasti tim Y. Maka pernyataan pemenang lomba 2 adalah Y atau Z tetap benar (karena Y memenangkannya)."
+ },
+ {
+  "id": "TO3-TIU11",
+  "subtes": "TIU",
+  "topik": "numerik - berhitung",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "15% dari 240 adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "30",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "34",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "36",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "40",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "42",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "15% × 240 = 0,15 × 240 = 36."
+ },
+ {
+  "id": "TO3-TIU12",
+  "subtes": "TIU",
+  "topik": "numerik - berhitung",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Hasil dari 3/4 ÷ 1/2 adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "3/8",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "3/2",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "1/2",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "2/3",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "4/3",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "3/4 ÷ 1/2 = 3/4 × 2/1 = 6/4 = 3/2."
+ },
+ {
+  "id": "TO3-TIU13",
+  "subtes": "TIU",
+  "topik": "numerik - berhitung",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Nilai dari 7² + 24² adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "500",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "576",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "625",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "649",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "676",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "7² = 49 dan 24² = 576, sehingga 49 + 576 = 625 (= 25²)."
+ },
+ {
+  "id": "TO3-TIU14",
+  "subtes": "TIU",
+  "topik": "numerik - berhitung",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Hasil dari −8 + 5 × (−3) adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "9",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "−9",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "−23",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "23",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "7",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Perkalian dikerjakan lebih dahulu: 5 × (−3) = −15, lalu −8 + (−15) = −23."
+ },
+ {
+  "id": "TO3-TIU15",
+  "subtes": "TIU",
+  "topik": "numerik - deret angka",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Lanjutkan deret: 2, 6, 18, 54, …",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "108",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "144",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "162",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "216",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "180",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Setiap suku dikali 3: 54 × 3 = 162."
+ },
+ {
+  "id": "TO3-TIU16",
+  "subtes": "TIU",
+  "topik": "numerik - deret angka",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Lanjutkan deret: 1, 4, 9, 16, …",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "20",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "24",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "25",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "27",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "30",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Deret ini adalah kuadrat: 1², 2², 3², 4², maka suku berikutnya 5² = 25."
+ },
+ {
+  "id": "TO3-TIU17",
+  "subtes": "TIU",
+  "topik": "numerik - deret angka",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Lanjutkan deret: 3, 5, 9, 17, …",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "25",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "27",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "31",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "33",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "35",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Pola selisih bertambah dua kali lipat: +2, +4, +8, maka berikutnya +16 sehingga 17 + 16 = 33."
+ },
+ {
+  "id": "TO3-TIU18",
+  "subtes": "TIU",
+  "topik": "numerik - deret angka",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Lanjutkan deret: 100, 81, 64, 49, …",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "32",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "36",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "40",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "42",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "44",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Deret adalah kuadrat menurun: 10², 9², 8², 7², maka berikutnya 6² = 36."
+ },
+ {
+  "id": "TO3-TIU19",
+  "subtes": "TIU",
+  "topik": "numerik - perbandingan kuantitatif",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "x = 2³ dan y = 3². Simpulan yang tepat adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "x > y",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "x < y",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "x = y",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "hubungan tidak dapat ditentukan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "x + y = 15",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "x = 8 dan y = 9, sehingga x < y."
+ },
+ {
+  "id": "TO3-TIU20",
+  "subtes": "TIU",
+  "topik": "numerik - perbandingan kuantitatif",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "A = 25% dari 80 dan B = 1/4 dari 60. Simpulan yang tepat adalah…",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "A > B",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "A < B",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "A = B",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "A = 2B",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "hubungan tidak dapat ditentukan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "A = 25% × 80 = 20 dan B = 1/4 × 60 = 15, sehingga A > B."
+ },
+ {
+  "id": "TO3-TIU21",
+  "subtes": "TIU",
+  "topik": "numerik - perbandingan kuantitatif",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "p = √144 dan q = 3 × 4. Simpulan yang tepat adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "p > q",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "p < q",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "p = q",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "p = 2q",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "hubungan tidak dapat ditentukan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "p = 12 dan q = 12, sehingga p = q."
+ },
+ {
+  "id": "TO3-TIU22",
+  "subtes": "TIU",
+  "topik": "numerik - soal cerita",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Sebuah toko memberi diskon 20% untuk barang seharga Rp250.000,00. Harga setelah diskon adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rp190.000,00",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Rp200.000,00",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Rp210.000,00",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Rp220.000,00",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Rp230.000,00",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Diskon = 20% × 250.000 = 50.000, sehingga harga akhir = 250.000 − 50.000 = 200.000."
+ },
+ {
+  "id": "TO3-TIU23",
+  "subtes": "TIU",
+  "topik": "numerik - soal cerita",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Pekerja A dapat menyelesaikan pekerjaan dalam 15 hari, sedangkan pekerja A dan B bersama-sama hanya membutuhkan 6 hari. Berapa hari yang dibutuhkan pekerja B untuk menyelesaikan pekerjaan yang sama seorang diri?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "8 hari",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "9 hari",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "10 hari",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "11 hari",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "12 hari",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Kecepatan A = 1/15, gabungan = 1/6. Kecepatan B = 1/6 − 1/15 = (5 − 2)/30 = 3/30 = 1/10, sehingga B menuntaskan dalam 10 hari."
+ },
+ {
+  "id": "TO3-TIU24",
+  "subtes": "TIU",
+  "topik": "numerik - soal cerita",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Rata-rata empat bilangan adalah 18. Setelah satu bilangan baru ditambahkan, rata-ratanya menjadi 20. Bilangan baru tersebut adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "24",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "26",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "28",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "30",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "32",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Jumlah empat bilangan = 4 × 18 = 72. Setelah ditambah satu bilangan, jumlah lima bilangan = 5 × 20 = 100. Bilangan baru = 100 − 72 = 28."
+ },
+ {
+  "id": "TO3-TIU25",
+  "subtes": "TIU",
+  "topik": "figural - analogi gambar",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Pada baris pertama, sebuah 'persegi kecil' berubah menjadi 'persegi besar' dengan aturan: ukuran diperbesar. Manakah yang mengikuti aturan yang sama?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Lingkaran kecil menjadi lingkaran besar",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Lingkaran besar menjadi lingkaran kecil",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Persegi besar menjadi segitiga kecil",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Segitiga besar menjadi segitiga kecil",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Lingkaran kecil menjadi persegi besar",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Aturan hanya memperbesar ukuran tanpa mengubah jenis bentuk. Pilihan A sesuai karena lingkaran kecil menjadi lingkaran besar."
+ },
+ {
+  "id": "TO3-TIU26",
+  "subtes": "TIU",
+  "topik": "figural - analogi gambar",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Sebuah 'anak panah menghadap ke atas' berputar 90° searah jarum jam menjadi 'menghadap ke kanan'. Jika 'anak panah menghadap ke kiri' diberi perlakuan yang sama, hasilnya menghadap ke…",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "atas",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "bawah",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "kanan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "kiri",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "atas lalu ke kanan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Aturan adalah putaran 90° searah jarum jam (kanan → bawah → kiri → atas). Panah menghadap kiri diputar 90° searah jarum jam menjadi menghadap ke atas."
+ },
+ {
+  "id": "TO3-TIU27",
+  "subtes": "TIU",
+  "topik": "figural - analogi gambar",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Sebuah 'segitiga' (3 sisi) berubah menjadi 'persegi' (4 sisi) dengan aturan: jumlah sisi bertambah satu. Bentuk yang mengikuti aturan yang sama dari 'segi lima' adalah…",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "segi empat",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "segi enam",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "segi tiga",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "lingkaran",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "belah ketupat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Aturan menambah satu sisi. Segi lima (5 sisi) menjadi segi enam (6 sisi)."
+ },
+ {
+  "id": "TO3-TIU28",
+  "subtes": "TIU",
+  "topik": "figural - analogi gambar",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Sebuah 'lingkaran terbagi dua' berubah menjadi 'lingkaran terbagi empat' dengan aturan: jumlah bagian berlipat dua. Bentuk yang mengikuti aturan yang sama dari 'lingkaran terbagi tiga' adalah…",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "terbagi tiga",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "terbagi lima",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "terbagi enam",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "terbagi dua",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "terbagi delapan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Aturan melipatduakan jumlah bagian. Tiga bagian menjadi enam bagian (belum delapan karena aturan hanya sekali lipat dua)."
+ },
+ {
+  "id": "TO3-TIU29",
+  "subtes": "TIU",
+  "topik": "figural - ketidaksamaan",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Empat dari lima bangun berikut merupakan segi banyak (poligon). Manakah yang bukan poligon?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Persegi",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Segitiga",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Segi lima",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Trapesium",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Lingkaran",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Persegi, segitiga, segi lima, dan trapesium adalah poligon (segi banyak). Lingkaran bukan poligon karena dibentuk garis lengkung tanpa sisi lurus."
+ },
+ {
+  "id": "TO3-TIU30",
+  "subtes": "TIU",
+  "topik": "figural - ketidaksamaan",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Empat dari lima bangun berikut tersusun dari garis lurus. Manakah yang tidak memiliki sifat tersebut?",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "Persegi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Segitiga",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Belah ketupat",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Trapesium",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Lingkaran",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Lingkaran tersusun dari garis lengkung, sedangkan bangun lainnya terbentuk dari garis lurus."
+ },
+ {
+  "id": "TO3-TIU31",
+  "subtes": "TIU",
+  "topik": "figural - ketidaksamaan",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Empat dari lima bangun berikut memiliki sumbu simetri lebih dari satu. Manakah yang tidak memiliki sifat tersebut?",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "Lingkaran",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Persegi",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Persegi panjang",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Segitiga sama sisi",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Trapesium sembarang",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Lingkaran, persegi, persegi panjang, dan segitiga sama sisi memiliki lebih dari satu sumbu simetri, sedangkan trapesium sembarang biasanya tidak memiliki sumbu simetri."
+ },
+ {
+  "id": "TO3-TIU32",
+  "subtes": "TIU",
+  "topik": "figural - ketidaksamaan",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Empat dari lima bangun berikut memiliki sudut siku-siku. Manakah yang tidak memiliki sifat tersebut?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Persegi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Persegi panjang",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Segitiga siku-siku",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Trapesium siku-siku",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Segitiga sama kaki",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Persegi, persegi panjang, segitiga siku-siku, dan trapesium siku-siku memiliki sudut siku-siku, sedangkan segitiga sama kaki belum tentu memilikinya."
+ },
+ {
+  "id": "TO3-TIU33",
+  "subtes": "TIU",
+  "topik": "figural - serial",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Perhatikan pola bentuk: segitiga, persegi, segi lima, segitiga, persegi, segi lima, segitiga, … Bentuk yang mengisi titik-titik adalah…",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "persegi",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "segi lima",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "segitiga",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "lingkaran",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "persegi panjang",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Pola berulang segitiga–persegi–segi lima. Setelah segitiga (suku ke-7), berikutnya persegi."
+ },
+ {
+  "id": "TO3-TIU34",
+  "subtes": "TIU",
+  "topik": "figural - serial",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Perhatikan pola: lingkaran kecil, lingkaran sedang, lingkaran besar, lingkaran kecil, lingkaran sedang, … Bentuk yang mengisi titik-titik adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "lingkaran kecil",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "lingkaran sedang",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "lingkaran besar",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "lingkaran terkecil",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "lingkaran sangat besar",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Pola ukuran naik: kecil–sedang–besar lalu berulang. Setelah sedang, berikutnya besar."
+ },
+ {
+  "id": "TO3-TIU35",
+  "subtes": "TIU",
+  "topik": "figural - serial",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Perhatikan pola: segitiga menghadap atas, persegi, segitiga menghadap bawah, persegi, segitiga menghadap atas, … Bentuk yang mengisi titik-titik adalah…",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "persegi",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "segitiga menghadap atas",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "segitiga menghadap bawah",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "segitiga menghadap kiri",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "lingkaran",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Pola bergantian: segitiga (arah berganti atas-bawah-atas-bawah) diselingi persegi. Suku ke-6 adalah persegi."
  }
 ]
