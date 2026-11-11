@@ -14,10 +14,12 @@ export type JingleName = "victory" | "defeat" | "levelup";
 interface Prefs {
   muted: boolean;
   volume: number; // 0..1
+  music: boolean; // BGM on/off
+  sfx: boolean; // efek suara on/off
 }
 
 const PREFS_KEY = "vidya_sound_prefs_v1";
-const DEFAULT_PREFS: Prefs = { muted: false, volume: 0.5 };
+const DEFAULT_PREFS: Prefs = { muted: false, volume: 0.5, music: true, sfx: true };
 
 interface NoteDef {
   f: number;
@@ -181,6 +183,7 @@ class SoundEngine {
     this.killLoop();
 
     const bus = this.musicBus = ctx.createGain();
+    bus.gain.value = this.musicOn() ? 1 : 0;
     bus.connect(this.master!);
 
     const score = buildTrack(this.desired);
@@ -224,8 +227,10 @@ class SoundEngine {
   sfx(name: SfxName): void {
     const ctx = this.ensureCtx();
     if (!ctx || ctx.state !== "running") return;
+    if (!this.sfxOn()) return;
     if (!this.sfxBus) {
       this.sfxBus = ctx.createGain();
+      this.sfxBus.gain.value = 1;
       this.sfxBus.connect(this.master!);
     }
     const d = SFX[name];
@@ -235,8 +240,10 @@ class SoundEngine {
   jingle(name: JingleName): void {
     const ctx = this.ensureCtx();
     if (!ctx || ctx.state !== "running") return;
+    if (!this.sfxOn()) return;
     if (!this.sfxBus) {
       this.sfxBus = ctx.createGain();
+      this.sfxBus.gain.value = 1;
       this.sfxBus.connect(this.master!);
     }
     for (const n of JINGLE[name]) {
@@ -256,12 +263,47 @@ class SoundEngine {
     this.applyMaster();
   }
 
+  /** BGM on/off (preferensi terpisah — sumber kebenaran sama dgn mute/volume). */
+  setMusic(on: boolean): void {
+    this.prefs.music = Boolean(on);
+    this.persist();
+    this.applyMusicBus();
+  }
+
+  /** Efek suara on/off. */
+  setSfx(on: boolean): void {
+    this.prefs.sfx = Boolean(on);
+    this.persist();
+  }
+
   isMuted(): boolean {
     return this.prefs.muted;
   }
 
   getVolume(): number {
     return this.prefs.volume;
+  }
+
+  musicEnabled(): boolean {
+    return this.prefs.music;
+  }
+
+  sfxEnabled(): boolean {
+    return this.prefs.sfx;
+  }
+
+  /** Musik efektif = tidak bisu global DAN BGM aktif. */
+  private musicOn(): boolean {
+    return !this.prefs.muted && this.prefs.music;
+  }
+
+  private sfxOn(): boolean {
+    return !this.prefs.muted && this.prefs.sfx;
+  }
+
+  private applyMusicBus(): void {
+    if (!this.musicBus) return;
+    this.musicBus.gain.value = this.musicOn() ? 1 : 0;
   }
 
   private persist(): void {

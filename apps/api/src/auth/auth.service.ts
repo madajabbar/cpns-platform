@@ -25,6 +25,11 @@ export interface AuthResult {
   user: PublicUser;
 }
 
+/** Tampilan profil akun — PublicUser + metode masuk (Google/email). */
+export interface ProfileView extends PublicUser {
+  method: "google" | "email";
+}
+
 export function toPublic(u: UserRow): PublicUser {
   return {
     id: u.id,
@@ -33,6 +38,13 @@ export function toPublic(u: UserRow): PublicUser {
     jenjang: u.jenjang,
     prodiId: u.prodi_id,
     createdAt: u.created_at,
+  };
+}
+
+function toProfile(u: UserRow): ProfileView {
+  return {
+    ...toPublic(u),
+    method: u.google_sub ? "google" : "email",
   };
 }
 
@@ -104,5 +116,43 @@ export class AuthService {
       throw new UnauthorizedException("Akun tidak ditemukan");
     }
     return toPublic(user);
+  }
+
+  /** Profil akun (GET /me/profile) — termuat metode masuk. */
+  async profile(userId: string): Promise<ProfileView> {
+    const user = await this.db.userById(userId);
+    if (!user) {
+      throw new UnauthorizedException("Akun tidak ditemukan");
+    }
+    return toProfile(user);
+  }
+
+  /**
+   * Ganti nama tampilan (PATCH /me/profile). Rantai nama ke blob progres semua
+   * track & baris leaderboard agar papan peringkat dan header tetap konsisten.
+   */
+  async updateNama(userId: string, nama: unknown): Promise<ProfileView> {
+    if (typeof nama !== "string") {
+      throw new BadRequestException("nama wajib berupa teks");
+    }
+    const trimmed = nama.trim();
+    if (!trimmed) {
+      throw new BadRequestException("nama tidak boleh kosong");
+    }
+    if (trimmed.length > 40) {
+      throw new BadRequestException("nama maksimal 40 karakter");
+    }
+    const updated = await this.db.updateUserNama(userId, trimmed);
+    if (!updated) {
+      throw new UnauthorizedException("Akun tidak ditemukan");
+    }
+    const rows = await this.db.progressRowsByUserId(userId);
+    for (const row of rows) {
+      const data = (row.data ?? {}) as Record<string, unknown>;
+      if (data.name === trimmed) continue;
+      await this.db.upsertProgress(userId, row.track, { ...data, name: trimmed });
+    }
+    await this.db.setLeaderboardNama(userId, trimmed);
+    return toProfile(updated);
   }
 }
