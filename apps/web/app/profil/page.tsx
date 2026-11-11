@@ -11,6 +11,7 @@ import { levelFromXp } from "../../lib/math";
 import { DEFAULT_TRACK, TRACK_META } from "../../lib/tracks";
 import { loadProgress, saveProgress } from "../../lib/progress";
 import { fetchProfile, saveProfileNama, type ProfileView } from "../../lib/profile";
+import BackButton from "../../components/BackButton";
 import { sound } from "../../lib/sound";
 
 const C = {
@@ -252,12 +253,7 @@ export default function ProfilPage() {
       }}
     >
       <div style={{ maxWidth: 520, margin: "0 auto" }}>
-        {/* Kembali ke /main */}
-        <div style={{ marginBottom: 16 }}>
-          <Link href="/main" style={{ display: "inline-flex", alignItems: "center", gap: 6, color: C.sub, textDecoration: "none", fontSize: 14, fontWeight: 600 }}>
-            <span style={{ fontSize: 16 }}>←</span> Kembali ke beranda
-          </Link>
-        </div>
+        <BackButton fallback="/main" style={{ marginBottom: 16 }} />
 
         {/* Identitas */}
         <div style={cardStyle()}>
