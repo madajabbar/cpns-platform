@@ -2403,5 +2403,1670 @@
   ],
   "kunci_jawaban": "D",
   "pembahasan": "Pola bergantian: segitiga (arah berganti atas-bawah-atas-bawah) diselingi persegi. Suku ke-6 adalah persegi."
+ },
+ {
+  "id": "TO3-TKP01",
+  "subtes": "TKP",
+  "topik": "pelayanan publik",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Anda baru berpindah tugas ke unit pelayanan yang sangat ramai. Seorang warga bertanya panjang lebar tentang prosedur yang sebenarnya sudah tertulis di papan informasi. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menunjuk papan informasi tanpa menjelaskan lagi",
+    "skor": 2
+   },
+   {
+    "kunci": "B",
+    "teks": "Menjawab dengan sabar meskipun informasi sudah tertulis",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Meminta warga membaca sendiri terlebih dahulu",
+    "skor": 3
+   },
+   {
+    "kunci": "D",
+    "teks": "Menjawab singkat lalu segera melayani warga lain",
+    "skor": 4
+   },
+   {
+    "kunci": "E",
+    "teks": "Menyerahkan ke petugas lain yang dianggap lebih tahu",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Melayani dengan sabar merupakan inti pelayanan publik yang menghargai warga. Menjawab singkat lalu beralih juga baik, tetapi kesabaran penuh paling sesuai."
+ },
+ {
+  "id": "TO3-TKP02",
+  "subtes": "TKP",
+  "topik": "pelayanan publik",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Seorang warga mengeluh karena berkasnya ditolak dua kali dengan alasan berbeda dari dua petugas berbeda. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Meminta warga melengkapi sesuai penolakan terakhir",
+    "skor": 3
+   },
+   {
+    "kunci": "B",
+    "teks": "Ikut menolak karena sudah ditolak dua kali",
+    "skor": 1
+   },
+   {
+    "kunci": "C",
+    "teks": "Menjelaskan persyaratan yang benar secara jelas dan konsisten",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Menyuruh warga datang di hari lain",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengarahkan warga untuk komplain ke atasan",
+    "skor": 4
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Memberi penjelasan yang jernih dan konsisten mencegah kebingungan. Mengarahkan komplain juga masuk akal, tetapi menjelaskan persyaratan yang benar justru menyelesaikan akar masalah."
+ },
+ {
+  "id": "TO3-TKP03",
+  "subtes": "TKP",
+  "topik": "pelayanan publik",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Tiba-tiba terjadi pemadaman listrik di kantor saat antrean pelayanan sedang panjang. Sistem komputer tidak dapat diakses. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menghentikan pelayanan dan meminta warga pulang",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menginformasikan kendala dan menawarkan layanan manual yang memungkinkan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Terus berusaha menyalakan komputer di depan warga",
+    "skor": 3
+   },
+   {
+    "kunci": "D",
+    "teks": "Meminta warga kembali saat listrik normal",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Menyediakan layanan manual untuk berkas prioritas saja",
+    "skor": 4
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menginformasikan kendala sambil menawarkan opsi layanan manual menunjukkan pelayanan yang tetap berjalan. Membatasi pada berkas prioritas lebih sempit dari melayani seluruh warga yang memungkinkan."
+ },
+ {
+  "id": "TO3-TKP04",
+  "subtes": "TKP",
+  "topik": "pelayanan publik",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Seorang penyandang disabilitas menghadapi kesulitan mencapai loket karena tidak ada jalur yang ramah. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Meminta pendamping warga menolongnya",
+    "skor": 3
+   },
+   {
+    "kunci": "B",
+    "teks": "Menyebutkan loket lantai atas tanpa membantu",
+    "skor": 1
+   },
+   {
+    "kunci": "C",
+    "teks": "Membantu mengarahkan ke loket yang bisa dijangkau dan menawarkan bantuan",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengusulkan perbaikan fasilitas dan merekomendasikan kunjungan ulang",
+    "skor": 4
+   },
+   {
+    "kunci": "E",
+    "teks": "Mendahulukan pelayanannya tanpa bertanya kebutuhan",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Membantu akses dan menawarkan bantuan adalah tindakan langsung yang paling peduli. Megusulkan perbaikan fasilitas baik, tetapi tidak menyelesaikan kebutuhan saat itu."
+ },
+ {
+  "id": "TO3-TKP05",
+  "subtes": "TKP",
+  "topik": "pelayanan publik",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Anda menemukan rekannya menerima imbalan informal dari warga agar pengurusannya dipercepat. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menegur rekan secara pribadi dan melaporkan bila perlu",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Menutup mata karena bukan bagian tugas Anda",
+    "skor": 1
+   },
+   {
+    "kunci": "C",
+    "teks": "Ikut menerima bila ditawari",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Membicarakan dengan rekan lain",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Menegur rekan di depan umum",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Menegur secara pribadi lalu melaporkan menjaga integritas sekaligus kehormatan rekan. Membicarakan dengan rekan lain justru berisiko memicu gosip."
+ },
+ {
+  "id": "TO3-TKP06",
+  "subtes": "TKP",
+  "topik": "pelayanan publik",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Di akhir jam pelayanan, masih ada beberapa warga yang sudah memegang nomor antrean dan berharap dilayani. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menolak karena jam layanan sudah berakhir",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Melayani semua sampai selesai tanpa kompromi",
+    "skor": 4
+   },
+   {
+    "kunci": "C",
+    "teks": "Melayani warga yang telah mengantre selama masih memungkinkan",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Meminta mereka datang besok pagi",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Melayani hanya warga yang sudah lama menunggu",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Melayani yang telah mengantre selama masih memungkinkan menyeimbangkan kepatuhan jam kerja dan kepedulian. Melayani semua tanpa batas kurang realistis dan bisa menurunkan kualitas."
+ },
+ {
+  "id": "TO3-TKP07",
+  "subtes": "TKP",
+  "topik": "jejaring kerja",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Anda baru bergabung dengan tim baru yang sudah solid. Untuk membangun relasi, langkah pertama yang paling tepat adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menunggu anggota tim menghampiri Anda",
+    "skor": 2
+   },
+   {
+    "kunci": "B",
+    "teks": "Berkenalan aktif dan menawarkan bantuan pada tugas bersama",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Langsung mengambil alih pekerjaan anggota lain",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Bekerja menyendiri hingga paham budaya tim",
+    "skor": 3
+   },
+   {
+    "kunci": "E",
+    "teks": "Banyak bertanya tanpa menawarkan kontribusi",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Berkenalan aktif sambil menawarkan bantuan menunjukkan inisiatif dan kesediaan berkontribusi, fondasi jejaring yang sehat."
+ },
+ {
+  "id": "TO3-TKP08",
+  "subtes": "TKP",
+  "topik": "jejaring kerja",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Rekan satu tim Anda kesulitan menyelesaikan laporan karena beban kerja menumpuk. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Membiarkan karena itu tanggung jawabnya",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menawarkan bantuan setelah tugas Anda selesai",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Menyuruhnya menyelesaikan sebelum tenggat",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Melaporkan keterlambatan ke atasan",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Membantu diam-diam tanpa sepengetahuannya",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menawarkan bantuan memperkuat solidaritas dan jejaring. Membantu diam-diam kurang transparan, sedangkan melaporkan terlalu dini."
+ },
+ {
+  "id": "TO3-TKP09",
+  "subtes": "TKP",
+  "topik": "jejaring kerja",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Ada perbedaan pendapat yang tajam antara dua rekan dalam rapat tim. Sebagai anggota tim, sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Ikut memihak salah satu yang dianggap benar",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Diam agar tidak ikut campur",
+    "skor": 2
+   },
+   {
+    "kunci": "C",
+    "teks": "Memfasilitasi diskusi agar kedua pihak mengemukakan alasannya",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengusulkan keputusan sepihak",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Menyuruh keduanya berdamai tanpa dibahas",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Memfasilitasi diskusi menjaga jejaring dan menghasilkan keputusan yang matang. Memihak atau diam tidak menyelesaikan akar perbedaan."
+ },
+ {
+  "id": "TO3-TKP10",
+  "subtes": "TKP",
+  "topik": "jejaring kerja",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Anda membutuhkan data dari unit lain untuk menyelesaikan tugas yang tenggatnya mepet. Sikap yang paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menunggu unit tersebut kirim data",
+    "skor": 2
+   },
+   {
+    "kunci": "B",
+    "teks": "Menghubungi rekan di unit tersebut dan menyampaikan urgensi dengan sopan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Mengambil data tanpa izin",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Melaporkan unit tersebut ke atasan",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengabaikan data dan bekerja dengan yang ada",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menghubungi rekan dan menyampaikan urgensi secara sopan memanfaatkan jejaring dengan cara yang sehat dan transparan."
+ },
+ {
+  "id": "TO3-TKP11",
+  "subtes": "TKP",
+  "topik": "jejaring kerja",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Seorang rekan sering meminta bantuan Anda, tetapi ia jarang membantu saat Anda membutuhkan. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Berhenti membantu selamanya",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Terus membantu tanpa batas demi keharmonisan",
+    "skor": 3
+   },
+   {
+    "kunci": "C",
+    "teks": "Membantu sewajarnya dan menetapkan batasan yang jelas",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Membantu tapi mengeluh ke rekan lain",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Menolak semua permintaannya",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Membantu sewajarnya dengan batasan yang jelas menjaga jejaring tanpa menjadi alat. Mengeluh ke pihak lain justru merusak relasi."
+ },
+ {
+  "id": "TO3-TKP12",
+  "subtes": "TKP",
+  "topik": "jejaring kerja",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Atasan meminta tim membentuk kelompok kerja, tetapi salah satu anggota menolak bekerja sama dengan Anda. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Meminta atasan mengganti anggota tersebut",
+    "skor": 2
+   },
+   {
+    "kunci": "B",
+    "teks": "Menjauhi anggota tersebut selama bekerja",
+    "skor": 2
+   },
+   {
+    "kunci": "C",
+    "teks": "Mengajak anggota tersebut berdiskusi soal pembagian peran yang adil",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Bekerja sendiri mengabaikan pembagian tugas",
+    "skor": 3
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengadu ke atasan tentang sikap anggota tersebut",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Mengajak diskusi tentang peran yang adil membuka jalan kerja sama tanpa konflik. Mengadu atau meminta ganti menghindari penyelesaian langsung."
+ },
+ {
+  "id": "TO3-TKP13",
+  "subtes": "TKP",
+  "topik": "sosial budaya",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Atasan baru Anda berasal dari latar belakang budaya dan gaya komunikasi yang berbeda. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menilai gaya atasan sebagai tidak profesional",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menyesuaikan diri dan mempelajari gaya komunikasi yang disukainya",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Tetap dengan gaya lama karena sudah terbiasa",
+    "skor": 3
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengabaikan perbedaan dan bersikap kaku",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Membicarakan perbedaan tersebut dengan rekan",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menyesuaikan diri dengan menghormati perbedaan budaya mencerminkan keterbukaan sosial budaya yang sehat."
+ },
+ {
+  "id": "TO3-TKP14",
+  "subtes": "TKP",
+  "topik": "sosial budaya",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Di lingkungan kerja Anda terdapat rekan dengan keyakinan agama berbeda. Saat jam ibadahnya tiba, sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menghormati dan tidak mengganggu waktu ibadahnya",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Memintanya menunda ibadah karena sedang deadline",
+    "skor": 2
+   },
+   {
+    "kunci": "C",
+    "teks": "Mempertanyakan rutinitasnya",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Menertawakan kebiasaannya",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengabaikannya sepenuhnya",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Menghormati waktu ibadah menunjukkan toleransi dan sikap menghargai perbedaan keyakinan."
+ },
+ {
+  "id": "TO3-TKP15",
+  "subtes": "TKP",
+  "topik": "sosial budaya",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Di lingkungan tempat tinggal Anda diadakan kerja bakti, tetapi Anda sedang banyak tugas kantor. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Tidak ikut karena sibuk",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Ikut serta dan menyumbang tenaga di waktu yang memungkinkan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Ikut hanya karena takut dinilai",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Menyumbang dana tanpa ikut serta",
+    "skor": 4
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengirim perwakilan orang lain",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Ikut serta di waktu yang memungkinkan menyeimbangkan tanggung jawab kerja dan kepedulian sosial. Menyumbang dana juga baik, tetapi partisipasi langsung lebih bermakna."
+ },
+ {
+  "id": "TO3-TKP16",
+  "subtes": "TKP",
+  "topik": "sosial budaya",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Saat rapat, ada rekan yang berpendapat dengan nada keras dan terkesan memaksakan pendapat. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menangkisnya dengan nada yang lebih keras",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Diam agar tidak terjadi perdebatan",
+    "skor": 2
+   },
+   {
+    "kunci": "C",
+    "teks": "Menyampaikan pandangan Anda dengan tenang dan santun",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Menolak pendapatnya mentah-mentah",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Mendukungnya agar tidak berkonflik",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Menyampaikan pandangan dengan tenang menjaga budaya diskusi yang sehat tanpa konflik. Mendukung demi menghindari konflik mengorbankan kebenaran."
+ },
+ {
+  "id": "TO3-TKP17",
+  "subtes": "TKP",
+  "topik": "sosial budaya",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Ada rekan yang kerap menyampaikan lelucon yang menyinggung suku tertentu. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Tertawa agar tidak dianggap tidak santai",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menegur dengan santun bahwa lelucon itu tak pantas",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Menghindari rekan tersebut",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Melaporkan ke atasan tanpa menegur",
+    "skor": 3
+   },
+   {
+    "kunci": "E",
+    "teks": "Membiarkan karena sebatas lelucon",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menegur dengan santun menegakkan norma tanpa mempermalukan. Tertawa justru melegitimasi sikap yang menyinggung."
+ },
+ {
+  "id": "TO3-TKP18",
+  "subtes": "TKP",
+  "topik": "sosial budaya",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Di unit Anda terjadi bentrok kecil antara dua kelompok karena perbedaan kebiasaan kerja. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Memihak kelompok yang sesuai cara kerja Anda",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menjaga netralitas dan mendorong saling memahami perbedaan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Mengabaikan karena bukan urusan Anda",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Meminta atasan memutuskan",
+    "skor": 4
+   },
+   {
+    "kunci": "E",
+    "teks": "Mendamaikan dengan memaksakan satu kebiasaan",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menjaga netralitas dan mendorong saling memahami menyelesaikan akar bentrok budaya. Meminta atasan memutuskan juga masuk akal, tetapi mendorong pemahaman lebih membangun."
+ },
+ {
+  "id": "TO3-TKP19",
+  "subtes": "TKP",
+  "topik": "teknologi informasi dan komunikasi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Anda menerima surel dari alamat tidak dikenal berisi tautan yang mengaku sebagai pengumuman resmi. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mengklik tautan untuk melihat isinya",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menghapus dan tidak mengklik karena bukan sumber resmi",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Meneruskan ke rekan agar mereka tahu",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Membalas bertanya maksud surel",
+    "skor": 3
+   },
+   {
+    "kunci": "E",
+    "teks": "Menyimpan lalu mengklik nanti",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menghapus surel mencurigakan dari sumber tidak dikenal mencegah risiko keamanan. Meneruskan bisa menyebarkan ancaman."
+ },
+ {
+  "id": "TO3-TKP20",
+  "subtes": "TKP",
+  "topik": "teknologi informasi dan komunikasi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Anda mengalami kesulitan menggunakan aplikasi baru kantor. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menyerah dan kembali ke cara lama",
+    "skor": 2
+   },
+   {
+    "kunci": "B",
+    "teks": "Mempelajari panduan dan bertanya pada rekan yang paham",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Mintai rekan mengerjakan untuk Anda",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengeluh ke atasan",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Menebak-nebak tanpa membaca panduan",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Mempelajari panduan dan bertanya menunjukkan adaptasi teknologi yang sehat. Menyerah ke cara lama menghambat kemajuan."
+ },
+ {
+  "id": "TO3-TKP21",
+  "subtes": "TKP",
+  "topik": "teknologi informasi dan komunikasi",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Anda menemukan dokumen kantor yang berisi data pribadi warga terbuka di komputer bersama. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menutup dan melaporkan pada pengelola data",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Membiarkan karena bukan tugas Anda",
+    "skor": 1
+   },
+   {
+    "kunci": "C",
+    "teks": "Menyalin untuk keperluan pribadi",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Menutup tanpa melaporkan",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Membagikan ke rekan yang membutuhkan",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Melaporkan kebocoran data menunjukkan kesadaran keamanan informasi. Menyalin atau membagikan melanggar kerahasiaan."
+ },
+ {
+  "id": "TO3-TKP22",
+  "subtes": "TKP",
+  "topik": "teknologi informasi dan komunikasi",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Dalam rapat daring, koneksi Anda tidak stabil dan sering terputus. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Meninggalkan rapat karena kesal",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Memberi tahu moderator dan mencoba menyambung kembali",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Tetap diam dan berharap peserta lain maklum",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Beralih ke panggilan suara tanpa memberi tahu",
+    "skor": 3
+   },
+   {
+    "kunci": "E",
+    "teks": "Menyalahkan perangkat orang lain",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Memberi tahu moderator dan menyambung kembali menjaga keterlibatan dan etika komunikasi daring."
+ },
+ {
+  "id": "TO3-TKP23",
+  "subtes": "TKP",
+  "topik": "teknologi informasi dan komunikasi",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Anda harus mengirim data penting, tetapi ukuran berkas melebihi batas surel. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mengunggah ke tautan publik tanpa proteksi",
+    "skor": 2
+   },
+   {
+    "kunci": "B",
+    "teks": "Memampatkan berkas dan mengirim melalui kanal resmi yang aman",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Mengirim lewat aplikasi pesan pribadi",
+    "skor": 3
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengabaikan dan tidak mengirim",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengirim berkas terpisah tanpa pemberitahuan",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Memampatkan dan memakai kanal resmi yang aman menjaga keutuhan dan kerahasiaan data."
+ },
+ {
+  "id": "TO3-TKP24",
+  "subtes": "TKP",
+  "topik": "teknologi informasi dan komunikasi",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Anda mendapati berita yang belum tentu benar beredar di grup kerja dan memicu kegaduhan. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Membagikan ke grup lain agar semua tahu",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Memverifikasi kebenarannya sebelum mempercayai atau meneruskan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Segera menghapus anggota grup",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Ikut berkomentar menyebarkan kekhawatiran",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Diam saja agar tidak terlibat",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Verifikasi sebelum meneruskan mencegah penyebaran informasi palsu. Diam saja lebih aman tetapi kurang aktif menjaga ketertiban informasi."
+ },
+ {
+  "id": "TO3-TKP25",
+  "subtes": "TKP",
+  "topik": "profesionalisme",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Anda diminta menyelesaikan tugas di luar deskripsi pekerjaan Anda. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menolak karena bukan tugas Anda",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menerima dan mengerjakan sebaik mungkin",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Menerima tapi mengerjakan asal-asalan",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Menerima lalu menyerahkan ke rekan",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Menerima setelah membayar imbalan",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menerima dan mengerjakan dengan baik mencerminkan profesionalisme dan kesediaan berkontribusi melebihi batas peran."
+ },
+ {
+  "id": "TO3-TKP26",
+  "subtes": "TKP",
+  "topik": "profesionalisme",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Anda membuat kesalahan kecil dalam laporan yang akan diserahkan ke atasan. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menyembunyikan agar tidak diketahui",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Memperbaiki dan menginformasikan perbaikan kepada atasan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Menunggu diperiksa atasan",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Menyalahkan rekan yang membantu",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Menyerahkan tanpa memperbaiki",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Memperbaiki dan transparan menunjukkan integritas dan tanggung jawab, inti profesionalisme."
+ },
+ {
+  "id": "TO3-TKP27",
+  "subtes": "TKP",
+  "topik": "profesionalisme",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Tenggat pengumpulan tugas sangat dekat tetapi Anda juga harus menghadiri undangan keluarga. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mengabaikan tenggat dan menghadiri undangan",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Memprioritaskan tugas dan mengatur ulang jadwal keluarga",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Mengerjakan tugas sekadarnya agar bisa hadir",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Meminta perpanjangan tanpa alasan jelas",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Mendelegasikan tugas ke rekan",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Memprioritaskan tugas dan mengatur ulang jadwal menunjukkan profesionalisme. Mendelegasikan mungkin opsi, tetapi mengatur jadwal lebih bertanggung jawab."
+ },
+ {
+  "id": "TO3-TKP28",
+  "subtes": "TKP",
+  "topik": "profesionalisme",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Anda merasa metode kerja lama lebih nyaman, padahal kantor sudah menetapkan metode baru. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Tetap memakai metode lama karena nyaman",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menyesuaikan diri dan mempelajari metode baru",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Menolak metode baru di depan umum",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Memakai metode baru hanya saat diawasi",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Menyarankan rekan ikut menolak",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menyesuaikan diri dengan metode baru menunjukkan keterbukaan dan profesionalisme. Menolak atau menolak di depan umum menghambat kemajuan organisasi."
+ },
+ {
+  "id": "TO3-TKP29",
+  "subtes": "TKP",
+  "topik": "profesionalisme",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Anda menemukan bahwa rekan Anda mengerjakan pekerjaan sampingan selama jam kerja. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Ikut mengerjakan hal serupa",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menegur secara pribadi dan mengingatkan tanggung jawab",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Membiarkan karena bukan urusan Anda",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Melaporkan langsung tanpa menegur",
+    "skor": 3
+   },
+   {
+    "kunci": "E",
+    "teks": "Membicarakan dengan rekan lain",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menegur secara pribadi menjaga profesionalisme sekaligus menghormati rekan. Melaporkan langsung tanpa menegur kurang memberi kesempatan memperbaiki."
+ },
+ {
+  "id": "TO3-TKP30",
+  "subtes": "TKP",
+  "topik": "profesionalisme",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Atasan meminta Anda menyelesaikan tugas dengan cara yang menurut Anda tidak efisien. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menolak dan memaksakan cara Anda",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menjalankan perintah tanpa bertanya apa pun",
+    "skor": 3
+   },
+   {
+    "kunci": "C",
+    "teks": "Mengusulkan cara yang lebih efisien dengan sopan",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengabaikan perintah dan memakai cara sendiri",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengeluh ke rekan lain",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Mengusulkan cara yang lebih efisien dengan sopan menyeimbangkan kepatuhan dan inisiatif. Menjalankan buta tanpa masukan melewatkan peluang perbaikan."
+ },
+ {
+  "id": "TO3-TKP31",
+  "subtes": "TKP",
+  "topik": "pelayanan publik",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Seorang warga kesulitan mengisi formulir karena bukan penutur bahasa Indonesia yang baik. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menyuruhnya mengisi sendiri",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Membantu menjelaskan perlahan dan bahasa yang mudah dipahami",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Mengisi formulir sepenuhnya untuknya",
+    "skor": 3
+   },
+   {
+    "kunci": "D",
+    "teks": "Menyuruhnya membawa orang lain",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Menyerahkan brosur dan memintanya membaca",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Membantu menjelaskan perlahan dengan bahasa yang mudah adalah wujud pelayanan yang inklusif. Mengisi penuh mengurangi kemandirian warga."
+ },
+ {
+  "id": "TO3-TKP32",
+  "subtes": "TKP",
+  "topik": "pelayanan publik",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Warga yang Anda layani menolak berkas yang diajukan dan marah-marah di depan loket. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Membalas dengan nada tinggi",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menjaga ketenangan dan menjelaskan alasan penolakan dengan santun",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Menerima berkas agar warga tenang",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Memanggil keamanan untuk mengusir",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Menghindar dan pura-pura sibuk",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menjaga ketenangan dan menjelaskan dengan santun meredakan konflik tanpa mengorbankan aturan."
+ },
+ {
+  "id": "TO3-TKP33",
+  "subtes": "TKP",
+  "topik": "pelayanan publik",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Anda menemukan inefisiensi pada alur pelayanan yang membuat warga menunggu terlalu lama. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mengabaikan karena bukan kewenangan Anda",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Mengusulkan perbaikan alur kepada pimpinan dengan data pendukung",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Mengubah alur sendiri tanpa izin",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Menyalahkan unit lain",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengeluh ke sesama petugas",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Mengusulkan perbaikan dengan data pendukung menunjukkan inisiatif yang tepat sasaran tanpa merusak wewenang."
+ },
+ {
+  "id": "TO3-TKP34",
+  "subtes": "TKP",
+  "topik": "jejaring kerja",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Ada rekan baru yang terlihat canggung pada hari pertamanya. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mendiamkannya agar nyaman",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menyapa dan memperkenalkannya pada tim",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Menunggu ia memulai komunikasi",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Memberi tugas berat sebagai ujian",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Membiarkan ia belajar sendiri",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menyapa dan memperkenalkan membangun jejaring dan menciptakan lingkungan yang ramah."
+ },
+ {
+  "id": "TO3-TKP35",
+  "subtes": "TKP",
+  "topik": "jejaring kerja",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Tim Anda mendapat proyek yang menuntut kerja sama lintas fungsi, tetapi komunikasi antarbagian berjalan lambat. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Bekerja sendiri menyelesaikan bagian Anda",
+    "skor": 2
+   },
+   {
+    "kunci": "B",
+    "teks": "Membangun komunikasi aktif dan mendorong koordinasi terjadwal",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Menunggu inisiatif dari bagian lain",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Melaporkan ke atasan setiap hambatan kecil",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengabaikan keterlambatan komunikasi",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Mendorong koordinasi aktif memperlancar kerja sama lintas fungsi, esensi jejaring kerja."
+ },
+ {
+  "id": "TO3-TKP36",
+  "subtes": "TKP",
+  "topik": "jejaring kerja",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Anda mengetahui rekan Anda melakukan pelanggaran kecil. Ia pernah membantu Anda sebelumnya. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menutupi karena balas budi",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menegur secara pribadi dan mendorongnya memperbaiki",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Melaporkan langsung tanpa menegur",
+    "skor": 3
+   },
+   {
+    "kunci": "D",
+    "teks": "Membiarkan karena kecil",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Ikut serta dalam pelanggaran",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menegur secara pribadi menjaga integritas tanpa mengkhianati relasi. Melaporkan langsung tanpa kesempatan memperbaiki terlalu kaku."
+ },
+ {
+  "id": "TO3-TKP37",
+  "subtes": "TKP",
+  "topik": "sosial budaya",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Anda ditugaskan ke daerah dengan adat setempat yang berbeda dari kebiasaan Anda. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mengabaikan adat karena tugas lebih penting",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Mempelajari dan menghormati adat setempat",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Memaksakan kebiasaan Anda",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Menertawakan perbedaan kebiasaan",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Menghindari interaksi dengan warga sekitar",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Mempelajari dan menghormati adat setempat menunjukkan keterbukaan sosial budaya yang diperlukan dalam penugasan lintas daerah."
+ },
+ {
+  "id": "TO3-TKP38",
+  "subtes": "TKP",
+  "topik": "sosial budaya",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Di grup masyarakat terdapat perbedaan perlakuan terhadap anggota berdasarkan status sosial. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mengikuti perlakuan tersebut agar diterima",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Memperlakukan semua orang setara tanpa memandang status",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Turut membeda-bedakan",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Diam saja",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Memihak kelompok berstatus tinggi",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Memperlakukan semua setara menegakkan keadilan sosial dan menghapus diskriminasi."
+ },
+ {
+  "id": "TO3-TKP39",
+  "subtes": "TKP",
+  "topik": "sosial budaya",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Warga sekitar melarang Anda mengikuti kegiatan tertentu karena berasal dari luar daerah. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Membatalkan keikutsertaan karena tersinggung",
+    "skor": 2
+   },
+   {
+    "kunci": "B",
+    "teks": "Menghormati aturan setempat sambil menyampaikan niat baik Anda",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Tetap ikut memaksa",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengadu ke pejabat daerah",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Menjauhi warga sekitar",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menghormati aturan setempat sambil menyampaikan niat baik menjaga keharmonisan tanpa menyerah sepenuhnya."
+ },
+ {
+  "id": "TO3-TKP40",
+  "subtes": "TKP",
+  "topik": "teknologi informasi dan komunikasi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Anda diundang bergabung dalam grup media sosial yang kerap membagikan konten yang belum jelas kebenarannya. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Membagikan konten tersebut agar ramai",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Tidak meneruskan dan memverifikasi sebelum mempercayai",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Keluar dari grup tanpa alasan",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Membagikan ke grup lain",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Memercayai semua konten di grup",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Tidak meneruskan dan memverifikasi mencerminkan literasi digital yang bertanggung jawab."
+ },
+ {
+  "id": "TO3-TKP41",
+  "subtes": "TKP",
+  "topik": "teknologi informasi dan komunikasi",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Anda harus menyimpan dokumen penting, tetapi komputer kantor rawan diakses pihak lain. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menyimpan di folder publik agar mudah diakses",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menyimpan dengan proteksi kata sandi di lokasi aman",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Menyimpan di desktop tanpa proteksi",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Menulis di kertas dan meninggalkannya",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengirim lewat surel tanpa proteksi",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menyimpan dengan proteksi di lokasi aman melindungi kerahasiaan dokumen dari akses tak sah."
+ },
+ {
+  "id": "TO3-TKP42",
+  "subtes": "TKP",
+  "topik": "teknologi informasi dan komunikasi",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Atasan membagikan dokumen internal ke grup yang mencakup pihak luar. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Ikut membagikan ke pihak lain",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menegur atasan secara pribadi tentang risiko keamanan informasi",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Diam saja karena itu keputusan atasan",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengunduh dan menyimpan untuk diri sendiri",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Memperingatkan seluruh anggota grup di depan umum",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menegur secara pribadi menjaga keamanan informasi tanpa mempermalukan atasan. Memperingatkan di depan umum kurang santun."
+ },
+ {
+  "id": "TO3-TKP43",
+  "subtes": "TKP",
+  "topik": "profesionalisme",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Rekan Anda mengambil pujian atas pekerjaan yang sebenarnya Anda kerjakan. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menghadapinya di depan umum",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Membicarakannya empat mata secara santun",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Diam dan mendendam",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengadu ke atasan tanpa berbicara dengan rekan",
+    "skor": 3
+   },
+   {
+    "kunci": "E",
+    "teks": "Membalas mengambil pujiannya",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Membicarakannya empat mata menyelesaikan kesalahpahaman dengan profesional tanpa konflik publik."
+ },
+ {
+  "id": "TO3-TKP44",
+  "subtes": "TKP",
+  "topik": "profesionalisme",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Tugas Anda membutuhkan keahlian yang belum Anda kuasai sepenuhnya. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menolak tugas karena belum menguasai",
+    "skor": 2
+   },
+   {
+    "kunci": "B",
+    "teks": "Menerima dan belajar cepat sambil meminta bimbingan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Menerima tapi mengerjakan asal-asalan",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Menyerahkan sepenuhnya ke rekan",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Menunda mengerjakan",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menerima dan belajar cepat sambil meminta bimbingan menunjukkan pengembangan profesional yang sehat."
+ },
+ {
+  "id": "TO3-TKP45",
+  "subtes": "TKP",
+  "topik": "profesionalisme",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Atasan meminta Anda bekerja lembur, tetapi keluarga Anda membutuhkan waktu Anda malam itu. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menolak mentah-mentah",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menyepakati waktu lembur yang wajar dan menyampaikan prioritas keluarga",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Menerima tanpa kondisi lalu mengabaikan keluarga",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Menghindari atasan",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Menerima tapi tidak datang",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menyepakati waktu yang wajar sambil menyampaikan prioritas menyeimbangkan profesionalisme dan kehidupan pribadi secara sehat."
  }
 ]
