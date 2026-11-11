@@ -1,5 +1,2225 @@
 [
  {
+  "id": "DP-TIU505",
+  "subtes": "TIU",
+  "topik": "verbal - analogi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Guru : Mengajar :: Pekerja : …",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "memasak",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "membangun",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "bekerja",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "mencipta",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "melayani",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Guru pekerjaannya mengajar; pekerja pekerjaannya bekerja. Hubungannya berupa profesi terhadap kegiatan utamanya."
+ },
+ {
+  "id": "DP-TIU506",
+  "subtes": "TIU",
+  "topik": "verbal - analogi",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Kunci : Pintu :: Kombinasi : …",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "brankas",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "gembok",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "pagar",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "jendela",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "gerbang",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kunci digunakan untuk membuka pintu; kombinasi digunakan untuk membuka brankas. Hubungannya berupa alat buka."
+ },
+ {
+  "id": "DP-TIU507",
+  "subtes": "TIU",
+  "topik": "verbal - silogisme",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Semua siswa kelas X pandai matematika. Budi adalah siswa kelas X. Simpulan yang sah adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Budi pandai matematika",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Budi tidak pandai matematika",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Semua yang pandai matematika adalah siswa kelas X",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Budi bukan siswa kelas X",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Sebagian siswa kelas X tidak pandai matematika",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Karena seluruh siswa kelas X pandai matematika dan Budi siswa kelas X, maka Budi pandai matematika."
+ },
+ {
+  "id": "DP-TIU508",
+  "subtes": "TIU",
+  "topik": "verbal - silogisme",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Tidak ada kucing yang bisa terbang. Semua makhluk bersayap bisa terbang. Simpulan yang sah adalah…",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "Kucing adalah makhluk bersayap",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Kucing bukan makhluk bersayap",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Semua kucing bisa terbang",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Sebagian makhluk bersayap adalah kucing",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Semua makhluk bersayap adalah kucing",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Karena semua makhluk bersayap bisa terbang dan kucing tidak bisa terbang, maka kucing bukan makhluk bersayap."
+ },
+ {
+  "id": "DP-TIU509",
+  "subtes": "TIU",
+  "topik": "verbal - analitis",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Empat orang A, B, C, D duduk berjajar. B di ujung kiri, D di ujung kanan, A tidak di ujung, dan C tepat di sebelah kanan A. Urutan dari kiri ke kanan adalah…",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "B, A, C, D",
+    "skor": 5
+   },
+   {
+    "kunci": "A",
+    "teks": "B, C, A, D",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "A, B, C, D",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "B, A, D, C",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "B, D, A, C",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "B di ujung kiri dan D di ujung kanan. A mengisi posisi kedua, C tepat di kanan A sehingga posisi ketiga. Urutan B-A-C-D."
+ },
+ {
+  "id": "DP-TIU510",
+  "subtes": "TIU",
+  "topik": "verbal - analitis",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Aturan loket: berkebutuhan khusus didahulukan, lalu lansia, lalu ibu hamil, lalu umum. Di antara Tono (umum), Bu Sari (lansia), Pak Joko (berkebutuhan khusus), dan Mba Dewi (hamil), siapa yang dilayani paling kedua?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Tono",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Bu Sari",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Pak Joko",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Mba Dewi",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Tidak dapat ditentukan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Urutan prioritas: Pak Joko (pertama), lalu Bu Sari sebagai lansia (kedua), kemudian Mba Dewi, lalu Tono."
+ },
+ {
+  "id": "DP-TIU511",
+  "subtes": "TIU",
+  "topik": "numerik - berhitung",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "35% dari 80 adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "26",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "27",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "28",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "30",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "32",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "35% × 80 = 0,35 × 80 = 28."
+ },
+ {
+  "id": "DP-TIU512",
+  "subtes": "TIU",
+  "topik": "numerik - berhitung",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Hasil dari 2/5 × 15/8 adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "3/2",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "1/2",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "3/4",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "5/8",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "2/3",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "2/5 × 15/8 = (2×15)/(5×8) = 30/40 = 3/4."
+ },
+ {
+  "id": "DP-TIU513",
+  "subtes": "TIU",
+  "topik": "numerik - deret angka",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Lanjutkan deret: 5, 10, 20, 40, …",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "60",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "70",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "80",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "90",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "100",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Setiap suku dikali 2: 40 × 2 = 80."
+ },
+ {
+  "id": "DP-TIU514",
+  "subtes": "TIU",
+  "topik": "numerik - deret angka",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Lanjutkan deret: 2, 3, 5, 8, 13, …",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "18",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "19",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "20",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "21",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "22",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Deret Fibonacci: setiap suku merupakan jumlah dua suku sebelumnya, 8 + 13 = 21."
+ },
+ {
+  "id": "DP-TIU515",
+  "subtes": "TIU",
+  "topik": "numerik - perbandingan kuantitatif",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "x = √81 dan y = 27 ÷ 3. Simpulan yang tepat adalah…",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "x > y",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "x < y",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "x = y",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "x = 2y",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "hubungan tidak dapat ditentukan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "x = 9 dan y = 9, sehingga x = y."
+ },
+ {
+  "id": "DP-TIU516",
+  "subtes": "TIU",
+  "topik": "numerik - perbandingan kuantitatif",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "A = 20% dari 150 dan B = 1/3 dari 60. Simpulan yang tepat adalah…",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "A > B",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "A < B",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "A = B",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "A = 2B",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "hubungan tidak dapat ditentukan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "A = 20% × 150 = 30 dan B = 1/3 × 60 = 20, sehingga A > B."
+ },
+ {
+  "id": "DP-TIU517",
+  "subtes": "TIU",
+  "topik": "numerik - soal cerita",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Sebuah barang dihargai Rp120.000,00 dan mendapat diskon 25%. Harga setelah diskon adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rp85.000,00",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Rp88.000,00",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Rp90.000,00",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Rp92.000,00",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Rp95.000,00",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Diskon = 25% × 120.000 = 30.000, sehingga harga akhir = 120.000 − 30.000 = 90.000."
+ },
+ {
+  "id": "DP-TIU518",
+  "subtes": "TIU",
+  "topik": "numerik - soal cerita",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Sebuah mobil melaju 60 km/jam selama 2 jam, lalu 40 km/jam selama 3 jam. Kecepatan rata-ratanya adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "44 km/jam",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "46 km/jam",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "48 km/jam",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "50 km/jam",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "52 km/jam",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Jarak total = 60×2 + 40×3 = 120 + 120 = 240 km; waktu total 5 jam. Kecepatan rata-rata = 240 ÷ 5 = 48 km/jam."
+ },
+ {
+  "id": "DP-TIU519",
+  "subtes": "TIU",
+  "topik": "figural - analogi gambar",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Sebuah 'persegi diarsir tipis' berubah menjadi 'persegi diarsir tebal' dengan aturan: arsiran diperbanyak. Bentuk yang mengikuti aturan yang sama adalah…",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "Lingkaran diarsir tipis menjadi lingkaran diarsir tebal",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Lingkaran diarsir tebal menjadi lingkaran diarsir tipis",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Persegi tanpa arsiran menjadi persegi diarsir tipis",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Segitiga diarsir tebal menjadi segitiga diarsir tipis",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Lingkaran diarsir tipis menjadi persegi diarsir tebal",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Aturan hanya memperbanyak arsiran tanpa mengubah bentuk. Pilihan A sesuai karena lingkaran diarsir tipis menjadi tebal."
+ },
+ {
+  "id": "DP-TIU520",
+  "subtes": "TIU",
+  "topik": "figural - analogi gambar",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Sebuah 'anak panah menghadap ke kanan' berputar 180° menjadi 'menghadap ke kiri'. Jika 'anak panah menghadap ke atas' diberi perlakuan yang sama, hasilnya menghadap ke…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "atas",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "bawah",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "kanan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "kiri",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "atas lalu ke bawah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Aturan adalah putaran 180° (kebalikan arah). Panah menghadap atas dibalik menjadi menghadap bawah."
+ },
+ {
+  "id": "DP-TIU521",
+  "subtes": "TIU",
+  "topik": "figural - ketidaksamaan",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Empat dari lima bangun berikut merupakan bangun datar tertutup. Manakah yang tidak memiliki sifat tersebut?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Persegi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Segitiga",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Lingkaran",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Trapesium",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Garis lurus",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Persegi, segitiga, lingkaran, dan trapesium adalah bangun datar tertutup, sedangkan garis lurus terbuka."
+ },
+ {
+  "id": "DP-TIU522",
+  "subtes": "TIU",
+  "topik": "figural - ketidaksamaan",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Empat dari lima bangun berikut berbentuk sama tetapi berbeda ukuran. Manakah yang tidak memiliki sifat tersebut?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Lingkaran kecil",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Lingkaran sedang",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Lingkaran besar",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Lingkaran raksasa",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Persegi kecil",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Empat pilihan lain sama-sama lingkaran dengan variasi ukuran, sedangkan persegi kecil berbeda bentuk."
+ },
+ {
+  "id": "DP-TIU523",
+  "subtes": "TIU",
+  "topik": "figural - serial",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Perhatikan pola: anak panah menghadap atas, kanan, bawah, kanan, atas, … Arah anak panah yang mengisi titik-titik adalah…",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "kanan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "kiri",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "atas",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "bawah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "atas kembali",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Pola berulang atas–kanan–bawah–kanan–atas–kanan; setelah atas, berikutnya kanan."
+ },
+ {
+  "id": "DP-TIU524",
+  "subtes": "TIU",
+  "topik": "figural - serial",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Perhatikan pola: lingkaran kecil, sedang, besar, sedang, kecil, … Ukuran lingkaran yang mengisi titik-titik adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "kecil",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "sedang",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "besar",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "paling kecil",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "paling besar",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Pola simetris naik lalu turun: kecil–sedang–besar–sedang–kecil–sedang, sehingga berikutnya sedang."
+ },
+ {
+  "id": "DP-TKP061",
+  "subtes": "TKP",
+  "topik": "pelayanan publik",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Seorang warga datang tepat saat jam istirahat dan meminta pelayanan darurat. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menolak karena sedang istirahat",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Melayani seperlunya agar tetap bisa istirahat",
+    "skor": 3
+   },
+   {
+    "kunci": "C",
+    "teks": "Melayani kebutuhan darurat dengan baik lalu kembali istirahat",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Menyerahkan ke petugas lain",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Meminta warga datang setelah istirahat",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Melayani kebutuhan darurat mencerminkan prioritas pada keselamatan warga. Menolak atau menunda berisiko merugikan warga."
+ },
+ {
+  "id": "DP-TKP062",
+  "subtes": "TKP",
+  "topik": "pelayanan publik",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Warga sangat mengapresiasi layanan Anda dan ingin memberi hadiah sebagai tanda terima kasih. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menerima karena warga ikhlas",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menolak dengan santun karena bertugas melayani",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Menerima separuh hadiah",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Menerima lalu membagikan ke rekan",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Menerima diam-diam agar tidak menyinggung",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menolak dengan santun menjaga integritas dan mencegah konflik kepentingan. Menerima hadiah melanggar etika pelayanan publik."
+ },
+ {
+  "id": "DP-TKP063",
+  "subtes": "TKP",
+  "topik": "pelayanan publik",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Warga mengajukan permohonan yang sebenarnya tidak sesuai prosedur, tetapi ia sangat memohon. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menerima permohonan agar warga senang",
+    "skor": 2
+   },
+   {
+    "kunci": "B",
+    "teks": "Menolak tanpa penjelasan",
+    "skor": 1
+   },
+   {
+    "kunci": "C",
+    "teks": "Menjelaskan prosedur dan membantu warga memenuhinya",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Menerima dengan imbalan",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Menyerahkan ke atasan tanpa menjelaskan",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Menjelaskan prosedur dan membantu memenuhinya adalah solusi yang adil dan menghormati warga tanpa melanggar aturan."
+ },
+ {
+  "id": "DP-TKP064",
+  "subtes": "TKP",
+  "topik": "pelayanan publik",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Anda melihat antrean pelayanan tidak tertib karena kurangnya petugas pengarah. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mengabaikan karena bukan tugas Anda",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Membantu mengarahkan warga saat Anda sempat",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Membentak agar antrean tertib",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Menunggu petugas pengarah datang",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengusulkan penambahan petugas pada atasan",
+    "skor": 4
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Membantu mengarahkan langsung meredakan kekacauan. Mengusulkan penambahan petugas juga baik, tetapi menolong saat itu lebih segera."
+ },
+ {
+  "id": "DP-TKP065",
+  "subtes": "TKP",
+  "topik": "jejaring kerja",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Rekan dari unit lain meminta tolong memberi masukan atas dokumen yang sedang ia susun. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menolak karena bukan unit Anda",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Memberi masukan membangun dan mendorong kerja sama",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Memberi masukan asal-asalan",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Menunda hingga lupa",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Memberi masukan lalu menganggap itu beban",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Memberi masukan membangun memperkuat jejaring lintas unit. Menunda atau menolak melemahkan kolaborasi."
+ },
+ {
+  "id": "DP-TKP066",
+  "subtes": "TKP",
+  "topik": "jejaring kerja",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Dalam diskusi tim, Anda punya ide yang berbeda dari mayoritas. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Memaksakan ide Anda",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Mengikuti mayoritas tanpa menyampaikan pertimbangan",
+    "skor": 3
+   },
+   {
+    "kunci": "C",
+    "teks": "Menyampaikan ide dengan argumen logis dan terbuka pada masukan",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Diam agar tidak dianggap pembangkang",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Menolak keputusan mayoritas",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Menyampaikan ide dengan argumen logis memperkaya keputusan tim. Mengikuti mayoritas membabi buta menghilangkan nilai diskusi."
+ },
+ {
+  "id": "DP-TKP067",
+  "subtes": "TKP",
+  "topik": "jejaring kerja",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Anda mendapat keberhasilan berkat bantuan besar rekan tim. Saat dipuji atasan, sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menerima pujian sendiri",
+    "skor": 2
+   },
+   {
+    "kunci": "B",
+    "teks": "Mengakui kontribusi tim dan rekan di depan atasan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Mengabaikan jasa rekan",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Menyalahkan tim bila gagal",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Membagikan pujian hanya ke sebagian rekan",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Mengakui kontribusi tim memperkuat jejaring dan menunjukkan kerendahan hati. Menerima sendiri menggerus solidaritas."
+ },
+ {
+  "id": "DP-TKP068",
+  "subtes": "TKP",
+  "topik": "sosial budaya",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Di lingkungan kerja terdapat rekan dengan bahasa daerah berbeda yang sesekali berbicara dalam bahasa daerahnya. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menertawakan logatnya",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menghormati sebagai bagian dari kekayaan budaya",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Melarangnya berbicara bahasa daerah",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengabaikannya",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Meniru untuk bercanda",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menghormati bahasa daerah sebagai kekayaan budaya menunjukkan sikap toleran dan inklusif."
+ },
+ {
+  "id": "DP-TKP069",
+  "subtes": "TKP",
+  "topik": "sosial budaya",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Ada perbedaan pandangan agama dalam diskusi ringan antar rekan yang mulai memanas. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Ikut memihak salah satu",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Meluruskan agar diskusi tetap santun dan tidak menyinggung",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Menghasut rekan lain",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Menertawakan perbedaan",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Diam dan membiarkan memanas",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Meluruskan agar diskusi tetap santun menjaga kerukunan dan mencegah konflik berbasis perbedaan keyakinan."
+ },
+ {
+  "id": "DP-TKP070",
+  "subtes": "TKP",
+  "topik": "sosial budaya",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Warga sekitar menggelar kegiatan sosial dan mengundang Anda. Namun saat bersamaan ada tugas kantor. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menolak karena sibuk",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menyelesaikan tugas lalu hadir jika sempat",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Hadir lalu meninggalkan tugas",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengirim sumbangan tanpa hadir",
+    "skor": 4
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengabaikan undangan",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menyelesaikan tugas lalu hadir jika sempat menyeimbangkan tanggung jawab dan kepedulian sosial. Menyumbang juga baik, tetapi kehadiran lebih bermakna."
+ },
+ {
+  "id": "DP-TKP071",
+  "subtes": "TKP",
+  "topik": "teknologi informasi dan komunikasi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Anda menerima permintaan teman di media sosial yang mengaku butuh transfer dana mendesak. Sikap And…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Langsung mentransfer",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Memverifikasi lewat panggilan langsung sebelum bertindak",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Membagikan info itu ke orang lain",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Menolak mentah-mentah",
+    "skor": 3
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengabaikan",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Memverifikasi lewat panggilan langsung mencegah penipuan bermodus sosial engineering. Menolak mentah-mentah kurang membantu bila memang teman."
+ },
+ {
+  "id": "DP-TKP072",
+  "subtes": "TKP",
+  "topik": "teknologi informasi dan komunikasi",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Anda menemukan surel resmi yang meminta data pribadi Anda dengan alasan verifikasi akun. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mengisi data pribadi segera",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Memeriksa keaslian pengirim melalui kanal resmi",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Meneruskan surel ke rekan",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Membalas dengan data",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengabaikan semua surel",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Memeriksa keaslian melalui kanal resmi melindungi data pribadi dari penipuan phishing."
+ },
+ {
+  "id": "DP-TKP073",
+  "subtes": "TKP",
+  "topik": "teknologi informasi dan komunikasi",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Komputer kantor yang Anda pakai terkena virus setelah membuka lampiran. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menutup-nutupi agar tidak ditegur",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Melaporkan ke pengelola TI dan mengikuti prosedur pemulihan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Terus memakai komputer",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Menghapus file secara sembarangan",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Memindahkan data ke komputer lain",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Melaporkan ke pengelola TI mencegah penyebaran insiden. Menutup-nutupi memperparah dampak keamanan."
+ },
+ {
+  "id": "DP-TKP074",
+  "subtes": "TKP",
+  "topik": "profesionalisme",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Anda telah menyelesaikan tugas, tetapi atasan meminta revisi yang menurut Anda tidak penting. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menolak revisi",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Mengerjakan revisi dengan profesional",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Mengerjakan asal-asalan",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Menyalahkan atasan",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Menunda mengerjakan",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Mengerjakan revisi dengan profesional menunjukkan kematangan sikap kerja meskipun berbeda pandangan."
+ },
+ {
+  "id": "DP-TKP075",
+  "subtes": "TKP",
+  "topik": "profesionalisme",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Anda dihadapkan pada dua tenggat yang sama-sama penting dan waktunya bersamaan. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mengerjakan keduanya setengah-setengah",
+    "skor": 2
+   },
+   {
+    "kunci": "B",
+    "teks": "Memprioritaskan berdasarkan urgensi dan berkoordinasi dengan atasan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Mengabaikan salah satu",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengerjakan sendiri tanpa berkoordinasi",
+    "skor": 3
+   },
+   {
+    "kunci": "E",
+    "teks": "Menyuruh rekan mengerjakan tanpa izin",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Memprioritaskan dan berkoordinasi menyelesaikan bentrok tenggat secara bertanggung jawab. Bekerja sendiri tanpa koordinasi berisiko gagal total."
+ },
+ {
+  "id": "DP-TKP076",
+  "subtes": "TKP",
+  "topik": "profesionalisme",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Anda sering terlambat ke kantor karena jarak rumah yang jauh. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Meminta dispensasi terus-menerus",
+    "skor": 2
+   },
+   {
+    "kunci": "B",
+    "teks": "Mengatur pola berangkat lebih awal dan menjaga konsistensi disiplin",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Membiarkan keterlambatan",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Menyalahkan kemacetan",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Pindah kerja",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Mengatur waktu berangkat lebih awal menunjukkan disiplin dan profesionalisme. Menyalahkan faktor eksternal tidak menyelesaikan masalah."
+ },
+ {
+  "id": "DP-TKP077",
+  "subtes": "TKP",
+  "topik": "anti radikalisme",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Anda melihat unggahan di media sosial yang mengajak kebencian terhadap kelompok agama lain. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Membagikan untuk memberi tahu orang lain",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Melaporkan konten dan tidak meneruskan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Mendukung isi unggahan",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengomentari dengan kebencian",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengabaikan sepenuhnya",
+    "skor": 2
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Melaporkan konten kebencian menegakkan toleransi dan mencegah penyebaran radikalisme."
+ },
+ {
+  "id": "DP-TKP078",
+  "subtes": "TKP",
+  "topik": "anti radikalisme",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Ada aliran yang mengajarkan penolakan terhadap Pancasila dan NKRI di lingkungan Anda. Sikap paling tepat…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Ikut serta karena penasaran",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menolak dan melaporkan kegiatan yang melanggar dasar negara",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Diam karena takut",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Membiarkan karena bukan urusan Anda",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Mendukung sebagian ajarannya",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menolak dan melaporkan menunjukkan ketahanan terhadap paham yang bertentangan dengan Pancasila dan NKRI."
+ },
+ {
+  "id": "DP-TKP079",
+  "subtes": "TKP",
+  "topik": "anti radikalisme",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Rekan Anda kerap menyebarkan narasi yang memecah belah dan meragukan kebhinekaan. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Ikut menyebarkan",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menolak dan meluruskan dengan santun",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Menghindari rekan tersebut",
+    "skor": 2
+   },
+   {
+    "kunci": "D",
+    "teks": "Membiarkan",
+    "skor": 1
+   },
+   {
+    "kunci": "E",
+    "teks": "Melaporkan langsung tanpa menegur",
+    "skor": 3
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Meluruskan dengan santun menangkal narasi pemecah belah sekaligus menjaga relasi. Melaporkan langsung kurang memberi ruang perbaikan."
+ },
+ {
+  "id": "DP-TKP080",
+  "subtes": "TKP",
+  "topik": "anti radikalisme",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Ada kelompok yang menawarkan bantuan dana dengan syarat mendukung paham tertentu. Sikap Anda…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menerima demi kebutuhan",
+    "skor": 1
+   },
+   {
+    "kunci": "B",
+    "teks": "Menolak karena syaratnya bertentangan dengan nilai kebangsaan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Menerima sebagian",
+    "skor": 1
+   },
+   {
+    "kunci": "D",
+    "teks": "Diam dan mempertimbangkan",
+    "skor": 2
+   },
+   {
+    "kunci": "E",
+    "teks": "Menerima lalu tidak memenuhi syarat",
+    "skor": 1
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menolak tawaran bersyarat yang bertentangan dengan nilai kebangsaan menunjukkan integritas dan ketahanan terhadap radikalisme."
+ },
+ {
+  "id": "DP-TWK91",
+  "subtes": "TWK",
+  "topik": "nasionalisme",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Menghadapi maraknya konten yang meremehkan kedaulatan negara, sikap yang paling tepat adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Membagikan konten tersebut agar masyarakat ikut menilai",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Mengabaikan karena sekadar konten",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Menolak dan meluruskan narasi yang merusak kedaulatan",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Ikut mengejek demi viral",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Mendukung kelompok yang menghina",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Sikap nasionalis tercermin dari penolakan dan upaya meluruskan narasi yang merusak kedaulatan, bukan turut menyebarkan atau mengejek."
+ },
+ {
+  "id": "DP-TWK92",
+  "subtes": "TWK",
+  "topik": "nasionalisme",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Pengakuan dan penghormatan terhadap simbol negara seperti bendera dan lagu kebangsaan mencerminkan…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rasa cinta tanah air dan jiwa nasionalisme",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Ketaatan pada aturan tata upacara semata",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Ketaatan pada pimpinan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Bentuk formalitas seremonial",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Cara menarik perhatian publik",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Penghormatan terhadap simbol negara merupakan wujud nyata rasa cinta tanah air dan nasionalisme."
+ },
+ {
+  "id": "DP-TWK93",
+  "subtes": "TWK",
+  "topik": "nasionalisme",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Dalam era globalisasi, semangat nasionalisme yang paling tepat adalah…",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "Menutup diri dari pengaruh asing",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Menolak seluruh nilai global",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Bangga pada bangsa tetap terbuka pada hal positif dunia",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengagungkan budaya asing",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Menganggap semua produk asing lebih baik",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Nasionalisme yang sehat tetap bangga pada bangsa namun selektif terbuka terhadap hal positif dunia tanpa kehilangan jati diri."
+ },
+ {
+  "id": "DP-TWK94",
+  "subtes": "TWK",
+  "topik": "nasionalisme",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Berbelanja produk dalam negeri dibandingkan barang impor serupa merupakan wujud…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Kesadaran mencintai produk bangsa dan memperkuat ekonomi nasional",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Sikap anti-asing",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Keterpaksaan karena harga",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Tindakan merugikan usaha lokal",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Kebiasaan tanpa makna",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Mengutamakan produk dalam negeri merupakan perwujudan nasionalisme ekonomi yang memperkuat pertumbuhan nasional."
+ },
+ {
+  "id": "DP-TWK95",
+  "subtes": "TWK",
+  "topik": "integritas",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Keputusan atasan merugikan kepentingan pribadi Anda meskipun sudah dipertimbangkan dengan adil. Sikap paling tepat adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menolak melaksanakan keputusan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Melaksanakan tapi menyimpan kekesalan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Melaksanakan dengan ikhlas dan taat asas",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengadu ke pihak lain",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Menghindari tanggung jawab",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Integritas ditunjukkan dengan melaksanakan keputusan secara taat asas meskipun tidak menguntungkan pribadi."
+ },
+ {
+  "id": "DP-TWK96",
+  "subtes": "TWK",
+  "topik": "integritas",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Anda menjanjikan sesuatu kepada rekan. Ketika itikad baik Anda diragukan, tindakan paling tepat adalah…",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "Menepati janji agar kepercayaan tetap terjaga",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Membatalkan janji karena tersinggung",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Mengabaikan janji",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Menunda tanpa kejelasan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Menyerahkan tanggung jawab ke pihak lain",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Menepati janji merupakan cerminan integritas yang menjaga kepercayaan dan konsistensi perkataan dengan perbuatan."
+ },
+ {
+  "id": "DP-TWK97",
+  "subtes": "TWK",
+  "topik": "integritas",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Anda diberi wewenang menyetujui pengadaan barang. Kerabat Anda menawarkan barang dengan harga di atas pasar. Sikap paling tepat adalah…",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "Memilih barang kualitas sama dengan harga termurah",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Membeli dari kerabat karena hubungan keluarga",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Membeli dari kerabat dengan harga normal",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Menolak semua penawaran",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Membeli mahal untuk menjaga relasi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Integritas menuntut pengambilan keputusan berdasarkan kepentingan publik dan nilai terbaik, bukan hubungan pribadi."
+ },
+ {
+  "id": "DP-TWK98",
+  "subtes": "TWK",
+  "topik": "integritas",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Anda terlambat mengumpulkan laporan karena alasan yang kurang kuat. Sikap paling tepat adalah…",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "Mengakui keterlambatan dan memperbaiki diri",
+    "skor": 5
+   },
+   {
+    "kunci": "A",
+    "teks": "Mencari alasan pembenar",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Menyalahkan orang lain",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Menutup-nutupi keterlambatan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengabaikan tenggat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Mengakui kesalahan dan memperbaiki diri merupakan esensi integritas yang jujur dan bertanggung jawab."
+ },
+ {
+  "id": "DP-TWK99",
+  "subtes": "TWK",
+  "topik": "bela negara",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wujud bela negara paling sederhana yang dapat dilakukan setiap warga adalah…",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "Mematuhi hukum dan menjaga ketertiban",
+    "skor": 5
+   },
+   {
+    "kunci": "A",
+    "teks": "Ikut wajib militer",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Berdemonstrasi menentang pemerintah",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Menghindar dari kewajiban pajak",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Meninggalkan negara",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Mematuhi hukum dan menjaga ketertiban merupakan bela negara nonfisik yang dapat dilakukan semua warga dalam kehidupan sehari-hari."
+ },
+ {
+  "id": "DP-TWK100",
+  "subtes": "TWK",
+  "topik": "bela negara",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Di era digital, kontribusi nyata bela negara yang paling relevan adalah…",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "Menjaga keamanan informasi dan melawan hoaks",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Menyebarkan segala informasi dengan cepat",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Membuka data pribadi ke publik",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Membagikan berita tanpa verifikasi",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Menyerang pihak yang berbeda pendapat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Menjaga keamanan informasi dan melawan hoaks adalah bela negara era digital yang melindungi ketahanan nasional dari disinformasi."
+ },
+ {
+  "id": "DP-TWK101",
+  "subtes": "TWK",
+  "topik": "bela negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Rela berkorban untuk bangsa dapat diwujudkan dalam bentuk…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mengorbankan kepentingan pribadi demi kepentingan umum",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Mementingkan kelompok sendiri",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Menuntut imbalan berlebih",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Menghindari pekerjaan berat",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengutamakan keuntungan pribadi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kerelaan berkorban diwujudkan dengan mengedepankan kepentingan umum di atas kepentingan pribadi."
+ },
+ {
+  "id": "DP-TWK102",
+  "subtes": "TWK",
+  "topik": "bela negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Bela negara nonfisik yang paling sesuai bagi pelajar adalah…",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "Belajar tekun dan menguasai ilmu pengetahuan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Ikut latihan militer",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Menjadi tentara",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Menghentikan pendidikan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Bekerja di luar negeri",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Bagi pelajar, bela negara nonfisik diwujudkan dengan belajar tekun untuk membangun kapasitas sumber daya manusia bangsa."
+ },
+ {
+  "id": "DP-TWK103",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Pancasila sebagai dasar negara berfungsi sebagai…",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "Sumber dari segala sumber hukum",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Lambang kebesaran bangsa",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Dokumen sejarah",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Norma sopan santun",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Simbol kedaerahan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Sebagai dasar negara, Pancasila menjadi sumber dari segala sumber hukum di Indonesia."
+ },
+ {
+  "id": "DP-TWK104",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Perubahan Undang-Undang Dasar 1945 yang telah dilakukan dikenal dengan istilah…",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "Amandemen",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Ratifikasi",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Deklarasi",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Reformasi",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Rekonstruksi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Perubahan UUD 1945 dilakukan melalui amandemen, yang dalam sejarah Indonesia telah berlangsung sebanyak empat kali."
+ },
+ {
+  "id": "DP-TWK105",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Semboyan 'Bhinneka Tunggal Ika' mengandung makna…",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "Berbeda-beda tetapi tetap satu jua",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Satu bangsa satu bahasa",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Bersatu kita teguh",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Kesatuan tanpa keberagaman",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Hidup rukun antarumat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "'Bhinneka Tunggal Ika' berarti berbeda-beda tetapi tetap satu, menjadi semboyan pemersatu keberagaman Indonesia."
+ },
+ {
+  "id": "DP-TWK106",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Kedaulatan rakyat dalam UUD 1945 ditegaskan melalui prinsip…",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "Pemerintahan berdasar musyawarah dan permusyawaratan wakil-wakil rakyat",
+    "skor": 5
+   },
+   {
+    "kunci": "A",
+    "teks": "Pemerintahan otoriter",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Kekuasaan mutlak penguasa",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Pemerintahan militer",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Kekuasaan turun-temurun",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "UUD 1945 menegaskan kedaulatan di tangan rakyat dan dilaksanakan menurut UUD, antara lain lewat permusyawaratan perwakilan rakyat."
+ },
+ {
+  "id": "DP-TWK107",
+  "subtes": "TWK",
+  "topik": "bahasa negara",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Fungsi utama bahasa Indonesia sebagai bahasa negara adalah…",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "Bahasa resmi kenegaraan dan komunikasi antarwarga",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Bahasa daerah paling populer",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Bahasa perdagangan internasional",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Bahasa warisan kolonial",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Bahasa kaum terpelajar saja",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Bahasa Indonesia berfungsi sebagai bahasa resmi kenegaraan, pengantar pendidikan, dan alat pemersatu antardaerah."
+ },
+ {
+  "id": "DP-TWK108",
+  "subtes": "TWK",
+  "topik": "bahasa negara",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Penulisan kata yang sesuai kaidah baku (EYD) adalah…",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "akta",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "aqta",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "akte",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "accta",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "acta",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Bentuk baku menurut kaidah bahasa Indonesia adalah 'akta', bukan 'akte' atau 'aqta'."
+ },
+ {
+  "id": "DP-TWK109",
+  "subtes": "TWK",
+  "topik": "bahasa negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Kalimat efektif yang tepat adalah…",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "Para siswa mengikuti ujian dengan tertib.",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Para siswa-siswa mengikuti ujian dengan tertib.",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Siswa-siswa mengikuti ujian dengan tertib sekalian.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Para siswa mengikuti dengan tertib ujian.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Siswa mengikuti para ujian dengan tertib.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Kalimat efektif menghindari pemakaian kata yang mubazir seperti 'para' diiringi pengulangan 'siswa-siswa'."
+ },
+ {
+  "id": "DP-TWK110",
+  "subtes": "TWK",
+  "topik": "bahasa negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Peran bahasa Indonesia sebagai bahasa persatuan adalah…",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "Menjembatani komunikasi antarsuku di seluruh Indonesia",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Menggantikan seluruh bahasa daerah",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Hanya dipakai di pemerintahan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Menghapus keberagaman bahasa",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Menjadi bahasa resmi dunia",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Bahasa Indonesia menyatukan komunikasi antardaerah tanpa menghapus bahasa daerah, memperkuat ikatan kebangsaan."
+ },
+ {
   "id": "DP-TIU201",
   "subtes": "TIU",
   "topik": "figural - analogi gambar",
