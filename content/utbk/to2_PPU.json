@@ -1,0 +1,742 @@
+[
+ {
+  "id": "T2-PPU01",
+  "subtes": "PPU",
+  "topik": "kosakata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Sinonim yang paling tepat untuk kata \"pandai\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "rajin",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "cerdas",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "lembut",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "periang",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "tampan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Pandai berarti cerdas atau pintar, sehingga sinonimnya adalah cerdas."
+ },
+ {
+  "id": "T2-PPU02",
+  "subtes": "PPU",
+  "topik": "kosakata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Antonim kata \"giat\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "lamban",
+    "skor": 5
+   },
+   {
+    "kunci": "A",
+    "teks": "lihai",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "bugar",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "semangat",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "gigih",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Giat berarti rajin atau bersemangat; lawan katanya adalah lamban."
+ },
+ {
+  "id": "T2-PPU03",
+  "subtes": "PPU",
+  "topik": "kosakata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Kata \"efektif\" dalam kalimat \"strategi itu terbukti efektif\" bermakna ....",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "tepat sasaran",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "murah biaya",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "sangat cepat",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "bersifat netral",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menghemat energi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Efektif berarti memberikan hasil sesuai tujuan atau tepat sasaran."
+ },
+ {
+  "id": "T2-PPU04",
+  "subtes": "PPU",
+  "topik": "makna kata dalam konteks",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Cermati kalimat berikut. \"Kebijakan baru itu menuai protes karena dinilai tidak berpihak pada rakyat.\" Kata \"menuai\" bermakna ....",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "memanen hasil sawah",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "menerima akibat",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "menolak keras",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menyebarkan kabar",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "memulai sesuatu",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Menuai dalam konteks ini berarti menerima atau mendapatkan akibat (biasanya sesuatu yang kurang baik)."
+ },
+ {
+  "id": "T2-PPU05",
+  "subtes": "PPU",
+  "topik": "makna kata dalam konteks",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Cermati kalimat berikut. \"Ia mengemban tugas sebagai kepala desa selama dua periode.\" Kata \"mengemban\" bermakna ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "menjalankan dan memikul",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "menolak tugas",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "melepas jabatan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "memilih pengganti",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "mengundurkan diri",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Mengemban berarti memikul atau menjalankan amanah/tugas."
+ },
+ {
+  "id": "T2-PPU06",
+  "subtes": "PPU",
+  "topik": "makna kata dalam konteks",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Cermati kalimat berikut. \"Kerja sama antarkementerian perlu dikonsolidasikan agar program berjalan selaras.\" Kata \"dikonsolidasikan\" bermakna ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "dipisahkan satu sama lain",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "digabungkan menjadi satu kesatuan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "dibatalkan sepenuhnya",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "diuji ulang kualitasnya",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "disesuaikan anggarannya saja",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Mengonsolidasikan berarti menggabungkan atau memadukan unsur-unsur menjadi satu kesatuan yang utuh."
+ },
+ {
+  "id": "T2-PPU07",
+  "subtes": "PPU",
+  "topik": "kohesi/koherensi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Kalimat rumpang: \"Ani tidak masuk kantor .... mengurus kepentingan keluarga.\" Konjungsi yang tepat untuk melengkapi kalimat tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "sebab",
+    "skor": 5
+   },
+   {
+    "kunci": "A",
+    "teks": "serta",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "hingga",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "padahal",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "walau",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Konjungsi sebab menyatakan alasan; Ani tidak masuk karena mengurus kepentingan keluarga."
+ },
+ {
+  "id": "T2-PPU08",
+  "subtes": "PPU",
+  "topik": "kohesi/koherensi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kalimat rumpang: \"Harga minyak dunia merangkak naik, .... biaya transportasi ikut melonjak.\" Konjungsi yang tepat untuk melengkapi kalimat tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "tetapi",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "sehingga",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "atau",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "sedangkan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "kendati",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Naiknya harga minyak berakibat melonjaknya biaya transportasi, sehingga konjungsi akibat \"sehingga\" yang tepat."
+ },
+ {
+  "id": "T2-PPU09",
+  "subtes": "PPU",
+  "topik": "kohesi/koherensi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Cermati paragraf berikut. \"Budi jarang berolahraga. ...., berat badannya terus bertambah.\" Kata atau frasa yang tepat untuk mengisi bagian rumpang adalah ....",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "Akibatnya",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Akan tetapi",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Sementara itu",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Sebaliknya",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Misalnya",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Jarang berolahraga menjadi penyebab bertambahnya berat badan, sehingga kata \"Akibatnya\" paling tepat."
+ },
+ {
+  "id": "T2-PPU10",
+  "subtes": "PPU",
+  "topik": "kohesi/koherensi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Penggunaan kata ganti \"ia\" dalam sebuah paragraf berfungsi untuk ....",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "menciptakan kohesi dengan merujuk tokoh yang telah disebut",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "menambah jumlah kata dalam kalimat",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "membuat kalimat menjadi lebih panjang",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menggantikan topik utama paragraf",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "menyatakan hubungan sebab-akibat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Kata ganti menciptakan kohesi dengan merujuk kembali kata atau tokoh yang telah disebutkan sebelumnya."
+ },
+ {
+  "id": "T2-PPU11",
+  "subtes": "PPU",
+  "topik": "simpulan",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Cermati wacana berikut. \"Di musim hujan, banyak ruas jalan tergenang. Warga mulai mengurangi aktivitas di luar rumah dan pemerintah membangun drainase.\" Simpulan yang paling tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Hujan menyebabkan seluruh aktivitas masyarakat berhenti",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Genangan banjir mendorong berbagai pihak mengambil langkah penanganan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Pemerintah gagal mengatasi banjir",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Warga menolak pembangunan drainase",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Musim hujan hanya terjadi di sebagian daerah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Wacana menunjukkan warga dan pemerintah sama-sama bertindak, sehingga simpulannya adalah genangan mendorong langkah penanganan."
+ },
+ {
+  "id": "T2-PPU12",
+  "subtes": "PPU",
+  "topik": "simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Cermati wacana berikut. \"Sebagian besar siswa memilih jurusan teknik karena peluang kerjanya luas. Namun, peminat jurusan seni relatif sedikit meski prospeknya tak kalah bagus.\" Simpulan yang paling tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Jurusan teknik adalah satu-satunya pilihan rasional",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Peluang kerja menentukan pilihan mayoritas siswa, meski prospek seni juga baik",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Siswa tidak mempertimbangkan peluang kerja",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Jurusan seni tidak memiliki prospek kerja",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Semua siswa memilih jurusan teknik",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Wacana menyebut mayoritas memilih teknik karena peluang kerja, tetapi seni juga memiliki prospek baik."
+ },
+ {
+  "id": "T2-PPU13",
+  "subtes": "PPU",
+  "topik": "simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Cermati wacana berikut. \"Ekspor kopi tahun ini naik 15 persen seiring meningkatnya permintaan pasar global. Petani pun mulai memperluas lahan tanam.\" Simpulan yang paling tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Kenaikan ekspor mendorong petani memperluas lahan tanam",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Ekspor kopi menurun tahun ini",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Petani mengurangi jumlah produksi",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Permintaan pasar global menurun",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Lahan tanam kopi semakin menyusut",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Wacana menghubungkan kenaikan ekspor dengan perluasan lahan, sehingga simpulannya adalah kenaikan ekspor mendorong perluasan lahan."
+ },
+ {
+  "id": "T2-PPU14",
+  "subtes": "PPU",
+  "topik": "gagasan utama paragraf",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Cermati paragraf berikut. \"Literasi digital tidak cukup sekadar mampu menggunakan gawai. Masyarakat perlu menyaring informasi, memverifikasi sumber, dan menolak berita palsu. Dengan begitu, penyebaran hoaks dapat ditekan.\" Ide pokok paragraf tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "Literasi digital mencakup kemampuan menyaring dan memverifikasi informasi untuk menekan hoaks",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Gawai adalah syarat utama literasi digital",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Berita palsu tidak berdampak bagi masyarakat",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Masyarakat menolak teknologi digital",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Literasi digital hanya menjadi tugas pemerintah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Paragraf membahas isi literasi digital, yaitu menyaring dan memverifikasi informasi untuk menekan hoaks."
+ },
+ {
+  "id": "T2-PPU15",
+  "subtes": "PPU",
+  "topik": "gagasan utama paragraf",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Cermati paragraf berikut. \"Ketersediaan air bersih memengaruhi kesehatan warga. Di wilayah yang kesulitan air, angka penyakit kulit dan diare cenderung tinggi. Karena itu, akses air bersih menjadi prasyarat hidup sehat.\" Gagasan utama paragraf tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "Akses air bersih berkaitan erat dengan derajat kesehatan masyarakat",
+    "skor": 5
+   },
+   {
+    "kunci": "A",
+    "teks": "Air bersih hanya dibutuhkan di wilayah pedesaan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Penyakit kulit tidak berhubungan dengan air",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Semua kota sudah memiliki air bersih yang cukup",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Pemerintah mengabaikan masalah air bersih",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Paragraf menghubungkan air bersih dengan kesehatan, sehingga gagasan utamanya adalah keterkaitan akses air bersih dengan kesehatan."
+ },
+ {
+  "id": "T2-PPU16",
+  "subtes": "PPU",
+  "topik": "ide pokok",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Cermati paragraf berikut. \"Pembelajaran daring menuntut kedisiplinan diri karena pengawasan guru terbatas. Siswa harus mengatur waktu dan memiliki inisiatif belajar. Keberhasilan pembelajaran daring sangat bergantung pada sikap mandiri tersebut.\" Ide pokok paragraf tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "Kemandirian siswa menjadi kunci keberhasilan pembelajaran daring",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Guru tidak diperlukan dalam pembelajaran daring",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Siswa tidak perlu mengatur waktu belajar",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Pembelajaran daring hanya membahas teknologi",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Kedisiplinan tidak penting dalam belajar",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Paragraf menekankan bahwa keberhasilan pembelajaran daring bergantung pada kemandirian siswa."
+ },
+ {
+  "id": "T2-PPU17",
+  "subtes": "PPU",
+  "topik": "struktur teks",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Teks yang menggambarkan suatu objek, tempat, atau suasana secara rinci dan jelas disebut teks ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "eksposisi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "narasi",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "deskripsi",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "argumentasi",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "prosedur",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Teks deskripsi bertujuan melukiskan atau menggambarkan objek secara terperinci."
+ },
+ {
+  "id": "T2-PPU18",
+  "subtes": "PPU",
+  "topik": "struktur teks",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Urutan struktur teks eksposisi yang benar adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "pernyataan umum, deretan penjelas, penegasan ulang",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "orientasi, komplikasi, resolusi",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "abstraksi, orientasi, krisis, reaksi, koda",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "judul, bahan, langkah kerja",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "tesis, argumentasi, reiterasi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Teks eksposisi tersusun atas pernyataan umum, deretan penjelas, dan penegasan ulang."
+ },
+ {
+  "id": "T2-PPU19",
+  "subtes": "PPU",
+  "topik": "struktur teks",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Konflik, klimaks, dan penyelesaian merupakan bagian dari struktur teks ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "deskripsi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "prosedur",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "eksposisi",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "narasi",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "argumentasi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Konflik, klimaks, dan penyelesaian adalah unsur alur yang menjadi bagian struktur teks narasi."
+ },
+ {
+  "id": "T2-PPU20",
+  "subtes": "PPU",
+  "topik": "simpulan",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Cermati wacana berikut. \"Data menunjukkan produktivitas pertanian meningkat setelah irigasi modern diterapkan. Meski demikian, biaya perawatan alat itu tergolong tinggi. Petani kecil kerap kesulitan menanggungnya sehingga sebagian kembali ke metode tradisional.\" Simpulan yang paling tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Irigasi modern sama sekali tidak efektif",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Peningkatan produktivitas irigasi modern belum menjamin keberlanjutan bagi petani kecil karena biaya tinggi",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Semua petani menolak irigasi modern",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Metode tradisional selalu lebih unggul daripada irigasi modern",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Irigasi modern hanya cocok untuk perkebunan besar",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Irigasi modern menaikkan produktivitas, tetapi biaya tinggi membuat petani kecil kesulitan, sehingga keberlanjutannya terancam."
+ }
+]

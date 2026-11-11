@@ -1,0 +1,372 @@
+[
+ {
+  "id": "DU-PK21",
+  "subtes": "PK",
+  "topik": "bilangan - operasi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Hasil dari 96 : 8 + 5 × 3 adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "21",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "25",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "27",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "29",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "33",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "96 : 8 = 12 dan 5 × 3 = 15, sehingga 12 + 15 = 27."
+ },
+ {
+  "id": "DU-PK22",
+  "subtes": "PK",
+  "topik": "bilangan - faktor",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "FPB dari 30 dan 45 adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "5",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "9",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "15",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "30",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "45",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Faktorisasi: 30 = 2×3×5, 45 = 3²×5. FPB = 3×5 = 15."
+ },
+ {
+  "id": "DU-PK23",
+  "subtes": "PK",
+  "topik": "aljabar - bentuk aljabar",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Jika p = 4 dan q = 3, nilai dari p³ − 2q² adalah ....",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "44",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "45",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "46",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "48",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "52",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "4³ = 64 dan 2×3² = 18, sehingga 64 − 18 = 46."
+ },
+ {
+  "id": "DU-PK24",
+  "subtes": "PK",
+  "topik": "persentase",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "35% dari 80 adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "24",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "26",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "28",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "30",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "32",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "35% × 80 = 0,35 × 80 = 28."
+ },
+ {
+  "id": "DU-PK25",
+  "subtes": "PK",
+  "topik": "geometri - luas lingkaran",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Luas lingkaran dengan jari-jari 14 cm (π = 22/7) adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "588 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "616 cm²",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "644 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "672 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "704 cm²",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Luas = πr² = 22/7 × 14 × 14 = 616 cm²."
+ },
+ {
+  "id": "DU-PK26",
+  "subtes": "PK",
+  "topik": "geometri - luas persegi panjang",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Sebuah persegi panjang memiliki keliling 40 cm dan lebar 8 cm. Luas persegi panjang tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "88 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "92 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "96 cm²",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "100 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "104 cm²",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Keliling = 2(p+l) = 40, sehingga p + 8 = 20 dan p = 12. Luas = 12 × 8 = 96 cm²."
+ },
+ {
+  "id": "DU-PK27",
+  "subtes": "PK",
+  "topik": "statistik - rata-rata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Rata-rata dari data 7, 9, 8, 6, 8, 10 adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "7",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "7,5",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "8",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "8,5",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "9",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Jumlah = 7+9+8+6+8+10 = 48, dibagi 6 → 8."
+ },
+ {
+  "id": "DU-PK28",
+  "subtes": "PK",
+  "topik": "peluang - kombinasi sederhana",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Dari 8 buku berbeda akan dipilih 3 buku untuk dibawa. Banyak cara memilih adalah ....",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "48",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "52",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "56",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "60",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "64",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Memilih 3 dari 8 tanpa urutan: 8!/(3! × 5!) = 56 cara."
+ },
+ {
+  "id": "DU-PK29",
+  "subtes": "PK",
+  "topik": "statistik - rata-rata gabungan",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Rata-rata nilai kelompok A yang beranggotakan 10 siswa adalah 80, sedangkan kelompok B yang beranggotakan 15 siswa memiliki rata-rata 70. Rata-rata gabungan kedua kelompok adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "72",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "73",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "74",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "75",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "76",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Jumlah kelompok A = 10 × 80 = 800, kelompok B = 15 × 70 = 1050. Total = 1850, banyak siswa = 25, sehingga rata-rata = 1850 : 25 = 74."
+ },
+ {
+  "id": "DU-PK30",
+  "subtes": "PK",
+  "topik": "persentase - kenaikan",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Harga sebuah sepeda setelah naik 10% menjadi Rp1.100.000,00. Harga sepeda sebelum naik adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rp950.000,00",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Rp980.000,00",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Rp1.000.000,00",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Rp1.020.000,00",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Rp1.050.000,00",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Harga baru = 110% dari harga lama, sehingga harga lama = 1.100.000 : 1,1 = 1.000.000."
+ }
+]

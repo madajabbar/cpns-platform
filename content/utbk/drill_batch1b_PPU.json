@@ -1,0 +1,372 @@
+[
+ {
+  "id": "DU-PPU21",
+  "subtes": "PPU",
+  "topik": "kosakata",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Antonim kata \"transparan\" dalam konteks pengelolaan anggaran adalah ....",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "tersembunyi",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "jelas",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "terbuka",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "terperinci",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "wajar",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Transparan berarti terbuka; lawan katanya adalah tersembunyi atau tertutup."
+ },
+ {
+  "id": "DU-PPU22",
+  "subtes": "PPU",
+  "topik": "makna kata dalam konteks",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Cermati kalimat berikut. \"Terkait kasus itu, polisi masih melakukan penyelidikan lebih lanjut.\" Kata \"penyelidikan\" bermakna ....",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "upaya mencari dan menemukan fakta serta bukti",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "jenis hukuman bagi tersangka",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "perdebatan antara dua pihak",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "pengumuman resmi kepada publik",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "pembelaan terhadap terdakwa",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Penyelidikan adalah proses mencari dan menemukan fakta atau bukti suatu perkara."
+ },
+ {
+  "id": "DU-PPU23",
+  "subtes": "PPU",
+  "topik": "kohesi/koherensi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kalimat rumpang: \"Para guru menggelar rapat. ...., mereka menyepakati jadwal ujian.\" Kata penghubung yang tepat untuk melengkapi kalimat tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "Akan tetapi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Sementara itu",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Dengan demikian",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Namun",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Kecuali",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Hasil rapat adalah kesepakatan jadwal, sehingga kata penghubung \"Dengan demikian\" yang paling tepat."
+ },
+ {
+  "id": "DU-PPU24",
+  "subtes": "PPU",
+  "topik": "struktur teks",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Suatu teks memuat pendapat penulis beserta alasan dan bukti untuk meyakinkan pembaca. Teks semacam itu disebut teks ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "deskripsi",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "narasi",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "eksposisi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "argumentasi",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "prosedur",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Teks argumentasi berisi pendapat yang didukung alasan dan bukti untuk meyakinkan pembaca."
+ },
+ {
+  "id": "DU-PPU25",
+  "subtes": "PPU",
+  "topik": "gagasan utama paragraf",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Cermati paragraf berikut. \"Urbanisasi yang pesat meningkatkan kebutuhan perumahan. Sayangnya, pembangunan sering mengorbankan lahan hijau dan resapan air. Imbasnya, banjir lokal semakin rentan terjadi di kota-kota besar.\" Ide pokok paragraf tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "Urbanisasi dan pembangunan yang mengabaikan lahan hijau meningkatkan risiko banjir",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Banjir hanya terjadi di wilayah pedesaan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Lahan hijau tidak berpengaruh terhadap banjir",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Urbanisasi menurunkan kebutuhan perumahan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Pembangunan perumahan selalu berdampak positif",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Paragraf menghubungkan pembangunan yang mengorbankan lahan hijau dengan meningkatnya risiko banjir."
+ },
+ {
+  "id": "DU-PPU26",
+  "subtes": "PPU",
+  "topik": "ide pokok",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Cermati paragraf berikut. \"Menabung sejak dini mengajarkan anak mengelola uang dan menunda kesenangan sesaat. Kebiasaan ini juga menumbuhkan rasa tanggung jawab. Dengan demikian, menabung membentuk karakter finansial yang sehat.\" Gagasan utama paragraf tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "Menabung sejak dini membentuk kebiasaan dan karakter finansial yang sehat pada anak",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Anak sebaiknya tidak memegang uang",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Menabung hanya untuk orang dewasa",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Menunda kesenangan selalu berakibat buruk",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Uang adalah ukuran keberhasilan hidup",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Paragraf menekankan manfaat menabung sejak dini dalam membentuk karakter finansial yang sehat."
+ },
+ {
+  "id": "DU-PPU27",
+  "subtes": "PPU",
+  "topik": "simpulan",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Cermati wacana berikut. \"Penelitian menunjukkan bahwa tidur yang cukup meningkatkan daya ingat dan konsentrasi. Sebaliknya, kurang tidur berkaitan dengan turunnya performa belajar. Meski demikian, banyak remaja tetap begadang hingga larut malam.\" Simpulan yang paling tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Remaja yang begadang tetap memiliki performa belajar tinggi",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Tidur cukup mendukung performa belajar, tetapi praktik begadang masih lazim di kalangan remaja",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Kurang tidur tidak memengaruhi daya ingat",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Semua remaja tidur dengan cukup",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Konsentrasi tidak dipengaruhi oleh tidur",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Wacana menunjukkan tidur cukup baik untuk belajar, tetapi remaja tetap banyak yang begadang."
+ },
+ {
+  "id": "DU-PPU28",
+  "subtes": "PPU",
+  "topik": "makna kata dalam konteks",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Cermati kalimat berikut. \"Kompromi dicapai setelah kedua belah pihak bersedia saling mengalah demi mencapai titik temu.\" Kata \"kompromi\" bermakna ....",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "perselisihan yang bersifat terbuka",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "kesepakatan melalui saling memberi dan menerima",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "pemaksaan kehendak salah satu pihak",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "pembatalan perundingan secara sepihak",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "peminjaman wewenang kepada pihak lain",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kompromi adalah kesepakatan yang dicapai dengan saling memberi dan menerima."
+ },
+ {
+  "id": "DU-PPU29",
+  "subtes": "PPU",
+  "topik": "struktur teks",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Kalimat yang berisi pernyataan umum yang akan diuraikan pada awal sebuah paragraf biasa disebut kalimat ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "penjelas",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "penutup",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "utama",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "penegasan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "transisi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Kalimat utama berisi gagasan pokok dan biasanya terletak di awal (atau akhir) paragraf."
+ },
+ {
+  "id": "DU-PPU30",
+  "subtes": "PPU",
+  "topik": "kohesi/koherensi",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Cermati paragraf berikut. \"(1) Sumber daya alam harus dikelola secara lestari. (2) Eksploitasi berlebihan merusak keseimbangan lingkungan. (3) Banyak hewan peliharaan dirawat dengan baik. (4) Karena itu, pengelolaan yang bijak mutlak diperlukan.\" Kalimat yang tidak padu pada paragraf tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "kalimat (1)",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "kalimat (2)",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "kalimat (3)",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "kalimat (4)",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "semua kalimat padu",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Kalimat (3) membahas hewan peliharaan yang tidak berkaitan dengan pengelolaan sumber daya alam, sehingga tidak padu."
+ }
+]

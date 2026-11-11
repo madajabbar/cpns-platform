@@ -1,0 +1,742 @@
+[
+ {
+  "id": "T2-PBM01",
+  "subtes": "PBM",
+  "topik": "EYD",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Penulisan kata serapan yang sesuai dengan ejaan yang disempurnakan terdapat pada kalimat ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Para pekerja menerima upah secara proporsional sesuai beban kerja.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Tim medis melakukan akselerasi penanganan pasien gawat darurat.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Atlet itu menjalani latihan fisik secara sistematis setiap pekan.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Pejabat baru itu dikenal sebagai pribadi yang moderen dan terbuka.",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Panitia menyiapkan konsumsi untuk seluruh peserta seminar nasional.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Kata baku 'moderen' tidak sesuai EYD; bentuk bakunya adalah 'modern'."
+ },
+ {
+  "id": "T2-PBM02",
+  "subtes": "PBM",
+  "topik": "EYD",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Penulisan huruf kapital yang tepat terdapat pada kalimat ...",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "Presiden Joko Widodo berkunjung ke Provinsi Papua Pegunungan.",
+    "skor": 5
+   },
+   {
+    "kunci": "A",
+    "teks": "Dosen itu lahir di kota Surabaya, Jawa Timur, pada bulan april.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Setiap hari raya Idulfitri, keluarga besar kami berkumpul.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Buku berjudul Laskar pelangi ditulis oleh Andrea Hirata.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Gedung itu terletak di Jalan Sudirman, Jakarta Selatan.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Huruf kapital dipakai pada awal kalimat dan nama diri/orang; 'kota', 'april', 'Idulfitri', 'Laskar pelangi' (harus Laskar Pelangi) salah. Opsi B benar."
+ },
+ {
+  "id": "T2-PBM03",
+  "subtes": "PBM",
+  "topik": "EYD",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Penggunaan tanda baca yang tepat terdapat pada kalimat ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Ibu membeli sayur, buah, dan ikan; untuk persediaan minggu ini.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Murid itu bertanya, apakah besok ada ujian susulan?",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Dia berkata, \"Saya akan tiba pukul 08.00 pagi.\"",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Acara itu dihadiri oleh: guru, siswa, dan orang tua.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Kami berangkat pagi-pagi sekali, ke pasar tradisional.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Tanda titik dua tidak dipakai setelah kata kerja intransitif dan sebelum rincian yang merupakan bagian kalimat; koma tidak dipakai memisahkan subjek-predikat. Opsi C benar."
+ },
+ {
+  "id": "T2-PBM04",
+  "subtes": "PBM",
+  "topik": "EYD",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Penulisan gabungan kata yang tepat terdapat pada kalimat ...",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "Mereka bekerja sama dalam proyek pengembangan perangkat lunak.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Karya tulis itu diterbitkan dalam bentuk buku cetak.",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Anak-anak bermain bola kaki di lapangan sekolah.",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Para relawan bertanggung jawab atas pendistribusian bantuan.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Dia sering pulang pergi antara Jakarta dan Bandung.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Gabungan kata 'bola kaki' ran bentuk bakunya 'sepak bola'."
+ },
+ {
+  "id": "T2-PBM05",
+  "subtes": "PBM",
+  "topik": "kalimat efektif",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kalimat efektif yang tepat adalah ...",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "Demikian yang dapat saya sampaikan, atas perhatiannya diucapkan terima kasih.",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Hadirin sekalian, kami ucapkan selamat datang dan terima kasih.",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Kepada para hadirin, kami persilakan untuk duduk kembali.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Saya mengucapkan terima kasih atas kehadiran para hadirin sekalian.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Maka dari itu, marilah kita ucapkan syukur bersama-sama.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kalimat efektif harus ringkas dan lugas; opsi A tidak bertele-tele. Kalimat lain menggunakan kata yang berlebih."
+ },
+ {
+  "id": "T2-PBM06",
+  "subtes": "PBM",
+  "topik": "kalimat efektif",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Perbaikan kalimat tidak efektif berikut yang paling tepat adalah ...\n\"Dalam rapat itu dibahas tentang anggaran pembangunan sekolah.\"",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "Dalam rapat itu dibahas anggaran pembangunan sekolah.",
+    "skor": 5
+   },
+   {
+    "kunci": "A",
+    "teks": "Rapat itu membahas tentang anggaran pembangunan sekolah.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Dalam rapat itu anggaran pembangunan sekolah dibahas tentang.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Anggaran pembangunan sekolah dibahas dalam rapat itu.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Di dalam rapat itu dibahas mengenai anggaran sekolah.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Preposisi 'tentang' setelah kata kerja 'dibahas' bersifat mubazir sehingga dihapus."
+ },
+ {
+  "id": "T2-PBM07",
+  "subtes": "PBM",
+  "topik": "kalimat efektif",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kalimat yang tidak efektif karena mengandung pemborosan kata adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Para siswa-siswa mengikuti upacara bendera setiap Senin.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Mereka saling membantu dalam menyelesaikan tugas kelompok.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Anak itu sangat pandai sekali dalam bermain biola.",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Kami semua sepakat untuk memulai kegiatan itu besok.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Buku-buku itu disusun rapi di rak perpustakaan.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Kata 'sangat' dan 'sekali' bermakna sama, sehingga satu di antaranya berlebih (pleonasme)."
+ },
+ {
+  "id": "T2-PBM08",
+  "subtes": "PBM",
+  "topik": "kalimat efektif",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Kalimat yang tidak efektif karena struktur kalimatnya tidak lengkap adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Karena hujan turun deras, perjalanan kami tertunda.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Meskipun sudah berusaha keras, tetapi ia tetap gagal.",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Setiap pagi, ayah selalu berolahraga di taman.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Jika kamu rajin belajar, kamu akan meraih prestasi.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Walaupun lelah, para relawan tetap melanjutkan kerja.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Konjungsi 'meskipun' dan 'tetapi' tidak boleh dipakai bersamaan dalam satu kalimat; salah satunya harus dihilangkan."
+ },
+ {
+  "id": "T2-PBM09",
+  "subtes": "PBM",
+  "topik": "makna kata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: \"Pemerintah menggalakkan program vaksinasi untuk mempercepat kekebalan kelompok.\"\nKata \"menggalakkan\" dalam wacana tersebut bermakna ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "memerintahkan dengan paksaan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "menjadikan sesuatu lebih giat dan meluas",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "melarang kegiatan yang merugikan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menghentikan program yang berjalan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menunda pelaksanaan suatu program",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "'Menggalakkan' berarti menjadikan makin giat dan meluas."
+ },
+ {
+  "id": "T2-PBM10",
+  "subtes": "PBM",
+  "topik": "makna kata",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: \"Perusahaan itu melakukan restrukturisasi organisasi untuk meningkatkan efisiensi kerja.\"\nKata \"restrukturisasi\" dalam wacana tersebut bermakna ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "penggabungan dua perusahaan menjadi satu",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "penataan ulang struktur organisasi",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "penerimaan karyawan baru secara besar-besaran",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "peningkatan gaji seluruh karyawan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "penutupan bagian yang paling merugi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "'Restrukturisasi' berarti penataan ulang struktur organisasi."
+ },
+ {
+  "id": "T2-PBM11",
+  "subtes": "PBM",
+  "topik": "makna kalimat",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: \"Bersusah-susah dahulu, bersenang-senang kemudian.\"\nMakna peribahasa pada wacana tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "kesulitan akan selalu dihadapi manusia sepanjang hidup",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "kebahagiaan hanya diperoleh setelah melalui kerja keras",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "setiap orang harus menikmati masa muda dengan gembira",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "penderitaan tidak boleh dihindari oleh siapa pun",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "kesenangan harus dinikmati selagi masih mampu",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Peribahasa itu bermakna kebahagiaan diperoleh setelah bersusah payah."
+ },
+ {
+  "id": "T2-PBM12",
+  "subtes": "PBM",
+  "topik": "makna kalimat",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Wacana: \"Sekali merengkuh dayung, dua tiga pulau terlampaui.\"\nMakna peribahasa pada wacana tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "satu pekerjaan berat menghasilkan banyak manfaat sekaligus",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "mengerjakan banyak hal sekaligus sering berakhir gagal",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "satu usaha yang tekun membawa keuntungan berlipat",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "berlayar mengarungi lautan memerlukan banyak tenaga",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "sedikit demi sedikit pekerjaan akan segera selesai",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Peribahasa itu bermakna satu usaha dapat menghasilkan banyak manfaat sekaligus."
+ },
+ {
+  "id": "T2-PBM13",
+  "subtes": "PBM",
+  "topik": "ide pokok",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: \"Kebiasaan membaca buku membuka cakrawala berpikir. Melalui buku, seseorang mengenal budaya, sejarah, dan gagasan bangsa lain. Membaca juga mengasah kemampuan bernalar dan berempati.\"\nIde pokok paragraf tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "buku berisi budaya dan sejarah bangsa lain",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "membaca buku membuka cakrawala berpikir",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "membaca mengasah kemampuan bernalar",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "kebiasaan membaca membuat orang pandai berempati",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "pengetahuan tentang bangsa lain hanya dari buku",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Idi pokok terletak pada kalimat pertama yang menjadi gagasan umum paragraf."
+ },
+ {
+  "id": "T2-PBM14",
+  "subtes": "PBM",
+  "topik": "ide pokok",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: \"Energi matahari menjadi sumber listrik alternatif yang ramah lingkungan. Panel surya mengubah cahaya matahari menjadi energi listrik. Pemanfaatannya mengurangi ketergantungan pada bahan bakar fosil.\"\nGagasan utama paragraf tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "panel surya mengubah cahaya menjadi listrik",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "energi matahari menjadi sumber listrik alternatif ramah lingkungan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "pemanfaatan energi surya mengurangi bahan bakar fosil",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "listrik alternatif lebih murah daripada listrik biasa",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "bahan bakar fosil semakin lama semakin langka",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Gagasan utama adalah kalimat pertama yang menyatakan energi surya sebagai sumber listrik alternatif ramah lingkungan."
+ },
+ {
+  "id": "T2-PBM15",
+  "subtes": "PBM",
+  "topik": "simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: \"Harga cabai di pasar naik dua kali lipat. Para pedagang mengeluh karena pembeli mengurangi jumlah belanja. Petani menyebut hasil panen menurun akibat musim kemarau panjang.\"\nSimpulan yang paling tepat berdasarkan wacana tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "kenaikan harga cabai disebabkan oleh penurunan hasil panen",
+    "skor": 5
+   },
+   {
+    "kunci": "A",
+    "teks": "pedagang kekurangan modal untuk membeli cabai",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "pembeli beralih ke sayuran lain yang lebih murah",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "musim kemarau mengakibatkan cabai busuk di pasar",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "harga cabai naik karena permintaan pembeli meningkat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Penurunan hasil panen akibat kemarau menjadi penyebab naiknya harga cabai."
+ },
+ {
+  "id": "T2-PBM16",
+  "subtes": "PBM",
+  "topik": "simpulan",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Wacana: \"Anak yang terbiasa sarapan sebelum berangkat sekolah cenderung lebih fokus mengikuti pelajaran. Mereka jarang mengantuk di kelas dan nilai ulangannya rata-rata lebih baik.\"\nSimpulan yang paling tepat berdasarkan wacana tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "sarapan berpengaruh positif terhadap prestasi belajar anak",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "anak yang tidak sarapan pasti gagal dalam ulangan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "nilai ulangan hanya ditentukan oleh kebiasaan sarapan",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "anak yang jarang mengantuk adalah anak yang sudah sarapan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "sarapan membuat anak lebih jarang masuk sekolah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Sarapan membuat anak fokus sehingga berpengaruh positif terhadap prestasi belajar."
+ },
+ {
+  "id": "T2-PBM17",
+  "subtes": "PBM",
+  "topik": "kepaduan & keruntutan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Perhatikan kalimat-kalimat berikut!\n(1) Hal ini membuat lingkungan sekolah terasa sejuk.\n(2) Sekolah menanam ratusan pohon di halaman.\n(3) Siswa pun berlindung dari panas saat istirahat.\n(4) Ratusan pohon itu tumbuh subur dan rindang.\nUrutan kalimat yang tepat agar menjadi paragraf padu adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "(2)-(1)-(4)-(3)",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "(2)-(4)-(1)-(3)",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "(4)-(2)-(1)-(3)",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "(2)-(3)-(1)-(4)",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "(4)-(1)-(2)-(3)",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Urutan logis: sekolah menanam pohon (2), pohon tumbuh rindang (4), lingkungan sejuk (1), siswa berlindung (3)."
+ },
+ {
+  "id": "T2-PBM18",
+  "subtes": "PBM",
+  "topik": "menulis",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Perhatikan kalimat-kalimat berikut!\n(1) Kendaraan yang padat mengeluarkan gas buang.\n(2) Polusi udara di kota makin meningkat.\n(3) Kadar polutan itu melebihi ambang batas.\n(4) Salah satu sumbernya adalah asap kendaraan.\nKalimat yang tidak padu pada paragraf tersebut, jika disusun menjadi paragraf padu, adalah ...",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "(1)",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "(2)",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "(3)",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "(4)",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "semua kalimat padu",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kalimat (3) tidak padu karena tidak berkaitan langsung dengan uraian sumber polusi udara. Kalimat (3) memang tidak berhubungan dengan uraian sumber polusi, sehingga tidak padu."
+ },
+ {
+  "id": "T2-PBM19",
+  "subtes": "PBM",
+  "topik": "kerangka karangan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Perhatikan kerangka karangan berikut!\n(1) Manfaat olahraga bagi kesehatan tubuh.\n(2) Jenis olahraga yang mudah dilakukan.\n(3) Cara membiasakan diri berolahraga.\n(4) Pengertian olahraga.\nUrutan kerangka karangan yang logis untuk karangan berjudul \"Olahraga dan Kesehatan\" adalah ...",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "(4)-(1)-(2)-(3)",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "(1)-(4)-(2)-(3)",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "(4)-(2)-(1)-(3)",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "(2)-(4)-(1)-(3)",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "(1)-(2)-(4)-(3)",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Kerangka yang logis dimulai dari pengertian (4), lalu manfaat (1), jenis (2), dan cara membiasakan (3)."
+ },
+ {
+  "id": "T2-PBM20",
+  "subtes": "PBM",
+  "topik": "konjungsi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: \"Adi tidak menyelesaikan tugasnya ... dia sakit selama tiga hari.\"\nKonjungsi yang tepat untuk melengkapi kalimat rumpang tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "sehingga",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "karena",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "tetapi",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "sedangkan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "sambil",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Konjungsi 'karena' menyatakan sebab/alasan tidak menyelesaikan tugas."
+ }
+]

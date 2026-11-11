@@ -164,7 +164,24 @@ def build_utbk():
     dump(os.path.join(SHARED_Q, "utbk_tryout_01.json"), to)
     dump(os.path.join(DATA, "utbk_spec.json"), spec)
 
-    return len(drill), drill_counts, counts
+    # Try Out UTBK #2 (id T2-*) — sumber to2_{sl}.json, jumlah sama dgn #1.
+    to2_files = [os.path.join(tdir, f"to2_{sl}.json") for sl in sub_slugs]
+    for p in to2_files:
+        if not os.path.exists(p):
+            sys.exit(f"kurang file TO2 utbk: {p}")
+    to2 = []
+    for p in to2_files:
+        to2.extend(load_list(p))
+    counts2 = count_by(to2, "subtes")
+    if counts2 != expected:
+        sys.exit(f"TO utbk #2 tidak cocok spec: dapat {counts2}, harus {expected}")
+    ensure_unique(to2, "TO utbk #2")
+    overlap2 = set(q.get("id") for q in to) & set(q.get("id") for q in to2)
+    if overlap2:
+        sys.exit(f"tumpang tindih TO utbk #1/#2: {sorted(overlap2)}")
+    dump(os.path.join(SHARED_Q, "utbk_tryout_02.json"), to2)
+
+    return len(drill), drill_counts, counts, counts2
 
 
 def main():
@@ -176,9 +193,10 @@ def main():
         print(f"[cpns] drill_pool.json : {n_drill} soal {tot_drill}")
         print(f"[cpns] tryout_02.json  : {sum(counts.values())} soal {counts}")
     if "utbk" in tracks:
-        n_drill, tot_drill, counts = build_utbk()
+        n_drill, tot_drill, counts, counts2 = build_utbk()
         print(f"[utbk] utbk_drill_pool.json : {n_drill} soal {tot_drill}")
         print(f"[utbk] utbk_tryout_01.json  : {sum(counts.values())} soal {counts}")
+        print(f"[utbk] utbk_tryout_02.json  : {sum(counts2.values())} soal {counts2}")
     print(f"build_konten OK (default track={default})")
 
 

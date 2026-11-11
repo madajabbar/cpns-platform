@@ -76,7 +76,7 @@ export function poolFor(track: string): Pool {
       ? {
           drill: loadJson<Question[]>(path.join(Q_DIR, "utbk_drill_pool.json")),
           tryout1: loadJson<Question[]>(path.join(Q_DIR, "utbk_tryout_01.json")),
-          tryout2: [] as Question[],
+          tryout2: loadJson<Question[]>(path.join(Q_DIR, "utbk_tryout_02.json")),
         }
       : {
           drill: loadJson<Question[]>(path.join(Q_DIR, "drill_pool.json")),
@@ -164,7 +164,9 @@ function ordered(qs: Question[], track: string): Question[] {
 /** Bos: urut subtes resmi track (cpns TWK->TIU->TKP; utbk 7 subtes resmi). */
 export function bossQuestions(track: string, tryoutId = 1): Question[] {
   const p = poolFor(track);
-  if (track === "utbk") return ordered(p.tryout1, track);
+  if (track === "utbk") {
+    return ordered(tryoutId === 2 ? p.tryout2 : p.tryout1, track);
+  }
   return ordered(tryoutId === 2 ? p.tryout2 : p.tryout1, track);
 }
 

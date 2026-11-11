@@ -1,0 +1,372 @@
+[
+ {
+  "id": "DU-PU21",
+  "subtes": "PU",
+  "topik": "penalaran induktif - analogi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Pasangan kata \"lemon : asam\" setara dengan pasangan kata ....",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "madu : manis",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "susu : botol",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "pisang : tandan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "jeruk : vitamin",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "beras : karung",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Lemon bercita rasa asam, sebagaimana madu bercita rasa manis. Keduanya hubungan benda-sifat."
+ },
+ {
+  "id": "DU-PU22",
+  "subtes": "PU",
+  "topik": "penalaran induktif - silogisme",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Premis 1: Semua karnivora memperoleh energi dari daging. Premis 2: Harimau adalah karnivora. Simpulan yang benar adalah ....",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "Harimau memperoleh energi dari daging",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Semua pemakan daging adalah harimau",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Harimau bukan karnivora",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Semua karnivora adalah harimau",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Tidak ada simpulan yang benar",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Silogisme: semua A adalah B; C adalah A; maka C adalah B. Harimau memperoleh energi dari daging."
+ },
+ {
+  "id": "DU-PU23",
+  "subtes": "PU",
+  "topik": "penalaran induktif - generalisasi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Dari 200 pelanggan restoran yang disurvei, 170 menyatakan puas dengan pelayanan. Pernyataan yang paling tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mayoritas pelanggan puas dengan pelayanan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Semua pelanggan puas",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Tidak ada pelanggan yang puas",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Pelayanan tidak berkaitan dengan kepuasan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Hanya 30 pelanggan yang pernah datang",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "170 dari 200 (85%) menunjukkan mayoritas, sehingga simpulan 'mayoritas' yang tepat, bukan 'semua'."
+ },
+ {
+  "id": "DU-PU24",
+  "subtes": "PU",
+  "topik": "penalaran induktif - hubungan kausal",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Setiap tahun saat musim penghujan, banjir melanda desa tersebut. Penyebab paling logis dari banjir adalah ....",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "Hujan deras di musim penghujan",
+    "skor": 5
+   },
+   {
+    "kunci": "A",
+    "teks": "Banjir menyebabkan hujan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Warga tidak menyukai hujan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Musim kemarau yang panjang",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Desa jauh dari sungai",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Banjir terjadi sebagai akibat hujan deras, bukan sebaliknya."
+ },
+ {
+  "id": "DU-PU25",
+  "subtes": "PU",
+  "topik": "logika matematika - implikasi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Jika Dodi rutin berolahraga, maka tubuhnya bugar. Dodi rutin berolahraga. Simpulan yang sah adalah ....",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "Tubuh Dodi bugar",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Tubuh Dodi tidak bugar",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Dodi tidak berolahraga",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Dodi sakit-sakitan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Tidak dapat ditentukan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Modus ponens: jika P maka Q dan P benar, maka Q pasti benar. Tubuh Dodi bugar."
+ },
+ {
+  "id": "DU-PU26",
+  "subtes": "PU",
+  "topik": "logika matematika - kontraposisi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kontraposisi dari pernyataan \"Jika mesin hidup, maka terdengar suara\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "Jika tidak terdengar suara maka mesin tidak hidup",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Jika mesin tidak hidup maka tidak terdengar suara",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Jika terdengar suara maka mesin hidup",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Jika mesin hidup maka tidak terdengar suara",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Mesin hidup dan terdengar suara",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Kontraposisi dari P→Q adalah ¬Q→¬P: jika tidak terdengar suara maka mesin tidak hidup."
+ },
+ {
+  "id": "DU-PU27",
+  "subtes": "PU",
+  "topik": "logika matematika - negasi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Negasi dari pernyataan \"Semua ruangan sudah dibersihkan\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "Ada ruangan yang belum dibersihkan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Semua ruangan belum dibersihkan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Tidak ada ruangan yang dibersihkan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Beberapa ruangan sudah dibersihkan",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Semua ruangan sudah bersih",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Negasi dari 'semua P adalah Q' adalah 'sebagian P bukan Q', yaitu ada ruangan yang belum dibersihkan."
+ },
+ {
+  "id": "DU-PU28",
+  "subtes": "PU",
+  "topik": "penalaran deduktif - validitas argumen",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Argumen: Jika musim kemarau tiba, maka sawah kering. Sawah kering. Jadi, musim kemarau tiba. Argumen ini ....",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "valid karena modus tollens",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "tidak valid karena menegaskan konsekuen",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "tidak valid karena menyangkal anteseden",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "valid karena modus ponens",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "valid dan pasti benar",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Sawah kering bisa disebabkan hal lain selain musim kemarau; menyimpulkan musim kemarau dari sawah kering adalah menegaskan konsekuen (tidak valid)."
+ },
+ {
+  "id": "DU-PU29",
+  "subtes": "PU",
+  "topik": "pengambilan keputusan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Mobil Anda mogok di tengah jalan raya pada jam sibuk. Keputusan paling aman adalah ....",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "Menyalakan lampu hazard dan menepi ke bahu jalan",
+    "skor": 5
+   },
+   {
+    "kunci": "A",
+    "teks": "Membiarkan mobil di tengah jalan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Berlindung di dalam mobil tanpa menyalakan tanda apa pun",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Keluar membuka pintu tanpa memperhatikan lalu lintas",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Meninggalkan mobil begitu saja",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menyalakan lampu hazard dan menepi ke bahu jalan memberi tanda kepada pengendara lain dan menghindari kecelakaan."
+ },
+ {
+  "id": "DU-PU30",
+  "subtes": "PU",
+  "topik": "perbandingan logis",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Nilai ulangan Sari lebih tinggi daripada nilai Tono. Nilai Tono lebih tinggi daripada nilai Umar. Siswa yang nilainya paling rendah adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Sari",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Tono",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Umar",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Sari dan Tono",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Tidak dapat ditentukan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Urutan nilai: Sari > Tono > Umar, sehingga Umar nilainya paling rendah."
+ }
+]
