@@ -1,0 +1,372 @@
+[
+ {
+  "id": "DU-PBM21",
+  "subtes": "PBM",
+  "topik": "EYD",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Penulisan kata baku yang tepat terdapat pada kalimat ...",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "Surat izin orang tua itu ditandatangani kepala sekolah.",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Panitia menyusun jadual kegiatan lomba cerdas cermat.",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Dokter memberikan resep obat dari apotik terdekat.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Peneliti melakukan analisa data secara mendalam.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Guru membagikan daftar hadir kepada seluruh siswa.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Kata 'izin', 'jadwal', 'apotek', dan 'analisis' bentuk bakunya; 'izim' benar, sedangkan opsi lain memakai bentuk tidak baku."
+ },
+ {
+  "id": "DU-PBM22",
+  "subtes": "PBM",
+  "topik": "EYD",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Penulisan huruf kapital yang tepat terdapat pada kalimat ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Nabi Muhammad SAW adalah suri teladan umat islam.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Kami mengunjungi candi Borobudur pada bulan Mei.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Rapat akan diadakan di Ruang sidang utama.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Negara-negara asean menggelar konferensi tingkat tinggi.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Parlemen menyetujui rancangan undang-undang baru.",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Huruf kapital dipakai pada nama agama, kitab, nama geografi, dan nama lembaga; 'asean' harus ASEAN, 'candi' tidak kapital. 'Rancangan undang-undang' bukan nama diri sehingga 'undang-undang' tanpa kapital, opsi D benar."
+ },
+ {
+  "id": "DU-PBM23",
+  "subtes": "PBM",
+  "topik": "EYD",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Perbaikan kalimat tidak efektif berikut yang paling tepat adalah ...\n\"Para hadirin harap tenang mendengarkan pengumuman yang disampaikan.\"",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "Para hadirin diharap tenang mendengarkan pengumuman yang disampaikan.",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Hadirin harap tenang mendengarkan pengumuman yang disampaikan.",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Para hadirin harap tenang mendengarkan pengumuman yang disampaikannya.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Hadirin diharap tenang mendengarkan pengumuman yang disampaikannya.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Para hadirin harap tenang mendengarkan pengumuman disampaikan.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kata 'para' dan 'hadirin' bermakna jamak sehingga salah satunya harus dihilangkan."
+ },
+ {
+  "id": "DU-PBM24",
+  "subtes": "PBM",
+  "topik": "kalimat efektif",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kalimat efektif yang tepat adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Diskusi itu membahas tentang masalah kenakalan remaja.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Bagi para siswa yang belum hadir harap segera masuk kelas.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Hadirin dipersilakan menuju ruang seminar di lantai dua.",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Tujuan dari kegiatan ini adalah untuk menumbuhkan kerjasama.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Kami seluruhnya saling bergotong royong membersihkan kelas.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Kalimat efektif harus logis dan tidak berlebih; opsi B ringkas dan benar."
+ },
+ {
+  "id": "DU-PBM25",
+  "subtes": "PBM",
+  "topik": "kalimat efektif",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Kalimat yang tidak efektif karena susunan subjek dan predikat tidak jelas adalah ...",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "Di dalam acara itu dibicarakan tentang pentingnya literasi.",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Karena kemacetan, kami terlambat tiba di sekolah.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Setiap sore, ayah menyiram tanaman di halaman.",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Mereka sepakat mengadakan kegiatan bakti sosial.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Jika cuaca cerah, kita akan piknik ke pantai.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Kalimat A tidak efektif karena 'di dalam... dibicarakan tentang' mengandung preposisi ganda sehingga subjek tidak jelas."
+ },
+ {
+  "id": "DU-PBM26",
+  "subtes": "PBM",
+  "topik": "makna kata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: \"Tim penyelamat berupaya mengevakuasi korban longsor ke tempat yang lebih aman.\"\nKata \"mengevakuasi\" dalam wacana tersebut bermakna ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "mencari korban di bawah reruntuhan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "memindahkan korban ke tempat yang aman",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "memberikan pertolongan pertama kepada korban",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "mendata seluruh korban yang selamat",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "mendirikan tenda darurat bagi para korban",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "'Mengevakuasi' berarti memindahkan ke tempat yang aman."
+ },
+ {
+  "id": "DU-PBM27",
+  "subtes": "PBM",
+  "topik": "makna kata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: \"Kebijakan baru itu menuai polemik yang cukup panjang di masyarakat.\"\nKata \"polemik\" dalam wacana tersebut bermakna ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "pujian yang luas dari banyak pihak",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "perdebatan yang melibatkan banyak pihak",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "kebijakan yang dianggap merugikan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "tingkat kepercayaan masyarakat yang menurun",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "program yang memerlukan anggaran besar",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "'Polemik' berarti perdebatan yang melibatkan banyak pihak."
+ },
+ {
+  "id": "DU-PBM28",
+  "subtes": "PBM",
+  "topik": "makna kalimat",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: \"Air beriak tanda tak dalam.\"\nMakna peribahasa pada wacana tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "orang yang banyak bicara biasanya sedikit ilmunya",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "air yang mengalir deras pasti sangat dalam",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "seseorang yang pendiam biasanya sangat cerdas",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "banyak bicara menandakan seseorang itu pandai",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "tempat yang ramai selalu dihuni banyak orang",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Peribahasa 'air beriak tanda tak dalam' bermakna orang yang banyak bicara biasanya sedikit ilmunya."
+ },
+ {
+  "id": "DU-PBM29",
+  "subtes": "PBM",
+  "topik": "ide pokok",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: \"Gotong royong jarang terlihat di kota besar. Padahal, nilai kebersamaan itu menumbuhkan kepedulian antarwarga. Tanpa gotong royong, lingkungan menjadi kaku dan individualistis.\"\nIde pokok paragraf tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "gotong royong menumbuhkan kepedulian antarwarga",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "gotong royong jarang terlihat di kota besar",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "lingkungan tanpa gotong royong menjadi individualistis",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "nilai kebersamaan harus dijaga oleh semua pihak",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "kota besar tidak memerlukan gotong royong",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Ide pokok terletak pada kalimat pertama, yaitu gotong royong jarang terlihat di kota besar."
+ },
+ {
+  "id": "DU-PBM30",
+  "subtes": "PBM",
+  "topik": "simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: \"Digunakanisasi mengubah cara bekerja. Banyak pekerjaan baru yang muncul, sementara sebagian pekerjaan lama mulai ditinggalkan. Kemampuan teknologi menjadi syarat utama dalam dunia kerja masa kini.\"\nSimpulan yang paling tepat berdasarkan wacana tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "pekerjaan lama akan punah seluruhnya dalam waktu dekat",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "digitalisasi menuntut keterampilan teknologi bagi pekerja",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "digitalisasi hanya menguntungkan perusahaan besar",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "syarat utama bekerja adalah pendidikan tinggi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "pekerjaan baru tidak memerlukan teknologi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Digitalisasi menuntut kemampuan teknologi, sehingga itu menjadi syarat utama dunia kerja."
+ }
+]

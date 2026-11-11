@@ -1,0 +1,372 @@
+[
+ {
+  "id": "DU-PM21",
+  "subtes": "PM",
+  "topik": "pola bilangan",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Pola bilangan: 7, 10, 13, 16, ...\n\nSuku ke-12 dari pola tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "37",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "40",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "43",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "46",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "49",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Pola bertambah 3 setiap suku: Un = 7 + (n-1)x3. Suku ke-12 = 7 + 11x3 = 7 + 33 = 40."
+ },
+ {
+  "id": "DU-PM22",
+  "subtes": "PM",
+  "topik": "aljabar",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Jika 2(x + 3) = 16, maka nilai x adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "4",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "5",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "6",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "7",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "8",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "2x + 6 = 16, kurangi 6: 2x = 10, lalu bagi 2: x = 5."
+ },
+ {
+  "id": "DU-PM23",
+  "subtes": "PM",
+  "topik": "pemecahan masalah kontekstual",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebanyak 4 liter larutan alkohol 60% dicampur dengan 6 liter larutan alkohol 40%. Konsentrasi alkohol pada campuran adalah ...",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "44%",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "46%",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "48%",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "50%",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "52%",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Volume alkohol = 0,6 x 4 + 0,4 x 6 = 2,4 + 2,4 = 4,8 liter dari total 10 liter. Konsentrasi = 4,8/10 x 100% = 48%."
+ },
+ {
+  "id": "DU-PM24",
+  "subtes": "PM",
+  "topik": "geometri",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah lingkaran memiliki diameter 28 cm (π = 22/7). Keliling lingkaran tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "80 cm",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "84 cm",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "88 cm",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "92 cm",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "96 cm",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Keliling lingkaran = π x d = 22/7 x 28 = 88 cm."
+ },
+ {
+  "id": "DU-PM25",
+  "subtes": "PM",
+  "topik": "peluang & statistika",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Data nilai: 5, 6, 6, 7, 8, 8, 9, 10. Median dari data tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "7",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "7,5",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "8",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "8,5",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "9",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Data sudah terurut dan banyaknya genap (8), sehingga median adalah rata-rata dua nilai tengah: (7 + 8)/2 = 7,5."
+ },
+ {
+  "id": "DU-PM26",
+  "subtes": "PM",
+  "topik": "logika matematika",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Premis 1: Jika Andi rajin bekerja, maka ia kaya.\nPremis 2: Andi tidak kaya.\n\nSimpulan yang sah adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Andi rajin bekerja",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Andi tidak rajin bekerja",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Andi kaya",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Andi malas tetapi kaya",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Tidak dapat disimpulkan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Modus tollens: jika p maka q, dan tidak q, maka tidak p. Karena Andi tidak kaya (tidak q), maka Andi tidak rajin bekerja (tidak p)."
+ },
+ {
+  "id": "DU-PM27",
+  "subtes": "PM",
+  "topik": "representasi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Rata-rata berat tiga buah apel adalah 180 gram. Jika berat apel pertama 170 gram dan apel kedua 190 gram, berat apel ketiga adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "170 gram",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "175 gram",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "180 gram",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "185 gram",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "190 gram",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Jumlah berat total = 3 x 180 = 540 gram. Berat apel ketiga = 540 - 170 - 190 = 180 gram."
+ },
+ {
+  "id": "DU-PM28",
+  "subtes": "PM",
+  "topik": "penalaran & pembuktian",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Empat orang A, B, C, dan D duduk berjajar menghadap arah yang sama. A duduk paling kiri. B duduk tepat di sebelah kanan C, dan D duduk di antara A dan B. Siapa yang duduk paling kanan?",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "A",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "B",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "C",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "D",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Tidak dapat ditentukan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "A di posisi 1. Karena D di antara A dan B dan B tepat di kanan C, susunan yang mungkin adalah A, D, C, B. Jadi yang paling kanan adalah B."
+ },
+ {
+  "id": "DU-PM29",
+  "subtes": "PM",
+  "topik": "pemecahan masalah kontekstual",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah toko membeli sepatu seharga Rp150.000 dan menjualnya dengan untung 20%. Harga jual sepatu tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rp168.000",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Rp174.000",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Rp180.000",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Rp186.000",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Rp192.000",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Untung = 20% x Rp150.000 = Rp30.000. Harga jual = Rp150.000 + Rp30.000 = Rp180.000."
+ },
+ {
+  "id": "DU-PM30",
+  "subtes": "PM",
+  "topik": "pola bilangan",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Pola bilangan: 1, 4, 13, 40, 121, ...\n\nSuku berikutnya dari pola tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "358",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "362",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "364",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "368",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "372",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Pola: setiap suku dikali 3 lalu ditambah 1. Suku berikutnya = 121 x 3 + 1 = 364."
+ }
+]

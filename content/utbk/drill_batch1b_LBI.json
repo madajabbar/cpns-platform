@@ -1,0 +1,372 @@
+[
+ {
+  "id": "DU-LBI21",
+  "subtes": "LBI",
+  "topik": "literalasi - fakta dan opini",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Survei Kementerian Kesehatan mencatat 65% remaja di kota itu jarang sarapan. Seorang ahli gizi menilai kebiasaan ini penyebab menurunnya konsentrasi belajar.\n\nPernyataan yang berupa opini dalam wacana adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Survei dilakukan oleh Kementerian Kesehatan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "65% remaja di kota itu jarang sarapan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Jarang sarapan menyebabkan menurunnya konsentrasi belajar",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Pencatatan berasal dari hasil survei",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Remaja di kota itu disurvei",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Data 65% adalah fakta hasil survei. Penilaian bahwa kebiasaan itu menyebabkan menurunnya konsentrasi adalah opini ahli."
+ },
+ {
+  "id": "DU-LBI22",
+  "subtes": "LBI",
+  "topik": "literalasi - ide pokok",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Menanam pohon di sekitar rumah memberikan banyak manfaat. Pepohonan menaungi halaman, menyegarkan udara, dan mencegah erosi. Kebiasaan ini nyaris tanpa biaya tetapi hasilnya besar.\n\nIde pokok paragraf tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Pohon mencegah erosi di sekitar rumah",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Menanam pohon bermanfaat besar dengan biaya rendah",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Udara segar berasal dari pepohonan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Menanam pohon memerlukan biaya besar",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Halaman rumah bagus ditanami bunga",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Paragraf menjelaskan manfaat menanam pohon yang besar meskipun nyaris tanpa biaya, sehingga itulah ide pokoknya."
+ },
+ {
+  "id": "DU-LBI23",
+  "subtes": "LBI",
+  "topik": "literalasi - inferensi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Rina membuka tasnya berkali-kali selama pelajaran. Ia menulis cepat, lalu mencoret, lalu menulis lagi. Wajahnya tampak tegang setiap melihat jam dinding.\n\nDari wacana dapat disimpulkan bahwa Rina...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "sedang merasa gugup atau cemas",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "senang mengikuti pelajaran",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "tidak membawa alat tulis",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "mengantuk di kelas",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menunggu teman sebangku",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Gerakan gelisah, kerap mencoret, dan wajah tegang menandakan Rina gugup atau cemas."
+ },
+ {
+  "id": "DU-LBI24",
+  "subtes": "LBI",
+  "topik": "literalasi - kalimat utama",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Memilah sampah sebelum dibuang memudahkan proses daur ulang. Sampah organik dapat diolah menjadi kompos. Sampah anorganik dapat dijual ke bank sampah.\n\nKalimat utama paragraf tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Sampah organik dapat diolah menjadi kompos",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Sampah anorganik dapat dijual ke bank sampah",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Memilah sampah sebelum dibuang memudahkan proses daur ulang",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Bank sampah membeli sampah anorganik",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Kompos dibuat dari sampah organik",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Kalimat pertama berisi gagasan umum, sedangkan kalimat lain adalah contoh penjelasnya, sehingga kalimat utama berada di awal."
+ },
+ {
+  "id": "DU-LBI25",
+  "subtes": "LBI",
+  "topik": "literalasi - makna istilah",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Perusahaan itu menerapkan sistem kerja remote untuk karyawannya. Karyawan dapat bekerja dari rumah dengan memanfaatkan teknologi komunikasi daring.\n\nKata remote dalam wacana bermakna...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "berada di kantor pusat",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "bekerja jarak jauh",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "lembur di akhir pekan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "berganti-ganti lokasi kantor",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "bekerja tanpa pengawasan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Sistem kerja remote memungkinkan karyawan bekerja dari rumah, sehingga bermakna bekerja jarak jauh."
+ },
+ {
+  "id": "DU-LBI26",
+  "subtes": "LBI",
+  "topik": "literalasi - makna kata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Kue buatan nenek selalu laris di pasar. Pembeli rela datang lebih awal sebelum dagangan habis.\n\nKata laris dalam wacana bermakna...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "tidak diminati",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "banyak dibeli orang",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "murah harganya",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "tertinggal di pasar",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "hanya dibeli sebagian orang",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Pembeli datang lebih awal agar tidak kehabisan menunjukkan kue itu laris, yaitu banyak dibeli orang."
+ },
+ {
+  "id": "DU-LBI27",
+  "subtes": "LBI",
+  "topik": "literalasi - simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Para guru melakukan pelatihan metode mengajar baru selama dua minggu. Setelah itu, suasana kelas menjadi lebih hidup dan siswa lebih aktif bertanya.\n\nSimpulan yang tepat dari wacana adalah...",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "Pelatihan meningkatkan kualitas pembelajaran di kelas",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Siswa menjadi enggan bertanya",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Metode lama lebih baik dari metode baru",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Guru berhenti mengajar setelah pelatihan",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Pelatihan tidak berdampak apa pun",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Setelah pelatihan suasana kelas lebih hidup dan siswa aktif bertanya, menunjukkan pelatihan meningkatkan kualitas pembelajaran."
+ },
+ {
+  "id": "DU-LBI28",
+  "subtes": "LBI",
+  "topik": "literalasi - struktur teks argumentasi",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Wacana: Pemerintah sebaiknya menaikkan tarif parkir di kawasan padat lalu lintas. Tarif yang lebih tinggi akan mendorong orang meninggalkan kendaraan pribadi dan beralih ke transportasi umum. Dengan demikian, kemacetan dapat ditekan.\n\nBagian 'Tarif yang lebih tinggi akan mendorong orang meninggalkan kendaraan pribadi' dalam teks argumentasi tersebut berfungsi sebagai...",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "tesis",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "argumen pendukung",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "penegasan ulang",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "latar belakang",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "contoh konkret",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Bagian itu berisi alasan yang mendukung usulan kenaikan tarif, sehingga berfungsi sebagai argumen pendukung."
+ },
+ {
+  "id": "DU-LBI29",
+  "subtes": "LBI",
+  "topik": "literalasi - struktur teks eksposisi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Senyum memiliki banyak manfaat bagi kesehatan. Tersenyum melepaskan hormon yang mengurangi stres. Selain itu, senyum mempererat hubungan sosial dengan orang lain.\n\nPola pengembangan paragraf eksposisi tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "contoh",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "sebab-akibat",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "klasifikasi",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "perbandingan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "definisi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Paragraf menyebut manfaat tersenyum (akibat) yang timbul dari tindakan tersenyum (sebab), sehingga berpola sebab-akibat."
+ },
+ {
+  "id": "DU-LBI30",
+  "subtes": "LBI",
+  "topik": "literalasi - tema dan amanat",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Wacana: Seorang montir muda setiap bulan menyisihkan sebagian upahnya untuk membeli peralatan bekas yang ia perbaiki. Perlahan ia memiliki bengkel sendiri. Ia kemudian melatih pemuda sekitar agar ikut bekerja.\n\nAmanat yang terkandung dalam wacana tersebut adalah...",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "Tabungan dan ketekunan dapat membuahkan usaha yang juga menyejahterakan orang lain",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Menabung tanpa tujuan hanyalah kebiasaan kosong",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Barang bekas tidak bernilai jual",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Bengkel hanya cocok bagi orang dewasa",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Melatih orang lain akan merugikan usaha",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Ketekunan menabung dan memperbaiki membuat ia memiliki bengkel, lalu melatih pemuda sekitar (menyejahterakan orang lain). Itulah amanatnya."
+ }
+]
