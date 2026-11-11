@@ -1,0 +1,742 @@
+[
+ {
+  "id": "T2-LBIng01",
+  "subtes": "LBIng",
+  "topik": "reading - main idea",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nCloud computing has changed how businesses store data. Instead of buying expensive servers, companies can rent space online. This shift lowers costs and lets small firms compete with large ones. Even a tiny startup can now reach customers worldwide.\n\nWhat is the main idea of the passage?",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "Cloud computing makes data storage cheaper and more accessible, so small businesses can compete.",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Startups must buy expensive servers before going online.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Large firms benefit most from renting cloud space.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Storing data online is not reliable for most companies.",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "Businesses should avoid online services to protect their data.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "The passage states cloud computing lowers costs and lets small firms compete, so the main idea is that it makes storage cheaper and more accessible for small businesses."
+ },
+ {
+  "id": "T2-LBIng02",
+  "subtes": "LBIng",
+  "topik": "reading - detail",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nVitamin D is produced when skin is exposed to sunlight. It helps the body absorb calcium, which keeps bones strong. People who spend most of their time indoors often lack this nutrient. Doctors therefore advise eating foods rich in vitamin D such as fish and eggs.\n\nAccording to the passage, why is vitamin D important?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "It increases the amount of sunlight our skin receives.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "It helps the body absorb calcium, which keeps bones strong.",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "It makes people spend less time indoors.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "It replaces the need to eat fish and eggs.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "It prevents all diseases caused by weak muscles.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "The text explicitly says vitamin D helps the body absorb calcium which keeps bones strong."
+ },
+ {
+  "id": "T2-LBIng03",
+  "subtes": "LBIng",
+  "topik": "reading - reference",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nCoral reefs support a quarter of all marine species. They provide shelter and food for countless fish. However, rising sea temperatures threaten them. Scientists warn that without action, many reefs will disappear within decades.\n\nWhat does the word they in sentence 2 refer to?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "scientists",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "decades",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "sea temperatures",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "coral reefs",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "fish",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "The pronoun 'they' continues the subject of the previous sentence, which is coral reefs."
+ },
+ {
+  "id": "T2-LBIng04",
+  "subtes": "LBIng",
+  "topik": "reading - tone",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nIt is heartwarming to see children from different backgrounds laughing together in the schoolyard. Their games know no borders, and their joy is contagious. What a beautiful reminder of our shared humanity!\n\nWhat is the tone of the passage?",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "sarcastic",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "critical",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "admiring and joyful",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "indifferent",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "anxious",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Words like 'heartwarming' and 'beautiful reminder' convey an admiring, joyful tone."
+ },
+ {
+  "id": "T2-LBIng05",
+  "subtes": "LBIng",
+  "topik": "reading - vocabulary in context",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nThe new vaccine was tested through a rigorous process. Every batch had to pass strict quality checks before release. Only after these stringent tests did authorities approve it.\n\nThe word stringent is closest in meaning to...",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "lenient",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "strict",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "lengthy",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "secret",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "approximate",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "'Stringent' means strict or rigorous, matching the context of strict quality checks."
+ },
+ {
+  "id": "T2-LBIng06",
+  "subtes": "LBIng",
+  "topik": "reading - inference",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nMaya downloaded three apps last night but deleted two within an hour. She kept only the one that offered offline functions, because her mobile data often runs out by mid-month.\n\nWhat can be inferred about Maya?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "She prefers paying for expensive data plans.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "She needs apps that work without an internet connection.",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "She deletes all apps after using them once.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "She never uses her phone outside the house.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "She dislikes using any mobile applications.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Because her data runs out quickly, Maya values offline functions, so the plausible inference is that she needs apps usable without internet."
+ },
+ {
+  "id": "T2-LBIng07",
+  "subtes": "LBIng",
+  "topik": "reading - purpose of text",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nWash your hands with soap for at least twenty seconds. Cover your mouth when you cough. If you feel unwell, stay home and rest. These simple steps protect both you and the people around you.\n\nWhat is the purpose of the text?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "To describe the history of soap.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "To advertise a new cleaning product.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "To give advice on stopping the spread of illness.",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "To blame people who do not wash their hands.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "To compare different kinds of medicine.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "The text lists simple hygiene steps whose goal is to protect health, i.e. to give advice on preventing illness."
+ },
+ {
+  "id": "T2-LBIng08",
+  "subtes": "LBIng",
+  "topik": "reading - detail",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nThe traditional festival begins with a colorful parade at dawn. Villagers carry hand-woven banners, while dancers in gold costumes follow. In the evening, a grand feast is held in the town square. The whole event lasts three days.\n\nAccording to the passage, when does the parade take place?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "at dusk",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "at noon",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "in the evening",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "at dawn",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "at midnight",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "The first sentence states the festival begins with a colorful parade at dawn."
+ },
+ {
+  "id": "T2-LBIng09",
+  "subtes": "LBIng",
+  "topik": "reading - vocabulary in context",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nAs cities expand, green spaces are shrinking. Concrete now covers what were once fertile fields. This trend fragments wildlife habitats, leaving animals fewer places to live.\n\nThe word fragments is closest in meaning to...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "joins together",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "breaks apart",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "cleans up",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "protects fully",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "creates anew",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "To fragment means to break into pieces, here meaning habitats are split into smaller, separated areas."
+ },
+ {
+  "id": "T2-LBIng10",
+  "subtes": "LBIng",
+  "topik": "reading - main idea",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nStudents who take short breaks while studying tend to recall information better. A five-minute walk or stretch between sessions refreshes the mind. Long hours without rest, on the other hand, lead to mental fatigue. Thus, pacing study time benefits learning.\n\nWhat is the main idea of the passage?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Studying for long hours is the only way to learn.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Short breaks during study help improve memory and focus.",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Walking is a waste of valuable study time.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Students should never interrupt their work.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Mental fatigue improves a student's concentration.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "The passage argues pacing study with short breaks improves recall, so the main idea is that breaks aid memory and focus."
+ },
+ {
+  "id": "T2-LBIng11",
+  "subtes": "LBIng",
+  "topik": "reading - reference",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nBiologists tagged several sea turtles during migration season. The researchers tracked their routes using satellites. By plotting this data, they learned where the turtles gather to feed.\n\nWhat does the word this in sentence 3 refer to?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "the sea turtles",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "the researchers",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "the satellite devices",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "the migration season",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "the route data collected by satellites",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "The word 'this' refers to the data about the turtles' routes that researchers plotted from satellite tracking."
+ },
+ {
+  "id": "T2-LBIng12",
+  "subtes": "LBIng",
+  "topik": "reading - tone",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nAnother round of price hikes has hit low-income families hardest. Each increase quietly shrinks what they can put on the table. One wonders how long ordinary workers can bear it.\n\nWhat is the tone of the passage?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "humorous",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "triumphant",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "neutral and detached",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "concerned and sympathetic",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "angry and aggressive",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "The writer expresses worry for affected families, indicating a concerned, sympathetic tone."
+ },
+ {
+  "id": "T2-LBIng13",
+  "subtes": "LBIng",
+  "topik": "reading - inference",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nRenovation in the library meant borrowing books required a new card. Now students simply scan their phones. Returning items is equally quick, with drop boxes that read tags automatically.\n\nWhat can be inferred about the library?",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "It has fully replaced its book collection with digital files.",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "It has made its borrowing system faster and more automated.",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "It no longer allows students to borrow books.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "It relies only on manual processes for returns.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "It charges students a high fee for scanning.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Scanning phones and automatic tag-reading show the library's borrowing and return system has become faster and automated."
+ },
+ {
+  "id": "T2-LBIng14",
+  "subtes": "LBIng",
+  "topik": "reading - detail",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nSleep experts recommend seven to nine hours of sleep for adults. Teenagers, however, may need slightly more. During sleep, the brain consolidates memories, which improves learning. Consistently missing sleep raises the risk of health problems.\n\nAccording to the passage, what happens during sleep?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "The body completely stops working.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "The brain consolidates memories, which improves learning.",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Adults need more sleep than teenagers.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Missing sleep has no effect on health.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Memories are lost forever during sleep.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "The text explicitly states that during sleep the brain consolidates memories, which improves learning."
+ },
+ {
+  "id": "T2-LBIng15",
+  "subtes": "LBIng",
+  "topik": "reading - main idea",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nMicrofinance provides small loans to people who cannot access regular banks. Borrowers use the money to start tiny businesses. Over time, these ventures can lift whole families out of poverty. In this way, small sums create big changes.\n\nWhat is the main idea of the passage?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Regular banks refuse to lend to poor people.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Microfinance helps fight poverty through small loans that support businesses.",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Borrowers always become rich quickly.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Small businesses rarely succeed with microloans.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Poverty cannot be reduced by financial help.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "The passage explains how small loans help borrowers start businesses that lift families out of poverty, so that is the main idea."
+ },
+ {
+  "id": "T2-LBIng16",
+  "subtes": "LBIng",
+  "topik": "reading - purpose of text",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nBring a reusable water bottle to the stadium. Empty plastic bottles are not allowed inside. You may refill your bottle at stations near every entrance. Please label your bottle to avoid confusion.\n\nWhat is the purpose of the text?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "To advertise water bottles sold at the stadium.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "To inform spectators of the rules about bringing bottles.",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "To complain about litter inside the stadium.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "To describe how plastic bottles are made.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "To ask visitors to leave their bags outside.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "The text tells spectators what bottles are allowed and how to use refill stations, so its purpose is to inform about the rules."
+ },
+ {
+  "id": "T2-LBIng17",
+  "subtes": "LBIng",
+  "topik": "reading - vocabulary in context",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nThe committee hesitated to endorse the mining proposal, concerned about its irreversible effects on groundwater. Independent experts confirmed that contamination would persist for generations, even after the site was closed.\n\nThe word irreversible is closest in meaning to...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "temporary",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "easy to repair",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "permanent and impossible to undo",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "minor and harmless",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "reversible under pressure",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Because contamination persists for generations even after closure, 'irreversible' means permanent and impossible to undo."
+ },
+ {
+  "id": "T2-LBIng18",
+  "subtes": "LBIng",
+  "topik": "reading - reference",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nPhotosynthesis converts sunlight into chemical energy stored in plant cells. This process also releases oxygen essential for animal life. Without it, the food chain would collapse, and the atmosphere would change drastically.\n\nWhat does the word it in sentence 3 refer to?",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "sunlight",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "chemical energy",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "the atmosphere",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "photosynthesis",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "plant cells",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "The pronoun 'it' refers back to photosynthesis, the process described in the first two sentences."
+ },
+ {
+  "id": "T2-LBIng19",
+  "subtes": "LBIng",
+  "topik": "reading - inference",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nThe museum announced a fee increase starting next month. Within a week, local teachers organized a petition arguing schools depend on free visits. City officials agreed to keep student entry free.\n\nWhat can be inferred from the passage?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Teachers refused to bring students to the museum anymore.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Student visits to the museum will not be affected by the fee rise.",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "The museum closed down because of the controversy.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Officials raised fees for students as well.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Parents must now pay double for school trips.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Since officials agreed to keep student entry free, the fee increase will not affect student visits."
+ },
+ {
+  "id": "T2-LBIng20",
+  "subtes": "LBIng",
+  "topik": "reading - tone",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Read the text.\n\nYet another app demands access to personal contacts and location before you can continue. Privacy settings are buried deep, and refusals often break the app entirely. Convenience, it seems, has come at the cost of openness.\n\nWhat is the tone of the passage?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "enthusiastic",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "playful",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "grateful",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "skeptical and critical",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "disinterested",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "The writer questions the trade-off between convenience and privacy, revealing a skeptical, critical tone."
+ }
+]

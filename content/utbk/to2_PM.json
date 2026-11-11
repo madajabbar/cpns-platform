@@ -1,0 +1,742 @@
+[
+ {
+  "id": "T2-PM01",
+  "subtes": "PM",
+  "topik": "pola bilangan",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Pola bilangan: 5, 9, 13, 17, ...\n\nSuku ke-10 dari pola tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "37",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "39",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "41",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "43",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "45",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Pola bertambah 4 setiap suku: Un = 5 + (n-1)x4. Suku ke-10 = 5 + 9x4 = 5 + 36 = 41."
+ },
+ {
+  "id": "T2-PM02",
+  "subtes": "PM",
+  "topik": "aljabar",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Jika 4x - 6 = 14, maka nilai x adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "3",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "4",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "5",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "6",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "7",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "4x - 6 = 14, tambahkan 6: 4x = 20, lalu bagi 4: x = 5."
+ },
+ {
+  "id": "T2-PM03",
+  "subtes": "PM",
+  "topik": "geometri",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah persegi panjang memiliki keliling 48 cm dan lebar 9 cm. Panjang persegi panjang tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "11 cm",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "13 cm",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "15 cm",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "17 cm",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "19 cm",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Keliling = 2(p+l) = 48, maka p+l = 24. p = 24 - 9 = 15 cm."
+ },
+ {
+  "id": "T2-PM04",
+  "subtes": "PM",
+  "topik": "peluang & statistika",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Rata-rata nilai 5 siswa adalah 80. Jika ditambah satu siswa dengan nilai 92, rata-rata nilai keenam siswa menjadi ...",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "80",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "81",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "82",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "83",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "84",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Jumlah nilai 5 siswa = 5 x 80 = 400. Setelah ditambah 92, jumlah = 492 untuk 6 siswa. Rata-rata = 492 : 6 = 82."
+ },
+ {
+  "id": "T2-PM05",
+  "subtes": "PM",
+  "topik": "pemecahan masalah kontekstual",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sepuluh tahun yang lalu umur ayah empat kali umur anak. Jika sekarang jumlah umur mereka 55 tahun, umur anak sekarang adalah ...",
+  "opsi": [
+   {
+    "kunci": "C",
+    "teks": "13 tahun",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "15 tahun",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "17 tahun",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "19 tahun",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "21 tahun",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Misal umur anak sekarang a dan ayah b, maka a + b = 55. Sepuluh tahun lalu: b - 10 = 4(a - 10) menghasilkan b = 4a - 30. Substitusi: a + 4a - 30 = 55, 5a = 85, a = 17 tahun."
+ },
+ {
+  "id": "T2-PM06",
+  "subtes": "PM",
+  "topik": "logika matematika",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Premis 1: Jika lulus ujian, maka mendapat ijazah.\nPremis 2: Doni tidak mendapat ijazah.\n\nSimpulan yang sah adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Doni lulus ujian",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Doni tidak lulus ujian",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Doni mungkin lulus ujian",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Doni tetap mendapat ijazah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Doni tidak mengikuti ujian",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Modus tollens: jika p maka q, dan tidak q, maka tidak p. Karena Doni tidak mendapat ijazah (tidak q), maka Doni tidak lulus ujian (tidak p)."
+ },
+ {
+  "id": "T2-PM07",
+  "subtes": "PM",
+  "topik": "representasi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Tabel berikut menunjukkan banyak buku yang dibaca siswa selama lima hari.\nSenin: 12, Selasa: 15, Rabu: 9, Kamis: 14, Jumat: 10\n\nTotal buku yang dibaca selama lima hari adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "56",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "58",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "60",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "62",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "64",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Total = 12 + 15 + 9 + 14 + 10 = 60 buku."
+ },
+ {
+  "id": "T2-PM08",
+  "subtes": "PM",
+  "topik": "penalaran & pembuktian",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Dua bilangan bulat positif x dan y memiliki hasil kali 60 dan selisih 7. Nilai x + y adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "15",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "17",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "19",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "21",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "23",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Pasangan faktor dari 60: (5,12) memiliki selisih 7. Jadi x + y = 5 + 12 = 17."
+ },
+ {
+  "id": "T2-PM09",
+  "subtes": "PM",
+  "topik": "pemecahan masalah kontekstual",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Dua kota berjarak 210 km. Sebuah bus menempuh jarak tersebut dalam waktu 3,5 jam. Kecepatan rata-rata bus adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "50 km/jam",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "55 km/jam",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "60 km/jam",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "65 km/jam",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "70 km/jam",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Kecepatan = jarak : waktu = 210 : 3,5 = 60 km/jam."
+ },
+ {
+  "id": "T2-PM10",
+  "subtes": "PM",
+  "topik": "aljabar",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Di sebuah toko, harga 2 pulpen dan 3 buku adalah Rp19.000, sedangkan harga 4 pulpen dan 1 buku adalah Rp13.000. Harga 1 buku adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rp4.000",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Rp4.500",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Rp5.000",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Rp5.500",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Rp6.000",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Misal pulpen p dan buku b. 2p + 3b = 19000 dan 4p + b = 13000. Kalikan persamaan pertama dengan 2: 4p + 6b = 38000. Kurangi persamaan kedua: 5b = 25000, sehingga b = 5000. Harga 1 buku = Rp5.000."
+ },
+ {
+  "id": "T2-PM11",
+  "subtes": "PM",
+  "topik": "pola bilangan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Pola bilangan: 3, 6, 11, 18, 27, ...\n\nSuku berikutnya dari pola tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "34",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "36",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "38",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "40",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "42",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Selisih bertambah 2: +3, +5, +7, +9. Selisih berikutnya +11, sehingga suku berikutnya = 27 + 11 = 38."
+ },
+ {
+  "id": "T2-PM12",
+  "subtes": "PM",
+  "topik": "geometri",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah balok memiliki panjang 12 cm, lebar 6 cm, dan tinggi 4 cm. Volume balok tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "240 cm³",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "260 cm³",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "288 cm³",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "300 cm³",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "324 cm³",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Volume balok = p x l x t = 12 x 6 x 4 = 288 cm³."
+ },
+ {
+  "id": "T2-PM13",
+  "subtes": "PM",
+  "topik": "peluang & statistika",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Dalam sebuah kotak terdapat 6 kelereng merah, 4 kelereng hijau, dan 5 kelereng kuning. Jika diambil satu kelereng secara acak, peluang terambil kelereng yang bukan kuning adalah ...",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "1/3",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "2/5",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "1/2",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "2/3",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "3/4",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Total kelereng = 6 + 4 + 5 = 15. Bukan kuning = 6 + 4 = 10. Peluang = 10/15 = 2/3."
+ },
+ {
+  "id": "T2-PM14",
+  "subtes": "PM",
+  "topik": "pemecahan masalah kontekstual",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah barang dibeli seharga Rp240.000 dan dijual dengan rugi 15%. Harga jual barang tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rp196.000",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Rp200.000",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Rp204.000",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Rp210.000",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Rp216.000",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Rugi = 15% x Rp240.000 = Rp36.000. Harga jual = Rp240.000 - Rp36.000 = Rp204.000."
+ },
+ {
+  "id": "T2-PM15",
+  "subtes": "PM",
+  "topik": "representasi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Diagram lingkaran menunjukkan pilihan mata pelajaran favorit dari 360 siswa. Sudut untuk matematika 90°, fisika 72°, dan kimia 108°. Banyak siswa yang memilih biologi adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "72",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "84",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "90",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "96",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "108",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Sudut untuk biologi = 360° - (90° + 72° + 108°) = 90°. Banyak siswa = (90/360) x 360 = 90 siswa."
+ },
+ {
+  "id": "T2-PM16",
+  "subtes": "PM",
+  "topik": "logika matematika",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Premis 1: Semua anggota klub senang berenang atau senang berlari.\nPremis 2: Rina adalah anggota klub dan tidak senang berlari.\n\nSimpulan yang sah adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rina senang berlari",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Rina senang berenang",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Rina tidak senang berenang",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Tidak dapat disimpulkan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Rina tidak menyukai olahraga",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Premis 1 menyatakan setiap anggota menyukai setidaknya satu dari dua olahraga. Karena Rina tidak senang berlari, satu-satunya kemungkinan adalah ia senang berenang."
+ },
+ {
+  "id": "T2-PM17",
+  "subtes": "PM",
+  "topik": "aljabar",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah persegi panjang memiliki panjang 5 cm lebih panjang dari lebarnya. Jika luasnya 84 cm², keliling persegi panjang tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "32 cm",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "34 cm",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "36 cm",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "38 cm",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "40 cm",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Misal lebar w, panjang w + 5. w(w + 5) = 84, sehingga w² + 5w - 84 = 0, (w + 12)(w - 7) = 0, w = 7. Panjang = 12. Keliling = 2(7 + 12) = 38 cm."
+ },
+ {
+  "id": "T2-PM18",
+  "subtes": "PM",
+  "topik": "pemecahan masalah kontekstual",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Andi dapat mengecat sebuah ruangan dalam 6 jam, sedangkan Budi dalam 12 jam. Jika mereka bekerja bersama, waktu yang dibutuhkan untuk mengecat ruangan tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "3 jam",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "4 jam",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "5 jam",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "6 jam",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "8 jam",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Laju Andi = 1/6 dan Budi = 1/12 per jam. Laju gabungan = 1/6 + 1/12 = 3/12 = 1/4. Waktu = 1 : (1/4) = 4 jam."
+ },
+ {
+  "id": "T2-PM19",
+  "subtes": "PM",
+  "topik": "geometri",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Sebidang tanah berbentuk segitiga dengan alas 6 m dan tinggi 8 m. Luas tanah tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "20 m²",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "22 m²",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "24 m²",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "26 m²",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "28 m²",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Luas segitiga = 1/2 x alas x tinggi = 1/2 x 6 x 8 = 24 m²."
+ },
+ {
+  "id": "T2-PM20",
+  "subtes": "PM",
+  "topik": "pola bilangan",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Pola bilangan: 2, 6, 14, 30, 62, ...\n\nSuku berikutnya dari pola tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "118",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "122",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "124",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "126",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "130",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Pola: setiap suku dikali 2 lalu ditambah 2. Suku berikutnya = 62 x 2 + 2 = 126."
+ }
+]
