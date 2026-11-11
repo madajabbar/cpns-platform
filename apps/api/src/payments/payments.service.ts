@@ -67,7 +67,7 @@ export class PaymentsService {
     if (!this.cfg.enabled) {
       throw new ServiceUnavailableException("Pembayaran belum dibuka");
     }
-    const amount = this.cfg.earlyBirdPrice;
+    const amount = this.cfg.premiumPrice;
     const merchantOrderId = `CPNS-${Date.now()}-${crypto
       .randomBytes(4)
       .toString("hex")}`;
