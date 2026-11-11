@@ -233,6 +233,14 @@ export class DbService {
     return r.rows[0];
   }
 
+  async updateUserNama(id: string, nama: string): Promise<UserRow | undefined> {
+    const r = await this.pool.query<UserRow>(
+      "UPDATE users SET nama = $2 WHERE id = $1 RETURNING *",
+      [id, nama],
+    );
+    return r.rows[0];
+  }
+
   async linkGoogleSub(id: string, sub: string): Promise<UserRow | undefined> {
     const r = await this.pool.query<UserRow>(
       "UPDATE users SET google_sub = $2 WHERE id = $1 RETURNING *",
@@ -273,6 +281,15 @@ export class DbService {
       [userId, track],
     );
     return r.rows[0];
+  }
+
+  /** Semua blob progres milik seorang user (lintas track) — dipakai rantai nama akun. */
+  async progressRowsByUserId(userId: string): Promise<Array<{ track: string; data: unknown }>> {
+    const r = await this.pool.query<{ track: string; data: unknown }>(
+      "SELECT track, data FROM user_progress WHERE user_id = $1",
+      [userId],
+    );
+    return r.rows;
   }
 
   async upsertProgress(
@@ -395,6 +412,14 @@ export class DbService {
       [userId, track, visible],
     );
     return r.rows[0];
+  }
+
+  /** Sinkronkan nama tampilan ke semua baris leaderboard milik user (lintas track). */
+  async setLeaderboardNama(userId: string, nama: string | null): Promise<void> {
+    await this.pool.query(
+      "UPDATE leaderboard SET nama = $2, updated_at = now() WHERE user_id = $1",
+      [userId, nama],
+    );
   }
 
   async createPaymentOrder(o: {

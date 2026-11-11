@@ -81,11 +81,16 @@ export default function AuthBar() {
         </span>
       )}
       <span style={{ fontSize: 12, color: C.sub }}>
-        <span style={{ fontWeight: 700, color: C.text }}>{nama}</span> · tersimpan
+        <Link
+          href="/profil"
+          style={{ fontWeight: 700, color: C.text, textDecoration: "none" }}
+        >
+          {nama}
+        </Link> · tersimpan
       </span>
       <button
         onClick={() => {
-          clearSession(); // data lokal TIDAK dihapus; namespace kembali ke tamu
+          clearSession();
           clearEntitlementCache(); // jangan mewarisi level akun sebelumnya
           setSession(null);
           router.refresh();

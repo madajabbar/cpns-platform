@@ -46,6 +46,13 @@ export function clearSession(): void {
   localStorage.removeItem(AUTH_KEY);
 }
 
+/** Ganti nama tampilan di sesi lokal tanpa menimpa token (dipakai halaman profil). */
+export function updateSessionNama(nama: string | null): void {
+  const s = getSession();
+  if (!s) return;
+  setSession({ ...s, user: { ...s.user, nama } });
+}
+
 /** Progres lokal dianggap "ada" bila ada jejak bermain. */
 export function hasLocalProgress(p: PlayerProgress): boolean {
   return (
