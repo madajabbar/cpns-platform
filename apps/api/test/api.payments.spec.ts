@@ -121,7 +121,7 @@ describe("API pembayaran & entitlement (fake DB + fake Duitku)", () => {
     process.env.DUITKU_API_KEY = API_KEY;
     process.env.SEASON_END_DATE = SEASON;
     process.env.API_PUBLIC_URL = "http://localhost:9999";
-    process.env.PREMIUM_EARLY_BIRD_PRICE = "49000";
+    process.env.PREMIUM_PRICE = "29000";
 
     fake = new FakeDb();
     duitku = new FakeDuitku();
@@ -160,12 +160,12 @@ describe("API pembayaran & entitlement (fake DB + fake Duitku)", () => {
   // Known-vector: vektor tetap untuk konkatensi request inquiry & callback.
   it("signature Duitku MD5 cocok dengan vektor tetap (rumus resmi)", () => {
     // inquiry: md5(merchantCode . merchantOrderId . paymentAmount . apiKey)
-    expect(md5("D1234TESTORDER00149000api-key-test")).toBe(
-      "446c6f8f06ec47ebee85c6e0bd8b01d2",
+    expect(md5("D1234TESTORDER00129000api-key-test")).toBe(
+      "2886df39f48eacd57385ea9b152730c0",
     );
     // callback: md5(merchantCode . amount . merchantOrderId . apiKey)
-    expect(md5("D123449000TESTORDER001api-key-test")).toBe(
-      "d370d7d9c9015c0ec85eaa13e9b7def6",
+    expect(md5("D123429000TESTORDER001api-key-test")).toBe(
+      "7505aa46aabb28fed0eafc6b7c6cb8fb",
     );
   });
 
@@ -180,13 +180,13 @@ describe("API pembayaran & entitlement (fake DB + fake Duitku)", () => {
       .expect(201);
 
     expect(res.body.paymentUrl).toBe("https://pay.test/pv");
-    expect(res.body.amount).toBe(49000);
+    expect(res.body.amount).toBe(29000);
     expect(res.body.merchantOrderId).toBeTruthy();
 
     const body = duitku.inquiryBody!;
     expect(body.merchantCode).toBe(MERCHANT);
-    expect(body.paymentAmount).toBe(49000);
-    const expected = md5(`${MERCHANT}${body.merchantOrderId}${49000}${API_KEY}`);
+    expect(body.paymentAmount).toBe(29000);
+    const expected = md5(`${MERCHANT}${body.merchantOrderId}${29000}${API_KEY}`);
     expect(body.signature).toBe(expected);
     expect(body.callbackUrl).toBe("http://localhost:9999/payments/callback");
   });
@@ -199,7 +199,7 @@ describe("API pembayaran & entitlement (fake DB + fake Duitku)", () => {
       .type("form")
       .send({
         merchantCode: MERCHANT,
-        amount: "49000",
+        amount: "29000",
         merchantOrderId: orderId,
         resultCode: "00",
         signature: "abcd-invalid",
@@ -227,12 +227,12 @@ describe("API pembayaran & entitlement (fake DB + fake Duitku)", () => {
       .type("form")
       .send({
         merchantCode: MERCHANT,
-        amount: "49000",
+        amount: "29000",
         merchantOrderId: orderId,
         resultCode: "00",
         reference: "REF2",
         publisherOrderId: "MGUHWKJX3M1KMSQN5",
-        signature: md5(`${MERCHANT}49000${orderId}${API_KEY}`),
+        signature: md5(`${MERCHANT}29000${orderId}${API_KEY}`),
       })
       .expect(201);
 
@@ -264,10 +264,10 @@ describe("API pembayaran & entitlement (fake DB + fake Duitku)", () => {
       .type("form")
       .send({
         merchantCode: MERCHANT,
-        amount: "49000",
+        amount: "29000",
         merchantOrderId: orderId2,
         resultCode: "01",
-        signature: md5(`${MERCHANT}49000${orderId2}${API_KEY}`),
+        signature: md5(`${MERCHANT}29000${orderId2}${API_KEY}`),
       })
       .expect(201);
 

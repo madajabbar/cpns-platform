@@ -222,7 +222,7 @@ export default function PremiumPage() {
                 {currentPriceDisplay()}
               </div>
               <div style={{ marginTop: 6, fontSize: 13.5, color: C.sub }}>
-                sekali bayar · satu musim · batalkan kapan saja
+                sekali bayar · satu musim · mencakup semua dunia (CPNS + UTBK)
               </div>
 
               {isPremium ? (
