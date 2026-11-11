@@ -8,6 +8,9 @@ import { GoogleAuthService } from "../src/auth/google-sso.service";
 import { GoogleGateway, GoogleUserInfo } from "../src/auth/google-gateway";
 import { JwtAuthGuard } from "../src/auth/jwt.guard";
 import { DbService } from "../src/db";
+import { FakeRateStore } from "./helpers";
+import { AuthRateLimiter, RATE_STORE } from "../src/auth/auth-rate-limiter";
+import { TurnstileClient } from "../src/auth/turnstile.client";
 import { ValkeyTokenStore } from "../src/store/token-store";
 
 class FakeStore {
@@ -107,6 +110,9 @@ describe("Google SSO", () => {
         GoogleAuthService,
         { provide: ValkeyTokenStore, useValue: fakeStore },
         { provide: DbService, useValue: fakeDb },
+        AuthRateLimiter,
+        TurnstileClient,
+        { provide: RATE_STORE, useValue: new FakeRateStore() },
         { provide: GoogleGateway, useValue: gateway },
       ],
     }).compile();

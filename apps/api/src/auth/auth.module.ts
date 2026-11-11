@@ -1,4 +1,4 @@
-import { MiddlewareConsumer, Module, NestModule } from "@nestjs/common";
+import { Module } from "@nestjs/common";
 import { AuthController } from "./auth.controller";
 import { AuthService } from "./auth.service";
 import { GoogleSsoController } from "./google-sso.controller";
@@ -6,15 +6,25 @@ import { GoogleAuthService } from "./google-sso.service";
 import { GoogleGateway } from "./google-gateway";
 import { JwtAuthGuard } from "./jwt.guard";
 import { ProfileController } from "./profile.controller";
-import { RateLimitMiddleware } from "./rate-limit.middleware";
+import {
+  AuthRateLimiter,
+  RATE_STORE,
+  ValkeyRateStore,
+} from "./auth-rate-limiter";
+import { TurnstileClient } from "./turnstile.client";
 import { ValkeyTokenStore } from "../store/token-store";
 
 @Module({
   controllers: [AuthController, GoogleSsoController, ProfileController],
-  providers: [AuthService, JwtAuthGuard, GoogleAuthService, GoogleGateway, ValkeyTokenStore],
+  providers: [
+    AuthService,
+    JwtAuthGuard,
+    GoogleAuthService,
+    GoogleGateway,
+    ValkeyTokenStore,
+    TurnstileClient,
+    AuthRateLimiter,
+    { provide: RATE_STORE, useClass: ValkeyRateStore },
+  ],
 })
-export class AuthModule implements NestModule {
-  configure(consumer: MiddlewareConsumer): void {
-    consumer.apply(RateLimitMiddleware).forRoutes("auth");
-  }
-}
+export class AuthModule {}

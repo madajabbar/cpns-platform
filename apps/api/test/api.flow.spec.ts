@@ -5,6 +5,9 @@ import { AuthController } from "../src/auth/auth.controller";
 import { AuthService } from "../src/auth/auth.service";
 import { JwtAuthGuard } from "../src/auth/jwt.guard";
 import { DbService } from "../src/db";
+import { FakeRateStore } from "./helpers";
+import { AuthRateLimiter, RATE_STORE } from "../src/auth/auth-rate-limiter";
+import { TurnstileClient } from "../src/auth/turnstile.client";
 import { LeaderboardController } from "../src/leaderboard/leaderboard.controller";
 import { MeLeaderboardController } from "../src/leaderboard/me-leaderboard.controller";
 import { LeaderboardService } from "../src/leaderboard/leaderboard.service";
@@ -154,6 +157,9 @@ describe("API alur akun & progres (fake DB)", () => {
         TrackerService,
         LeaderboardService,
         JwtAuthGuard,
+        AuthRateLimiter,
+        TurnstileClient,
+        { provide: RATE_STORE, useValue: new FakeRateStore() },
         { provide: DbService, useValue: fake },
       ],
     }).compile();
