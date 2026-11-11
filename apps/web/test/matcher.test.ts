@@ -7,6 +7,7 @@ import {
   jenjangMatches,
   labelJenjang,
   estimasiPeluang,
+  summarizeMatch,
   type FormasiRow,
   type Prodi,
 } from "../lib/matcher";
@@ -107,5 +108,19 @@ const mkRow = (q: number, n: number): FormasiRow =>
 assert.equal(estimasiPeluang(mkRow(60, 1), "Exact").peluang, "Tinggi");
 assert.equal(estimasiPeluang(mkRow(50, 1), "Terbuka").peluang, "Sedang");
 assert.equal(estimasiPeluang(mkRow(1, 20), "Exact").peluang, "Rendah");
+
+// --- D-SIT-3: ringkasan jumlah hasil (diambil dari respons API, bukan hardcode) ---
+// Data ringkasan tampil di keadaan awal hasil, lepas dari chip filter.
+const s = summarizeMatch(r);
+assert.equal(s.exact, r.groups.Exact.total);
+assert.equal(s.rumpun, r.groups.Rumpun.total);
+assert.equal(s.terbuka, r.groups.Terbuka.total);
+assert.equal(s.totalBaris, s.exact + s.rumpun + s.terbuka);
+// data saat ini: Exact 49, Rumpun 1.032, total baris 1.081
+assert.equal(s.exact, 49);
+assert.equal(s.rumpun, 1032);
+assert.equal(s.totalBaris, 1081);
+// implement infra jenjang tidak mengubah sumber angka (summarizeMatch tidak punya state)
+assert.deepStrictEqual(summarizeMatch(fmt("Sistem Komputer")), s);
 
 console.log("matcher.test: ALL PASS");

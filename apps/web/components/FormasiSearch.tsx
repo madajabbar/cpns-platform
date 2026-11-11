@@ -11,6 +11,7 @@ import {
   type MatchResponse,
   type MatchItem,
   type Prodi,
+  summarizeMatch,
 } from "@/lib/matcher";
 import {
   trackerStorageKey,
@@ -365,6 +366,47 @@ export default function FormasiSearch() {
             dikelompokkan & terurut kuota terbesar.
           </div>
         )}
+
+        {res && res.prodi && !busy && (() => {
+          const s = summarizeMatch(res);
+          const stats: [string, string, number][] = [
+            ["Exact", GRUP_WARNA.Exact, s.exact],
+            ["Rumpun", GRUP_WARNA.Rumpun, s.rumpun],
+            ["Total baris", C.text, s.totalBaris],
+          ];
+          return (
+            <div
+              style={{
+                ...card,
+                marginBottom: 20,
+                display: "flex",
+                gap: 32,
+                flexWrap: "wrap",
+                alignItems: "center",
+              }}
+            >
+              {stats.map(([label, color, n]) => (
+                <div key={label}>
+                  <div
+                    style={{
+                      fontSize: "11px",
+                      color: C.sub,
+                      fontWeight: 600,
+                      textTransform: "uppercase",
+                      letterSpacing: ".04em",
+                      marginBottom: 2,
+                    }}
+                  >
+                    {label}
+                  </div>
+                  <div style={{ fontSize: "24px", fontWeight: 800, color, lineHeight: 1.1 }}>
+                    {n.toLocaleString("id-ID")}
+                  </div>
+                </div>
+              ))}
+            </div>
+          );
+        })()}
 
         {res && res.notFound && (
           <div style={{ ...card, marginBottom: 16, color: C.sub }}>
