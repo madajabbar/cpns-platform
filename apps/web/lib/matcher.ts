@@ -167,6 +167,22 @@ export function matchFormasi(
   };
 }
 
+export interface MatchSummary {
+  exact: number;
+  rumpun: number;
+  terbuka: number;
+  totalBaris: number;
+}
+
+// Ringkasan jumlah kecocokan — diambil murni dari respons API (bukan hardcode),
+// tampil di keadaan awal hasil, lepas dari pemilihan chip filter.
+export function summarizeMatch(res: Pick<MatchResponse, "groups">): MatchSummary {
+  const exact = res.groups.Exact.total;
+  const rumpun = res.groups.Rumpun.total;
+  const terbuka = res.groups.Terbuka.total;
+  return { exact, rumpun, terbuka, totalBaris: exact + rumpun + terbuka };
+}
+
 export function suggesiTaxonomy(taxonomy: readonly Prodi[], input: string, max = 8): Prodi[] {
   const q = normalizeJurusan(input);
   if (!q) return [];
