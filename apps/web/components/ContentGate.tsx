@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { adProvider } from "../lib/adProvider";
 import { getSession } from "../lib/auth";
 import { apiFetch } from "../lib/api";
-import { useEntitlement } from "../lib/entitlement";
+import { DEFAULT_TRACK } from "../lib/tracks";
 
 const C = {
   bg: "#0a0e1e",
@@ -20,13 +20,14 @@ export default function ContentGate({
   title,
   desc,
   onClose,
+  track = DEFAULT_TRACK,
 }: {
   title: string;
   desc: string;
   onClose: () => void;
+  track?: string;
 }) {
   const router = useRouter();
-  const { refresh } = useEntitlement();
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ kind: "err" | "info"; text: string } | null>(
     null,
@@ -48,17 +49,17 @@ export default function ContentGate({
     try {
       const done = await prov.showRewarded();
       if (!done) {
-        setMsg({ kind: "info", text: "Iklan belum selesai. Akses belum dibuka." });
+        setMsg({ kind: "info", text: "Iklan belum selesai. +1 sesi belum diberikan." });
         return;
       }
       await apiFetch("/me/entitlements/rewarded-ad", {
         method: "POST",
         token: session.token,
+        body: { track },
       });
-      const s = await refresh();
-      if (s.level !== "none") onClose();
+      onClose();
     } catch {
-      setMsg({ kind: "err", text: "Gagal membuka akses iklan. Coba lagi." });
+      setMsg({ kind: "err", text: "Gagal menambah +1 sesi. Coba lagi." });
     } finally {
       setBusy(false);
     }
@@ -161,7 +162,7 @@ export default function ContentGate({
               fontFamily: "inherit",
             }}
           >
-            {busy ? "Memutar iklan…" : "Tonton Iklan · akses 24 jam"}
+            {busy ? "Memutar iklan…" : "Tonton Iklan · +1 kali main"}
           </button>
         </div>
 

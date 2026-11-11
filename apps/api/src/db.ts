@@ -87,6 +87,17 @@ export interface NewEntitlement {
 }
 
 /**
+ * Kunci hari menurut Asia/Jakarta (UTC+7 tetap, tanpa DST). Dipakai untuk
+ * kuota sesi agar pergantian hari konsisten di seluruh server.
+ */
+export function jakartaDayKey(d: Date = new Date()): string {
+  const j = new Date(d.getTime() + 7 * 3_600_000);
+  return `${j.getUTCFullYear()}-${String(j.getUTCMonth() + 1).padStart(2, "0")}-${String(
+    j.getUTCDate(),
+  ).padStart(2, "0")}`;
+}
+
+/**
  * DbService — satu-satunya titik akses DB (pg Pool).
  * Dibuat injectable agar test bisa mengganti dengan fake tanpa DB sungguhan.
  */
@@ -169,9 +180,12 @@ export class DbService {
       CREATE INDEX IF NOT EXISTS idx_entitlements_user
         ON user_entitlements(user_id);
 
-      -- Kuota harian drill — dicatat SERVER-side tiap kali soal drill dilayani.
-      -- Sengaja TERPISAH dari blob progres (yang ditulis klien) agar tidak bisa
+      -- Kuota harian battle — dicatat SERVER-side tiap kali sesi battle
+      -- dilayani (free: 3 sesi/hari/track; premium: tanpa batas). Sengaja
+      -- TERPISAH dari blob progres (yang ditulis klien) agar tidak bisa
       -- direset lewat PUT /me/progress. Kunci (user, track, day).
+      -- drill_used = penghitung lama (per-soal) — TIDAK lagi dipakai; kolom
+      -- baru sessions_used/sessions_bonus (per-sesi) menggantikannya.
       CREATE TABLE IF NOT EXISTS user_quota (
         user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
         track TEXT NOT NULL DEFAULT 'cpns',
@@ -205,6 +219,12 @@ export class DbService {
       ALTER TABLE leaderboard ADD PRIMARY KEY (user_id, track);
       CREATE INDEX IF NOT EXISTS idx_leaderboard_track_xp
         ON leaderboard(track, xp DESC);
+
+      -- Kuota sesi battle (free: 3/hari/track) — kolom baru, TIDAK saling
+      -- memengaruhi drill_used lama. sessions_used = sesi yang telah dilayani;
+      -- sessions_bonus = kredit +1 sesi dari iklan (server-side).
+      ALTER TABLE user_quota ADD COLUMN IF NOT EXISTS sessions_used INTEGER NOT NULL DEFAULT 0;
+      ALTER TABLE user_quota ADD COLUMN IF NOT EXISTS sessions_bonus INTEGER NOT NULL DEFAULT 0;
     `;
     await this.pool.query(sql);
   }
@@ -513,6 +533,70 @@ export class DbService {
        ON CONFLICT (user_id, track, day) DO UPDATE
          SET drill_used = user_quota.drill_used + EXCLUDED.drill_used
        RETURNING drill_used::int AS n`,
+      [userId, track, day, n],
+    );
+    return Number(r.rows[0].n);
+  }
+
+  /** Sesi battle yang sudah dilayani hari ini (kolom baru, bukan drill_used). */
+  async quotaSessionsUsed(
+    userId: string,
+    track: string,
+    day: string,
+  ): Promise<number> {
+    const r = await this.pool.query<{ n: string }>(
+      `SELECT sessions_used::int AS n FROM user_quota
+       WHERE user_id = $1 AND track = $2 AND day = $3`,
+      [userId, track, day],
+    );
+    return Number(r.rows[0]?.n ?? 0);
+  }
+
+  /** Kredit sesi (+1 per iklan) yang meniadakan pemakaian sesi. */
+  async quotaBonus(
+    userId: string,
+    track: string,
+    day: string,
+  ): Promise<number> {
+    const r = await this.pool.query<{ n: string }>(
+      `SELECT sessions_bonus::int AS n FROM user_quota
+       WHERE user_id = $1 AND track = $2 AND day = $3`,
+      [userId, track, day],
+    );
+    return Number(r.rows[0]?.n ?? 0);
+  }
+
+  /** Tambah pemakaian sesi battle secara atomik; kembalikan angka baru. */
+  async quotaAddSession(
+    userId: string,
+    track: string,
+    day: string,
+    n: number = 1,
+  ): Promise<number> {
+    const r = await this.pool.query<{ n: string }>(
+      `INSERT INTO user_quota (user_id, track, day, sessions_used)
+       VALUES ($1, $2, $3, $4)
+       ON CONFLICT (user_id, track, day) DO UPDATE
+         SET sessions_used = user_quota.sessions_used + EXCLUDED.sessions_used
+       RETURNING sessions_used::int AS n`,
+      [userId, track, day, n],
+    );
+    return Number(r.rows[0].n);
+  }
+
+  /** Tambah kredit sesi (+1 iklan) secara atomik; kembalikan angka baru. */
+  async quotaAddBonus(
+    userId: string,
+    track: string,
+    day: string,
+    n: number = 1,
+  ): Promise<number> {
+    const r = await this.pool.query<{ n: string }>(
+      `INSERT INTO user_quota (user_id, track, day, sessions_bonus)
+       VALUES ($1, $2, $3, $4)
+       ON CONFLICT (user_id, track, day) DO UPDATE
+         SET sessions_bonus = user_quota.sessions_bonus + EXCLUDED.sessions_bonus
+       RETURNING sessions_bonus::int AS n`,
       [userId, track, day, n],
     );
     return Number(r.rows[0].n);

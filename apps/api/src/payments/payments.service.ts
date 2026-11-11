@@ -6,7 +6,7 @@ import {
 } from "@nestjs/common";
 import * as crypto from "crypto";
 import { PaymentConfig, paymentConfig } from "../config";
-import { DbService, EntitlementRow } from "../db";
+import { DbService, EntitlementRow, jakartaDayKey } from "../db";
 import { DuitkuClient, InquiryRequest, InquiryResult } from "./duitku.client";
 
 export const SEASON_JENIS = "premium_season";
@@ -175,24 +175,19 @@ export class PaymentsService {
     };
   }
 
-  async grantRewardedAd(userId: string): Promise<EntitlementView> {
-    const now = new Date();
-    const active = await this.db.activeEntitlements(userId, now);
-    if (active.some((r) => r.sumber === SOURCE_REWARDED_AD)) {
-      throw new ConflictException("Akses iklan masih aktif");
-    }
-    const sampai = new Date(
-      now.getTime() + this.cfg.rewardedAdHours * 3_600_000,
-    );
-    const row = await this.db.insertEntitlement({
-      userId,
-      jenis: SEASON_JENIS,
-      sumber: SOURCE_REWARDED_AD,
-      aktifDari: now,
-      aktifSampai: sampai,
-      referensi: null,
-    });
-    return toView(row);
+  /**
+   * Grant iklan reward — semantik BARU: +1 SESI battle (kredit server-side)
+   * untuk track yang sedang dimainkan. Bukan lagi akses 24 jam. Iklan
+   * sungguhan belum terpasang; jalur simulasi non-produksi tetap, hanya
+   * semantik grant yang berubah.
+   */
+  async grantRewardedAd(
+    userId: string,
+    track: string,
+  ): Promise<{ granted: true; track: string; creditedSessions: number }> {
+    const day = jakartaDayKey();
+    const bonus = await this.db.quotaAddBonus(userId, track, day, 1);
+    return { granted: true, track, creditedSessions: bonus };
   }
 
   private async activateSeason(userId: string, referensi: string): Promise<void> {

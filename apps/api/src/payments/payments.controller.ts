@@ -8,6 +8,7 @@ import {
 } from "@nestjs/common";
 import { Request } from "express";
 import { JwtAuthGuard, JwtPayload } from "../auth/jwt.guard";
+import { resolveTrack } from "../tracks";
 import { PaymentsService } from "./payments.service";
 
 @Controller()
@@ -36,10 +37,18 @@ export class PaymentsController {
     return this.payments.entitlementsForUser(req.user.sub);
   }
 
-  /** Hadiah tonton-selesai iklan (v1: untuk jalur iklan simulasi). */
+  /**
+   * Hadiah tonton-selesai iklan = +1 sesi battle (kredit server-side), per track.
+   * Semantik lama (akses 24 jam) digantikan kredit sesi. Iklan sungguhan belum
+   * terpasang; jalur simulasi non-produksi dipertahankan (lihat adProvider web).
+   */
   @Post("me/entitlements/rewarded-ad")
   @UseGuards(JwtAuthGuard)
-  rewardedAd(@Req() req: Request & { user: JwtPayload }) {
-    return this.payments.grantRewardedAd(req.user.sub);
+  rewardedAd(
+    @Req() req: Request & { user: JwtPayload },
+    @Body() body: { track?: string },
+  ) {
+    const track = resolveTrack(body.track);
+    return this.payments.grantRewardedAd(req.user.sub, track);
   }
 }
