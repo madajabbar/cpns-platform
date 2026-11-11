@@ -6,6 +6,9 @@ import { AuthService } from "../src/auth/auth.service";
 import { JwtAuthGuard } from "../src/auth/jwt.guard";
 import { ProfileController } from "../src/auth/profile.controller";
 import { DbService } from "../src/db";
+import { FakeRateStore } from "./helpers";
+import { AuthRateLimiter, RATE_STORE } from "../src/auth/auth-rate-limiter";
+import { TurnstileClient } from "../src/auth/turnstile.client";
 
 /**
  * Fake DbService in-memory untuk /me/profile — tanpa PostgreSQL sungguhan.
@@ -82,6 +85,9 @@ describe("API profil akun /me/profile (fake DB)", () => {
       providers: [
         AuthService,
         JwtAuthGuard,
+        AuthRateLimiter,
+        TurnstileClient,
+        { provide: RATE_STORE, useValue: new FakeRateStore() },
         { provide: DbService, useValue: fake },
       ],
     }).compile();

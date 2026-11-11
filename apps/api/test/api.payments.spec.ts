@@ -9,6 +9,9 @@ import { DbService } from "../src/db";
 import { DuitkuClient, InquiryRequest } from "../src/payments/duitku.client";
 import { PaymentsController } from "../src/payments/payments.controller";
 import { PaymentsService } from "../src/payments/payments.service";
+import { AuthRateLimiter, RATE_STORE } from "../src/auth/auth-rate-limiter";
+import { TurnstileClient } from "../src/auth/turnstile.client";
+import { FakeRateStore } from "./helpers";
 
 const MERCHANT = "D1234";
 const API_KEY = "api-key-test";
@@ -142,6 +145,9 @@ describe("API pembayaran & entitlement (fake DB + fake Duitku)", () => {
         JwtAuthGuard,
         { provide: DbService, useValue: fake },
         { provide: DuitkuClient, useValue: duitku },
+        AuthRateLimiter,
+        { provide: RATE_STORE, useValue: new FakeRateStore() },
+        { provide: TurnstileClient, useValue: { verify: async () => true } },
       ],
     }).compile();
 
@@ -328,6 +334,9 @@ describe("API pembayaran saat PAYMENTS_ENABLED=false", () => {
         JwtAuthGuard,
         { provide: DbService, useValue: fake },
         { provide: DuitkuClient, useValue: new FakeDuitku() },
+        AuthRateLimiter,
+        { provide: RATE_STORE, useValue: new FakeRateStore() },
+        { provide: TurnstileClient, useValue: { verify: async () => true } },
       ],
     }).compile();
     app = moduleRef.createNestApplication();

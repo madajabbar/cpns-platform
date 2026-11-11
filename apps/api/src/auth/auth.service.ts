@@ -1,13 +1,16 @@
 import {
   BadRequestException,
   ConflictException,
+  HttpException,
   Injectable,
   UnauthorizedException,
 } from "@nestjs/common";
 import * as bcrypt from "bcryptjs";
 import * as jwt from "jsonwebtoken";
-import { appConfig } from "../config";
+import { appConfig, turnstileConfig } from "../config";
 import { DbService, UserRow } from "../db";
+import { AuthRateLimiter } from "./auth-rate-limiter";
+import { TurnstileClient } from "./turnstile.client";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -58,15 +61,34 @@ export function sign(user: UserRow): string {
 
 @Injectable()
 export class AuthService {
-  constructor(private db: DbService) {}
+  constructor(
+    private db: DbService,
+    private rate: AuthRateLimiter,
+    private turnstile: TurnstileClient,
+  ) {}
 
-  async register(body: {
-    email?: string;
-    password?: string;
-    nama?: string;
-    jenjang?: string;
-    prodi_id?: string;
-  }): Promise<AuthResult> {
+  async register(
+    body: {
+      email?: string;
+      password?: string;
+      nama?: string;
+      jenjang?: string;
+      prodi_id?: string;
+      turnstileToken?: string;
+    },
+    ip: string,
+  ): Promise<AuthResult> {
+    await this.rate.assertRegister(ip);
+
+    if (turnstileConfig().enabled) {
+      if (!body.turnstileToken) {
+        throw new BadRequestException("Verifikasi Turnstile diperlukan");
+      }
+      if (!(await this.turnstile.verify(body.turnstileToken))) {
+        throw new BadRequestException("Verifikasi Turnstile gagal");
+      }
+    }
+
     const email = (body.email ?? "").trim().toLowerCase();
     const password = body.password ?? "";
     if (!EMAIL_RE.test(email)) {
@@ -90,23 +112,38 @@ export class AuthService {
     return { token: sign(user), user: toPublic(user) };
   }
 
-  async login(body: { email?: string; password?: string }): Promise<AuthResult> {
+  async login(
+    body: { email?: string; password?: string },
+    ip: string,
+  ): Promise<AuthResult> {
     const email = (body.email ?? "").trim().toLowerCase();
     const password = body.password ?? "";
+
+    const lockRetry = await this.rate.accountLockRetry(email);
+    if (lockRetry !== null) {
+      throw new HttpException(
+        { error: "terlalu_banyak_percobaan", retryAfterSec: lockRetry },
+        429,
+      );
+    }
+    await this.rate.assertLogin(ip);
+
     const user = await this.db.userByEmail(email);
     if (!user) {
+      void this.rate.recordLoginFailure(email);
       throw new UnauthorizedException("Email atau password salah");
     }
-    if (user.google_sub && !user.password_hash) {
-      throw new UnauthorizedException("Akun ini memakai Login Google");
+    if (!user.password_hash) {
+      void this.rate.recordLoginFailure(email);
+      throw new UnauthorizedException(
+        user.google_sub ? "Akun ini memakai Login Google" : "Email atau password salah",
+      );
     }
-    const hash = user.password_hash;
-    if (!hash) {
+    if (!(await bcrypt.compare(password, user.password_hash))) {
+      void this.rate.recordLoginFailure(email);
       throw new UnauthorizedException("Email atau password salah");
     }
-    if (!(await bcrypt.compare(password, hash))) {
-      throw new UnauthorizedException("Email atau password salah");
-    }
+    await this.rate.clearLoginFailures(email);
     return { token: sign(user), user: toPublic(user) };
   }
 

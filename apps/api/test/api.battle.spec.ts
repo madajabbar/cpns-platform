@@ -7,6 +7,9 @@ import { JwtAuthGuard } from "../src/auth/jwt.guard";
 import { BattleController } from "../src/battle/battle.controller";
 import { BattleService } from "../src/battle/battle.service";
 import { DbService, jakartaDayKey } from "../src/db";
+import { FakeRateStore } from "./helpers";
+import { AuthRateLimiter, RATE_STORE } from "../src/auth/auth-rate-limiter";
+import { TurnstileClient } from "../src/auth/turnstile.client";
 import { DuitkuClient } from "../src/payments/duitku.client";
 import { PaymentsController } from "../src/payments/payments.controller";
 import { PaymentsService, SEASON_JENIS, SOURCE_DUITKU } from "../src/payments/payments.service";
@@ -124,6 +127,9 @@ describe("API battle gerbang server-side (kuota & entitlement)", () => {
         BattleService,
         JwtAuthGuard,
         { provide: DbService, useValue: fake },
+        AuthRateLimiter,
+        TurnstileClient,
+        { provide: RATE_STORE, useValue: new FakeRateStore() },
         { provide: DuitkuClient, useValue: duitku },
       ],
     }).compile();

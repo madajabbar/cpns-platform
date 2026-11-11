@@ -105,3 +105,28 @@ export function googleSsoConfig(): GoogleSsoConfig | null {
   }
   return { clientId, clientSecret, redirectUri };
 }
+
+/**
+ * Konfigurasi Cloudflare Turnstile — fail-closed, dormant.
+ * Default NONAKTIF (perilaku persis seperti sekarang). Saat
+ * TURNSTILE_ENABLED=true, TURNSTILE_SECRET_KEY WAJIB ada; bila tidak,
+ * API menolak start (pola sama dengan JWT_SECRET).
+ */
+export interface TurnstileConfig {
+  enabled: boolean;
+  secretKey: string;
+}
+
+export function turnstileConfig(): TurnstileConfig {
+  const enabled = process.env.TURNSTILE_ENABLED === "true";
+  if (!enabled) {
+    return { enabled, secretKey: "" };
+  }
+  const secretKey = process.env.TURNSTILE_SECRET_KEY;
+  if (!secretKey) {
+    throw new Error(
+      "TURNSTILE_ENABLED=true tapi TURNSTILE_SECRET_KEY belum diatur di .env",
+    );
+  }
+  return { enabled, secretKey };
+}

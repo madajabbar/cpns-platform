@@ -8,6 +8,7 @@ import { setSession } from "../../lib/auth";
 import { syncAfterLogin } from "../../lib/sync";
 import GoogleLoginButton from "../../components/google-login-button";
 import BackButton from "../../components/BackButton";
+import TurnstileWidget from "../../components/TurnstileWidget";
 
 const C = {
   bg: "#f5f7fa",
@@ -38,6 +39,11 @@ export default function DaftarPage() {
   const [password, setPassword] = useState("");
   const [err, setErr] = useState("");
   const [busy, setBusy] = useState(false);
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const turnstileEnabled =
+    process.env.NEXT_PUBLIC_TURNSTILE_ENABLED === "true";
+  const turnstileSiteKey =
+    process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? "";
 
   async function onSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -46,11 +52,18 @@ export default function DaftarPage() {
       setErr("Password minimal 8 karakter.");
       return;
     }
+    if (turnstileEnabled && !turnstileToken) {
+      setErr("Selesaikan verifikasi keamanan.");
+      return;
+    }
     setBusy(true);
     try {
       const res = await apiFetch<{ token: string; user: { id: string; email: string; nama: string | null; jenjang: string | null; prodiId: string | null } }>(
         "/auth/register",
-        { method: "POST", body: { email, password, nama: nama.trim() || undefined } },
+        {
+          method: "POST",
+          body: { email, password, nama: nama.trim() || undefined, ...(turnstileEnabled ? { turnstileToken } : {}) },
+        },
       );
       setSession({ token: res.token, user: res.user });
       await syncAfterLogin(); // migrasi sekali: unggah progres lokal
@@ -127,6 +140,12 @@ export default function DaftarPage() {
 
           {err ? (
             <div style={{ fontSize: 13, color: C.red, marginBottom: 12 }}>{err}</div>
+          ) : null}
+
+          {turnstileEnabled ? (
+            <div style={{ marginBottom: 16 }}>
+              <TurnstileWidget siteKey={turnstileSiteKey} onToken={setTurnstileToken} />
+            </div>
           ) : null}
 
           <button
