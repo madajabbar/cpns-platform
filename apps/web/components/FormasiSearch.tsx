@@ -28,6 +28,9 @@ import { currentNs } from "@/lib/namespace";
 import AuthBar from "@/components/AuthBar";
 import AuthPrompt from "@/components/AuthPrompt";
 import { isAuthenticated } from "@/lib/auth";
+import { useEntitlement } from "@/lib/entitlement";
+import { ADS_CONFIG, shouldShowInterstitial } from "@/lib/ads";
+import InterstitialAdModal from "@/components/InterstitialAdModal";
 
 const C = {
   bg: "#f5f7fa",
@@ -103,6 +106,9 @@ export default function FormasiSearch() {
   const [err, setErr] = useState("");
   const [focus, setFocus] = useState(false);
   const [authPrompt, setAuthPrompt] = useState(false);
+  const [adOpen, setAdOpen] = useState(false);
+  const [adPending, setAdPending] = useState<{ q: string; f: JenjangFilter } | null>(null);
+  const ent = useEntitlement();
 
   const [tracker, setTracker] = useState<TrackerEntry[]>([]);
   const [trackMsg, setTrackMsg] = useState("");
@@ -140,6 +146,27 @@ export default function FormasiSearch() {
     } finally {
       setBusy(false);
     }
+  }
+
+  // Interstitial iklan pra-pencarian: gratis (tamu / non-premium) + iklan
+  // aktif => tampil modal, pencarian dijalankan setelah modal ditutup.
+  // Premium bebas iklan => langsung cari. Mencegah tembak ganda saat modal terbuka.
+  function requestSearch(q: string, f: JenjangFilter) {
+    const premium = ent.level === "premium";
+    if (!shouldShowInterstitial({ enabled: ADS_CONFIG.enabled, premium })) {
+      doSearch(q, f);
+      return;
+    }
+    if (adOpen) return;
+    setAdPending({ q, f });
+    setAdOpen(true);
+  }
+
+  function handleAdClose() {
+    setAdOpen(false);
+    const p = adPending;
+    setAdPending(null);
+    if (p) doSearch(p.q, p.f);
   }
 
   async function loadMore(g: MatchGroup) {
@@ -259,7 +286,7 @@ export default function FormasiSearch() {
               onFocus={() => setFocus(true)}
               onBlur={() => setTimeout(() => setFocus(false), 150)}
               onKeyDown={(e) => {
-                if (e.key === "Enter") doSearch(query, filter);
+                if (e.key === "Enter") requestSearch(query, filter);
               }}
               placeholder="Ketik jurusan… mis. sistem komputer"
               style={{
@@ -294,7 +321,7 @@ export default function FormasiSearch() {
                     key={p.id}
                     onMouseDown={() => {
                       setQuery(p.nama);
-                      doSearch(p.nama, filter);
+                      requestSearch(p.nama, filter);
                     }}
                     style={{
                       display: "block",
@@ -342,7 +369,7 @@ export default function FormasiSearch() {
 
           <div style={{ marginTop: 14 }}>
             <button
-              onClick={() => doSearch(query, filter)}
+              onClick={() => requestSearch(query, filter)}
               disabled={busy}
               style={{
                 padding: "12px 18px",
@@ -545,6 +572,7 @@ export default function FormasiSearch() {
         onClose={() => setAuthPrompt(false)}
       />
     )}
+    <InterstitialAdModal open={adOpen} onClose={handleAdClose} />
     </>
   );
 }
