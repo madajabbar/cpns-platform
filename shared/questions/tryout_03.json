@@ -1,0 +1,1112 @@
+[
+ {
+  "id": "TO3-TWK01",
+  "subtes": "TWK",
+  "topik": "nasionalisme",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Ketika produk dalam negeri kalah bersaing dengan barang impor di pasar, sikap yang paling mencerminkan cinta tanah air adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "menghindari produk lokal karena mutunya dianggap rendah",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "mengajak masyarakat memboikot semua barang impor tanpa kecuali",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "mengutamakan produk lokal sambil terus mendorong perbaikan kualitasnya",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "menyerahkan sepenuhnya persoalan ini kepada pengusaha",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "menganggap penggunaan produk impor sebagai wujud kemajuan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Cinta tanah air tidak berarti menutup diri dari produk asing, tetapi mengutamakan dan mendukung produk dalam negeri sekaligus mendorong peningkatan kualitasnya agar mampu bersaing. Sikap inilah yang memperkuat kemandirian ekonomi bangsa."
+ },
+ {
+  "id": "TO3-TWK02",
+  "subtes": "TWK",
+  "topik": "nasionalisme",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Penggunaan bahasa Indonesia yang baik dan benar di ruang digital merupakan wujud…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "pemenuhan tuntutan dunia kerja semata",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "bangga sebagai bangsa Indonesia dan menjaga identitas nasional",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "kepatuhan terhadap aturan media sosial asing",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "usaha menghindari sanksi administratif",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "tindakan meniru gaya komunikasi warganet",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Memakai bahasa Indonesia yang benar di ruang digital adalah salah satu bentuk kebanggaan dan aktualisasi identitas nasional. Hal ini menjaga bahasa persatuan tetap hidup di tengah arus globalisasi dan media sosial."
+ },
+ {
+  "id": "TO3-TWK03",
+  "subtes": "TWK",
+  "topik": "nasionalisme",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Wawasan Nusantara, sebagai cara pandang bangsa Indonesia, menegaskan bahwa seluruh wilayah kepulauan harus dipandang sebagai satu kesatuan. Pernyataan yang paling sesuai dengan asas tersebut adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "setiap pulau berdiri sendiri dan mengatur urusan dalam negerinya secara otonom",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "keutuhan wilayah, bangsa, dan negara menjadi dasar dalam menata kehidupan berbangsa",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "potensi sumber daya laut hanya dimanfaatkan oleh daerah pesisir",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "pertahanan diserahkan sepenuhnya kepada organisasi kewilayahan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "hubungan luar negeri dikelola sendiri oleh setiap provinsi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Wawasan Nusantara menempatkan seluruh kepulauan sebagai satu kesatuan politik, ekonomi, sosial budaya, dan pertahanan keamanan. Keutuhan wilayah, bangsa, dan negara menjadi landasan dalam menata kehidupan berbangsa dan bernegara."
+ },
+ {
+  "id": "TO3-TWK04",
+  "subtes": "TWK",
+  "topik": "nasionalisme",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Di tengah merebaknya berita bohong yang memecah belah, contoh bela negara non-militer yang paling nyata bagi warga negara adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "ikut menyebarkan berita agar cepat viral di masyarakat",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "memverifikasi informasi sebelum menyebarkannya dan melawan hoaks",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "diam saja agar tidak terlibat perselisihan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menyalahkan pihak lain yang menyebarkan informasi",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menutup akses internet di lingkungan sekitar",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Bela negara tidak selalu berbentuk militer. Melawan hoaks dan menyebarkan informasi yang terverifikasi adalah kontribusi nyata menjaga persatuan dan keutuhan bangsa di era digital."
+ },
+ {
+  "id": "TO3-TWK05",
+  "subtes": "TWK",
+  "topik": "nasionalisme",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Faktor yang paling menentukan kokohnya persatuan bangsa Indonesia yang majemuk adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "keseragaman suku, agama, dan budaya seluruh penduduk",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "kekuatan militer yang besar di setiap daerah",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "kesadaran bersama terhadap nilai-nilai kebangsaan dan Pancasila",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "pengelolaan sumber daya alam oleh pemerintah daerah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "bantuan internasional untuk pembangunan daerah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Persatuan bangsa yang majemuk ditopang oleh kesadaran bersama menjunjung nilai-nilai kebangsaan dan Pancasila, bukan oleh keseragaman. Kesadaran inilah yang menjembatani perbedaan dalam bingkai Bhinneka Tunggal Ika."
+ },
+ {
+  "id": "TO3-TWK06",
+  "subtes": "TWK",
+  "topik": "nasionalisme",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Menghargai jasa para pahlawan pada masa kini paling tepat diwujudkan dengan…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "mengadakan upacara untuk mengenang perjuangan masa lalu",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "menjadikan perjuangan mereka sebagai inspirasi untuk berkarya bagi bangsa",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "menggantung foto pahlawan di setiap sudut kota",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "memutihkan nama mereka dari sejarah karena masa lalu",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "mewajibkan seluruh warga menghafal nama pahlawan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Menghargai jasa pahlawan bukan sekadar seremoni, melainkan meneladani dan menjadikan perjuangan mereka sebagai inspirasi untuk terus berkarya dan mengisi kemerdekaan bagi bangsa."
+ },
+ {
+  "id": "TO3-TWK07",
+  "subtes": "TWK",
+  "topik": "integritas",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Anda menemukan dompet berisi uang dan identitas pemilik di halaman kantor. Tindakan yang paling mencerminkan integritas adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "menyimpannya untuk kepentingan pribadi",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menyerahkannya kepada pengelola kantor agar dikembalikan kepada pemilik",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "memberikannya kepada rekan yang membutuhkan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "membiarkannya karena bukan urusan Anda",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menelpon nomor yang ada di dompet lalu meminta imbalan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Integritas diwujudkan dengan bertindak jujur dan amanah meski tidak diawasi. Menyerahkan barang temuan kepada pengelola agar kembali ke pemilik adalah tindakan yang tepat."
+ },
+ {
+  "id": "TO3-TWK08",
+  "subtes": "TWK",
+  "topik": "integritas",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Seorang pengusaha menawarkan hadiah kepada Anda agar pengurusan perizinannya dipercepat. Sikap yang paling tepat adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "menerima hadiah karena itu bukan uang",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "menolak hadiah dan tetap melayani sesuai prosedur",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "menerima hadiah lalu memproses lebih lambat",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menolak hadiah tetapi mengabaikan pengurusannya",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menyuruhnya datang kembali bersama rekan lain",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Menolak pemberian yang berpotensi menjadi gratifikasi dan tetap melayani sesuai prosedur adalah wujud integritas dan kepatuhan pada aturan. Tindakan ini menjaga kepercayaan publik terhadap penyelenggara layanan."
+ },
+ {
+  "id": "TO3-TWK09",
+  "subtes": "TWK",
+  "topik": "integritas",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Anda mengetahui rekan kerja menerima suap dari vendor proyek. Langkah yang paling sesuai dengan integritas adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "turut menutup-nutupi agar tidak merusak suasana kerja",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "melaporkan dugaan tersebut melalui saluran resmi yang tersedia",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "meminta bagian keuntungan agar ikut terdiam",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menyebarkan kepada seluruh karyawan agar segera diketahui",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "mengabaikannya karena bukan tanggung jawab Anda",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Integritas menuntut keberanian melaporkan pelanggaran melalui saluran resmi, bukan menutup-nutupi atau menyebarkannya sembarangan. Pelaporan yang benar melindungi kepentingan publik."
+ },
+ {
+  "id": "TO3-TWK10",
+  "subtes": "TWK",
+  "topik": "integritas",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Seorang pejabat menghindari penggunaan fasilitas dinas untuk kepentingan pribadi. Perilaku ini merupakan perwujudan…",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "disiplin kerja yang berlebihan",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "integritas dalam memegang amanah dan harta negara",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "kerendahan hati di hadapan staf",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "kepatuhan pada gaya hidup sederhana",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "upaya menjaga citra di mata publik",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Tidak menggunakan fasilitas dinas untuk kepentingan pribadi adalah bentuk integritas dan kesetiaan dalam memegang amanah atas harta negara, bukan sekadar menjaga citra."
+ },
+ {
+  "id": "TO3-TWK11",
+  "subtes": "TWK",
+  "topik": "integritas",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Seorang pejabat ditawari jabatan oleh kerabatnya dengan imbalan kemudahan bisnis keluarganya. Tindakan yang paling berintegritas adalah…",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "menerima tawaran karena jabatan itu haknya",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "menolak karena terdapat konflik kepentingan yang nyata",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "menerima tawaran lalu mengundurkan diri dari bisnis",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menunda keputusan hingga kerabatnya tidak mendesak",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menawarkan jabatan lain kepada kerabatnya",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Menolak tawaran yang sarat konflik kepentingan adalah wujud integritas dan profesionalisme. Keputusan yang diwarnai kepentingan keluarga berpotensi merusak netralitas dan kepercayaan publik."
+ },
+ {
+  "id": "TO3-TWK12",
+  "subtes": "TWK",
+  "topik": "integritas",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Ketika terjadi perbedaan pendapat antara atasan dan bawahan mengenai data laporan, pegawai yang berintegritas akan…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "mengikuti pendapat atasan meski data menunjukkan sebaliknya",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menyajikan data yang benar dan menyampaikan pertimbangannya secara profesional",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "mengubah data agar sesuai kehendak atasan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "diam agar tidak menimbulkan konflik",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "melaporkan atasan ke pihak yang lebih tinggi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Integritas menuntut kejujuran terhadap data. Menyajikan data yang benar dan menyampaikan pertimbangan secara profesional lebih utama daripada sekadar menyenangkan atasan."
+ },
+ {
+  "id": "TO3-TWK13",
+  "subtes": "TWK",
+  "topik": "bela negara",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Ancaman yang tergolong non-militer terhadap keutuhan bangsa adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "agresi militer negara lain ke wilayah Indonesia",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "peredaran narkoba dan degradasi moral generasi muda",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "invasi pasukan asing ke perbatasan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "serangan bersenjata terhadap instalasi militer",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "pendaratan pasukan para di wilayah kepulauan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Ancaman non-militer bersifat tidak menggunakan kekuatan senjata, misalnya narkoba, terorisme ideologis, perang siber, dan degradasi moral. Narkoba menggerus ketahanan bangsa dari dalam."
+ },
+ {
+  "id": "TO3-TWK14",
+  "subtes": "TWK",
+  "topik": "bela negara",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Bagi seorang pelajar, bentuk bela negara yang paling mungkin dilakukan adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "ikut bertempur ke medan perang",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "belajar sungguh-sungguh dan menaati norma bangsa",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "mengorbankan nyawa di garis depan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "membentuk milisi bersenjata di sekolah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menolak mengikuti upacara kemerdekaan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Bela negara dapat diwujudkan sesuai peran masing-masing. Pelajar membela negara melalui belajar sungguh-sungguh, menaati peraturan, dan menumbuhkan rasa cinta tanah air."
+ },
+ {
+  "id": "TO3-TWK15",
+  "subtes": "TWK",
+  "topik": "bela negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Nilai rela berkorban dalam bela negara tampak pada tindakan…",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "mengorbankan kepentingan pribadi demi kepentingan bangsa dan negara",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "memperjuangkan kepentingan golongan sendiri",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "menuntut imbalan besar atas setiap pengabdian",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "menghindari tugas yang dianggap berat",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "mementingkan rasa aman pribadi di atas segalanya",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Rela berkorban berarti siap mengorbankan kepentingan pribadi demi kepentingan bangsa dan negara. Ini merupakan salah satu dari lima nilai dasar bela negara."
+ },
+ {
+  "id": "TO3-TWK16",
+  "subtes": "TWK",
+  "topik": "bela negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Sistem pertahanan dan keamanan rakyat semesta (sishankamrata) menekankan bahwa…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "pertahanan hanya menjadi tanggung jawab TNI dan Polri",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "seluruh warga negara turut serta dalam upaya bela negara",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "pertahanan diserahkan kepada kekuatan asing",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "kewajiban bela negara hanya berlaku saat perang",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "setiap daerah membentuk pasukan bersenjata sendiri",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Sishankamrata menempatkan seluruh warga negara sebagai komponen pertahanan. Upaya bela negara bukan hanya tugas aparat, melainkan hak dan kewajiban tiap warga negara."
+ },
+ {
+  "id": "TO3-TWK17",
+  "subtes": "TWK",
+  "topik": "bela negara",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Ancaman ideologi yang paling membahayakan kelangsungan NKRI adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "masuknya budaya asing yang populer di kalangan muda",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "paham yang berupaya mengganti Pancasila dengan ideologi lain",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "lambatnya pembangunan di daerah terpencil",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "tingginya harga kebutuhan pokok di pasaran",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "perpindahan penduduk dari desa ke kota",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Ancaman ideologi berupa gerakan yang berupaya mengganti Pancasila sebagai dasar negara sangat membahayakan karena menyasar sendi paling fundamental kehidupan berbangsa dan bernegara."
+ },
+ {
+  "id": "TO3-TWK18",
+  "subtes": "TWK",
+  "topik": "bela negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Kemampuan awal bela negara paling erat kaitannya dengan…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "penguasaan keterampilan fisik dan mental dasar serta wawasan kebangsaan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "kemampuan mengoperasikan senjata modern",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "keahlian berdiplomasi di kancah internasional",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "kekayaan harta benda yang dimiliki seseorang",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "kedudukan sosial yang tinggi di masyarakat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kemampuan awal bela negara mencakup keterampilan fisik dan mental dasar serta memiliki wawasan kebangsaan. Ini menjadi modal dasar setiap warga untuk turut menjaga keutuhan negara."
+ },
+ {
+  "id": "TO3-TWK19",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Kedudukan Pancasila sebagai dasar negara berarti Pancasila menjadi…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "sumber dari segala sumber hukum dan pandangan hidup bangsa",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "dokumen sejarah yang tidak lagi mengikat",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "simbol negara yang hanya diletakkan di kantor pemerintahan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "aturan yang berlaku hanya bagi aparatur negara",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "salah satu ideologi yang boleh ditawar-tawar",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Sebagai dasar negara, Pancasila menjadi sumber dari segala sumber hukum serta pandangan hidup bangsa. Kedudukannya fundamental dan tidak dapat diganti dengan ideologi lain."
+ },
+ {
+  "id": "TO3-TWK20",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "UUD NRI Tahun 1945 berkedudukan sebagai…",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "hukum dasar tertulis yang menjadi landasan peraturan perundang-undangan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "kumpulan adat istiadat bangsa",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "pedoman hidup yang tidak mengikat warga negara",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "ketetapan yang dapat diubah kapan pun oleh siapa pun",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "peraturan pelaksana yang dibuat pemerintah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "UUD NRI Tahun 1945 adalah hukum dasar tertulis yang menjadi landasan tertinggi peraturan perundang-undangan di Indonesia. Semua peraturan di bawahnya tidak boleh bertentangan dengan UUD."
+ },
+ {
+  "id": "TO3-TWK21",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Konsep Negara Kesatuan Republik Indonesia menegaskan bahwa…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "pemerintah pusat adalah pemegang kekuasaan tertinggi, dengan daerah menjalankan otonomi",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "setiap provinsi berhak memisahkan diri dari NKRI",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "daerah-daerah memiliki konstitusi dan kepala negara sendiri",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "kekuasaan sepenuhnya berada di tangan pemerintah daerah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "hubungan pusat dan daerah bersifat konfederatif",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Dalam negara kesatuan, pemerintah pusat memegang kekuasaan tertinggi, sedangkan daerah menjalankan otonomi seluas-luasnya dalam kerangka NKRI. Tidak ada daerah yang berhak memisahkan diri."
+ },
+ {
+  "id": "TO3-TWK22",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Semboyan Bhinneka Tunggal Ika mengandung makna…",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "perbedaan tetap ada tetapi harus disatukan oleh semangat persatuan",
+    "skor": 5
+   },
+   {
+    "kunci": "A",
+    "teks": "perbedaan budaya harus dihilangkan demi keseragaman",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "hanya satu suku yang boleh menjadi pemimpin",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "setiap kelompok boleh memaksakan budayanya",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "persatuan hanya berlaku bagi yang beragama sama",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu. Keberagaman suku, agama, dan budaya tidak menjadi penghalang selama ada semangat persatuan yang menyatukannya."
+ },
+ {
+  "id": "TO3-TWK23",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Hasil amandemen UUD NRI Tahun 1945 antara lain menegaskan bahwa…",
+  "opsi": [
+   {
+    "kunci": "D",
+    "teks": "MPR tidak lagi memilih presiden, melainkan presiden dipilih langsung oleh rakyat",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "presiden dapat menjabat tanpa batas waktu",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "kekuasaan yudikatif sepenuhnya berada di tangan presiden",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "DPR tidak memiliki fungsi legislasi",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "gubernur diangkat langsung oleh presiden tanpa pemilihan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Salah satu hasil amandemen UUD NRI Tahun 1945 adalah presiden dan wakil presiden dipilih langsung oleh rakyat, bukan lagi oleh MPR. Hal ini memperkuat demokrasi dan kedaulatan rakyat."
+ },
+ {
+  "id": "TO3-TWK24",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Dalam hierarki peraturan perundang-undangan, kedudukan Peraturan Pemerintah berada di bawah…",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "Undang-Undang Dasar dan Undang-Undang",
+    "skor": 5
+   },
+   {
+    "kunci": "A",
+    "teks": "Peraturan Presiden dan Peraturan Daerah",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Instruksi Presiden dan Keputusan Menteri",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Peraturan Menteri dan Peraturan Kepala Daerah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Keputusan Presiden dan Peraturan Pemerintah Pengganti UU",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Hierarki peraturan perundang-undangan menempatkan UUD NRI 1945 paling tinggi, disusul Ketetapan MPR, Undang-Undang/Perppu, lalu Peraturan Pemerintah. PP berada di bawah UUD dan UU."
+ },
+ {
+  "id": "TO3-TWK25",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Prinsip demokrasi Pancasila menekankan bahwa pengambilan keputusan diwujudkan melalui…",
+  "opsi": [
+   {
+    "kunci": "B",
+    "teks": "kemenangan mayoritas tanpa menghargai suara minoritas",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "musyawarah untuk mufakat dengan menghargai pendapat semua pihak",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "keputusan sepihak dari pemimpin",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "paksaan kekuasaan terhadap warga",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "intimidasi agar semua sepakat dengan satu pendapat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Demokrasi Pancasila mengedepankan musyawarah untuk mufakat, menghargai keberagaman pendapat, dan menjunjung kepentingan bersama di atas kepentingan pribadi atau golongan."
+ },
+ {
+  "id": "TO3-TWK26",
+  "subtes": "TWK",
+  "topik": "pilar negara",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Hubungan antara Pancasila dan UUD NRI Tahun 1945 adalah…",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "Pancasila menjadi sumber norma dan UUD memuat perwujudan nilai-nilainya",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "UUD lebih tinggi kedudukannya daripada Pancasila",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "keduanya berdiri sendiri tanpa ada keterkaitan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Pancasila hanya termuat dalam pembukaan, tidak mengikat pasal",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "UUD dapat mengganti Pancasila kapan pun",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Pancasila merupakan sumber dari segala sumber hukum, sedangkan UUD NRI 1945 adalah hukum dasar tertulis yang memuat dan mewujudkan nilai-nilai Pancasila dalam pasal-pasalnya. Keduanya saling berkaitan erat."
+ },
+ {
+  "id": "TO3-TWK27",
+  "subtes": "TWK",
+  "topik": "bahasa negara",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Fungsi utama bahasa Indonesia sebagai bahasa negara adalah…",
+  "opsi": [
+   {
+    "kunci": "E",
+    "teks": "bahasa komunikasi resmi dalam penyelenggaraan pemerintahan dan pendidikan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "bahasa pengantar di rumah tangga seluruh warga",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "bahasa yang hanya dipakai dalam upacara adat",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "bahasa sastra yang tidak dipakai sehari-hari",
+    "skor": 0
+   },
+   {
+    "kunci": "A",
+    "teks": "bahasa asing yang dipakai dalam dunia usaha",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Sebagai bahasa negara, bahasa Indonesia berfungsi sebagai bahasa resmi kenegaraan, komunikasi dalam penyelenggaraan pemerintahan, pendidikan, dan pengembangan kebudayaan nasional."
+ },
+ {
+  "id": "TO3-TWK28",
+  "subtes": "TWK",
+  "topik": "bahasa negara",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Penulisan kata yang paling baku adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "aktifitas, jadual, apotik",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "aktivitas, jadwal, apotek",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "aktipitas, jaduwal, apotik",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "aktivitas, jadual, apotik",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "aktifitas, jadwal, apotek",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Bentuk baku menurut Kamus Besar Bahasa Indonesia adalah aktivitas, jadwal, dan apotek. Pilihan lain menggunakan ejaan yang tidak baku."
+ },
+ {
+  "id": "TO3-TWK29",
+  "subtes": "TWK",
+  "topik": "bahasa negara",
+  "kesulitan": "sedang",
+  "hp": 20,
+  "pertanyaan": "Kalimat efektif yang paling tepat adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Para pegawai-pegawai mengikuti pelatihan di aula kantor",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Pegawai mengikuti pelatihan di aula kantor",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Pegawai-pegawai mengikuti pelatihan di aula kantor",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Pegawai pada mengikuti pelatihan di aula kantor",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Pegawai mengikuti pelatihan-pelatihan di aula kantor",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Kalimat efektif menghindari pemborosan kata. Bentuk 'pegawai' sudah mengandung makna jamak sehingga tidak perlu diulang menjadi 'pegawai-pegawai'."
+ },
+ {
+  "id": "TO3-TWK30",
+  "subtes": "TWK",
+  "topik": "bahasa negara",
+  "kesulitan": "sulit",
+  "hp": 35,
+  "pertanyaan": "Di era globalisasi, sikap yang paling tepat terhadap pengembangan bahasa Indonesia adalah…",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "membiarkan bahasa Indonesia tergerus oleh bahasa asing",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "menolak keras semua serapan kata asing",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "memperkaya bahasa Indonesia dengan serapan yang teratur tanpa kehilangan jati diri",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "mengganti seluruh istilah Indonesia dengan istilah asing",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "membatasi pemakaian bahasa Indonesia hanya untuk upacara resmi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Pengembangan bahasa Indonesia di era global dilakukan dengan menyerap kosakata asing secara teratur dan terkendali, tetap memelihara kaidah dan jati diri bahasa Indonesia sebagai bahasa persatuan."
+ }
+]
