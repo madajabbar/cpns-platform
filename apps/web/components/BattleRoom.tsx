@@ -1086,7 +1086,7 @@ export default function BattleRoom({
           .party-line { font-size: 10px; }
           .fighter.enemy { right: 1%; bottom: 3%; width: clamp(96px, 26vw, 140px); }
           .sprite { width: clamp(96px, 26vw, 132px); }
-          .boss-core { width: 110px; height: 110px; }
+          .boss-core { width: 88px; height: 88px; }
           .cmd-window { padding: 7px 8px 10px; }
           .skills-bar { gap: 10px; }
           .skill-btn { width: 50px; height: 50px; }

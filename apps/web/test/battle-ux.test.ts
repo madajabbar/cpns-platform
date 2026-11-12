@@ -54,4 +54,16 @@ assert.ok(!/\bMana\b/.test(src), "tidak boleh ada bar Mana");
 assert.ok(src.includes('className="exam"'), "mode polos (.exam) tetap ada");
 assert.ok(src.includes("prefers-reduced-motion"), "hormati prefers-reduced-motion");
 
+// Regresi Zero#v2: pada mobile 390px .boss-core lama 110px — dipusatkan pada
+// .fighter.enemy (right:1% arena) — puncak animasi corePulse (scale 1.15)
+// melampaui tepi kanan arena (terukur right=395>390). Kunci ukuran mobile ≤88px
+// agar puncak animasi muat DALAM batas arena untuk viewport 360–430px.
+// (definisi terkecil = override media mobile; desktop tetap 170px)
+const bossCoreWidths = [...src.matchAll(/\.boss-core\s*\{([^}]*)\}/g)]
+  .map(m => Number((m[1].match(/width:\s*(\d+)px/) ?? [])[1]))
+  .filter(Number.isFinite);
+assert.ok(bossCoreWidths.length >= 2, "harus ada definisi .boss-core desktop & mobile");
+const minBossCoreW = Math.min(...bossCoreWidths);
+assert.ok(minBossCoreW <= 88, `.boss-core mobile ${minBossCoreW}px harus ≤88px agar tak melampaui arena`);
+
 console.log("battle-ux.test: ALL PASS");
