@@ -214,6 +214,7 @@ function FloorList({ subtes, floors, counts, onNavigate }: { subtes: Subtes; flo
             </span>
             {avail ? (
               <button
+                className="floor-latih"
                 onClick={() => onNavigate(`/battle?mode=drill&subtes=${subtes}&topik=${f.key}`)}
                 style={{
                   background: C.card,
@@ -542,6 +543,11 @@ export default function Home() {
         <KakNaraDialog lines={BOSS_LINES} onDone={handleDialogDone} />
       )}
       {travel && <TravelOverlay label={travel.label} sublabel={travel.sublabel} />}
+      <style>{`
+        @media (max-width: 430px) {
+          .floor-latih { padding: 11px 12px !important; }
+        }
+      `}</style>
     </main>
   );
 }

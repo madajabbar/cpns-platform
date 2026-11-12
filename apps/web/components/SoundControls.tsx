@@ -75,8 +75,8 @@ export default function SoundControls() {
           aria-label="Buka pengaturan volume"
           onClick={toggleOpen}
           style={{
-            width: 26,
-            height: 26,
+            width: 40,
+            height: 40,
             borderRadius: "50%",
             background: "rgba(10,14,32,.88)",
             color: "#cbb478",

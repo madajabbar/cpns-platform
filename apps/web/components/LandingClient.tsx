@@ -298,6 +298,15 @@ export default function LandingClient() {
         @media (max-width: 639px) {
           .land-links { display: none; }
         }
+        /* D-RES-7: CTA ≥40px di ≤430 */
+        @media (max-width: 430px) {
+          .land-cta, .land-cta2, .land-cta-sm {
+            min-height: 40px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+          }
+        }
       `}</style>
     </main>
   );
