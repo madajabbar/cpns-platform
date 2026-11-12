@@ -42,7 +42,7 @@ interface CheckAnswer {
   skor_maksimal: number;
 }
 
-const ADVANCE_MS = 900;
+const ADVANCE_MS = 650;
 const RESULT_KEY = "misinip_result_pending";
 
 const SKILL_LABEL: Record<keyof SkillCounts, string> = {
@@ -50,6 +50,19 @@ const SKILL_LABEL: Record<keyof SkillCounts, string> = {
   perisai: "Perisai",
   elixir: "Elixir",
 };
+const SKILL_ICON: Record<keyof SkillCounts, string> = {
+  petunjuk: "💡",
+  perisai: "🛡️",
+  elixir: "🧪",
+};
+// Aksen per opsi jawaban (gaya splash: tinta/teal/crimson/emas).
+const RIBBON_ACCENT = [
+  "#e8e2d8", // tinta
+  "#3dd6c8", // teal
+  "#e84b5a", // crimson
+  "#e0b455", // emas
+  "#a88fe0", // violet
+];
 
 // Latar arena per subtes — gradien lama tetap jadi fallback bila gambar gagal dimuat.
 const ARENA_ART: Record<string, string> = {
@@ -59,6 +72,8 @@ const ARENA_ART: Record<string, string> = {
 };
 // Subtes utbk (belum ada art sendiri) memakai golem generik.
 const ARENA_FALLBACK = "/art/battle-tiu-golem.jpg";
+
+const PARTICLE_COUNT = 10;
 
 export default function BattleRoom({
   questions,
@@ -103,10 +118,19 @@ export default function BattleRoom({
   const [timeLeft, setTimeLeft] = useState(() =>
     isBoss ? bossMinutes(track) * 60 : 0,
   );
+  // — UX v2 state —
+  const [entered, setEntered] = useState(false); // animasi masuk karakter
+  const [chosenKey, setChosenKey] = useState<string | null>(null); // opsi terpilih (glow)
+  const [fireKey, setFireKey] = useState<string | null>(null); // opsi "menembak"
+  const [proj, setProj] = useState(false); // proyektil pena bercahaya
+  const [critSlash, setCritSlash] = useState(false); // tebasan kritikal
+  const [screenShake, setScreenShake] = useState(false); // getar layar kritikal
 
   const finishedRef = useRef(false);
   const questionsRef = useRef(questions);
   const prevPhaseRef = useRef(initialSubtes);
+  const advanceTimerRef = useRef<number | null>(null);
+  const endTimerRef = useRef<number | null>(null);
 
   // Drama bos: banner intro, transisi fase, layar menang/kalah.
   const [bossIntro, setBossIntro] = useState(isBoss && !isPlain);
@@ -148,7 +172,16 @@ export default function BattleRoom({
             ? "Arsiparis · Batu Garuda"
             : "Latihan · Subtes";
 
+  // Kalimat misi (pita merah persisten).
+  const missionText = isBoss
+    ? `MISI: Kalahkan Penjaga Gerbang ${enemySubtes}`
+    : `MISI: Kalahkan ${enemyName}`;
+
   function commitResult(ans: Answer[]) {
+    if (endTimerRef.current) {
+      window.clearTimeout(endTimerRef.current);
+      endTimerRef.current = null;
+    }
     const result = buildResult(mode, questionsRef.current, ans, tryoutId, track);
     try {
       sessionStorage.setItem(RESULT_KEY, JSON.stringify(result));
@@ -158,15 +191,39 @@ export default function BattleRoom({
     router.push("/results");
   }
 
+  function advance() {
+    if (advanceTimerRef.current) {
+      window.clearTimeout(advanceTimerRef.current);
+      advanceTimerRef.current = null;
+    }
+    setIdx((i) => i + 1);
+    setHidden([]);
+    setHintUsed(false);
+    setFlash(null);
+    setAttackAnim(null);
+    setDmgFx(null);
+    setEnemyDefeated(false);
+    setProj(false);
+    setCritSlash(false);
+    setScreenShake(false);
+    setChosenKey(null);
+    setFireKey(null);
+  }
+
+  // Lompati animasi peristiwa dengan klik.
+  function maybeSkip() {
+    if (advanceTimerRef.current) advance();
+  }
+
   function finish(ans: Answer[]) {
     if (finishedRef.current) return;
     finishedRef.current = true;
     if (!isPlain) {
-      // Layar menang/kalah beranimasi dulu sebelum pindah ke hasil.
+      // Layar menang/kalah beranimasi dulu sebelum pindah ke hasil (bisa dilompati klik).
       const won = playerHp > 0;
       setEndScreen(won ? "victory" : "defeat");
       sound.jingle(won ? "victory" : "defeat");
-      window.setTimeout(() => commitResult(ans), 1600);
+      endTimerRef.current = window.setTimeout(() => commitResult(ans), 1600);
       return;
     }
     commitResult(ans);
@@ -197,7 +254,21 @@ export default function BattleRoom({
     return () => sound.stopMusic();
   }, [isBoss]);
 
-  // Auto-tutup banner intro bos.
+  // Animasi masuk karakter (dilewati saat reduced motion / mode polos).
+  useEffect(() => {
+    if (isPlain) {
+      setEntered(true);
+      return;
+    }
+    if (typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) {
+      setEntered(true);
+      return;
+    }
+    const t = window.setTimeout(() => setEntered(true), 140);
+    return () => window.clearTimeout(t);
+  }, [isPlain]);
+
+  // Auto-tutup banner intro bos (klik juga menutup lebih cepat).
   useEffect(() => {
     if (!bossIntro) return;
     const t = window.setTimeout(() => setBossIntro(false), 1800);
@@ -211,7 +282,7 @@ export default function BattleRoom({
     return () => window.clearTimeout(t);
   }, [phaseBanner]);
 
-  // Deteksi ganti subtes (fase) di mode bos → banner fase + efek bar HP.
+  // Deteksi ganti subtes (fase) di mode bos → banner fase + pergeseran cahaya.
   useEffect(() => {
     if (isPlain || !current || mode !== "boss") return;
     if (current.subtes !== prevPhaseRef.current) {
@@ -228,7 +299,7 @@ export default function BattleRoom({
     );
   }
 
-  // Mode Ujian Polos — tampilan bersih, engine/penilaian identik.
+  // Mode Ujian Polos — tampilan bersih, engine/penilaian identik. Tanpa animasi.
   if (isPlain) {
     const mm = String(Math.floor(timeLeft / 60)).padStart(2, "0");
     const ss = String(timeLeft % 60).padStart(2, "0");
@@ -374,42 +445,48 @@ export default function BattleRoom({
     const nextAnswered = [...answered, entry];
     setAnswered(nextAnswered);
 
-    if (!isPlain) sound.sfx("select");
+    sound.sfx("select");
+    setChosenKey(chosen);
+    setFireKey(chosen);
+
     if (correct) {
       // adegan/animasi hanya di mode battle; engine & penilaian identik.
-      if (!isPlain) {
-        const newCombo = combo + 1;
-        setCombo(newCombo);
-        sound.sfx(newCombo >= 3 ? "crit" : "hit");
-        const dmg =
-          current.subtes === "TKP" ? tkpDamage(score) : damageToEnemy(current.hp, newCombo);
-        setAttackAnim("player");
+      const newCombo = combo + 1;
+      setCombo(newCombo);
+      sound.sfx(newCombo >= 3 ? "crit" : "hit");
+      const dmg =
+        current.subtes === "TKP" ? tkpDamage(score) : damageToEnemy(current.hp, newCombo);
+      const crit = newCombo >= 3;
+      setAttackAnim("player");
+      setProj(true);
+      // proyektil/tumbukan muncul segera setelah maju.
+      window.setTimeout(() => {
+        setFlash("enemy");
+        if (crit) {
+          setCritSlash(true);
+          setScreenShake(true);
+        }
         applyEnemyDamage(dmg);
         if (dmg > 0) setDmgFx({ id: Date.now(), target: "enemy", value: dmg });
-      }
+      }, 280);
     } else {
       setCombo(0);
-      if (!isPlain) {
-        const incoming = counterAttackDamage(current.hp, current.subtes, false, score);
-        setAttackAnim("enemy");
-        sound.sfx("counter");
+      const incoming = counterAttackDamage(current.hp, current.subtes, false, score);
+      setAttackAnim("enemy");
+      sound.sfx("counter");
+      // serangan balik: bos menyerang → karakter terhuyung mundur.
+      window.setTimeout(() => {
+        setFlash("player");
         handleIncoming(incoming);
         if (!shield && incoming > 0) {
           sound.sfx("hurt");
           setDmgFx({ id: Date.now(), target: "player", value: incoming });
         }
-      }
+      }, 240);
     }
 
-    window.setTimeout(() => {
-      setIdx((i) => i + 1);
-      setHidden([]);
-      setHintUsed(false);
-      setFlash(null);
-      setAttackAnim(null);
-      setDmgFx(null);
-      setEnemyDefeated(false);
-    }, ADVANCE_MS);
+    if (advanceTimerRef.current) window.clearTimeout(advanceTimerRef.current);
+    advanceTimerRef.current = window.setTimeout(advance, ADVANCE_MS);
   }
 
   function usePetunjuk() {
@@ -448,54 +525,74 @@ export default function BattleRoom({
   const comboLabel = combo > 1 ? `×${(1 + Math.min(0.1 * (combo - 1), 0.5)).toFixed(1)}` : "";
   const playerKO = playerHp <= 0;
   const enemyKO = enemyDefeated;
+  const hpPct = Math.max(0, Math.round((playerHp / PLAYER_HP) * 100));
+  const focusPct = Math.min(100, combo * 22);
+
+  const skillButtons: { key: keyof SkillCounts; label: string; icon: string; onClick: () => void; disabled: boolean }[] = [
+    { key: "petunjuk", label: SKILL_LABEL.petunjuk, icon: SKILL_ICON.petunjuk, onClick: usePetunjuk, disabled: skills.petunjuk <= 0 || hintUsed },
+    { key: "perisai", label: SKILL_LABEL.perisai, icon: SKILL_ICON.perisai, onClick: usePerisai, disabled: skills.perisai <= 0 || shield },
+    { key: "elixir", label: SKILL_LABEL.elixir, icon: SKILL_ICON.elixir, onClick: useElixir, disabled: skills.elixir <= 0 || playerHp >= PLAYER_HP },
+  ];
 
   return (
-    <div className="arena">
-      <div className="arena-scene">
-        {/* latar adegan */}
+    <div className="arena battle-ux">
+      <div
+        className={`arena-scene ${screenShake ? "scene-shake" : ""}`}
+        onClick={maybeSkip}
+      >
+        {/* lapisan latar */}
         <div className={`bg bg-${enemySubtes.toLowerCase()}`}>
           <div className="bg-art" style={{ backgroundImage: `url(${ARENA_ART[enemySubtes] ?? ARENA_FALLBACK})` }} />
         </div>
+        {phaseBanner && <div className="bg-shift" key={phaseBanner} />}
         <div className="vignette" />
 
-        {/* header */}
-        <div className="topbar">
-          <div className="mode-title">
-            {mode === "boss" ? `Bos ${bossLabel}` : mode === "remedial" ? "Remedial" : "Drill"}
-          </div>
-          {isBoss ? (
-            <div className="timer">⏱ {mm}:{ss}</div>
-          ) : (
-            <button className="btn ghost" onClick={flee}>
-              Kabur
-            </button>
-          )}
+        {/* lapisan efek: partikel melayang */}
+        <div className="particles" aria-hidden="true">
+          {Array.from({ length: PARTICLE_COUNT }).map((_, i) => (
+            <span
+              key={i}
+              className="pt"
+              style={{
+                left: `${(i * 9 + 4) % 92}%`,
+                animationDelay: `${(i % 5) * 0.8}s`,
+                animationDuration: `${5 + (i % 4) * 1.6}s`,
+                background:
+                  i % 3 === 0
+                    ? "rgba(255,209,102,.55)"
+                    : i % 3 === 1
+                      ? "rgba(64,205,200,.4)"
+                      : "rgba(232,75,90,.4)",
+              }}
+            />
+          ))}
         </div>
 
-        {/* adegan */}
-        <div className="stage">
-          <div className="fighter player">
-            <div className="nameplate-wrap">
-              <Nameplate name="Pejuang" meta={`Lv ${playerLevel}`} hp={playerHp} maxHp={PLAYER_HP} fill="green" />
-            </div>
-            {combo > 0 && (
-              <div className="hud-combo" key={combo}>
-                KOMBO {combo}{comboLabel}
-              </div>
+        {/* header: pita misi + chip timer */}
+        <div className="topbar">
+          <div className="mission-ribbon">{missionText}</div>
+          <div className="top-actions">
+            {isBoss ? (
+              <div className="timer-chip">⏱ {mm}:{ss}</div>
+            ) : (
+              <button className="btn ghost" onClick={flee}>
+                Kabur
+              </button>
             )}
-            <div className={`sprite-act player-act ${attackAnim === "player" ? "plunge" : ""} ${flash === "player" ? "crit" : ""} ${playerKO ? "ko" : ""}`}>
-              <div className="sprite">
-                <PlayerPejuang />
-              </div>
-            </div>
           </div>
+        </div>
 
+        {/* lapisan adegan: bos + karakter */}
+        <div className="stage">
+          {/* BOS / musuh */}
           <div className="fighter enemy">
-            <div className={`sprite-act enemy-act ${attackAnim === "enemy" ? "elunge" : ""} ${flash === "enemy" ? "crit" : ""} ${enemyKO ? "defeat" : ""}`}>
-              <div className="sprite">
+            <div className="boss-core" aria-hidden="true" />
+            <div className={`enemy-move ${attackAnim === "enemy" ? "elunge" : ""} ${enemyKO ? "defeat" : ""}`}>
+              <div className={`sprite breathe ${flash === "enemy" ? "crit" : ""} ${enemyKO ? "defeat" : ""}`}>
                 {isBoss ? <BossTryOut phase={enemySubtes} /> : <EnemySprite subtes={enemySubtes} />}
               </div>
             </div>
+            {critSlash && <div className="slash" aria-hidden="true" />}
             <div className="nameplate-wrap">
               <Nameplate
                 name={enemyName}
@@ -510,6 +607,44 @@ export default function BattleRoom({
             </div>
           </div>
 
+          {/* KARAKTER (hero menonjol, lapisan depan kiri) */}
+          <div
+            className={`hero-standee ${entered ? "in" : ""} ${attackAnim === "player" ? "lunge" : ""} ${attackAnim === "enemy" ? "stagger" : ""}`}
+          >
+            <div className={`hero-flash ${flash === "player" ? "hit" : ""} ${playerKO ? "ko" : ""}`}>
+              <div className="sprite">
+                <PlayerPejuang size={300} />
+              </div>
+            </div>
+          </div>
+
+          {/* HUD party */}
+          <div className="party-hud">
+            <div className="party-medal">
+              <PlayerPejuang size={40} />
+            </div>
+            <div className="party-info">
+              <div className="party-line">
+                Pejuang · <span className="party-lv">Lv {playerLevel}</span>
+              </div>
+              <div className="mini-bar party-hpbar">
+                <div className="mini-fill" style={{ width: `${hpPct}%`, background: "#7fdc8f" }} />
+              </div>
+              <div className="mini-bar party-focusbar">
+                <div className="mini-fill" style={{ width: `${focusPct}%`, background: "#ffd166" }} />
+              </div>
+              <div className="mini-caption">HP · Fokus</div>
+            </div>
+            {combo > 0 && (
+              <div className="hud-combo" key={combo}>
+                ×{combo}{comboLabel && ` ${comboLabel}`}
+              </div>
+            )}
+          </div>
+
+          {/* proyektil pena */}
+          {proj && <div className="projectile" aria-hidden="true" />}
+
           {dmgFx && (
             <div key={dmgFx.id} className={`dmgfx dmg-${dmgFx.target}`}>
               {dmgFx.value}
@@ -520,7 +655,7 @@ export default function BattleRoom({
         {playerKO && <div className="dim-overlay" />}
 
         {bossIntro && (
-          <div className="bossintro">
+          <div className="bossintro" onClick={() => setBossIntro(false)}>
             <span className="bossintro-word">BOS</span>
             <b className="bossintro-name">{enemyName}</b>
           </div>
@@ -528,23 +663,21 @@ export default function BattleRoom({
 
         {phaseBanner && <div className="phaseban" key={phaseBanner}>{phaseBanner}</div>}
 
-        {/* jendela perintah klasik */}
+        {/* jendela dialog berornamen emas + menu jawaban diagonal */}
         <div className="cmd-window">
-          <div className="cmd-menu" role="group" aria-label="Perintah">
-            <button className="cmd-item" onClick={usePetunjuk} disabled={skills.petunjuk <= 0 || hintUsed}>
-              {SKILL_LABEL.petunjuk} ({skills.petunjuk})
-            </button>
-            <button className="cmd-item" onClick={usePerisai} disabled={skills.perisai <= 0 || shield}>
-              {SKILL_LABEL.perisai} ({skills.perisai}){shield ? " ✓" : ""}
-            </button>
-            <button className="cmd-item" onClick={useElixir} disabled={skills.elixir <= 0 || playerHp >= PLAYER_HP}>
-              {SKILL_LABEL.elixir} ({skills.elixir})
-            </button>
-            {!isBoss && (
-              <button className="cmd-item" onClick={flee}>
-                Kabur
+          <div className="skills-bar">
+            {skillButtons.map((s) => (
+              <button
+                key={s.key}
+                className={`skill-btn ${s.key}`}
+                onClick={s.onClick}
+                disabled={s.disabled}
+              >
+                <span className="skill-icon">{s.icon}</span>
+                <span className="skill-count">{skills[s.key]}</span>
+                <span className="skill-label">{s.label}</span>
               </button>
-            )}
+            ))}
           </div>
 
           {!current ? (
@@ -552,23 +685,26 @@ export default function BattleRoom({
           ) : (
             <div className="q-panel" key={idx}>
               <div className="q-meta">
-                <span>{enemySubtes}</span>
-                <span>{current.kesulitan}</span>
-                <span>Soal {idx + 1}/{questions.length}</span>
+                <span className="q-label">SOAL {idx + 1} DARI {questions.length}</span>
+                <span className="q-subtes">{enemySubtes} · {current.kesulitan}</span>
               </div>
               <div className="q-text">{current.pertanyaan}</div>
-              <div className="opsi">
-                {current.opsi.map((o) => {
+              <div className="opsi-diagonal">
+                {current.opsi.map((o, i) => {
                   const hid = hidden.includes(o.kunci);
                   const busyNow = checking === o.kunci;
+                  const accent = RIBBON_ACCENT[i % RIBBON_ACCENT.length];
+                  const chosen = chosenKey === o.kunci;
+                  const firing = fireKey === o.kunci;
                   return (
                     <button
                       key={o.kunci}
-                      className={`opt ${hid ? "hid" : ""}`}
+                      className={`opt-ribbon ${hid ? "hid" : ""} ${chosen ? "chosen" : ""} ${firing ? "fire" : ""}`}
+                      style={{ ["--accent" as string]: accent }}
                       disabled={hid || checking !== null}
                       onClick={() => answer(o.kunci)}
                     >
-                      <span className="opt-key">{o.kunci}</span>
+                      <span className="opt-letter">{o.kunci}</span>
                       <span className="opt-text">{busyNow ? "Menilai…" : o.teks}</span>
                     </button>
                   );
@@ -581,13 +717,14 @@ export default function BattleRoom({
         </div>
 
         {endScreen && (
-          <div className={`endscreen endscreen-${endScreen}`}>
+          <div className={`endscreen endscreen-${endScreen}`} onClick={() => commitResult(answered)}>
             <div className="endscreen-title">
               {endScreen === "victory" ? "MENANG" : "KALAH"}
             </div>
             <div className="endscreen-sub">
               {endScreen === "victory" ? "Musuh tumbang!" : "Pejuang gugur…"}
             </div>
+            <div className="endscreen-hint">klik untuk lanjut</div>
           </div>
         )}
       </div>
@@ -599,6 +736,7 @@ export default function BattleRoom({
           --gold-dim: #8a744f;
           --panel: rgba(8, 12, 30, .84);
           --ink: #efe8d8;
+          --crimson: #e84b5a;
         }
         .arena {
           min-height: 100dvh;
@@ -612,8 +750,10 @@ export default function BattleRoom({
         .arena-scene {
           position: relative; min-height: 100dvh;
           display: flex; flex-direction: column;
-          padding: 10px 12px 12px; box-sizing: border-box; overflow: hidden;
+          padding: 8px 10px 10px; box-sizing: border-box; overflow: hidden;
         }
+        .scene-shake { animation: screenShake .45s linear; }
+
         .bg { position: absolute; inset: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
         .bg-art { position: absolute; inset: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
         .bg-tiu { background-color: #1d2733; }
@@ -626,49 +766,133 @@ export default function BattleRoom({
           box-shadow: 0 0 60px rgba(255,255,255,.04) inset;
           transform: perspective(600px) rotateX(8deg);
         }
+        .bg-shift {
+          position: absolute; inset: 0; z-index: 2; pointer-events: none;
+          background: radial-gradient(120% 120% at 50% 40%, rgba(255,209,102,.18), transparent 60%);
+          animation: phaseGlow 1.4s ease;
+        }
         .vignette { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 120% at 50% 40%, rgba(0,0,0,0) 40%, rgba(0,0,0,.42) 100%); }
 
-        .topbar { position: relative; z-index: 5; display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
-        .mode-title { font-weight: 800; font-size: 17px; letter-spacing: .5px; color: #f5eddb; text-shadow: 0 1px 3px rgba(0,0,0,.7); }
-        .timer { background: rgba(0,0,0,.45); color: #ffe9a8; padding: 4px 12px; border-radius: 99px; font-variant-numeric: tabular-nums; font-weight: 700; border: 1px solid rgba(217,180,91,.4); }
+        /* partikel melayang (CSS murah, GPU) */
+        .particles { position: absolute; inset: 0; z-index: 2; pointer-events: none; overflow: hidden; }
+        .pt { position: absolute; bottom: -12px; width: 6px; height: 6px; border-radius: 50%; opacity: 0; animation: ptFloat linear infinite; }
+        @keyframes ptFloat {
+          0% { transform: translateY(0) translateX(0); opacity: 0; }
+          12% { opacity: .7; }
+          100% { transform: translateY(-105vh) translateX(40px); opacity: 0; }
+        }
+
+        /* pita misi merah + chip timer */
+        .topbar { position: relative; z-index: 6; display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
+        .mission-ribbon {
+          flex: 1; min-width: 0;
+          background: linear-gradient(90deg, #8f1f2e, #c22b3c 55%, #8f1f2e);
+          border: 1px solid rgba(255,209,102,.55);
+          color: #ffe9a8; font-weight: 900; font-size: 13px; letter-spacing: .5px;
+          padding: 7px 18px; text-align: center;
+          clip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
+          text-shadow: 0 1px 2px rgba(0,0,0,.6);
+          box-shadow: 0 2px 10px rgba(0,0,0,.4);
+          white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+        }
+        .top-actions { flex: none; }
+        .timer-chip {
+          background: rgba(0,0,0,.5); color: #ffe9a8; padding: 5px 12px; border-radius: 99px;
+          font-variant-numeric: tabular-nums; font-weight: 800; font-size: 12.5px;
+          border: 1px solid rgba(217,180,91,.45); box-shadow: 0 0 12px rgba(217,180,91,.25);
+        }
 
         .stage {
           position: relative; flex: 1; z-index: 4;
-          display: flex; align-items: flex-end; justify-content: space-between;
-          padding: 8px 2% 2%; min-height: 300px;
+          min-height: 300px; margin: 0 -4px;
         }
-        .fighter { display: flex; flex-direction: column; align-items: center; position: relative; }
-        .fighter.player { align-items: center; padding-left: 2%; }
-        .fighter.enemy { align-items: center; padding-right: 2%; }
 
-        .nameplate-wrap { position: relative; z-index: 6; margin-bottom: 6px; }
-
-        .np {
-          display: flex; flex-direction: column; gap: 3px;
-          min-width: 132px; max-width: 220px; padding: 6px 9px 5px;
-          background: rgba(6, 9, 22, .72);
-          border: 1.5px solid var(--gold); border-radius: 8px;
-          box-shadow: 0 0 0 1px rgba(0,0,0,.4), 0 4px 14px rgba(0,0,0,.5), 0 0 18px rgba(217,180,91,.15);
+        /* — BOS / musuh — */
+        .fighter.enemy {
+          position: absolute; right: 2%; bottom: 4%;
+          display: flex; flex-direction: column; align-items: center;
+          width: clamp(120px, 24vw, 230px);
         }
-        .np-compact { min-width: 112px; padding: 4px 7px 4px; }
-        .np-head { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; }
-        .np-name { font-size: 12.5px; font-weight: 800; color: #fff6e0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-        .np-meta { font-size: 9.5px; font-weight: 700; color: #cbb478; white-space: nowrap; }
-        .np-hpbar { height: 8px; border-radius: 99px; background: rgba(255,255,255,.12); border: 1px solid rgba(0,0,0,.5); overflow: hidden; }
-        .np-compact .np-hpbar { height: 6px; }
-        .np-hpfill { height: 100%; border-radius: 99px; transition: width .55s cubic-bezier(.25,.8,.3,1); box-shadow: 0 0 8px rgba(255,255,255,.35) inset; }
-        .np-hpnum { font-size: 9.5px; color: #a99d82; text-align: center; font-variant-numeric: tabular-nums; }
-
-        .sprite-act { position: relative; }
-        .sprite { width: clamp(110px, 26vw, 190px); animation: idleFloat 4.2s ease-in-out infinite; }
-        .enemy-act .sprite { width: clamp(118px, 28vw, 210px); }
+        .boss-core {
+          position: absolute; top: 8%; left: 50%; width: 170px; height: 170px;
+          transform: translateX(-50%); border-radius: 50%;
+          background: radial-gradient(circle, rgba(255,209,102,.5), rgba(255,209,102,0) 70%);
+          filter: blur(3px); pointer-events: none;
+          animation: corePulse 3s ease-in-out infinite;
+        }
+        .enemy-move { position: relative; }
+        .sprite { width: clamp(118px, 24vw, 210px); }
+        .sprite.breathe { animation: breatheBig 5s ease-in-out infinite; }
         .sprite svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 10px 14px rgba(0,0,0,.5)); }
+        .enemy-move.elunge { animation: enemyLunge var(--lunge) cubic-bezier(.22,.6,.25,1); }
+        .sprite.crit { animation: hitShake .46s linear, hitFlash .46s linear; }
+        .enemy-move.defeat .sprite { animation: none; filter: grayscale(1); }
+        .enemy-move.defeat { animation: defeatDrop .7s ease-in forwards; }
+        .slash {
+          position: absolute; z-index: 9; right: 4%; top: 26%;
+          width: 220px; height: 42px; pointer-events: none;
+          background: linear-gradient(90deg, transparent, #fff7d6 30%, #ffe9a8 50%, transparent);
+          box-shadow: 0 0 20px rgba(255,220,120,.8);
+          transform-origin: left center;
+          animation: slashSwing .5s ease-out;
+        }
 
-        .player-act.plunge { animation: playerLunge var(--lunge) cubic-bezier(.22,.6,.25,1); }
-        .enemy-act.elunge { animation: enemyLunge var(--lunge) cubic-bezier(.22,.6,.25,1); }
-        .player-act.crit, .enemy-act.crit { animation: hitShake .46s linear, hitFlash .46s linear; }
-        .enemy-act.defeat { animation: defeatDrop .7s ease-in forwards; filter: grayscale(1); }
-        .player-act.ko { animation: defeatDrop .7s ease-in forwards; filter: grayscale(.7) brightness(.7); }
+        /* — KARAKTER/hero menonjol — */
+        .hero-standee {
+          position: absolute; left: 3%; bottom: 26%; z-index: 5;
+          width: clamp(150px, 22vw, 300px);
+          opacity: 0; pointer-events: none;
+        }
+        .hero-standee.in { animation: heroIn .5s cubic-bezier(.18,.9,.3,1) forwards; }
+        .hero-standee .sprite { width: 100%; }
+        .hero-standee .sprite svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 16px 20px rgba(0,0,0,.55)); }
+        .hero-standee.lunge { animation: heroLunge .5s cubic-bezier(.22,.6,.25,1); }
+        .hero-standee.stagger { animation: heroStagger .55s ease; }
+        .hero-flash { position: relative; }
+        .hero-flash.hit { animation: hitShake .46s linear, hitFlash .46s linear; }
+        .hero-flash.ko { animation: defeatDrop .7s ease-in forwards; filter: grayscale(.7) brightness(.7); }
+        .hero-flash.ko .sprite svg { filter: grayscale(.7) brightness(.7); }
+
+        /* — HUD party — */
+        .party-hud {
+          position: absolute; left: 3%; top: 8%; z-index: 6;
+          display: flex; align-items: center; gap: 8px;
+          background: rgba(6,9,22,.72); border: 1.5px solid var(--gold);
+          border-radius: 12px; padding: 7px 10px;
+          box-shadow: 0 0 0 1px rgba(0,0,0,.4), 0 4px 14px rgba(0,0,0,.5);
+          max-width: 240px;
+        }
+        .party-medal {
+          flex: none; width: 44px; height: 44px; border-radius: 50%;
+          border: 2px solid var(--gold); overflow: hidden;
+          background: radial-gradient(circle at 35% 30%, #f4d98e, var(--gold) 60%, #9a7b35);
+          display: flex; align-items: center; justify-content: center;
+        }
+        .party-medal svg { width: 100%; height: 100%; }
+        .party-info { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+        .party-line { font-size: 11px; font-weight: 800; color: #fff6e0; white-space: nowrap; }
+        .party-lv { color: #cbb478; }
+        .mini-bar { height: 7px; border-radius: 99px; background: rgba(255,255,255,.12); border: 1px solid rgba(0,0,0,.5); overflow: hidden; }
+        .mini-fill { height: 100%; border-radius: 99px; transition: width .5s cubic-bezier(.25,.8,.3,1); }
+        .party-focusbar { box-shadow: 0 0 6px rgba(255,209,102,.55); }
+        .mini-caption { font-size: 8px; color: #a99d82; letter-spacing: .4px; }
+        .hud-combo {
+          flex: none; padding: 3px 10px; font-size: 11px; font-weight: 900;
+          letter-spacing: .6px; color: #ffd166; background: rgba(20,14,4,.78);
+          border: 1px solid rgba(217,180,91,.65); border-radius: 99px;
+          text-shadow: 0 0 8px rgba(255,209,102,.9);
+          box-shadow: 0 0 12px rgba(255,180,0,.35);
+          animation: combPop .35s cubic-bezier(.2,1.4,.4,1);
+        }
+
+        /* proyektil pena */
+        .projectile {
+          position: absolute; z-index: 12; left: 15%; top: 44%;
+          width: 18px; height: 18px; border-radius: 50%; pointer-events: none;
+          background: radial-gradient(circle, #fff8d0, #ffd166 60%, transparent);
+          box-shadow: 0 0 18px 4px rgba(255,209,102,.8);
+          animation: projFly .45s ease-out forwards;
+        }
 
         .dmgfx {
           position: absolute; z-index: 30; pointer-events: none;
@@ -676,53 +900,98 @@ export default function BattleRoom({
           text-shadow: 0 2px 0 #7a4b00, 0 0 14px rgba(255,180,0,.65);
           animation: dmgRise .85s ease-out forwards;
         }
-        .dmg-enemy { right: 16%; top: 10%; }
-        .dmg-player { left: 16%; top: 10%; }
+        .dmg-enemy { right: 14%; top: 8%; }
+        .dmg-player { left: 16%; top: 12%; }
 
         .dim-overlay { position: absolute; inset: 0; z-index: 25; pointer-events: none; background: rgba(5,6,16,.72); animation: dimIn .8s ease forwards; }
 
+        /* — jendela dialog + skill + menu jawaban — */
         .cmd-window {
           position: relative; z-index: 8;
           background: var(--panel); border: 2px solid var(--gold);
-          border-radius: 14px; padding: 10px 12px 12px;
+          border-radius: 14px; padding: 9px 12px 12px;
           box-shadow: 0 0 0 1px rgba(0,0,0,.6), 0 12px 30px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.08);
         }
-        .cmd-menu { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
-        .cmd-item {
-          font: inherit; font-weight: 700; font-size: 12.5px; color: var(--ink);
-          background: rgba(255,255,255,.06); border: 1px solid rgba(217,180,91,.5);
-          border-radius: 8px; padding: 6px 11px; cursor: pointer;
-          transition: background .15s, transform .1s;
+        .cmd-window::before, .cmd-window::after {
+          content: ""; position: absolute; width: 16px; height: 16px; pointer-events: none;
         }
-        .cmd-item:hover:not(:disabled) { background: rgba(217,180,91,.22); }
-        .cmd-item:active:not(:disabled) { transform: translateY(1px); }
-        .cmd-item:disabled { opacity: .38; cursor: not-allowed; }
+        .cmd-window::before {
+          top: -3px; left: -3px; border-top: 3px solid var(--gold); border-left: 3px solid var(--gold);
+          border-top-left-radius: 14px;
+        }
+        .cmd-window::after {
+          bottom: -3px; right: -3px; border-bottom: 3px solid var(--gold); border-right: 3px solid var(--gold);
+          border-bottom-right-radius: 14px;
+        }
+
+        .skills-bar { display: flex; gap: 12px; justify-content: center; margin-bottom: 10px; }
+        .skill-btn {
+          position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
+          width: 58px; height: 58px; border-radius: 50%;
+          font: inherit; color: var(--ink); cursor: pointer;
+          background: radial-gradient(circle at 35% 30%, #3a3f5c, #1a1e35 70%);
+          border: 2px solid rgba(217,180,91,.6);
+          box-shadow: 0 3px 0 rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.12);
+          transition: transform .1s, border-color .15s, box-shadow .1s;
+        }
+        .skill-btn .skill-icon { font-size: 20px; line-height: 1; }
+        .skill-count {
+          position: absolute; top: -6px; right: -6px;
+          min-width: 18px; height: 18px; border-radius: 99px;
+          background: var(--crimson); color: #fff; font-size: 10px; font-weight: 900;
+          display: flex; align-items: center; justify-content: center;
+          border: 1px solid rgba(255,255,255,.35); box-shadow: 0 0 8px rgba(232,75,90,.7);
+        }
+        .skill-label { font-size: 9px; font-weight: 800; letter-spacing: .3px; color: #cbb478; margin-top: 2px; }
+        .skill-btn:hover:not(:disabled) { border-color: var(--gold); transform: translateY(-2px); }
+        .skill-btn:active:not(:disabled) { transform: translateY(1px); box-shadow: 0 1px 0 rgba(0,0,0,.5); }
+        .skill-btn:disabled { opacity: .4; cursor: not-allowed; }
+        .skill-btn.perisai.shield-on { border-color: #6fd9c8; box-shadow: 0 0 14px rgba(111,217,200,.6); }
 
         .q-panel { animation: winSlideIn .35s ease; }
         .q-pending { text-align: center; color: #a99d82; padding: 8px 0; }
-        .q-meta { display: flex; gap: 8px; font-size: 10.5px; font-weight: 700; color: #cbb478; margin-bottom: 8px; flex-wrap: wrap; align-items: center; }
-        .q-meta .combo { color: #ffb088; margin-left: auto; }
+        .q-meta { display: flex; gap: 8px; font-size: 10.5px; font-weight: 700; margin-bottom: 8px; flex-wrap: wrap; align-items: center; }
+        .q-label {
+          background: rgba(217,180,91,.14); color: #ffe9a8;
+          border: 1px solid rgba(217,180,91,.45); border-radius: 99px;
+          padding: 3px 10px; font-size: 10px; letter-spacing: .6px;
+        }
+        .q-subtes { color: #cbb478; }
         .q-text { font-size: 15px; line-height: 1.45; margin-bottom: 11px; color: #f4eedf; }
-        .opsi { display: flex; flex-direction: column; gap: 7px; }
-        .opt {
-          display: flex; align-items: center; gap: 11px; text-align: left;
-          background: linear-gradient(180deg, rgba(40,46,74,.9), rgba(22,26,44,.95));
-          border: 2px solid rgba(150,158,190,.4); border-radius: 12px;
-          padding: 9px 12px; font: inherit; color: var(--ink);
-          cursor: pointer; box-shadow: 0 2px 0 rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.06);
-          transition: border-color .15s, transform .1s, box-shadow .1s, background .15s, opacity .2s;
+
+        .opsi-diagonal { display: flex; flex-direction: column; gap: 8px; }
+        .opt-ribbon {
+          position: relative; display: flex; align-items: center; gap: 12px; text-align: left;
+          font: inherit; color: var(--ink); cursor: pointer;
+          background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 26%, rgba(20,24,42,.92)), rgba(16,20,38,.92) 70%);
+          border: 1.5px solid var(--accent);
+          border-left: 6px solid var(--accent);
+          border-radius: 4px 12px 12px 4px;
+          padding: 9px 13px;
+          transform: skewX(-7deg);
+          box-shadow: 0 2px 0 rgba(0,0,0,.45);
+          transition: border-color .12s, transform .12s, box-shadow .12s;
         }
-        .opt:hover:not(:disabled) { border-color: var(--gold); background: linear-gradient(180deg, rgba(52,58,92,.95), rgba(30,34,58,.98)); transform: translateX(3px); box-shadow: 0 2px 0 rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.08); }
-        .opt:active:not(:disabled) { transform: translateY(1px); box-shadow: 0 0 0 rgba(0,0,0,.45); }
-        .opt.hid { opacity: .3; text-decoration: line-through; cursor: not-allowed; }
-        .opt-key {
-          flex: none; width: 28px; height: 28px; border-radius: 50%;
-          background: radial-gradient(circle at 35% 30%, #f4d98e, var(--gold) 60%, #9a7b35);
-          color: #231a08; font-weight: 900; font-size: 14px;
-          display: flex; align-items: center; justify-content: center;
-          box-shadow: inset 0 -2px 0 rgba(0,0,0,.35), 0 1px 2px rgba(0,0,0,.4);
+        .opt-ribbon .opt-letter {
+          flex: none; transform: skewX(7deg);
+          font-size: 24px; font-weight: 900; line-height: 1;
+          color: var(--accent); text-shadow: 0 2px 0 rgba(0,0,0,.5);
         }
-        .opt-text { font-size: 13.5px; line-height: 1.4; }
+        .opt-ribbon .opt-text { transform: skewX(7deg); font-size: 13.5px; line-height: 1.4; }
+        .opt-ribbon:hover:not(:disabled) {
+          transform: skewX(-7deg) translateX(4px);
+          box-shadow: 0 2px 0 rgba(0,0,0,.45), 0 0 14px color-mix(in srgb, var(--accent) 40%, transparent);
+        }
+        .opt-ribbon:active:not(:disabled) { transform: skewX(-7deg) translateY(1px); }
+        .opt-ribbon.hid { opacity: .3; text-decoration: line-through; cursor: not-allowed; }
+        .opt-ribbon.chosen {
+          border-color: var(--crimson);
+          background: linear-gradient(90deg, color-mix(in srgb, var(--crimson) 36%, rgba(30,18,14,.94)), rgba(24,14,10,.94) 70%);
+          box-shadow: 0 0 18px rgba(232,75,90,.55), 0 0 26px rgba(217,180,91,.35);
+          animation: chosenGlow .5s ease;
+        }
+        .opt-ribbon.fire { animation: ribbonFire .5s ease-out forwards; }
+
         .q-remaining { margin-top: 9px; text-align: center; font-size: 10.5px; color: #8a7a5c; }
         .q-err { margin-top: 9px; text-align: center; font-size: 11.5px; font-weight: 700; color: #f2707a; }
 
@@ -730,20 +999,10 @@ export default function BattleRoom({
         .btn.ghost { background: rgba(0,0,0,.35); border-color: rgba(217,180,91,.5); color: #f0e7d2; }
         .btn.ghost:hover { background: rgba(217,180,91,.18); }
 
-        /* —HUD kombo & drama bos (CSS murni, ringan)— */
-        .hud-combo {
-          margin-bottom: 6px; padding: 3px 11px;
-          font-size: 10.5px; font-weight: 800; letter-spacing: .6px;
-          color: #ffd166; background: rgba(20,14,4,.78);
-          border: 1px solid rgba(217,180,91,.65); border-radius: 99px;
-          text-shadow: 0 0 8px rgba(255,209,102,.9);
-          box-shadow: 0 0 12px rgba(255,180,0,.35);
-          animation: combPop .35s cubic-bezier(.2,1.4,.4,1);
-        }
         .bossintro {
           position: absolute; z-index: 40; inset: 0;
           display: flex; flex-direction: column; align-items: center; justify-content: center;
-          gap: 8px; pointer-events: none;
+          gap: 8px; cursor: pointer;
           background: radial-gradient(80% 60% at 50% 45%, rgba(0,0,0,.35), rgba(0,0,0,0) 70%);
           animation: introFade 1.8s ease forwards;
         }
@@ -770,7 +1029,7 @@ export default function BattleRoom({
         .endscreen {
           position: absolute; z-index: 45; inset: 0;
           display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
-          animation: endIn .5s ease both;
+          animation: endIn .5s ease both; cursor: pointer;
         }
         .endscreen-title {
           font-size: clamp(36px, 9vw, 72px); font-weight: 900; letter-spacing: 4px;
@@ -781,6 +1040,7 @@ export default function BattleRoom({
         .endscreen-defeat { background: radial-gradient(80% 70% at 50% 45%, rgba(90,20,20,.88), rgba(16,6,6,.85)); }
         .endscreen-defeat .endscreen-title { color: #ff9c94; }
         .endscreen-sub { font-size: 15px; font-weight: 700; color: rgba(255,255,255,.85); }
+        .endscreen-hint { font-size: 11px; color: rgba(255,255,255,.55); }
 
         /* segmen bar HP bos */
         .np-hpbar { position: relative; }
@@ -795,6 +1055,17 @@ export default function BattleRoom({
         @keyframes endIn { from { opacity: 0; transform: scale(1.15); } to { opacity: 1; transform: scale(1); } }
         @keyframes segBreak { 0% { box-shadow: 0 0 0 2px rgba(255,209,102,0), 0 0 0 rgba(255,209,102,0); } 40% { box-shadow: 0 0 0 3px rgba(255,209,102,.8), 0 0 18px rgba(255,209,102,.6); } 100% { box-shadow: 0 0 0 0 rgba(255,209,102,0), 0 0 0 rgba(255,209,102,0); } }
 
+        @keyframes breatheBig { 0%,100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-6px) scale(1.02); } }
+        @keyframes corePulse { 0%,100% { transform: translateX(-50%) scale(.85); opacity: .55; } 50% { transform: translateX(-50%) scale(1.15); opacity: .95; } }
+        @keyframes heroIn { from { opacity: 0; transform: translateX(-40px) scale(.9); } to { opacity: 1; transform: translateX(0) scale(1); } }
+        @keyframes heroLunge { 0% { transform: translate(0,0); } 40% { transform: translate(34px,-10px); } 100% { transform: translate(0,0); } }
+        @keyframes heroStagger { 0% { transform: translate(0,0) rotate(0); } 30% { transform: translate(-26px,6px) rotate(-4deg); } 60% { transform: translate(-8px,2px) rotate(2deg); } 100% { transform: translate(0,0); } }
+        @keyframes screenShake { 0%,100% { transform: translate(0,0); } 20% { transform: translate(-7px,2px); } 40% { transform: translate(6px,-2px); } 60% { transform: translate(-4px,1px); } 80% { transform: translate(3px,0); } }
+        @keyframes projFly { 0% { transform: translate(0,0) scale(1); opacity: 1; } 100% { transform: translate(calc(42vw), -8px) scale(.5); opacity: 0; } }
+        @keyframes slashSwing { 0% { opacity: 0; transform: rotate(-30deg) scale(.3); } 35% { opacity: 1; transform: rotate(0) scale(1); } 100% { opacity: 0; transform: rotate(12deg) scale(1.2); } }
+        @keyframes phaseGlow { 0% { opacity: 0; } 25% { opacity: 1; } 100% { opacity: 0; } }
+        @keyframes chosenGlow { 0% { transform: skewX(-7deg) scale(1); } 40% { transform: skewX(-7deg) scale(1.04); } 100% { transform: skewX(-7deg) scale(1); } }
+        @keyframes ribbonFire { 0% { transform: skewX(-7deg) translateX(0); opacity: 1; } 100% { transform: skewX(-7deg) translateX(60px); opacity: 0; } }
         @keyframes idleFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
         @keyframes playerLunge { 0% { transform: translate(0,0); } 38% { transform: translate(44px,-12px); } 100% { transform: translate(0,0); } }
         @keyframes enemyLunge { 0% { transform: translate(0,0); } 38% { transform: translate(-44px,-10px); } 100% { transform: translate(0,0); } }
@@ -805,34 +1076,46 @@ export default function BattleRoom({
         @keyframes dimIn { from { opacity: 0; } to { opacity: 1; } }
         @keyframes winSlideIn { 0% { opacity: 0; transform: translateY(26px); } 100% { opacity: 1; transform: translateY(0); } }
 
-        @media (max-width: 430px) {
-          .arena-scene { padding: 8px 8px 10px; }
+        @media (max-width: 520px) {
+          .arena-scene { padding: 6px 6px 8px; }
           .stage { min-height: 240px; }
+          .mission-ribbon { font-size: 11px; padding: 6px 12px; }
+          .hero-standee { left: 2%; bottom: 22%; width: clamp(118px, 30vw, 150px); }
+          .party-hud { left: 2%; top: 6%; padding: 5px 8px; gap: 6px; max-width: 205px; }
+          .party-medal { width: 36px; height: 36px; }
+          .party-line { font-size: 10px; }
+          .fighter.enemy { right: 1%; bottom: 3%; width: clamp(96px, 26vw, 140px); }
           .sprite { width: clamp(96px, 26vw, 132px); }
-          .enemy-act .sprite { width: clamp(104px, 28vw, 144px); }
-          .np { min-width: 104px; padding: 4px 6px 4px; }
-          .np-name { font-size: 11px; }
-          .np-meta { font-size: 8.5px; }
-          .np-hpnum { font-size: 8.5px; }
+          .boss-core { width: 110px; height: 110px; }
+          .cmd-window { padding: 7px 8px 10px; }
+          .skills-bar { gap: 10px; }
+          .skill-btn { width: 50px; height: 50px; }
+          .skill-icon { font-size: 18px; }
           .q-text { font-size: 13.5px; }
-          .opt { padding: 7px 9px; }
-          .opt-text { font-size: 12.5px; }
-          .cmd-item { font-size: 11.5px; padding: 5px 9px; }
+          .opt-ribbon { padding: 7px 10px; gap: 9px; }
+          .opt-ribbon .opt-letter { font-size: 20px; }
+          .opt-ribbon .opt-text { font-size: 12.5px; }
           .mode-title { font-size: 14.5px; }
         }
 
         @media (min-width: 1024px) {
-          .stage { padding: 8px 6% 3%; }
+          .stage { margin: 0 -8px; }
+          .fighter.enemy { width: clamp(160px, 22vw, 280px); }
           .sprite { width: clamp(160px, 22vw, 280px); }
-          .enemy-act .sprite { width: clamp(170px, 24vw, 300px); }
-          .cmd-window { max-width: 780px; width: 100%; margin: 0 auto; }
+          .hero-standee { width: clamp(200px, 24vw, 320px); }
+          .cmd-window { max-width: 800px; width: 100%; margin: 0 auto; }
           .q-text { font-size: 16.5px; }
-          .opt-text { font-size: 14.5px; }
+          .opt-ribbon .opt-text { font-size: 14.5px; }
+          .opt-ribbon { padding: 10px 14px; }
         }
 
         @media (prefers-reduced-motion: reduce) {
-          .sprite, .sprite-act, .q-panel, .dmgfx, .dim-overlay, .hud-combo, .bossintro, .bossintro-word, .phaseban, .endscreen, .np-hpbar.np-segbreak { animation: none !important; }
-          .np-hpfill { transition: none !important; }
+          .sprite, .sprite-act, .q-panel, .dmgfx, .dim-overlay, .hud-combo, .bossintro, .bossintro-word, .phaseban, .endscreen, .np-hpbar.np-segbreak,
+          .pt, .boss-core, .hero-standee, .hero-standee .hero-flash, .enemy-move, .slash, .projectile, .bg-shift, .opt-ribbon, .scene-shake {
+            animation: none !important;
+          }
+          .hero-standee { opacity: 1; }
+          .np-hpfill, .mini-fill { transition: none !important; }
         }
       `}</style>
     </div>
