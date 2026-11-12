@@ -1098,6 +1098,32 @@ export default function BattleRoom({
           .mode-title { font-size: 14.5px; }
         }
 
+        /* D-RES-4: label skill tidak boleh terpotong di layar sangat sempit */
+        @media (max-width: 390px) {
+          .skill-btn { width: 50px; height: 50px; }
+          .skill-label { font-size: 8px; letter-spacing: .15px; }
+        }
+
+        /* D-RES-11: target sentuh ≥40px di ≤430 (opsi jawaban + tombol ghost) */
+        @media (max-width: 430px) {
+          .opt-ribbon { padding: 10px 12px; }
+          .btn.ghost { min-height: 40px; display: inline-flex; align-items: center; justify-content: center; }
+        }
+
+        /* D-RES-12: rapatkan arena pada layar pendek agar HUD tidak beririsan area soal */
+        @media (max-width: 360px) and (max-height: 760px) {
+          .arena-scene { padding: 5px 5px 6px; }
+          .topbar { margin-bottom: 4px; gap: 6px; }
+          .mission-ribbon { font-size: 10.5px; padding: 5px 10px; }
+          .stage { min-height: 200px; }
+          .hero-standee { bottom: 18%; width: clamp(100px, 26vw, 128px); }
+          .fighter.enemy { bottom: 2%; width: clamp(84px, 22vw, 110px); }
+          .sprite { width: clamp(84px, 22vw, 110px); }
+          .party-hud { top: 4%; padding: 4px 7px; max-width: 180px; }
+          .party-medal { width: 30px; height: 30px; }
+          .cmd-window { padding: 6px 7px 9px; }
+        }
+
         @media (min-width: 1024px) {
           .stage { margin: 0 -8px; }
           .fighter.enemy { width: clamp(160px, 22vw, 280px); }

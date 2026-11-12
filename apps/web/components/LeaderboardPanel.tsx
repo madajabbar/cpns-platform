@@ -139,13 +139,14 @@ export default function LeaderboardPanel() {
             <input type="checkbox" checked={visible} onChange={(e) => toggleVisible(e.target.checked)} />
             Tampilkan saya di papan peringkat
           </label>
-          <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
+          <div style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap" }}>
             <input
               value={nameDraft}
               onChange={(e) => setNameDraft(e.target.value)}
               placeholder="Nama tampil di papan"
               style={{
-                flex: 1,
+                flex: "1 1 140px",
+                minWidth: 0,
                 border: `1px solid ${C.border}`,
                 borderRadius: 9,
                 padding: "7px 10px",

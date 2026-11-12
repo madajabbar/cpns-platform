@@ -100,7 +100,7 @@ export default async function InstansiPage({ params }: Props) {
           >
             Data Formasi CPNS 2024
           </div>
-          <h1 style={{ fontSize: "clamp(24px, 4vw, 34px)", fontWeight: 800, margin: "0 0 8px", lineHeight: 1.2 }}>
+          <h1 style={{ fontSize: "clamp(24px, 4vw, 34px)", fontWeight: 800, margin: "0 0 8px", lineHeight: 1.2, overflowWrap: "anywhere" }}>
             Formasi CPNS 2024 {i.nama}
           </h1>
           <p style={{ fontSize: 14, color: C.sub, margin: "0 0 16px", lineHeight: 1.6 }}>
@@ -170,6 +170,7 @@ export default async function InstansiPage({ params }: Props) {
                   <Link
                     key={x.slug}
                     href={`/formasi/jurusan/${x.slug}`}
+                    className="fm-chip-link"
                     style={{
                       padding: "8px 14px",
                       borderRadius: 999,
@@ -189,6 +190,11 @@ export default async function InstansiPage({ params }: Props) {
           </section>
         )}
       </div>
+      <style>{`
+        @media (max-width: 430px) {
+          .fm-chip-link { min-height: 40px; display: inline-flex; align-items: center; }
+        }
+      `}</style>
       <footer style={{ padding: "0 20px 48px", textAlign: "center" }}>
         <LegalFooter />
       </footer>

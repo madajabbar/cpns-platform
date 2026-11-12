@@ -284,14 +284,16 @@ export default function ProfilPage() {
             <label style={{ fontSize: 13, fontWeight: 600, display: "block", marginBottom: 6 }}>
               Nama tampilan
             </label>
-            <div style={{ display: "flex", gap: 8 }}>
+            <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
               <input
+                className="pf-nama-input"
                 value={namaDraft}
                 onChange={(e) => { setNamaDraft(e.target.value); setNamaSaved(false); }}
                 placeholder="Nama tampilan"
                 maxLength={40}
                 style={{
-                  flex: 1,
+                  flex: "1 1 160px",
+                  minWidth: 0,
                   padding: "10px 12px",
                   borderRadius: 12,
                   border: `1px solid ${C.border}`,
@@ -302,6 +304,7 @@ export default function ProfilPage() {
                 }}
               />
               <button
+                className="pf-simpan-btn"
                 type="submit"
                 disabled={saving}
                 style={{
@@ -421,6 +424,12 @@ export default function ProfilPage() {
             Keluar
           </button>
         </div>
+        <style>{`
+          @media (max-width: 430px) {
+            .pf-nama-input { min-height: 44px !important; }
+            .pf-simpan-btn { min-height: 44px !important; }
+          }
+        `}</style>
       </div>
     </main>
   );

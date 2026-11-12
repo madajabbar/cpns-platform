@@ -347,6 +347,7 @@ export default function FormasiSearch() {
             {FILTERS.map((f) => (
               <button
                 key={f}
+                className="fs-chip"
                 onClick={() => {
                   setFilter(f);
                   if (qn) doSearch(query, f);
@@ -563,6 +564,9 @@ export default function FormasiSearch() {
         .formasi-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
         @media (min-width: 640px) { .formasi-grid { grid-template-columns: repeat(2, 1fr); } }
         @media (min-width: 1024px) { .formasi-grid { grid-template-columns: repeat(3, 1fr); } }
+        @media (max-width: 430px) {
+          .fs-chip, .fs-simpan { min-height: 40px; display: inline-flex; align-items: center; justify-content: center; }
+        }
       `}</style>
     </main>
     {authPrompt && (
@@ -622,6 +626,7 @@ function Kartu({ item, onSimpan }: { item: MatchItem; onSimpan: () => void }) {
           Sumber ↗
         </a>
         <button
+          className="fs-simpan"
           onClick={onSimpan}
           style={{
             padding: "8px 14px",
