@@ -67,6 +67,7 @@ export default function FormasiPage() {
               <Link
                 key={i.slug}
                 href={`/formasi/instansi/${i.slug}`}
+                className="fm-chip-link"
                 style={{
                   padding: "8px 14px",
                   borderRadius: 999,
@@ -91,6 +92,7 @@ export default function FormasiPage() {
               <Link
                 key={j.slug}
                 href={`/formasi/jurusan/${j.slug}`}
+                className="fm-chip-link"
                 style={{
                   padding: "8px 14px",
                   borderRadius: 999,
@@ -108,6 +110,11 @@ export default function FormasiPage() {
           </div>
         </section>
       </div>
+      <style>{`
+        @media (max-width: 430px) {
+          .fm-chip-link { min-height: 40px; display: inline-flex; align-items: center; }
+        }
+      `}</style>
       <footer style={{ padding: "0 20px 48px", textAlign: "center" }}>
         <LegalFooter />
       </footer>

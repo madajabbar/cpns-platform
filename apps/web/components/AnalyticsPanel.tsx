@@ -45,6 +45,7 @@ export default function AnalyticsPanel({
         <div style={{ fontSize: 13, color: C.sub, fontStyle: "italic", lineHeight: 1.6 }}>
           Data belum cukup — jawab minimal {ENOUGH_TOTAL} soal agar angka analisa akurat.
           <button
+            className="an-cta"
             onClick={() => go("/battle?mode=drill")}
             style={{
               display: "block",

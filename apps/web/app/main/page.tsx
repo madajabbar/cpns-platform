@@ -545,7 +545,8 @@ export default function Home() {
       {travel && <TravelOverlay label={travel.label} sublabel={travel.sublabel} />}
       <style>{`
         @media (max-width: 430px) {
-          .floor-latih { padding: 11px 12px !important; }
+          .floor-latih { min-height: 40px; display: inline-flex; align-items: center; justify-content: center; padding: 0 12px; }
+          .an-cta { min-height: 40px; display: flex; align-items: center; justify-content: center; }
         }
       `}</style>
     </main>
