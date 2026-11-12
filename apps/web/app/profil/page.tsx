@@ -50,33 +50,35 @@ function Toggle({
     <button
       type="button"
       role="switch"
+      className="pf-toggle"
       aria-checked={on}
       aria-label={label}
       onClick={() => onChange(!on)}
-      style={{
-        width: 48,
-        height: 28,
-        borderRadius: 14,
-        border: "none",
-        cursor: "pointer",
-        background: on ? C.accent : "#cbd5e1",
-        position: "relative",
-        transition: "background .15s",
-        flexShrink: 0,
-      }}
     >
       <span
         style={{
-          position: "absolute",
-          top: 3,
-          left: on ? 23 : 3,
-          width: 22,
-          height: 22,
-          borderRadius: "50%",
-          background: "#fff",
-          transition: "left .15s",
+          position: "relative",
+          display: "block",
+          width: 48,
+          height: 28,
+          borderRadius: 14,
+          background: on ? C.accent : "#cbd5e1",
+          transition: "background .15s",
         }}
-      />
+      >
+        <span
+          style={{
+            position: "absolute",
+            top: 3,
+            left: on ? 23 : 3,
+            width: 22,
+            height: 22,
+            borderRadius: "50%",
+            background: "#fff",
+            transition: "left .15s",
+          }}
+        />
+      </span>
     </button>
   );
 }
@@ -376,7 +378,7 @@ export default function ProfilPage() {
             )}
           </div>
           {ent.level !== "premium" && (
-            <Link href="/premium" style={{ display: "inline-block", marginTop: 12, background: C.accent, color: "#fff", padding: "10px 18px", borderRadius: 12, fontWeight: 700, fontSize: 14, textDecoration: "none" }}>
+            <Link href="/premium" className="pf-premium-cta" style={{ display: "inline-block", marginTop: 12, background: C.accent, color: "#fff", padding: "10px 18px", borderRadius: 12, fontWeight: 700, fontSize: 14, textDecoration: "none" }}>
               Lihat Premium
             </Link>
           )}
@@ -409,6 +411,7 @@ export default function ProfilPage() {
         {/* Logout */}
         <div style={{ marginTop: 24, textAlign: "center" }}>
           <button
+            className="pf-logout"
             onClick={onLogout}
             style={{
               background: "transparent",
@@ -425,9 +428,13 @@ export default function ProfilPage() {
           </button>
         </div>
         <style>{`
+          .pf-toggle { border: none; background: transparent; cursor: pointer; padding: 0; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
           @media (max-width: 430px) {
             .pf-nama-input { min-height: 44px !important; }
             .pf-simpan-btn { min-height: 44px !important; }
+            .pf-toggle { min-height: 40px; }
+            .pf-logout { min-height: 40px; display: inline-flex; align-items: center; justify-content: center; }
+            .pf-premium-cta { min-height: 40px; display: inline-flex; align-items: center; justify-content: center; }
           }
         `}</style>
       </div>
