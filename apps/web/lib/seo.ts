@@ -4,7 +4,7 @@
 import { getFormasiRows, getTaxonomy, getMeta } from "./formasi-server";
 import type { FormasiRow, Prodi } from "./matcher";
 
-export const SITE_URL = "https://akusedang.online";
+export const SITE_URL = "https://journeyofvidya.akusedang.online";
 
 export interface InstansiSeo {
   slug: string;
