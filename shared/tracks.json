@@ -18,6 +18,14 @@
       "chips": ["7 Subtes Resmi", "Simulasi UTBK Penuh", "Drill per Subtes"]
     },
     {
+      "slug": "pppk",
+      "nama": "PPPK",
+      "tagline": "Seleksi Kompetensi PPPK — Perjalanan Menuju Perjanjian Kerja",
+      "deskripsi": "Latihan seleksi kompetensi PPPK bergaya JRPG: kompetensi teknis per klaster, manajerial, sosiokultural, dan wawancara — 145 soal format CAT resmi.",
+      "status": "live",
+      "chips": ["Format CAT Resmi 145 Soal", "Drill per Kompetensi", "Skor Kumulatif ala BKN"]
+    },
+    {
       "slug": "inggris",
       "nama": "Bahasa Inggris",
       "tagline": "Tes Bahasa Inggris — IELTS/PTE/TOEFL",
