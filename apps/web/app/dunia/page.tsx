@@ -8,7 +8,7 @@ import { TRACK_META, isLive } from "@/lib/tracks";
 export const metadata: Metadata = {
   title: "Pilih Duniamu — Hub Dunia",
   description:
-    "Satu akun, satu karakter, banyak dunia belajar. Jelajahi dunia CPNS & UTBK-SNBT yang sudah hadir, dan Bahasa Inggris yang segera hadir.",
+    "Satu akun, satu karakter, banyak dunia belajar. Jelajahi dunia CPNS, UTBK-SNBT, dan PPPK yang sudah hadir, serta Bahasa Inggris yang segera hadir.",
   alternates: { canonical: `${SITE_URL}/dunia` },
   openGraph: {
     title: "Pilih Duniamu",
@@ -99,7 +99,7 @@ export default function DuniaPage() {
                 </ul>
               )}
               <div className="hub-actions">
-                <Link href={t.slug === "utbk" ? "/dunia/utbk" : "/main"} className="hub-cta">Masuki Dunia</Link>
+                <Link href={t.slug === "utbk" ? "/dunia/utbk" : t.slug === "pppk" ? "/dunia/pppk" : "/main"} className="hub-cta">Masuki Dunia</Link>
                 {t.slug === "cpns" && (
                   <Link href="/formasi" className="hub-link2">Cek Formasi</Link>
                 )}

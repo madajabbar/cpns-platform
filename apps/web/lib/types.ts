@@ -38,6 +38,68 @@ export const AMBANG: Record<CPNSSubtes, number> = {
 
 export type Mode = "drill" | "boss" | "remedial";
 
+// ═══ Konfigurasi track PPPK (format CAT KepmenPANRB 347/2024) ═══
+
+export const PPPK_SUBTES = ["TEKNIS", "MANJERIAL", "SOSIOKULTURAL", "WAWANCARA"] as const;
+export type PPPKSubtes = (typeof PPPK_SUBTES)[number];
+
+// Kompetensi manajerial — 8 aspek resmi (Diktum KELIMA BELAS huruf b Kepmen 347/2024).
+export const PPPK_MANJERIAL_ASPEK = [
+  "Integritas",
+  "Kerja sama",
+  "Komunikasi",
+  "Orientasi pada hasil",
+  "Pelayanan publik",
+  "Pengembangan diri dan orang lain",
+  "Mengelola perubahan",
+  "Pengambilan keputusan",
+] as const;
+
+// Kompetensi sosial kultural — 4 aspek resmi (Diktum KELIMA BELAS huruf c).
+export const PPPK_SOSIOKULTURAL_ASPEK = [
+  "Kepekaan terhadap keberagaman",
+  "Kemampuan berhubungan sosial",
+  "Kepekaan terhadap pentingnya persatuan",
+  "Empati",
+] as const;
+
+// Wawancara — 5 aspek integritas & moralitas (Diktum KELIMA BELAS huruf d).
+export const PPPK_WAWANCARA_ASPEK = [
+  "Kejujuran",
+  "Komitmen",
+  "Keadilan",
+  "Etika",
+  "Kepatuhan",
+] as const;
+
+// Spesifikasi subtes PPPK: jumlah soal + bobot resmi Kepmen 347/2024.
+export const PPPK_SPEC: Record<PPPKSubtes, { jumlah: number; bobot: [number, number]; nama: string }> = {
+  TEKNIS: { jumlah: 90, bobot: [5, 5], nama: "Kompetensi Teknis" },
+  MANJERIAL: { jumlah: 25, bobot: [1, 4], nama: "Kompetensi Manajerial" },
+  SOSIOKULTURAL: { jumlah: 20, bobot: [1, 5], nama: "Kompetensi Sosial Kultural" },
+  WAWANCARA: { jumlah: 10, bobot: [1, 4], nama: "Wawancara Berbasis Komputer" },
+};
+
+// Durasi resmi (menit): kompetensi 120 gabungan + wawancara 10 terpisah.
+export const PPPK_MENIT: Record<PPPKSubtes, number> = {
+  TEKNIS: 120,
+  MANJERIAL: 120,
+  SOSIOKULTURAL: 120,
+  WAWANCARA: 10,
+};
+
+// Skor maksimum per subtes & kumulatif 670.
+export function pppkSkorMaks(subtes: PPPKSubtes): number {
+  const s = PPPK_SPEC[subtes];
+  return subtes === "MANJERIAL" || subtes === "SOSIOKULTURAL" || subtes === "WAWANCARA"
+    ? s.jumlah * s.bobot[1]
+    : s.jumlah * s.bobot[0];
+}
+export const PPPK_SKOR_MAKS_TOTAL = 670;
+
+// Klaster jabatan fungsional untuk kompetensi teknis (bank soal per klaster).
+export const PPPK_KLASTER = ["Pendidikan", "Kesehatan", "Teknis", "Pelaksana"] as const;
+
 export interface ResultSubtes {
   subtes: Subtes;
   benar: number;

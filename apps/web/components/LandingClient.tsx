@@ -65,7 +65,7 @@ export default function LandingClient() {
                   ))}
                 </ul>
                 <div className="land-card-actions">
-                  <Link href={t.slug === "utbk" ? "/dunia/utbk" : "/main"} className="land-cta land-cta-sm">
+                  <Link href={t.slug === "utbk" ? "/dunia/utbk" : t.slug === "pppk" ? "/dunia/pppk" : "/main"} className="land-cta land-cta-sm">
                     Masuki Dunia
                   </Link>
                 </div>
