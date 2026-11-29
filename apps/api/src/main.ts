@@ -7,6 +7,7 @@ const CORS_ORIGINS = [
   "https://akusedang.online",
   "https://www.akusedang.online",
   "http://localhost:3000",
+  "https://journeyofvidya.akusedang.online",
 ];
 
 async function bootstrap() {
