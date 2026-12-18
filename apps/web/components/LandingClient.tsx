@@ -18,7 +18,6 @@ export default function LandingClient() {
         <nav className="land-links" aria-label="Navigasi utama">
           <Link href="/dunia">Dunia</Link>
           <Link href="/formasi">Formasi</Link>
-          <Link href="/premium">Premium</Link>
         </nav>
         <div className="land-navcta">
           <Link href="/masuk" className="land-login">Masuk</Link>
@@ -117,7 +116,7 @@ export default function LandingClient() {
 
         <div className="land-more">
           <Link href="/formasi" className="land-cta land-cta-lg">Cek Formasi CPNS</Link>
-          <Link href="/premium" className="land-cta2 land-cta-lg">Buka Premium</Link>
+          <Link href="/dunia" className="land-cta2 land-cta-lg">Mulai Gratis</Link>
         </div>
       </section>
 

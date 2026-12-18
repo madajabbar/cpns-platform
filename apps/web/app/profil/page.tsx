@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ApiError, apiFetch } from "../../lib/api";
 import { clearSession, getToken } from "../../lib/auth";
-import { clearEntitlementCache, useEntitlement } from "../../lib/entitlement";
+import { clearEntitlementCache } from "../../lib/entitlement";
 import { lbMine, lbSetVisible } from "../../lib/leaderboard";
 import { levelFromXp } from "../../lib/math";
 import { DEFAULT_TRACK, TRACK_META } from "../../lib/tracks";
@@ -114,8 +114,6 @@ export default function ProfilPage() {
 
   const [prog, setProg] = useState<Record<string, TrackProgress>>({});
   const [lb, setLb] = useState<Record<string, boolean>>({});
-
-  const ent = useEntitlement();
 
   // Guard login: tamu → /masuk?kembali=/profil.
   useEffect(() => {
@@ -363,25 +361,12 @@ export default function ProfilPage() {
 
         {/* Status premium */}
         <div style={{ ...cardStyle(), marginTop: 16 }}>
-          <SectionTitle>Status Premium</SectionTitle>
+          <SectionTitle>Semua Gratis</SectionTitle>
           <div style={{ fontSize: 14, color: C.sub }}>
-            {ent.level === "premium" ? (
-              <span style={{ color: C.green, fontWeight: 700 }}>
-                Premium aktif {ent.premiumUntil ? `s.d. ${new Date(ent.premiumUntil).toLocaleDateString("id-ID")}` : ""}
-              </span>
-            ) : ent.level === "rewarded_ad" ? (
-              <span>
-                Akses iklan {ent.temporaryUntil ? `s.d. ${new Date(ent.temporaryUntil).toLocaleDateString("id-ID")}` : ""}
-              </span>
-            ) : (
-              <span>Belum premium.</span>
-            )}
+            <span style={{ color: C.green, fontWeight: 700 }}>
+              Seluruh fitur terbuka untuk semua akun.
+            </span>
           </div>
-          {ent.level !== "premium" && (
-            <Link href="/premium" className="pf-premium-cta" style={{ display: "inline-block", marginTop: 12, background: C.accent, color: "#fff", padding: "10px 18px", borderRadius: 12, fontWeight: 700, fontSize: 14, textDecoration: "none" }}>
-              Lihat Premium
-            </Link>
-          )}
         </div>
 
         {/* Pengaturan */}

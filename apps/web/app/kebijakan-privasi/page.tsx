@@ -45,14 +45,13 @@ export default function KebijakanPrivasiPage() {
 
       <LegalH2>Pembayaran</LegalH2>
       <LegalP>
-        Pembayaran untuk Premium diproses oleh <strong>Duitku</strong> sebagai penyedia
-        pembayaran pihak ketiga. Kami tidak menyimpan atau mengakses data kartu pembayaranmu.
+        Platform ini gratis sepenuhnya; kami tidak menjual langganan atau layanan berbayar.
       </LegalP>
 
       <LegalH2>Iklan</LegalH2>
       <LegalP>
         Bila iklan diaktifkan, penyedia iklan (misalnya Google) dapat menggunakan cookie iklan
-        untuk menampilkan iklan yang relevan. Pengguna Premium bebas iklan.
+        untuk menampilkan iklan yang relevan.
       </LegalP>
 
       <LegalH2>Hak Pengguna</LegalH2>

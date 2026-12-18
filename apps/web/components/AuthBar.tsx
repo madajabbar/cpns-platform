@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { clearSession, getSession, type AuthSession } from "../lib/auth";
-import { clearEntitlementCache, useEntitlement } from "../lib/entitlement";
+import { clearEntitlementCache } from "../lib/entitlement";
 
 const C = {
   text: "#1c2333",
@@ -19,7 +19,6 @@ export default function AuthBar() {
   // mounted. Menghilangkan React hydration error #418.
   const [session, setSession] = useState<AuthSession | null>(null);
   const router = useRouter();
-  const ent = useEntitlement();
 
   useEffect(() => {
     setSession(getSession());
@@ -65,21 +64,6 @@ export default function AuthBar() {
 
   return (
     <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-      {ent.level !== "none" && (
-        <span
-          style={{
-            fontSize: 11,
-            fontWeight: 800,
-            letterSpacing: .5,
-            color: "#231a08",
-            background: "linear-gradient(135deg,#e8c97a,#d9b45b)",
-            borderRadius: 999,
-            padding: "4px 10px",
-          }}
-        >
-          {ent.level === "premium" ? "PREMIUM" : "IKLAN"}
-        </span>
-      )}
       <span style={{ fontSize: 12, color: C.sub }}>
         <Link
           href="/profil"

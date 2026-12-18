@@ -3,9 +3,9 @@ import PremiumPage from "../../components/PremiumPage";
 import { SITE_URL } from "../../lib/seo";
 
 export const metadata: Metadata = {
-  title: "Premium",
+  title: "Semua Gratis",
   description:
-    "Premium membuka try out tambahan, drill tanpa batas, dan pembahasan lengkap untuk dunia CPNS & UTBK — bebas iklan.",
+    "The Journey of Vidya gratis sepenuhnya: seluruh level, try out, pembahasan, dan fitur terbuka untuk semua akun, tanpa langganan.",
   alternates: { canonical: `${SITE_URL}/premium` },
 };
 

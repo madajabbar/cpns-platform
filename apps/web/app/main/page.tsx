@@ -18,8 +18,6 @@ import { sound } from "../../lib/sound";
 import { currentQuests } from "../../lib/quests";
 import { TOWERS, type Floor } from "../../lib/towers";
 import { useFloorAvailability } from "../../lib/floorMeta";
-import ContentGate from "../../components/ContentGate";
-import { useEntitlement } from "../../lib/entitlement";
 
 const AMBANG: Record<CPNSSubtes, number> = {
   TWK: AMBANG_TWK,
@@ -257,8 +255,6 @@ export default function Home() {
   const router = useRouter();
   const [dialog, setDialog] = useState<null | "chapter1" | "boss">(null);
   const [travel, setTravel] = useState<{ href: string; label: string; sublabel?: string } | null>(null);
-  const [gate, setGate] = useState<null | { title: string; desc: string }>(null);
-  const ent = useEntitlement();
   const floorCounts = useFloorAvailability();
 
   // Transisi perjalanan saat pindah node/bab.
@@ -288,15 +284,7 @@ export default function Home() {
   }
 
   async function startTryout2() {
-    const s = await ent.refresh();
-    if (s.level === "none") {
-      setGate({
-        title: "Try Out #2",
-        desc: "Gerbang kedua hanya terbuka untuk Premium.",
-      });
-    } else {
-      go("/battle?mode=boss&tryout=2");
-    }
+    go("/battle?mode=boss&tryout=2");
   }
 
   // BGM peta/landing
@@ -527,15 +515,8 @@ export default function Home() {
         <div style={{ marginTop: 24 }}>
           <LeaderboardPanel />
         </div>
-      </div>
+        </div>
 
-      {gate && (
-        <ContentGate
-          title={gate.title}
-          desc={gate.desc}
-          onClose={() => setGate(null)}
-        />
-      )}
       {dialog === "chapter1" && (
         <KakNaraDialog lines={CHAPTER1_LINES} onDone={handleDialogDone} />
       )}

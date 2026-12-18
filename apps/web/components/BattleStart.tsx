@@ -5,20 +5,18 @@ import type { Mode, Question, Subtes } from "../lib/types";
 import { type TryoutId } from "../lib/questions";
 import { findFloor } from "../lib/towers";
 import { loadProgress, saveProgress } from "../lib/progress";
-import { useEntitlement } from "../lib/entitlement";
 import { ApiError, apiFetch } from "../lib/api";
 import { clearSession, getToken, isAuthenticated } from "../lib/auth";
 import BattleRoom from "./BattleRoom";
 import IntroCard from "./IntroCard";
-import ContentGate from "./ContentGate";
 import AuthPrompt from "./AuthPrompt";
 import { DEFAULT_TRACK } from "../lib/tracks";
 import { subtesNama } from "../lib/trackconfig";
 
 /**
  * D-SIT-6: soal battle sepenuhnya dari API GET /battle/questions (JWT).
- * Bundel soal lokal dihapus dari build web; server yang menegakkan gerbang
- * kuota/entitlement (403 → ContentGate), auth (401 → login), dan penyajian.
+ * Bundel soal lokal dihapus dari build web; server menegakkan auth (401 → login)
+ * dan penyajian. Gerbang kuota/entitlement dicabut (semua gratis).
  */
 export default function BattleStart({
   mode,
@@ -36,12 +34,10 @@ export default function BattleStart({
   const [questions, setQuestions] = useState<Question[] | null>(null);
   const [stage, setStage] = useState<"intro" | "battle">("intro");
   const [plain, setPlain] = useState(() => loadProgress(track).plainMode ?? false);
-  const [gate, setGate] = useState<null | { title: string; desc: string }>(null);
   const [authPrompt, setAuthPrompt] = useState(false);
   const [error, setError] = useState<null | string>(null);
   const [retry, setRetry] = useState(0);
   const [auth, setAuth] = useState(() => isAuthenticated());
-  const ent = useEntitlement();
 
   const floor = useMemo(() => findFloor(topikKey, track), [topikKey, track]);
 
@@ -54,7 +50,6 @@ export default function BattleStart({
   }, [mode, subtes, topikKey, tryoutId, track]);
 
   useEffect(() => {
-    if (!ent.loaded) return;
     if (!auth) {
       setAuthPrompt(true);
       return;
@@ -62,7 +57,6 @@ export default function BattleStart({
     let alive = true;
     (async () => {
       setError(null);
-      setGate(null);
       try {
         const p = new URLSearchParams({ mode, track });
         if (mode === "drill" && topikKey) {
@@ -89,8 +83,7 @@ export default function BattleStart({
             setAuth(false);
             setAuthPrompt(true);
           } else if (e.status === 403) {
-            setQuestions(null);
-            setGate({ title: "Gerbang Terkunci", desc: e.message });
+            setError(e.message || "Gagal memuat soal.");
           } else {
             setError(e.message || "Gagal memuat soal.");
           }
@@ -102,7 +95,7 @@ export default function BattleStart({
     return () => {
       alive = false;
     };
-  }, [mode, subtes, topikKey, tryoutId, track, auth, ent.loaded, retry]);
+  }, [mode, subtes, topikKey, tryoutId, track, auth, retry]);
 
   function togglePlain(v: boolean) {
     setPlain(v);
@@ -115,20 +108,6 @@ export default function BattleStart({
 
   function retryLoad() {
     setRetry((n) => n + 1);
-  }
-
-  if (gate) {
-    return (
-      <ContentGate
-        title={gate.title}
-        desc={gate.desc}
-        track={track}
-        onClose={() => {
-          setGate(null);
-          setRetry((n) => n + 1);
-        }}
-      />
-    );
   }
 
   if (authPrompt) {

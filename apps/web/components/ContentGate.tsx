@@ -1,10 +1,4 @@
 "use client";
-import { useState } from "react";
-import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { adProvider } from "../lib/adProvider";
-import { getSession } from "../lib/auth";
-import { apiFetch } from "../lib/api";
 import { DEFAULT_TRACK } from "../lib/tracks";
 
 const C = {
@@ -27,44 +21,6 @@ export default function ContentGate({
   onClose: () => void;
   track?: string;
 }) {
-  const router = useRouter();
-  const [busy, setBusy] = useState(false);
-  const [msg, setMsg] = useState<{ kind: "err" | "info"; text: string } | null>(
-    null,
-  );
-
-  async function watchAd() {
-    const session = getSession();
-    if (!session) {
-      router.push("/masuk");
-      return;
-    }
-    const prov = adProvider();
-    if (!prov) {
-      setMsg({ kind: "info", text: "Iklan belum tersedia saat ini. Coba lagi nanti." });
-      return;
-    }
-    setBusy(true);
-    setMsg(null);
-    try {
-      const done = await prov.showRewarded();
-      if (!done) {
-        setMsg({ kind: "info", text: "Iklan belum selesai. +1 sesi belum diberikan." });
-        return;
-      }
-      await apiFetch("/me/entitlements/rewarded-ad", {
-        method: "POST",
-        token: session.token,
-        body: { track },
-      });
-      onClose();
-    } catch {
-      setMsg({ kind: "err", text: "Gagal menambah +1 sesi. Coba lagi." });
-    } finally {
-      setBusy(false);
-    }
-  }
-
   return (
     <div
       style={{
@@ -120,7 +76,7 @@ export default function ContentGate({
             textTransform: "uppercase",
           }}
         >
-          Gerbang Terkunci
+          Semua Gratis
         </div>
         <div style={{ fontSize: 20, fontWeight: 800, marginBottom: 8 }}>{title}</div>
         <div style={{ fontSize: 13.5, lineHeight: 1.55, color: "#cbb478", marginBottom: 20 }}>
@@ -128,10 +84,11 @@ export default function ContentGate({
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
-          <Link
-            href="/premium"
+          <button
+            onClick={onClose}
             style={{
               display: "block",
+              width: "100%",
               textAlign: "center",
               padding: "14px 16px",
               borderRadius: 13,
@@ -139,46 +96,14 @@ export default function ContentGate({
               color: "#231a08",
               fontWeight: 800,
               fontSize: 14,
-              textDecoration: "none",
-            }}
-          >
-            Buka Premium
-          </Link>
-          <button
-            onClick={watchAd}
-            disabled={busy}
-            style={{
-              display: "block",
-              width: "100%",
-              textAlign: "center",
-              padding: "13px 16px",
-              borderRadius: 13,
-              background: "rgba(255,255,255,.05)",
-              color: "#efe8d8",
-              fontWeight: 700,
-              fontSize: 13.5,
-              cursor: busy ? "wait" : "pointer",
-              border: "1px solid rgba(217,180,91,.5)",
+              cursor: "pointer",
+              border: "none",
               fontFamily: "inherit",
             }}
           >
-            {busy ? "Memutar iklan…" : "Tonton Iklan · +1 kali main"}
+            Lanjut
           </button>
         </div>
-
-        {msg && (
-          <div
-            style={{
-              marginTop: 14,
-              fontSize: 12.5,
-              lineHeight: 1.45,
-              color: msg.kind === "err" ? "#f2707a" : "#cbb478",
-              textAlign: "center",
-            }}
-          >
-            {msg.text}
-          </div>
-        )}
       </div>
     </div>
   );

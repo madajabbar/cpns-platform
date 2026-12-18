@@ -49,7 +49,7 @@ export default function LandingPage() {
     },
     {
       q: "Berapa biaya untuk memulai?",
-      a: "Gratis. Seluruh fitur latihan dan matcher formasi dapat diakses tanpa biaya. Terdapat paket Premium opsional untuk latihan tanpa batas dan try out tambahan.",
+      a: "Gratis sepenuhnya. Seluruh fitur latihan, try out, dan matcher formasi dapat diakses tanpa biaya, tanpa langganan.",
     },
     {
       q: "Data formasi dari tahun berapa?",
