@@ -248,12 +248,14 @@ export default function FormasiSearch() {
             }}
           >
             <div style={{ fontSize: "22px", fontWeight: 800, lineHeight: 1.25 }}>
-              Data formasi CPNS 2024
+              Data formasi CPNS 2026
             </div>
             <AuthBar />
           </div>
           <div style={{ fontSize: "14px", color: C.sub, marginTop: 6 }}>
-            Peta awal dari data tahun lalu, <b style={{ color: C.red }}>BUKAN</b> formasi 2026.
+            Data dari API resmi SSCASN, diambil pada{" "}
+            {res?.meta?.fetched_at ?? "18 Des 2026"}.{" "}
+            <b style={{ color: C.red }}>Kompilasi</b>, bukan situs resmi.
           </div>
           <div
             style={{
@@ -269,8 +271,8 @@ export default function FormasiSearch() {
             Bukan situs resmi BKN. Pendaftaran sah hanya di sscasn.bkn.go.id.
           </div>
           <div style={{ marginTop: 12, fontSize: "12px", color: C.sub }}>
-            Cakupan data: 4 instansi (KLHK, Kemendikbudristek, Kejaksaan Agung, Kemenkes) ·{" "}
-            {res?.meta?.totalRows ?? "8.401"} formasi.
+            Cakupan data: {res?.meta?.instansiCount ?? "23"} instansi ·{" "}
+            {res?.meta?.totalRows ?? "28.683"} formasi.
           </div>
         </div>
 

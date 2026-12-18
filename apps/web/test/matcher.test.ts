@@ -8,6 +8,7 @@ import {
   labelJenjang,
   estimasiPeluang,
   summarizeMatch,
+  type JenjangFilter,
   type FormasiRow,
   type Prodi,
 } from "../lib/matcher";
@@ -123,4 +124,44 @@ assert.equal(s.totalBaris, 1081);
 // implement infra jenjang tidak mengubah sumber angka (summarizeMatch tidak punya state)
 assert.deepStrictEqual(summarizeMatch(fmt("Sistem Komputer")), s);
 
-console.log("matcher.test: ALL PASS");
+// --- Data 2026: seed baru + kasus wajib ---
+const seed2026 = JSON.parse(
+  readFileSync(new URL("../data/formasi_2026_seed.json", import.meta.url), "utf8"),
+) as FormasiRow[];
+assert.ok(seed2026.length >= 28000, `seed 2026 >= 28k baris (dapat ${seed2026.length})`);
+
+function fmt26(q: string, filter: JenjangFilter = "Semua") {
+  const prodi = findProdi(taxonomy, q);
+  assert.ok(prodi, `prodi '${q}' harus ditemukan di taksonomi`);
+  return matchFormasi(seed2026, idx, prodi!, filter);
+}
+
+// S-1 Sistem Komputer exact -> Sandiman Kejaksaan kuota 226 & Auditor BPKP kuota 225, UMUM
+const pSK = findProdi(taxonomy, "S-1 Sistem Komputer");
+assert.ok(pSK, "prodi S-1 Sistem Komputer ditemukan");
+assert.equal(pSK!.id, "sistem-komputer");
+const r26 = fmt26("S-1 Sistem Komputer");
+assert.ok(r26.groups.Exact.total > 0, "Exact 2026 tidak kosong");
+const sandiman = r26.groups.Exact.items.find(
+  (it) => it.row.jabatan.toUpperCase().includes("SANDIMAN") && it.row.jenis_formasi === "UMUM",
+);
+const auditor = r26.groups.Exact.items.find(
+  (it) => it.row.jabatan.toUpperCase().includes("AUDITOR") && it.row.jenis_formasi === "UMUM",
+);
+assert.ok(sandiman, "Sandiman Kejaksaan ada di Exact UMUM (2026)");
+assert.ok(auditor, "Auditor BPKP ada di Exact UMUM (2026)");
+assert.equal(sandiman!.row.kuota, 226, "Sandiman Kejaksaan kuota 226");
+assert.equal(auditor!.row.kuota, 225, "Auditor BPKP kuota 225");
+
+// Exact hanya memuat baris yang kualifikasinya menyebut prodi terkait
+for (const it of r26.groups.Exact.items) {
+  assert.ok(
+    it.row.kualifikasi_normalized.includes("sistem-komputer"),
+    "Exact 2026 memuat id sistem-komputer",
+  );
+}
+
+// Rumpun tetap masuk akal
+assert.ok(r26.groups.Rumpun.total > 0, "Rumpun 2026 tidak kosong");
+
+console.log("matcher.test 2026: ALL PASS");

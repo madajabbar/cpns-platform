@@ -503,7 +503,7 @@ export default function Home() {
             </button>
           </Node>
 
-          <Node title="Gerbang Formasi" subtitle="Cocokkan jurusan dengan formasi CPNS 2024">
+          <Node title="Gerbang Formasi" subtitle="Cocokkan jurusan dengan formasi CPNS 2026">
             <BattleButton label="Buka Peta Formasi" href="/formasi" onNavigate={go} />
           </Node>
 

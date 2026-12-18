@@ -23,8 +23,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const i = getInstansiBySlug(slug);
   if (!i) return {};
-  const title = `Formasi CPNS 2024 ${i.nama}`;
-  const description = `Rekap formasi CPNS 2024 ${i.nama}: ${i.totalFormasi} formasi, kuota ${i.totalKuota}. Bukan situs resmi BKN.`;
+  const title = `Formasi CPNS 2026 ${i.nama}`;
+  const description = `Rekap formasi CPNS 2026 ${i.nama}: ${i.totalFormasi} formasi, kuota ${i.totalKuota}. Bukan situs resmi BKN.`;
   return {
     title,
     description,
@@ -98,13 +98,13 @@ export default async function InstansiPage({ params }: Props) {
               marginBottom: 8,
             }}
           >
-            Data Formasi CPNS 2024
+            Data Formasi CPNS 2026
           </div>
           <h1 style={{ fontSize: "clamp(24px, 4vw, 34px)", fontWeight: 800, margin: "0 0 8px", lineHeight: 1.2, overflowWrap: "anywhere" }}>
-            Formasi CPNS 2024 {i.nama}
+            Formasi CPNS 2026 {i.nama}
           </h1>
           <p style={{ fontSize: 14, color: C.sub, margin: "0 0 16px", lineHeight: 1.6 }}>
-            Rekap formasi {i.nama} dari data pengumuman 2024.
+            Rekap formasi {i.nama} dari data pengumuman 2026.
           </p>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
             <Stat label="Formasi" value={String(i.totalFormasi)} />
@@ -123,7 +123,7 @@ export default async function InstansiPage({ params }: Props) {
             }}
           >
             <b style={{ color: C.red }}>Bukan situs resmi BKN.</b> Pendaftaran CPNS hanya dilakukan di{" "}
-            <b>sscasn.bkn.go.id</b>. Data halaman ini dari pengumuman formasi 2024.
+            <b>sscasn.bkn.go.id</b>. Data halaman ini dari pengumuman formasi 2026.
           </div>
         </header>
 

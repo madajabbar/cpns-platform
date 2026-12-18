@@ -37,7 +37,7 @@ export default function LandingPage() {
   const faq = [
     {
       q: "Apa itu The Journey of Vidya?",
-      a: "Platform belajar sambil berpetualang bergaya JRPG. Satu akun dan satu karakter untuk banyak dunia belajar — termasuk latihan soal SKD CPNS (TWK, TIU, TKP) dan latihan UTBK-SNBT, plus pemetaan formasi CPNS 2024 dari data resmi 4 instansi.",
+      a: "Platform belajar sambil berpetualang bergaya JRPG. Satu akun dan satu karakter untuk banyak dunia belajar — termasuk latihan soal SKD CPNS (TWK, TIU, TKP) dan latihan UTBK-SNBT, plus pemetaan formasi CPNS 2026 dari data resmi SSCASN.",
     },
     {
       q: "Apakah ini situs resmi BKN?",
@@ -53,7 +53,7 @@ export default function LandingPage() {
     },
     {
       q: "Data formasi dari tahun berapa?",
-      a: `Data formasi yang kami petakan adalah formasi CPNS tahun 2024 (pemetaan awal, ${meta.totalRows} baris dari 4 instansi), bukan formasi tahun berjalan.`,
+      a: `Data formasi yang kami petakan adalah formasi CPNS tahun 2026 dari API resmi SSCASN (pemetaan, ${meta.totalRows} baris dari ${meta.instansiCount} instansi), diambil pada ${meta.fetched_at}. Bukan situs resmi BKN; pendaftaran hanya di sscasn.bkn.go.id.`,
     },
     {
       q: "Apakah progres latihan saya tersimpan?",
@@ -97,5 +97,5 @@ export default function LandingPage() {
 }
 
 function metaOpenGraphDesc(meta: { totalRows: number; instansiCount: number }) {
-  return `Platform belajar sambil berpetualang bergaya JRPG: latihan SKD CPNS plus pemetaan formasi 2024 (${meta.totalRows} baris, ${meta.instansiCount} instansi) dan latihan UTBK-SNBT. Gratis untuk memulai.`;
+  return `Platform belajar sambil berpetualang bergaya JRPG: latihan SKD CPNS plus pemetaan formasi 2026 (${meta.totalRows} baris, ${meta.instansiCount} instansi) dan latihan UTBK-SNBT. Gratis untuk memulai.`;
 }

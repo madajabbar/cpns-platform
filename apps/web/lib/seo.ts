@@ -125,7 +125,14 @@ export function getJurusanBySlug(slug: string): JurusanSeo | undefined {
   return getJurusanSeo().find((j) => j.slug === slug);
 }
 
-export function getMetaSeo(): { totalRows: number; instansiCount: number } {
+export function getMetaSeo(): {
+  totalRows: number;
+  instansiCount: number;
+  tahun: number;
+  event: string;
+  sumber_url: string;
+  fetched_at: string;
+} {
   return getMeta();
 }
 

@@ -27,7 +27,7 @@ export default function KetentuanLayananPage() {
       <LegalH2>Data Formasi</LegalH2>
       <LegalP>
         Data formasi di platform ini bersumber dari pengumuman formasi CPNS tahun{" "}
-        <strong>2024</strong>, digunakan untuk latihan dan referensi. Data ini{" "}
+        <strong>2026</strong> (API resmi SSCASN), digunakan untuk latihan dan referensi. Data ini{" "}
         <strong>bukan jaminan formasi tahun berjalan</strong>. Formasi resmi tahun berjalan
         hanya dapat diketahui dari pengumuman resmi.
       </LegalP>

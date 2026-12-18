@@ -24,6 +24,7 @@ export interface FormasiRow {
   kualifikasi_raw: string;
   kualifikasi_normalized: string[];
   syarat_tambahan?: string;
+  jenis_formasi?: string;
   lokasi: string;
   sumber_url: string;
   [k: string]: unknown;
@@ -45,6 +46,10 @@ export interface GroupResult {
 export interface MatchMeta {
   totalRows: number;
   instansiCount: number;
+  tahun?: number;
+  event?: string;
+  sumber_url?: string;
+  fetched_at?: string;
 }
 
 export interface MatchResponse {
