@@ -22,8 +22,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const j = getJurusanBySlug(slug);
   if (!j) return {};
-  const title = `${j.nama} — Formasi CPNS 2024`;
-  const description = `Jumlah formasi CPNS 2024 untuk jurusan ${j.nama}: ${j.totalFormasi} formasi, kuota ${j.totalKuota}. Rumpun ${j.rumpun}. Data dari 4 instansi, bukan situs resmi BKN.`;
+  const title = `${j.nama} — Formasi CPNS 2026`;
+  const description = `Jumlah formasi CPNS 2026 untuk jurusan ${j.nama}: ${j.totalFormasi} formasi, kuota ${j.totalKuota}. Rumpun ${j.rumpun}. Bukan situs resmi BKN.`;
   return {
     title,
     description,
@@ -91,10 +91,10 @@ export default async function JurusanPage({ params }: Props) {
               marginBottom: 8,
             }}
           >
-            Data Formasi CPNS 2024
+            Data Formasi CPNS 2026
           </div>
           <h1 style={{ fontSize: "clamp(24px, 4vw, 34px)", fontWeight: 800, margin: "0 0 8px", lineHeight: 1.2, overflowWrap: "anywhere" }}>
-            Formasi CPNS 2024 untuk Jurusan {j.nama}
+            Formasi CPNS 2026 untuk Jurusan {j.nama}
           </h1>
           <p style={{ fontSize: 14, color: C.sub, margin: "0 0 16px", lineHeight: 1.6 }}>
             Rumpun {j.rumpun} · Jenjang {j.jenjang.join(", ")}
@@ -117,7 +117,7 @@ export default async function JurusanPage({ params }: Props) {
             }}
           >
             <b style={{ color: C.red }}>Bukan situs resmi BKN.</b> Pendaftaran CPNS hanya dilakukan di{" "}
-            <b>sscasn.bkn.go.id</b>. Data di halaman ini merupakan pemetaan dari pengumuman formasi 2024.
+            <b>sscasn.bkn.go.id</b>. Data di halaman ini merupakan pemetaan dari pengumuman formasi 2026.
           </div>
         </header>
 

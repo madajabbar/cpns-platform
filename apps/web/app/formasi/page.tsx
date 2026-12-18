@@ -5,14 +5,14 @@ import { getJurusanSeo, getInstansiSeo, SITE_URL } from "@/lib/seo";
 import LegalFooter from "@/components/LegalFooter";
 
 export const metadata: Metadata = {
-  title: "Data Formasi CPNS 2024 & Matcher Jurusan",
+  title: "Data Formasi CPNS 2026 & Matcher Jurusan",
   description:
-    "Telusuri data formasi CPNS 2024 dari 4 instansi (Kemendikbudristek, Kemenkes, KLHK, Kejaksaan Agung) dengan matcher jurusan. Bukan situs resmi BKN.",
+    "Telusuri data formasi CPNS 2026 dari SSCASN (28.683 baris, 23 instansi) dengan matcher jurusan. Bukan situs resmi BKN, pendaftaran hanya di sscasn.bkn.go.id.",
   alternates: { canonical: `${SITE_URL}/formasi` },
   openGraph: {
-    title: "Data Formasi CPNS 2024 & Matcher Jurusan",
+    title: "Data Formasi CPNS 2026 & Matcher Jurusan",
     description:
-      "Cocokkan jurusanmu dengan formasi CPNS 2024 dari data resmi. Gratis, tanpa login.",
+      "Cocokkan jurusanmu dengan formasi CPNS 2026 dari data resmi SSCASN. Gratis, tanpa login.",
     url: `${SITE_URL}/formasi`,
   },
 };
@@ -55,8 +55,8 @@ export default function FormasiPage() {
             Jelajahi halaman statis formasi
           </h2>
           <p style={{ fontSize: 13, color: C.sub, margin: "0 0 18px" }}>
-            Halaman kaya konten untuk SEO, dihasilkan dari data 2024 yang sama dengan
-            matcher di atas.
+            Halaman kaya konten untuk SEO, dihasilkan dari data 2026 (SSCASN) yang
+            sama dengan matcher di atas.
           </p>
 
           <h3 style={{ fontSize: 13, fontWeight: 700, color: C.sub, margin: "0 0 10px" }}>

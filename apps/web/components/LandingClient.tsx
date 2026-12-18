@@ -37,7 +37,7 @@ export default function LandingClient() {
             <Link href="/dunia" className="land-cta land-cta-lg">Pilih Duniamu</Link>
             <Link href="/formasi" className="land-cta2 land-cta-lg">Cek Formasi CPNS</Link>
           </div>
-          <div className="land-trust">Data formasi resmi 2024 • Bukan situs BKN/SSCASN</div>
+          <div className="land-trust">Data formasi resmi 2026 • Bukan situs BKN/SSCASN</div>
         </div>
         <div className="land-hero-art">
           <img src="/art/battle-tiu-golem.jpg" alt="Ilustrasi pertempuran JRPG Golem Deret" />
@@ -109,7 +109,7 @@ export default function LandingClient() {
         <Snap />
 
         <div className="land-cards land-cards-gap">
-          <Card n="01" t="Pilih Formasimu" d="Masukkan jurusan — matcher menampilkan formasi Exact, Rumpun, dan Terbuka dari data resmi 2024." />
+          <Card n="01" t="Pilih Formasimu" d="Masukkan jurusan — matcher menampilkan formasi Exact, Rumpun, dan Terbuka dari data resmi 2026." />
           <Card n="02" t="Berlatih di Tiga Menara" d="TWK, TIU, dan TKP — masing-masing 10 soal. Kalahkan ambang untuk membuka gerbang." />
           <Card n="03" t="Taklukkan Bos Try Out 110 Soal" d="Gabungkan ketiga gerbang dalam satu pertempuran bos besar. Lulus semua = siap mendaftar." />
         </div>
