@@ -151,33 +151,36 @@ describe("API battle gerbang server-side (kuota & entitlement)", () => {
   });
 
   // ── SERANGAN (D-SIT-6) ────────────────────────────────────────
-  it("drill kuota habis & tanpa entitlement -> DITOLAK (403) walau klien manipulasi localStorage", async () => {
-    // Server menganggap kuota hari ini seluruhnya terpakai (sumber kebenaran di server).
+  it("drill tetap terlayani walau kuota server sudah habis (gerbang dicabut)", async () => {
+    // Server menganggap kuota hari ini seluruhnya terpakai — tapi gerbang kuota
+    // sudah dicabut, jadi bukan lagi penghalang.
     fake.quota.set(`${userId}|cpns|${dayKey()}`, 10);
     const res = await request(app.getHttpServer())
       .get("/battle/questions")
       .query({ mode: "drill", subtes: "TIU" })
       .set("Authorization", `Bearer ${token}`)
-      .expect(403);
-    expect(res.body.message).toContain("Kuota");
+      .expect(200);
+    expect(Array.isArray(res.body)).toBe(true);
+    expect(res.body.length).toBeGreaterThan(0);
   });
 
-  it("try out #2 (gated) tanpa entitlement -> DITOLAK (403)", async () => {
+  it("try out #2 (gated) terbuka untuk semua akun (gerbang dicabut)", async () => {
     const res = await request(app.getHttpServer())
       .get("/battle/questions")
       .query({ mode: "boss", tryout: "2" })
       .set("Authorization", `Bearer ${token}`)
-      .expect(403);
-    expect(res.body.message).toContain("Gerbang kedua");
+      .expect(200);
+    expect(Array.isArray(res.body)).toBe(true);
+    expect(res.body.length).toBeGreaterThan(0);
   });
 
-  it("remedial minta ` gated tanpa entitlement -> DITOLAK (403)", async () => {
+  it("remedial minta q gated terbuka untuk semua akun (gerbang dicabut)", async () => {
     const res = await request(app.getHttpServer())
       .get("/battle/questions")
       .query({ mode: "remedial", qids: "TO2-TWK01" })
       .set("Authorization", `Bearer ${token}`)
-      .expect(403);
-    expect(res.body.message).toContain("Gerbang kedua");
+      .expect(200);
+    expect(Array.isArray(res.body)).toBe(true);
   });
 
   // ── REGRESI ALUR SAH ──────────────────────────────────────────
@@ -340,10 +343,10 @@ describe("API battle gerbang server-side (kuota & entitlement)", () => {
       .expect(404);
   });
 
-  it("check soal gated (Try Out #2) tanpa entitlement -> 403", async () => {
+  it("check soal gated (Try Out #2) terbuka untuk semua akun (gerbang dicabut)", async () => {
     const gated = allQuestions("cpns").find((x) => x.id.startsWith("TO2-"));
     if (!gated) return;
-    // User kedua tanpa entitlement — isolasi dari entitlement user utama.
+    // User kedua tanpa entitlement — tetap bisa check soal gated.
     const reg2 = await request(app.getHttpServer())
       .post("/auth/register")
       .send({ email: "battle-check@example.com", password: "rahasia123" })
@@ -353,7 +356,7 @@ describe("API battle gerbang server-side (kuota & entitlement)", () => {
       .post("/battle/check")
       .send({ questionId: gated.id, kunci: "A" })
       .set("Authorization", `Bearer ${tok2}`)
-      .expect(403);
+      .expect(200);
   });
 
   // ── KUOTA SESI (PR-A): 3/hari/track, premium bebas, kamp gratis ──
@@ -366,9 +369,9 @@ describe("API battle gerbang server-side (kuota & entitlement)", () => {
     return { token: r.body.token as string, userId: u.id as string };
   }
 
-  it("kuota per-sesi: 3 sesi/hari/track, serve ke-4 tanpa grant -> 403", async () => {
+  it("kuota sesi tidak lagi membatasi — semua serve terbuka tanpa batas", async () => {
     const { token: t } = await regFresh("sesi@example.com");
-    for (let i = 0; i < 3; i++) {
+    for (let i = 0; i < 6; i++) {
       const r = await request(app.getHttpServer())
         .get("/battle/questions")
         .query({ mode: "drill", subtes: "TIU" })
@@ -376,12 +379,6 @@ describe("API battle gerbang server-side (kuota & entitlement)", () => {
         .expect(200);
       expect(r.body.length).toBeGreaterThan(0);
     }
-    const blocked = await request(app.getHttpServer())
-      .get("/battle/questions")
-      .query({ mode: "drill", subtes: "TIU" })
-      .set("Authorization", `Bearer ${t}`)
-      .expect(403);
-    expect(blocked.body.message).toContain("Kuota");
   });
 
   it("premium: bebas kuota sesi (sesi tak dihitung)", async () => {
@@ -425,20 +422,15 @@ describe("API battle gerbang server-side (kuota & entitlement)", () => {
     expect(r.body.length).toBe(ids.length);
   });
 
-  it("iklan +1 sesi: setelah 3 sesi habis, grant buka lagi, lalu habis kembali", async () => {
+  it("iklan +1 sesi: endpoint grant tetap ada dan mengkredit sesi (bukan gerbang)", async () => {
     const { token: t } = await regFresh("ad@example.com");
-    for (let i = 0; i < 3; i++) {
+    for (let i = 0; i < 5; i++) {
       await request(app.getHttpServer())
         .get("/battle/questions")
         .query({ mode: "drill", subtes: "TIU" })
         .set("Authorization", `Bearer ${t}`)
         .expect(200);
     }
-    await request(app.getHttpServer())
-      .get("/battle/questions")
-      .query({ mode: "drill", subtes: "TIU" })
-      .set("Authorization", `Bearer ${t}`)
-      .expect(403);
 
     const g = await request(app.getHttpServer())
       .post("/me/entitlements/rewarded-ad")
@@ -449,17 +441,12 @@ describe("API battle gerbang server-side (kuota & entitlement)", () => {
     expect(g.body.track).toBe("cpns");
     expect(g.body.creditedSessions).toBe(1);
 
+    // Gerbang kuota sudah dicabut — serve tetap terbuka tanpa perlu grant.
     const again = await request(app.getHttpServer())
       .get("/battle/questions")
       .query({ mode: "drill", subtes: "TIU" })
       .set("Authorization", `Bearer ${t}`)
       .expect(200);
     expect(again.body.length).toBeGreaterThan(0);
-
-    await request(app.getHttpServer())
-      .get("/battle/questions")
-      .query({ mode: "drill", subtes: "TIU" })
-      .set("Authorization", `Bearer ${t}`)
-      .expect(403);
   });
 });

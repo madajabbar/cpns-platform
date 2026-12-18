@@ -37,8 +37,7 @@ export default function TentangPage() {
 
       <LegalH2>Jelajahi</LegalH2>
       <LegalP>
-        Lihat <Link href="/formasi" style={link}>peta formasi</Link> dan kenali jalur{" "}
-        <Link href="/premium" style={link}>Premium</Link> untuk fitur tambahan.
+        Lihat <Link href="/formasi" style={link}>peta formasi</Link> lalu pilih duniamu dan mulailah berlatih, sepenuhnya gratis.
       </LegalP>
     </LegalLayout>
   );

@@ -48,10 +48,10 @@ export default function KetentuanLayananPage() {
         oleh proses seleksi resmi.
       </LegalP>
 
-      <LegalH2>Berlangganan Premium</LegalH2>
+      <LegalH2>Gratis</LegalH2>
       <LegalP>
-        Premium memberikan <strong>akses ke fitur tambahan per musim</strong>. Premium{" "}
-        <strong>tidak menjanjikan kelulusan</strong> atau keberhasilan pendaftaran CPNS.
+        Platform ini gratis sepenuhnya dan <strong>tidak menjanjikan kelulusan</strong>{" "}
+        atau keberhasilan pendaftaran CPNS.
       </LegalP>
 
       <LegalH2>Aturan Akun</LegalH2>
