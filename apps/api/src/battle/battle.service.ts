@@ -56,8 +56,9 @@ export class BattleService {
   async serve(userId: string, track: string | undefined, params: BattleServeParams): Promise<Question[]> {
     const t = resolveTrack(track);
     const mode = params.mode;
-    const entitlement = await this.payments.entitlementsForUser(userId);
-    const active = entitlement.premium.active || entitlement.temporary.active;
+    // 18 Des 2026: keputusan pemilik — JOURNEY OF VIDYA GRATIS SEMUANYA.
+    // Semua pengguna diperlakukan premium; gerbang kuota & try out #2 dicabut.
+    const active = true;
 
     switch (mode) {
       case "drill":
@@ -148,15 +149,7 @@ export class BattleService {
     }
     const q = questionById(questionId);
     if (!q) throw new NotFoundException("soal tidak dikenal");
-    const gated =
-      gatedQuestionIds("cpns").has(questionId) || gatedQuestionIds("utbk").has(questionId);
-    if (gated) {
-      const entitlement = await this.payments.entitlementsForUser(userId);
-      const active = entitlement.premium.active || entitlement.temporary.active;
-      if (!active) {
-        throw new ForbiddenException("Gerbang kedua hanya terbuka untuk Premium.");
-      }
-    }
+    // Gerbang soal gated dicabut (semua gratis) — tidak ada lagi cek entitlement.
     const opt = q.opsi.find((o) => o.kunci === kunci);
     const skor = opt ? opt.skor : 0;
     const skorMaksimal = Math.max(...q.opsi.map((o) => o.skor));
