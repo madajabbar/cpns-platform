@@ -1,0 +1,372 @@
+[
+ {
+  "id": "DU-PK31",
+  "subtes": "PK",
+  "topik": "bilangan - operasi campuran",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Hasil dari 48 : 6 + 7 x 3 adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "51",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "45",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "29",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "27",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "33",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Perkalian dan pembagian dikerjakan sebelum penjumlahan: 48 : 6 = 8 dan 7 x 3 = 21. Jumlahnya 8 + 21 = 29."
+ },
+ {
+  "id": "DU-PK32",
+  "subtes": "PK",
+  "topik": "aljabar - persamaan",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Jika 3x - 7 = 20, nilai x adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "9",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "7",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "8",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "10",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "13",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Tambahkan 7 pada kedua ruas: 3x = 27. Bagi kedua ruas dengan 3 sehingga x = 9. Pemeriksaan: 3(9) - 7 = 27 - 7 = 20."
+ },
+ {
+  "id": "DU-PK33",
+  "subtes": "PK",
+  "topik": "persentase - kenaikan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Harga sebuah buku naik dari Rp80.000 menjadi Rp92.000. Persentase kenaikannya adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "12%",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "10%",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "20%",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "25%",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "15%",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Kenaikan harga adalah Rp92.000 - Rp80.000 = Rp12.000. Persentase kenaikan = 12.000/80.000 x 100% = 15%."
+ },
+ {
+  "id": "DU-PK34",
+  "subtes": "PK",
+  "topik": "statistik - rata-rata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Rata-rata dari data 7, 9, 11, 13, 15 adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "10",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "11",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "11,5",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "12",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "13",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Jumlah data adalah 7 + 9 + 11 + 13 + 15 = 55. Rata-rata = 55 : 5 = 11."
+ },
+ {
+  "id": "DU-PK35",
+  "subtes": "PK",
+  "topik": "statistik - median",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Median dari data 4, 7, 7, 9, 12, 15, 18 adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "7",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "10",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "12",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "9",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "8",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Data sudah terurut dan berjumlah tujuh nilai, sehingga median adalah nilai keempat, yaitu 9."
+ },
+ {
+  "id": "DU-PK36",
+  "subtes": "PK",
+  "topik": "peluang dasar",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah dadu bersisi enam dilempar satu kali. Peluang muncul mata dadu lebih dari 4 adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "1/3",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "1/6",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "1/2",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "2/3",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "5/6",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Mata dadu yang lebih dari 4 adalah 5 dan 6, sebanyak 2 dari 6 kemungkinan. Peluangnya 2/6 = 1/3."
+ },
+ {
+  "id": "DU-PK37",
+  "subtes": "PK",
+  "topik": "geometri - luas segitiga",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Sebuah segitiga memiliki alas 14 cm dan tinggi 9 cm. Luas segitiga tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "126 cm persegi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "54 cm persegi",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "63 cm persegi",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "72 cm persegi",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "46 cm persegi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Luas segitiga = (alas x tinggi) : 2 = (14 x 9) : 2 = 126 : 2 = 63 cm persegi."
+ },
+ {
+  "id": "DU-PK38",
+  "subtes": "PK",
+  "topik": "perbandingan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Perbandingan uang Ani dan Budi adalah 3 : 5. Jika jumlah uang mereka Rp64.000, uang Budi adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rp24.000",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Rp32.000",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Rp36.000",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Rp48.000",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Rp40.000",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Jumlah bagian perbandingan adalah 3 + 5 = 8 bagian, senilai Rp64.000 sehingga satu bagian Rp8.000. Uang Budi adalah 5 x Rp8.000 = Rp40.000."
+ },
+ {
+  "id": "DU-PK39",
+  "subtes": "PK",
+  "topik": "bilangan - faktor",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Faktor persekutuan terbesar (FPB) dari 36 dan 48 adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "6",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "12",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "8",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "16",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "24",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Faktorisasi prima 36 = 2^2 x 3^2 dan 48 = 2^4 x 3. FPB mengambil pangkat terkecil faktor yang sama: 2^2 x 3 = 12."
+ },
+ {
+  "id": "DU-PK40",
+  "subtes": "PK",
+  "topik": "aljabar - pertidaksamaan",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Himpunan penyelesaian dari pertidaksamaan 2x + 5 > 17 adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "x > 11",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "x < 6",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "x > 5",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "x > 6",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "x < 11",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Kurangi kedua ruas dengan 5: 2x > 12. Bagi kedua ruas dengan bilangan positif 2 sehingga tanda pertidaksamaan tetap: x > 6."
+ }
+]

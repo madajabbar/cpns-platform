@@ -1,0 +1,372 @@
+[
+ {
+  "id": "DU-PU31",
+  "subtes": "PU",
+  "topik": "penalaran induktif - analogi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Hubungan pada pasangan kata \"penulis : novel\" setara dengan hubungan pada pasangan kata ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "guru : sekolah",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "petani : sawah",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "pelukis : lukisan",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "penyanyi : mikrofon",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "pembaca : perpustakaan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Penulis adalah pencipta novel, sebagaimana pelukis adalah pencipta lukisan. Keduanya menunjukkan hubungan pencipta dan karya yang dihasilkan. Pasangan lain menunjukkan tempat bekerja, alat, atau tempat kegiatan, bukan karya."
+ },
+ {
+  "id": "DU-PU32",
+  "subtes": "PU",
+  "topik": "penalaran induktif - silogisme",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Premis 1: Semua anggota klub robotik mengikuti latihan setiap Jumat. Premis 2: Rani adalah anggota klub robotik. Simpulan yang pasti benar adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rani mengikuti latihan setiap Jumat",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Rani adalah ketua klub robotik",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Semua yang berlatih setiap Jumat adalah anggota klub robotik",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Rani hanya berlatih pada hari Jumat",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Tidak ada anggota klub robotik yang absen latihan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Premis pertama berlaku untuk semua anggota klub robotik, dan Rani termasuk anggota tersebut. Karena itu Rani pasti mengikuti latihan setiap Jumat. Pilihan lain menambahkan informasi yang tidak terdapat dalam premis atau membalik hubungan premis."
+ },
+ {
+  "id": "DU-PU33",
+  "subtes": "PU",
+  "topik": "penalaran induktif - generalisasi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah survei terhadap 40 siswa di satu kelas unggulan menyimpulkan bahwa seluruh siswa di sekolah tersebut menyukai pembelajaran daring. Kelemahan utama simpulan itu adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Jumlah pertanyaan surveinya terlalu sedikit",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Pembelajaran daring tidak dapat disurvei",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Siswa kelas unggulan tidak boleh mengikuti survei",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Simpulan survei selalu salah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Sampelnya tidak mewakili seluruh siswa di sekolah",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Generalisasi yang sah memerlukan sampel yang mewakili populasi. Empat puluh siswa dari satu kelas unggulan belum tentu mewakili siswa kelas lain yang kondisinya berbeda, sehingga simpulan untuk seluruh sekolah terlalu luas."
+ },
+ {
+  "id": "DU-PU34",
+  "subtes": "PU",
+  "topik": "penalaran induktif - hubungan kausal",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Selama musim kemarau, penjualan minuman dingin dan jumlah kunjungan ke kolam renang sama-sama meningkat. Simpulan yang paling tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Minuman dingin menyebabkan orang pergi ke kolam renang",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Keduanya mungkin sama-sama dipengaruhi cuaca panas, bukan berarti yang satu menyebabkan yang lain",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Kunjungan ke kolam renang menyebabkan penjualan minuman dingin naik",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Kenaikan keduanya pasti hanya kebetulan tanpa faktor bersama",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Cuaca panas tidak berhubungan dengan kedua kenaikan itu",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Dua hal yang naik bersamaan belum tentu berhubungan sebab-akibat. Keduanya dapat dipengaruhi faktor ketiga yang sama, yaitu cuaca panas pada musim kemarau. Simpulan yang hati-hati mengakui kemungkinan faktor bersama tersebut."
+ },
+ {
+  "id": "DU-PU35",
+  "subtes": "PU",
+  "topik": "perbandingan logis",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Dina lebih tinggi daripada Sari. Sari lebih tinggi daripada Tania. Wulan lebih tinggi daripada Dina. Di antara keempatnya, yang paling pendek adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Dina",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Sari",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Wulan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Tania",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Tidak dapat ditentukan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Urutan tinggi dari yang tertinggi adalah Wulan, Dina, Sari, lalu Tania. Karena Sari lebih tinggi daripada Tania dan dua orang lain lebih tinggi daripada Sari, Tania adalah yang paling pendek."
+ },
+ {
+  "id": "DU-PU36",
+  "subtes": "PU",
+  "topik": "pengambilan keputusan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah tim harus tiba sebelum pukul 09.00 dengan biaya serendah mungkin. Rute A berangkat 07.30, tiba 08.40, biaya Rp50.000. Rute B berangkat 07.00, tiba 08.20, biaya Rp80.000. Rute C berangkat 08.00, tiba 09.20, biaya Rp30.000. Pilihan yang memenuhi syarat waktu dengan biaya terendah adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rute A",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Rute B",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Rute C",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Rute A dan C sama-sama memenuhi syarat",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Tidak ada rute yang memenuhi syarat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Rute C tiba pukul 09.20 sehingga melewati batas pukul 09.00. Rute A dan B sama-sama tiba sebelum batas, tetapi rute A lebih murah (Rp50.000 berbanding Rp80.000). Jadi rute A adalah pilihan yang memenuhi syarat dengan biaya terendah."
+ },
+ {
+  "id": "DU-PU37",
+  "subtes": "PU",
+  "topik": "logika matematika - negasi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Negasi dari pernyataan \"Semua peserta membawa kartu identitas\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Semua peserta tidak membawa kartu identitas",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Tidak ada peserta yang membawa kartu identitas",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Ada peserta yang tidak membawa kartu identitas",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Ada peserta yang membawa kartu identitas",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Sebagian peserta membawa kartu identitas",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Negasi pernyataan berkuantor \"semua\" adalah \"ada ... yang tidak ...\". Jadi negasi \"semua peserta membawa kartu identitas\" adalah \"ada peserta yang tidak membawa kartu identitas\", bukan pernyataan bahwa semuanya tidak membawa."
+ },
+ {
+  "id": "DU-PU38",
+  "subtes": "PU",
+  "topik": "logika matematika - implikasi dan kontraposisi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Diketahui: \"Jika hujan deras, maka pertandingan ditunda.\" Pertandingan ternyata tidak ditunda. Simpulan yang sah adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Hujan deras pasti terjadi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Pertandingan tetap ditunda",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Hujan ringan pasti terjadi",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Tidak ada simpulan yang dapat ditarik",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Tidak terjadi hujan deras",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Kontraposisi implikasi \"jika P maka Q\" adalah \"jika tidak Q maka tidak P\", dan keduanya setara. Karena pertandingan tidak ditunda (tidak Q), simpulannya adalah tidak hujan deras (tidak P)."
+ },
+ {
+  "id": "DU-PU39",
+  "subtes": "PU",
+  "topik": "penalaran deduktif - validitas argumen",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Perhatikan argumen berikut: \"Jika seseorang belajar teratur, ia akan memahami materi. Bima memahami materi. Jadi, Bima belajar teratur.\" Argumen tersebut tidak valid karena ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Belajar teratur tidak pernah membuat orang memahami materi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Memahami materi dapat disebabkan hal lain selain belajar teratur",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Bima pasti tidak memahami materi",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Premis pertama berbentuk implikasi",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Simpulan argumen selalu harus berupa negasi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Dari \"jika P maka Q\" dan fakta Q, kita tidak dapat menyimpulkan P; ini kesalahan menegaskan akibat (affirming the consequent). Bima bisa memahami materi karena sebab lain, misalnya sudah menguasainya sebelumnya."
+ },
+ {
+  "id": "DU-PU40",
+  "subtes": "PU",
+  "topik": "perbandingan logis",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Lima siswa antre. Fajar di depan Gita. Hadi tepat di belakang Gita. Intan di depan Fajar. Joko berada di urutan terakhir. Urutan antrean dari paling depan adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Fajar, Intan, Gita, Hadi, Joko",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Intan, Gita, Fajar, Hadi, Joko",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Intan, Fajar, Hadi, Gita, Joko",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Intan, Fajar, Gita, Hadi, Joko",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Joko, Intan, Fajar, Gita, Hadi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Intan di depan Fajar, Fajar di depan Gita, dan Hadi tepat di belakang Gita, sehingga urutan empat orang pertama adalah Intan, Fajar, Gita, Hadi. Joko di urutan terakhir melengkapi antrean tersebut."
+ }
+]

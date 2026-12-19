@@ -1,0 +1,372 @@
+[
+ {
+  "id": "DU-LBIng31",
+  "subtes": "LBIng",
+  "topik": "reading - main idea",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Passage: Public libraries offer more than books. They provide free internet access, study rooms, and programs for children and job seekers. For many residents, the library is an important community center.\n\nWhat is the main idea of the passage?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Public libraries serve the community in many ways",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Libraries should stop lending books",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Only children use public libraries",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Internet access is expensive in libraries",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Study rooms are rarely available",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kalimat pertama menyatakan perpustakaan umum menawarkan lebih dari sekadar buku, lalu kalimat berikutnya merinci layanan internet, ruang belajar, dan program masyarakat. Ide utamanya adalah beragam layanan perpustakaan bagi komunitas."
+ },
+ {
+  "id": "DU-LBIng32",
+  "subtes": "LBIng",
+  "topik": "reading - inference",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Passage: Bees carry pollen from flower to flower as they search for nectar. Many farmers keep beehives near their fields because crops produce more fruit when bees are present.\n\nIt can be inferred from the passage that bees ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "damage most farm crops",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "avoid flowering plants",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "help plants reproduce and increase crop yields",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "are kept only for their honey",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "make nectar from pollen",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Lebah memindahkan serbuk sari antarbunga dan tanaman menghasilkan lebih banyak buah ketika lebah hadir. Dari kedua fakta itu dapat disimpulkan lebah membantu penyerbukan dan meningkatkan hasil panen."
+ },
+ {
+  "id": "DU-LBIng33",
+  "subtes": "LBIng",
+  "topik": "reading - vocabulary in context",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Passage: During the long dry season, water became scarce in the village, so families stored rainwater in large tanks.\n\nThe word \"scarce\" in the passage is closest in meaning to ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "very clean",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "easy to obtain",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "extremely cold",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "widely wasted",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "difficult to find in sufficient amounts",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Keluarga menyimpan air hujan karena air sulit diperoleh dalam jumlah cukup pada musim kemarau. Konteks itu menunjukkan \"scarce\" berarti langka atau sulit ditemukan dalam jumlah memadai."
+ },
+ {
+  "id": "DU-LBIng34",
+  "subtes": "LBIng",
+  "topik": "reading - reference",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Passage: The students planted young trees along the riverbank. They watered them every morning so the roots would grow strong.\n\nThe word \"them\" in the second sentence refers to ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "the students",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "the young trees",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "the riverbank",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "the mornings",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "the roots",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Kata ganti \"them\" merujuk pada objek yang disiram para siswa setiap pagi, yaitu pohon-pohon muda yang mereka tanam di tepi sungai."
+ },
+ {
+  "id": "DU-LBIng35",
+  "subtes": "LBIng",
+  "topik": "reading - detail",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Passage: The school science fair will be held on Saturday in the main hall. Students must bring their projects before eight in the morning. Judges will announce the winners at noon.\n\nAccording to the passage, the winners will be announced ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "on Friday evening",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "before eight in the morning",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "in the classroom",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "at noon",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "after the projects are collected",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Detail waktu pengumuman pemenang disebutkan langsung pada kalimat terakhir: \"at noon\" atau pada tengah hari."
+ },
+ {
+  "id": "DU-LBIng36",
+  "subtes": "LBIng",
+  "topik": "reading - purpose of text",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Passage: Turn off the tap while brushing your teeth. Fix leaking pipes as soon as possible. Small actions like these can save many liters of water every week.\n\nWhat is the purpose of the text?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "To encourage readers to save water",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "To explain how pipes are manufactured",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "To describe a bathroom",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "To complain about water bills",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "To tell a story about a plumber",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Teks berisi anjuran mematikan keran dan memperbaiki pipa bocor, lalu menegaskan tindakan kecil itu menghemat air. Tujuannya adalah mendorong pembaca menghemat air."
+ },
+ {
+  "id": "DU-LBIng37",
+  "subtes": "LBIng",
+  "topik": "reading - tone",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Passage: After months of practice, the young pianist finally performed the difficult piece without a mistake. Her teacher smiled proudly as the audience applauded warmly.\n\nThe tone of the passage is ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "angry and disappointed",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "fearful and tense",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "admiring and joyful",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "sarcastic and mocking",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "bored and indifferent",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Kata \"finally\", senyum bangga guru, dan tepuk tangan hangat penonton menunjukkan suasana kagum dan gembira atas keberhasilan pianis muda tersebut."
+ },
+ {
+  "id": "DU-LBIng38",
+  "subtes": "LBIng",
+  "topik": "reading - inference",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Passage: When the bridge was closed for repairs, buses took a longer route through the hills. Travel time between the two towns doubled, and many commuters left home earlier than usual.\n\nIt can be inferred that the bridge closure ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "shortened the trip between the towns",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "caused buses to stop operating",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "made commuters leave home later",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "had no effect on travel time",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "made daily travel less convenient for commuters",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Penutupan jembatan membuat bus menempuh rute lebih panjang, waktu perjalanan menjadi dua kali lipat, dan komuter berangkat lebih awal. Kesimpulan yang tepat adalah perjalanan harian menjadi kurang nyaman."
+ },
+ {
+  "id": "DU-LBIng39",
+  "subtes": "LBIng",
+  "topik": "reading - vocabulary in context",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Passage: The number of visitors to the museum began to decline after the entrance fee was raised, so the management lowered the price again.\n\nThe word \"decline\" in the passage means ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "increase rapidly",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "decrease",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "remain exactly the same",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "be counted twice",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "move to another place",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Jumlah pengunjung menurun setelah harga tiket naik, sehingga pengelola menurunkannya lagi. Konteks sebab-akibat itu menunjukkan \"decline\" berarti berkurang atau menurun."
+ },
+ {
+  "id": "DU-LBIng40",
+  "subtes": "LBIng",
+  "topik": "reading - main idea",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Passage: Urban gardens turn empty lots into green spaces. They supply fresh vegetables to nearby families and give neighbors a place to work together. In hot months, the plants also help cool the surrounding streets.\n\nWhat is the main idea of the passage?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Empty lots should be left unused",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Vegetables cannot grow in cities",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Neighbors rarely cooperate with each other",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Urban gardens provide several benefits to city neighborhoods",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "City streets are always cool in hot months",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Paragraf merinci manfaat kebun kota: menyediakan sayuran, mempererat kerja sama warga, dan menyejukkan jalan. Ide utama yang mencakup seluruh rincian adalah beragam manfaat kebun kota bagi lingkungan perkotaan."
+ }
+]

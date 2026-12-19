@@ -39,7 +39,7 @@ const norm = (s: string) => s.trim().toLowerCase().replace(/\s+/g, " ");
 
 describe("bank soal terlayani — invarian", () => {
   it("memuat seluruh set terlayani", () => {
-    expect(bank.length).toBe(351 + 110 + 110 + 210 + 155 + 155);
+    expect(bank.length).toBe(351 + 110 + 110 + 280 + 155 + 155);
     expect(cpns.filter((x) => x.q.subtes === "TKP").length).toBe(80 + 45 + 45);
   });
 
@@ -120,6 +120,54 @@ describe("bank soal terlayani — invarian", () => {
       .filter((x) => x.q.opsi.map((o) => o.skor).sort((a, b) => a - b).join(",") !== "0,0,0,0,5")
       .map((x) => `${label(x)} skor [${x.q.opsi.map((o) => o.skor)}]`);
     expect(rusak).toEqual([]);
+  });
+
+  it("UTBK drill batch2: 70 soal baru DU-<subtes>31-40, 10 per subtes, hp=10, kunci rata", () => {
+    const SUBTES = ["PU", "PPU", "PBM", "PK", "LBI", "LBIng", "PM"];
+    const drill = bank.filter((x) => x.set === "utbk/drill").map((x) => x.q);
+    expect(drill.length).toBe(280);
+    for (const sub of SUBTES) {
+      expect(drill.filter((q) => q.subtes === sub).length).toBe(40);
+    }
+    const batch2 = drill.filter((q) => /^DU-(PU|PPU|PBM|PK|LBI|LBIng|PM)(3[1-9]|40)$/.test(q.id));
+    expect(batch2.length).toBe(70);
+    for (const sub of SUBTES) {
+      const ids = batch2.filter((q) => q.subtes === sub).map((q) => q.id).sort();
+      expect(ids).toEqual(
+        Array.from({ length: 10 }, (_, i) => "DU-" + sub + (31 + i)),
+      );
+      // distribusi kunci rata per subtes: 2 per huruf A-E
+      for (const huruf of "ABCDE") {
+        expect(
+          batch2.filter((q) => q.subtes === sub && q.kunci_jawaban === huruf).length,
+        ).toBe(2);
+      }
+    }
+    // hp UTBK pola lama: 10 untuk semua kesulitan (drill + TO), bukan pola CPNS.
+    const utbk = bank.filter((x) => x.set.startsWith("utbk/"));
+    expect(utbk.filter((x) => x.q.hp !== 10).map(label)).toEqual([]);
+    // topik batch2 mengikuti taksonomi drill UTBK lama, bukan label baru.
+    const topikLama = new Set(
+      drill.filter((q) => !batch2.includes(q)).map((q) => q.subtes + "|" + q.topik),
+    );
+    expect(
+      batch2.filter((q) => !topikLama.has(q.subtes + "|" + q.topik)).map((q) => q.id),
+    ).toEqual([]);
+    // nol stem identik: stem batch2 tidak boleh sama dengan stem mana pun
+    // di bank terlayani (lebih ketat dari invarian stem+opsi di atas).
+    const stemLain = new Map<string, string>();
+    for (const x of bank) {
+      if (!batch2.includes(x.q)) stemLain.set(norm(x.q.pertanyaan), label(x));
+    }
+    const stemBatch2 = new Set<string>();
+    const tabrakan: string[] = [];
+    for (const q of batch2) {
+      const stem = norm(q.pertanyaan);
+      if (stemLain.has(stem)) tabrakan.push(q.id + " identik dengan " + stemLain.get(stem));
+      if (stemBatch2.has(stem)) tabrakan.push(q.id + " identik antar-batch2");
+      stemBatch2.add(stem);
+    }
+    expect(tabrakan).toEqual([]);
   });
 
   it("CPNS: hp mengikuti pola mudah=10, sedang=20, sulit=35", () => {

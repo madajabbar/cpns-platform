@@ -1,0 +1,372 @@
+[
+ {
+  "id": "DU-LBI31",
+  "subtes": "LBI",
+  "topik": "literalasi - ide pokok",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Taman kota menjadi ruang terbuka tempat warga berolahraga dan berkumpul. Pepohonan di taman juga menyerap polusi dan membuat udara sekitar lebih sejuk. Karena itu, keberadaan taman kota penting bagi kualitas hidup warga.\n\nIde pokok wacana tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Warga hanya berolahraga di taman kota",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Pepohonan tidak berpengaruh pada udara kota",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Taman kota sebaiknya diubah menjadi gedung",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Taman kota penting bagi kualitas hidup warga",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Polusi udara berasal dari taman kota",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Kalimat terakhir menegaskan gagasan yang didukung kalimat-kalimat sebelumnya: taman kota berfungsi sebagai ruang berkumpul dan penyerap polusi sehingga penting bagi kualitas hidup warga."
+ },
+ {
+  "id": "DU-LBI32",
+  "subtes": "LBI",
+  "topik": "literalasi - inferensi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Nelayan di pesisir itu memeriksa langit dan arah angin sebelum melaut. Ketika awan gelap berkumpul dan angin bertiup kencang, mereka menunda keberangkatan dan memperbaiki jaring di darat.\n\nBerdasarkan wacana, dapat disimpulkan bahwa para nelayan ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "mempertimbangkan cuaca demi keselamatan saat melaut",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "tidak pernah melaut pada musim hujan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "lebih suka memperbaiki jaring daripada melaut",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "tidak memahami tanda-tanda cuaca",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "selalu berangkat tanpa persiapan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Perilaku nelayan yang memeriksa langit dan menunda keberangkatan saat cuaca buruk menunjukkan mereka mempertimbangkan cuaca. Inferensi yang tepat adalah pertimbangan keselamatan, bukan kesimpulan mutlak yang tidak disebutkan wacana."
+ },
+ {
+  "id": "DU-LBI33",
+  "subtes": "LBI",
+  "topik": "literalasi - makna kata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Masyarakat adat menjaga hutan secara lestari dengan menebang pohon secukupnya dan menanam kembali bibit baru.\n\nMakna kata \"lestari\" dalam wacana tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "cepat habis",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "sulit dijangkau",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "tetap terjaga keberadaannya",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "berubah-ubah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "tidak bermanfaat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "\"Lestari\" berarti tetap seperti semula dan terjaga keberadaannya. Makna itu sesuai dengan perilaku menebang secukupnya dan menanam kembali agar hutan tetap ada."
+ },
+ {
+  "id": "DU-LBI34",
+  "subtes": "LBI",
+  "topik": "literalasi - fakta dan opini",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Perhatikan kalimat-kalimat berikut.\n(1) Sungai itu mengalir melewati tiga desa.\n(2) Menurut saya, sungai itu adalah sungai terindah di kabupaten ini.\n(3) Pada musim hujan, debit air sungai meningkat.\n\nKalimat yang merupakan opini adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Kalimat (1)",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Kalimat (3)",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Kalimat (1) dan (3)",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Semua kalimat",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Kalimat (2)",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Kalimat (2) diawali \"menurut saya\" dan berisi penilaian subjektif \"terindah\", sehingga merupakan opini. Kalimat (1) dan (3) menyampaikan keadaan yang dapat diverifikasi, sehingga merupakan fakta."
+ },
+ {
+  "id": "DU-LBI35",
+  "subtes": "LBI",
+  "topik": "literalasi - tema dan amanat",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Sejak kecil, Laras menabung sebagian uang jajannya untuk membeli buku cerita. Setelah setahun, tabungannya cukup dan ia membeli buku yang diinginkannya. Ia pun berjanji akan terus menabung untuk keperluan berikutnya.\n\nAmanat yang dapat diambil dari cerita tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Uang jajan harus dihabiskan setiap hari",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Kesabaran dan kebiasaan menabung membantu mencapai keinginan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Buku cerita hanya dapat dibeli dengan tabungan setahun",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Menabung membuat seseorang tidak perlu berusaha",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Keinginan harus dipenuhi secepat mungkin",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Laras mencapai keinginannya karena sabar menabung sedikit demi sedikit selama setahun. Amanat cerita menekankan kesabaran dan kebiasaan menabung, bukan ketentuan waktu atau cara yang mutlak."
+ },
+ {
+  "id": "DU-LBI36",
+  "subtes": "LBI",
+  "topik": "literalasi - kalimat utama",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Membaca peta melatih kemampuan memahami arah dan jarak. Keterampilan ini berguna saat bepergian ke tempat baru. Selain itu, membaca peta juga melatih ketelitian dalam mengamati simbol.\n\nKalimat utama paragraf tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Membaca peta melatih kemampuan memahami arah dan jarak.",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Keterampilan ini berguna saat bepergian ke tempat baru.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Selain itu, membaca peta juga melatih ketelitian dalam mengamati simbol.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Membaca peta hanya berguna bagi penjelajah.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Simbol pada peta sulit dipahami semua orang.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kalimat pertama menyampaikan gagasan umum tentang manfaat membaca peta. Kalimat berikutnya memberi contoh kegunaan dan manfaat tambahan, sehingga kalimat pertama adalah kalimat utama."
+ },
+ {
+  "id": "DU-LBI37",
+  "subtes": "LBI",
+  "topik": "literalasi - simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Sebuah sekolah memilah sampah organik dan anorganik setiap hari. Sampah organik diolah menjadi kompos untuk kebun sekolah, sedangkan sampah anorganik dijual ke bank sampah. Lingkungan sekolah pun menjadi lebih bersih.\n\nSimpulan wacana tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Sampah anorganik dapat dijadikan kompos",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Bank sampah membeli sampah organik sekolah",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Kebun sekolah tidak memerlukan kompos",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Pemilahan sampah memberi manfaat lingkungan dan ekonomi bagi sekolah",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Pemilahan sampah membuat lingkungan semakin kotor",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Wacana menunjukkan sampah organik menjadi kompos, sampah anorganik menghasilkan uang dari bank sampah, dan lingkungan menjadi bersih. Simpulan yang mencakup semuanya adalah manfaat lingkungan dan ekonomi dari pemilahan sampah."
+ },
+ {
+  "id": "DU-LBI38",
+  "subtes": "LBI",
+  "topik": "literalasi - struktur teks eksposisi",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Wacana: (1) Sampah plastik merupakan masalah lingkungan yang serius. (2) Plastik sulit terurai dan dapat mencemari tanah serta perairan selama ratusan tahun. (3) Oleh sebab itu, penggunaan plastik sekali pakai harus dikurangi.\n\nKalimat (2) dalam struktur teks eksposisi tersebut berfungsi sebagai ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "tesis atau pernyataan pendapat",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "penegasan ulang pendapat",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "argumentasi yang mendukung tesis",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "judul teks",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "simpulan akhir yang berdiri sendiri",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Kalimat (1) adalah tesis, kalimat (2) memberikan alasan berupa fakta tentang plastik yang sulit terurai, dan kalimat (3) adalah penegasan ulang. Jadi kalimat (2) berfungsi sebagai argumentasi pendukung tesis."
+ },
+ {
+  "id": "DU-LBI39",
+  "subtes": "LBI",
+  "topik": "literalasi - makna istilah",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Kendaraan bermotor menghasilkan emisi gas buang yang dapat menurunkan kualitas udara di perkotaan.\n\nMakna istilah \"emisi\" dalam wacana tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "alat pengukur kecepatan kendaraan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "bahan bakar yang disimpan di tangki",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "suara bising dari mesin kendaraan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "jarak tempuh kendaraan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "gas atau zat yang dikeluarkan ke udara",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "\"Emisi\" adalah zat, terutama gas, yang dikeluarkan atau dibuang ke udara. Dalam wacana, emisi gas buang kendaraan disebut dapat menurunkan kualitas udara."
+ },
+ {
+  "id": "DU-LBI40",
+  "subtes": "LBI",
+  "topik": "literalasi - inferensi",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Wacana: Perpustakaan desa yang dahulu sepi kini ramai dikunjungi anak-anak setiap sore. Perubahan itu terjadi setelah pengelola menambah buku bergambar dan membuka pojok baca yang nyaman.\n\nBerdasarkan wacana, faktor yang paling mungkin menyebabkan perpustakaan menjadi ramai adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "anak-anak dilarang bermain di luar rumah",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "koleksi dan fasilitas baca yang lebih menarik bagi anak",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "perpustakaan desa pindah ke kota",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "pengelola menutup pojok baca",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "buku bergambar ditarik dari perpustakaan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Wacana mengaitkan perubahan jumlah pengunjung dengan penambahan buku bergambar dan pojok baca yang nyaman. Inferensi yang paling didukung teks adalah koleksi dan fasilitas yang lebih menarik bagi anak."
+ }
+]

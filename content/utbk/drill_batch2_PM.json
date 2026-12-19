@@ -1,0 +1,372 @@
+[
+ {
+  "id": "DU-PM31",
+  "subtes": "PM",
+  "topik": "pola bilangan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Pola bilangan: 3, 7, 13, 21, ...\n\nBilangan berikutnya pada pola tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "29",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "30",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "31",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "32",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "35",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Selisih antarsuku bertambah dua setiap langkah: 7-3=4, 13-7=6, dan 21-13=8. Selisih berikutnya adalah 10, sehingga suku berikutnya 21 + 10 = 31."
+ },
+ {
+  "id": "DU-PM32",
+  "subtes": "PM",
+  "topik": "aljabar",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Jika f(x) = 2x^2 - 3, nilai f(3) adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "15",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "9",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "12",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "18",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "21",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Substitusikan x = 3: f(3) = 2(3^2) - 3 = 2(9) - 3 = 18 - 3 = 15."
+ },
+ {
+  "id": "DU-PM33",
+  "subtes": "PM",
+  "topik": "geometri",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Sebuah balok berukuran panjang 8 cm, lebar 5 cm, dan tinggi 4 cm. Volume balok tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "80 cm kubik",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "120 cm kubik",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "180 cm kubik",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "200 cm kubik",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "160 cm kubik",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Volume balok = panjang x lebar x tinggi = 8 x 5 x 4 = 160 cm kubik."
+ },
+ {
+  "id": "DU-PM34",
+  "subtes": "PM",
+  "topik": "peluang & statistika",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah kantong berisi 4 bola merah dan 6 bola biru. Satu bola diambil secara acak. Peluang terambil bola merah adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "1/5",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "2/5",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "3/5",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "2/3",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "4/6",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Jumlah seluruh bola adalah 4 + 6 = 10. Peluang bola merah adalah 4/10, yang disederhanakan menjadi 2/5."
+ },
+ {
+  "id": "DU-PM35",
+  "subtes": "PM",
+  "topik": "peluang & statistika",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Rata-rata nilai 10 siswa adalah 70 dan rata-rata nilai 15 siswa lain adalah 80. Rata-rata gabungan seluruh siswa adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "75",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "74",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "77",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "76",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "78",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Jumlah nilai kelompok pertama 10 x 70 = 700 dan kelompok kedua 15 x 80 = 1.200. Rata-rata gabungan = (700 + 1.200) : 25 = 1.900 : 25 = 76."
+ },
+ {
+  "id": "DU-PM36",
+  "subtes": "PM",
+  "topik": "pemecahan masalah kontekstual",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Sebuah tas seharga Rp240.000 mendapat diskon 25%. Harga yang harus dibayar adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rp180.000",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Rp160.000",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Rp190.000",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Rp200.000",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Rp215.000",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Besar diskon adalah 25% x Rp240.000 = Rp60.000. Harga bayar = Rp240.000 - Rp60.000 = Rp180.000."
+ },
+ {
+  "id": "DU-PM37",
+  "subtes": "PM",
+  "topik": "representasi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Data pengunjung perpustakaan: Senin 30 orang, Selasa 45 orang, Rabu 38 orang, Kamis 52 orang. Kenaikan jumlah pengunjung terbesar terjadi pada hari ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rabu",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Kamis",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Selasa",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Senin",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Tidak ada kenaikan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Kenaikan Selasa adalah 45 - 30 = 15 orang, sedangkan kenaikan Kamis adalah 52 - 38 = 14 orang. Rabu justru turun. Jadi kenaikan terbesar terjadi pada hari Selasa."
+ },
+ {
+  "id": "DU-PM38",
+  "subtes": "PM",
+  "topik": "logika matematika",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Pernyataan berikut yang bernilai benar adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Jika suatu bilangan habis dibagi 3, maka bilangan itu habis dibagi 6",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Semua bilangan genap habis dibagi 4",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Bilangan prima selalu ganjil",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Jumlah dua bilangan ganjil selalu ganjil",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Jika suatu bilangan habis dibagi 6, maka bilangan itu habis dibagi 3",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Bilangan yang habis dibagi 6 berbentuk 6k = 3(2k), sehingga pasti habis dibagi 3. Pilihan lain salah: 9 habis dibagi 3 tetapi tidak habis dibagi 6, 6 genap tetapi tidak habis dibagi 4, 2 adalah prima genap, dan jumlah dua bilangan ganjil adalah genap."
+ },
+ {
+  "id": "DU-PM39",
+  "subtes": "PM",
+  "topik": "pemecahan masalah kontekstual",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah bus menempuh jarak 180 km dalam waktu 3 jam dengan kecepatan tetap. Kecepatan bus tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "45 km/jam",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "60 km/jam",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "50 km/jam",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "70 km/jam",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "90 km/jam",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Kecepatan rata-rata diperoleh dari jarak dibagi waktu tempuh: 180 km : 3 jam = 60 km/jam. Pemeriksaan balik: 60 km/jam x 3 jam = 180 km, sesuai jarak yang ditempuh."
+ },
+ {
+  "id": "DU-PM40",
+  "subtes": "PM",
+  "topik": "penalaran & pembuktian",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Perhatikan pola jumlah bilangan ganjil berikut: 1 = 1, 1 + 3 = 4, 1 + 3 + 5 = 9, 1 + 3 + 5 + 7 = 16. Berdasarkan pola tersebut, nilai 1 + 3 + 5 + 7 + 9 adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "20",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "24",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "27",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "25",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "30",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Jumlah n bilangan ganjil pertama membentuk pola kuadrat: 1^2, 2^2, 3^2, 4^2. Untuk lima bilangan ganjil pertama hasilnya 5^2 = 25, sesuai hitungan langsung 1 + 3 + 5 + 7 + 9 = 25."
+ }
+]
