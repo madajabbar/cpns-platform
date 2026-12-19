@@ -117,8 +117,10 @@ export class BattleService {
     params: BattleServeParams,
     active: boolean,
   ): Promise<Question[]> {
-    const tryoutId = Number(params.tryout ?? 1) === 2 ? 2 : 1;
-    if (tryoutId === 2 && !active) {
+    const diminta = Number(params.tryout ?? 1);
+    // #3 sengaja tidak terdaftar (TO3 belum layak layani); id tak dikenal -> #1.
+    const tryoutId = diminta === 2 || diminta === 4 ? diminta : 1;
+    if (tryoutId !== 1 && !active) {
       throw new ForbiddenException("Gerbang kedua hanya terbuka untuk Premium.");
     }
     const qs = bossQuestions(track, tryoutId);
