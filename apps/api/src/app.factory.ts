@@ -9,8 +9,8 @@ import { corsOrigins } from "./config";
  * Pembuatan aplikasi Nest bersama untuk dua jalur:
  * - API lama (main.ts): listen port, migrasi startup seperti semula.
  * - Vercel Function (serverless.ts): tanpa listen, tanpa migrasi
- *   startup, prefix "api" agar cocok dengan catch-all function
- *   apps/api/api/[...path].js (rute publik /api/...).
+ *   startup, prefix "api" agar cocok dengan entry function
+ *   apps/api/api/index.js + rewrites vercel.json (rute publik /api/...).
  * CORS berasal dari env CORS_ORIGINS (fallback daftar lama).
  */
 export async function createApp(opts: {

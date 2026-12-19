@@ -13,7 +13,13 @@ import * as path from "path";
  *   installCommand wajib --include=dev.
  * - Pola functions "api/[...path].js" adalah glob; kurung siku
  *   dibaca sebagai character class sehingga pola bisa tidak
- *   cocok dengan function catch-all. Pakai "api/**\/*.js".
+ *   cocok dengan function catch-all.
+ * - IOFI-20261220-02: preview READY tapi vidya-api.vercel.app
+ *   (production, deployment main sebelumnya gagal) semua route
+ *   404 NOT_FOUND di routing layer; catch-all tanpa rewrite juga
+ *   tidak memetakan /api, /health, /auth/*. Entry diganti
+ *   api/index.js + rewrites eksplisit di vercel.json, pola
+ *   functions persis "api/index.js".
  * - Node dipin 24.x (sama dengan CI + server) lewat engines,
  *   bukan default project yang bisa lebih baru dari yang teruji.
  */
@@ -36,13 +42,27 @@ describe("konfigurasi vercel vidya-api", () => {
     expect(vercel.buildCommand).toContain("copy-shared.mjs");
   });
 
-  it("pola functions glob aman dan includeFiles shared", () => {
+  it("entry tunggal api/index.js, pola functions persis, includeFiles shared", () => {
     const patterns = Object.keys(vercel.functions);
-    expect(patterns).toEqual(["api/**/*.js"]);
-    expect(vercel.functions["api/**/*.js"].includeFiles).toBe("shared/**");
-    expect(
-      fs.existsSync(path.join(root, "api", "[...path].js")),
-    ).toBe(true);
+    expect(patterns).toEqual(["api/index.js"]);
+    expect(vercel.functions["api/index.js"].includeFiles).toBe("shared/**");
+    expect(fs.existsSync(path.join(root, "api", "index.js"))).toBe(true);
+    expect(fs.existsSync(path.join(root, "api", "[...path].js"))).toBe(false);
+  });
+
+  it("rewrites memetakan /api/* dan prefix bare ke entry function", () => {
+    expect(vercel.rewrites).toEqual([
+      { source: "/api", destination: "/api/index.js" },
+      { source: "/api/:path*", destination: "/api/index.js" },
+      {
+        source: "/:prefix(auth|battle|health|leaderboard|me|payments)",
+        destination: "/api/index.js",
+      },
+      {
+        source: "/:prefix(auth|battle|health|leaderboard|me|payments)/:path*",
+        destination: "/api/index.js",
+      },
+    ]);
   });
 
   it("node dipin 24.x lewat engines", () => {

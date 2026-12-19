@@ -11,10 +11,14 @@ import { createApp } from "./app.factory";
  * - TIDAK menjalankan migrasi saat startup: skema Neon disiapkan
  *   sekali jalan lewat CLI migrasi (npm run migrate, direct URL)
  *   sebelum deploy/cutover. Function tidak boleh DDL per cold start.
- * - Prefix "api": function catch-all apps/api/api/[...path].js
- *   menerima /api/... persis seperti rute Nest di bawah prefix itu,
- *   sehingga frontend cukup NEXT_PUBLIC_API_URL=/api (satu domain,
- *   lewat rewrite web) atau https://<project-api>.vercel.app/api.
+ * - Prefix "api": entry tunggal apps/api/api/index.js menerima
+ *   /api/... lewat rewrites vercel.json persis seperti rute Nest di
+ *   bawah prefix itu, sehingga frontend cukup
+ *   NEXT_PUBLIC_API_URL=/api (satu domain, lewat rewrite web) atau
+ *   https://<project-api>.vercel.app/api. Prefix bare yang di-rewrite
+ *   ke function yang sama (/health, /auth/..., /battle/...) dinormalkan
+ *   handler dengan menambah /api, dan /api polos -> /api/health,
+ *   agar domain API langsung bisa diuji tanpa menebak prefix.
  * - Payments tetap dorman: PAYMENTS_ENABLED tidak dihidupkan di sini.
  */
 type Handler = (req: IncomingMessage, res: ServerResponse) => void;
@@ -39,6 +43,18 @@ export default async function handler(
   res: ServerResponse,
 ): Promise<void> {
   const server = await getServerlessHandler();
+  if (req.url) {
+    const [pathname, query] = req.url.split("?", 2);
+    let normalized = pathname;
+    if (pathname === "/api" || pathname === "/api/" || pathname === "/") {
+      normalized = "/api/health";
+    } else if (!pathname.startsWith("/api/")) {
+      normalized = `/api${pathname.startsWith("/") ? pathname : `/${pathname}`}`;
+    }
+    if (normalized !== pathname) {
+      req.url = query ? `${normalized}?${query}` : normalized;
+    }
+  }
   server(req, res);
 }
 

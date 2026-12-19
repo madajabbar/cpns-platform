@@ -1,6 +1,6 @@
 /**
  * Smoke jalur Vercel Function secara lokal (irisan 3): memanggil
- * handler yang sama dengan apps/api/api/[...path].js lewat HTTP,
+ * handler yang sama dengan apps/api/api/index.js lewat HTTP,
  * melawan Postgres SEKALI PAKAI di localhost.
  *
  * Prasyarat: npm run build -w @cpns/api && node scripts/copy-shared.mjs
@@ -32,7 +32,7 @@ delete process.env.GOOGLE_SSO_ENABLED;
 
 const require = createRequire(import.meta.url);
 const t0 = performance.now();
-const handler = require("../api/[...path].js");
+const handler = require("../api/index.js");
 const server = createServer((req, res) => void handler(req, res));
 await new Promise((r) => server.listen(0, "127.0.0.1", r));
 const base = `http://127.0.0.1:${server.address().port}`;
