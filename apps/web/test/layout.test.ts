@@ -13,6 +13,7 @@ const leaderboard = read("components/LeaderboardPanel.tsx");
 const sound = read("components/SoundControls.tsx");
 const mainPage = read("app/main/page.tsx");
 const profil = read("app/profil/page.tsx");
+const tokens = read("app/tokens.css");
 const fsSearch = read("components/FormasiSearch.tsx");
 const instansi = read("app/formasi/instansi/[slug]/page.tsx");
 const jurusan = read("app/formasi/jurusan/[slug]/page.tsx");
@@ -38,9 +39,11 @@ assert.ok(sound.includes("width: 40"), "D-RES-5: toggle volume harus 40px");
 assert.ok(mainPage.includes(".floor-latih"), "D-RES-6: kelas .floor-latih harus ada");
 assert.ok(mainPage.includes("@media (max-width: 430px)"), "D-RES-6: media ≤430px harus ada");
 
-// D-RES-7: CTA landing ≥40px di ≤430.
-assert.ok(landing.includes(".land-cta, .land-cta2, .land-cta-sm"), "D-RES-7: selektor CTA harus ada");
-assert.ok(landing.includes("min-height: 40px"), "D-RES-7: CTA min-height 40px");
+// D-RES-7: CTA landing ≥40px di ≤430. Landing baru pakai .btn global
+// (tokens.css) di baris .land-ctarow; .btn punya min-height 40px.
+assert.ok(landing.includes(".land-ctarow"), "D-RES-7: baris CTA landing harus ada");
+assert.ok(tokens.includes(".btn {"), "D-RES-7: def .btn global harus ada");
+assert.ok(tokens.includes("min-height: 40px"), "D-RES-7: CTA min-height 40px");
 
 // D-RES-8: input/tombol /profil ≥40px di ≤430.
 assert.ok(profil.includes(".pf-nama-input"), "D-RES-8: .pf-nama-input harus ada");
