@@ -18,12 +18,12 @@ export const metadata: Metadata = {
 };
 
 const C = {
-  bg: "#f5f7fa",
-  card: "#ffffff",
-  text: "#1c2333",
-  sub: "#6b7280",
-  accent: "#4a6cf7",
-  border: "#eef1f6",
+  bg: "var(--bg)",
+  card: "var(--panel)",
+  text: "var(--ink)",
+  sub: "var(--muted)",
+  accent: "var(--a)",
+  border: "var(--line)",
 };
 
 export default function FormasiPage() {
@@ -38,20 +38,23 @@ export default function FormasiPage() {
           maxWidth: "min(1080px, 100%)",
           margin: "0 auto",
           padding: "0 20px 64px",
-          fontFamily: "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+          fontFamily: "var(--font-body)",
           color: C.text,
         }}
       >
         <section
           style={{
             background: C.card,
-            border: `1px solid ${C.border}`,
-            borderRadius: 20,
+            backgroundImage: "var(--card-dots)",
+            backgroundSize: "9px 9px",
+            border: "var(--bw) dashed var(--line)",
+            borderRadius: "var(--radius)",
+            boxShadow: "var(--shadow-card)",
             padding: 24,
             marginTop: 20,
           }}
         >
-          <h2 style={{ fontSize: 17, fontWeight: 800, margin: "0 0 4px" }}>
+          <h2 className="display" style={{ fontSize: "1.4rem", margin: "0 0 4px" }}>
             Jelajahi halaman statis formasi
           </h2>
           <p style={{ fontSize: 13, color: C.sub, margin: "0 0 18px" }}>
@@ -72,7 +75,7 @@ export default function FormasiPage() {
                   padding: "8px 14px",
                   borderRadius: 999,
                   border: `1px solid ${C.border}`,
-                  background: "#fff",
+                  background: "var(--panel2)",
                   color: C.accent,
                   fontWeight: 700,
                   fontSize: 13,
@@ -97,7 +100,7 @@ export default function FormasiPage() {
                   padding: "8px 14px",
                   borderRadius: 999,
                   border: `1px solid ${C.border}`,
-                  background: "#fff",
+                  background: "var(--panel2)",
                   color: C.accent,
                   fontWeight: 700,
                   fontSize: 13,
