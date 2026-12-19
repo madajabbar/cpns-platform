@@ -1,9 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
+  "installCommand": "npm install --include=dev",
   "buildCommand": "npm run build && node scripts/copy-shared.mjs",
   "functions": {
-    "api/[...path].js": {
+    "api/**/*.js": {
       "maxDuration": 30,
       "includeFiles": "shared/**"
     }
