@@ -1,0 +1,372 @@
+[
+ {
+  "id": "DU-PPU31",
+  "subtes": "PPU",
+  "topik": "makna kata dalam konteks",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Hutan mangrove melindungi pesisir dari abrasi dan menjadi tempat hidup berbagai biota laut. Jika mangrove ditebang, keseimbangan ekosistem pesisir menjadi rapuh dan mudah terganggu.\n\nMakna kata \"rapuh\" dalam wacana tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "sangat kuat dan kokoh",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "mudah rusak atau terganggu",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "sulit ditemukan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "berwarna pucat",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "tumbuh dengan cepat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Dalam konteks ekosistem, \"rapuh\" berarti mudah rusak atau terganggu keseimbangannya. Kata itu menunjukkan kondisi ekosistem pesisir yang tidak lagi kokoh setelah mangrove ditebang."
+ },
+ {
+  "id": "DU-PPU32",
+  "subtes": "PPU",
+  "topik": "ide pokok",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Perpustakaan keliling membawa buku ke desa-desa yang jauh dari perpustakaan kota. Layanan ini membuat anak-anak di daerah terpencil tetap dapat membaca dan meminjam buku. Dengan begitu, kesempatan memperoleh bahan bacaan menjadi lebih merata.\n\nIde pokok paragraf tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Buku di perpustakaan kota jumlahnya terbatas",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Anak-anak desa tidak suka membaca buku",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Perpustakaan keliling hanya melayani orang dewasa",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Perpustakaan keliling memeratakan kesempatan membaca hingga daerah terpencil",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Desa terpencil tidak memerlukan bahan bacaan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Seluruh kalimat menjelaskan layanan perpustakaan keliling dan manfaatnya bagi daerah terpencil. Gagasan yang mencakup semua kalimat itu adalah pemerataan kesempatan membaca, sedangkan pilihan lain hanya rincian atau bertentangan dengan wacana."
+ },
+ {
+  "id": "DU-PPU33",
+  "subtes": "PPU",
+  "topik": "simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Siswa yang membaca lima belas menit setiap hari cenderung memiliki kosakata lebih kaya. Kosakata yang kaya membantu mereka memahami soal dan menulis jawaban dengan lebih jelas.\n\nSimpulan yang paling tepat dari wacana tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Kebiasaan membaca harian bermanfaat bagi kemampuan berbahasa siswa",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Membaca lima belas menit adalah satu-satunya cara belajar",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Semua siswa wajib membaca novel setiap hari",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Kosakata tidak berpengaruh pada kemampuan menulis",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Siswa yang tidak membaca pasti gagal ujian",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Wacana menghubungkan membaca harian dengan kosakata yang lebih kaya dan kemampuan memahami serta menulis yang lebih baik. Simpulan yang tepat merangkum manfaat itu tanpa melebih-lebihkan menjadi kewajiban atau kepastian mutlak."
+ },
+ {
+  "id": "DU-PPU34",
+  "subtes": "PPU",
+  "topik": "kohesi/koherensi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Pemerintah kota menambah jalur sepeda di beberapa jalan utama. Hal tersebut dilakukan agar warga memiliki pilihan transportasi yang aman dan ramah lingkungan.\n\nFrasa \"hal tersebut\" pada kalimat kedua merujuk pada ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "pemerintah kota",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "jalan utama yang ramai",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "warga kota",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "transportasi ramah lingkungan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "penambahan jalur sepeda di jalan utama",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Frasa \"hal tersebut\" adalah penanda kohesi yang merujuk pada peristiwa yang disebutkan sebelumnya, yaitu penambahan jalur sepeda. Rujukan itu membuat kalimat kedua terhubung secara padu dengan kalimat pertama."
+ },
+ {
+  "id": "DU-PPU35",
+  "subtes": "PPU",
+  "topik": "kosakata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Kata yang bersinonim dengan kata \"cermat\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "tergesa-gesa",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "ceroboh",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "teliti",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "ragu-ragu",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "terburu-buru",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "\"Cermat\" berarti penuh perhatian dan teliti dalam memeriksa sesuatu. Sinonimnya adalah \"teliti\", sedangkan \"ceroboh\" justru merupakan antonimnya."
+ },
+ {
+  "id": "DU-PPU36",
+  "subtes": "PPU",
+  "topik": "struktur teks",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: (1) Olahraga teratur menjaga kebugaran tubuh. (2) Aktivitas fisik memperkuat jantung dan melancarkan peredaran darah. (3) Selain itu, olahraga membantu mengendalikan berat badan.\n\nKalimat (2) dan (3) dalam paragraf tersebut berfungsi sebagai ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "kalimat utama paragraf",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "kalimat penjelas yang mendukung kalimat utama",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "simpulan yang bertentangan dengan kalimat (1)",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "judul paragraf",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "kalimat pembuka yang tidak berkaitan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Kalimat (1) adalah kalimat utama yang menyampaikan gagasan umum. Kalimat (2) dan (3) memberikan rincian manfaat olahraga, sehingga keduanya berfungsi sebagai kalimat penjelas yang mendukung kalimat utama."
+ },
+ {
+  "id": "DU-PPU37",
+  "subtes": "PPU",
+  "topik": "gagasan utama paragraf",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Transportasi publik yang nyaman membuat warga enggan menggunakan kendaraan pribadi. Akibatnya, jumlah kendaraan di jalan berkurang dan kemacetan dapat ditekan. Udara kota pun menjadi lebih bersih karena emisi kendaraan menurun.\n\nGagasan utama paragraf tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Kendaraan pribadi harus dilarang di semua kota",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Kemacetan hanya disebabkan oleh jalan yang sempit",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Udara kota selalu bersih setiap hari",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Transportasi publik yang nyaman memberi manfaat bagi lalu lintas dan lingkungan kota",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Warga kota tidak membutuhkan transportasi publik",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Paragraf membahas rangkaian manfaat transportasi publik yang nyaman: berkurangnya kendaraan pribadi, kemacetan yang ditekan, dan udara yang lebih bersih. Gagasan utama harus mencakup seluruh rangkaian manfaat tersebut."
+ },
+ {
+  "id": "DU-PPU38",
+  "subtes": "PPU",
+  "topik": "makna kata dalam konteks",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Usaha mikro, kecil, dan menengah sering disebut tulang punggung perekonomian daerah karena menyerap banyak tenaga kerja lokal.\n\nMakna ungkapan \"tulang punggung\" dalam wacana tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "penopang utama",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "bagian tubuh yang paling keras",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "sumber masalah utama",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "pelengkap yang tidak penting",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "pengganti sementara",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "\"Tulang punggung\" adalah ungkapan yang berarti penopang utama. Dalam wacana, UMKM disebut demikian karena perannya yang besar dalam menopang perekonomian daerah dan menyerap tenaga kerja."
+ },
+ {
+  "id": "DU-PPU39",
+  "subtes": "PPU",
+  "topik": "simpulan",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Wacana: Di sebuah kota, permukaan air tanah turun setiap tahun karena pengambilan air sumur bor melebihi pengisian alaminya. Pada saat yang sama, lahan terbuka untuk resapan air terus berkurang tertutup bangunan.\n\nSimpulan yang dapat ditarik dari wacana tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Air tanah akan bertambah jika sumur bor diperbanyak",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Bangunan tidak berpengaruh terhadap resapan air",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Pengisian alami air tanah selalu lebih besar daripada pengambilan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Kota tersebut tidak lagi membutuhkan air tanah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Penurunan air tanah terjadi karena pengambilan yang berlebihan dan berkurangnya daerah resapan",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Wacana menyebutkan dua penyebab yang bekerja bersamaan: pengambilan air melebihi pengisian alami dan berkurangnya lahan resapan. Simpulan yang sah harus memuat kedua penyebab tersebut."
+ },
+ {
+  "id": "DU-PPU40",
+  "subtes": "PPU",
+  "topik": "kohesi/koherensi",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Wacana: Belajar kelompok membantu siswa saling menjelaskan materi yang belum dipahami. _____, belajar sendiri memberi kesempatan untuk berlatih dengan kecepatan masing-masing. Keduanya dapat saling melengkapi.\n\nKata penghubung yang paling tepat untuk melengkapi wacana tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Oleh karena itu",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Selain itu",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Sebaliknya",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Akibatnya",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Dengan demikian",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Kalimat kedua menunjukkan sisi yang berlawanan atau berbeda dari kalimat pertama, yaitu belajar sendiri berbanding belajar kelompok. Kata penghubung pertentangan yang tepat adalah \"sebaliknya\"; pilihan lain menunjukkan sebab-akibat atau penambahan."
+ }
+]

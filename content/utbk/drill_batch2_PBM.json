@@ -1,0 +1,372 @@
+[
+ {
+  "id": "DU-PBM31",
+  "subtes": "PBM",
+  "topik": "ide pokok",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Kebun sekolah mengajarkan siswa menanam dan merawat sayuran. Melalui kegiatan itu, siswa belajar tanggung jawab dan kerja sama. Hasil panennya pun dapat dimanfaatkan untuk dapur sekolah.\n\nIde pokok paragraf tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Kebun sekolah memberi manfaat pembelajaran dan hasil panen bagi siswa",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Sayuran hanya dapat ditanam di kebun sekolah",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Dapur sekolah tidak memerlukan hasil panen",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Siswa tidak perlu belajar tanggung jawab",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Kerja sama hanya terjadi di kebun",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Paragraf menjelaskan berbagai manfaat kebun sekolah, mulai dari pembelajaran tanggung jawab dan kerja sama sampai pemanfaatan hasil panen. Ide pokoknya mencakup seluruh manfaat tersebut, bukan hanya salah satu rinciannya."
+ },
+ {
+  "id": "DU-PBM32",
+  "subtes": "PBM",
+  "topik": "simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: Banyak siswa membawa botol minum sendiri setelah sekolah menyediakan dispenser air isi ulang. Akibatnya, sampah botol plastik sekali pakai di lingkungan sekolah berkurang cukup banyak.\n\nSimpulan yang tepat dari wacana tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Siswa dilarang membawa botol minum sendiri",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Sampah plastik bertambah karena dispenser air",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Penyediaan air isi ulang mendorong siswa mengurangi sampah botol plastik",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Dispenser air hanya berguna untuk guru",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Botol plastik sekali pakai lebih ramah lingkungan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Wacana menunjukkan hubungan sebab-akibat: dispenser isi ulang membuat siswa membawa botol sendiri sehingga sampah botol plastik berkurang. Simpulan yang tepat menyatakan hubungan tersebut tanpa menambah larangan atau fakta baru."
+ },
+ {
+  "id": "DU-PBM33",
+  "subtes": "PBM",
+  "topik": "makna kata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Panitia menyusun acara dengan saksama agar setiap sesi berjalan tepat waktu.\n\nMakna kata \"saksama\" dalam kalimat tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "dengan tergesa-gesa",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "dengan suara keras",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "secara bersama-sama",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "tanpa perencanaan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "dengan teliti dan cermat",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "\"Saksama\" berarti teliti, cermat, dan penuh perhatian. Makna itu sesuai dengan konteks panitia yang menyusun acara agar berjalan tepat waktu."
+ },
+ {
+  "id": "DU-PBM34",
+  "subtes": "PBM",
+  "topik": "EYD",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kalimat yang penulisannya sesuai kaidah ejaan bahasa Indonesia adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Ibu membeli obat di apotik dekat rumah sakit.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Ibu membeli obat di apotek dekat rumah sakit.",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Siswa itu menerima ijasah setelah lulus ujian.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Kakak bekerja sebagai apoteker di sebuah apotik.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Dokter menulis resep di atas kertas praktek.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Kata baku menurut kaidah ejaan adalah \"apotek\", bukan \"apotik\"; \"ijazah\", bukan \"ijasah\"; dan \"praktik\", bukan \"praktek\" untuk kata benda kegiatan. Karena itu hanya kalimat pertama yang penulisannya baku."
+ },
+ {
+  "id": "DU-PBM35",
+  "subtes": "PBM",
+  "topik": "kalimat efektif",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kalimat yang paling efektif adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Para siswa-siswa berkumpul di aula untuk mengikuti pengarahan.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Para siswa berkumpul bersama-sama di aula demi untuk mengikuti pengarahan.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Di aula para siswa berkumpul untuk pengarahan diikuti.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Para siswa berkumpul di aula untuk mengikuti pengarahan.",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Pengarahan diikuti oleh para siswa yang berkumpul-kumpul di aula.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Kalimat efektif tidak mengulang makna yang sama. Kata \"para\" sudah menunjukkan jamak sehingga \"siswa-siswa\" berlebihan, dan \"demi untuk\" serta \"berkumpul bersama-sama\" adalah pemborosan kata. Kalimat pertama menyampaikan maksud secara hemat dan jelas."
+ },
+ {
+  "id": "DU-PBM36",
+  "subtes": "PBM",
+  "topik": "konjungsi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Wacana: Hujan turun sangat deras sejak sore. _____, pertandingan sepak bola antar kelas terpaksa ditunda.\n\nKata penghubung yang paling tepat untuk melengkapi wacana tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Oleh karena itu",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Meskipun demikian",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Sebaliknya",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Selain itu",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Sementara itu",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kalimat kedua merupakan akibat dari kalimat pertama: hujan deras menyebabkan pertandingan ditunda. Konjungsi yang menyatakan hubungan sebab-akibat adalah \"oleh karena itu\"."
+ },
+ {
+  "id": "DU-PBM37",
+  "subtes": "PBM",
+  "topik": "kepaduan & keruntutan",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Perhatikan kalimat-kalimat berikut.\n(1) Benih kemudian disiram secukupnya setiap pagi.\n(2) Pertama, siapkan pot dan tanah yang gembur.\n(3) Setelah beberapa hari, tunas mulai muncul dari tanah.\n(4) Tanam benih sedalam dua sentimeter di tengah pot.\n\nUrutan kalimat yang runtut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "(2) - (1) - (4) - (3)",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "(4) - (2) - (1) - (3)",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "(2) - (4) - (1) - (3)",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "(1) - (2) - (4) - (3)",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "(2) - (4) - (3) - (1)",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Tahapan menanam dimulai dengan menyiapkan pot dan tanah (2), menanam benih (4), menyiramnya (1), dan akhirnya tunas muncul (3). Urutan itu mengikuti kronologi proses secara logis."
+ },
+ {
+  "id": "DU-PBM38",
+  "subtes": "PBM",
+  "topik": "kerangka karangan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Seorang siswa akan menulis karangan argumentasi berjudul \"Pentingnya Sarapan bagi Pelajar\". Kerangka yang paling logis adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Simpulan dan ajakan - pengertian sarapan - manfaat sarapan - akibat melewatkan sarapan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Akibat melewatkan sarapan - simpulan - pengertian sarapan - manfaat sarapan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Manfaat sarapan - simpulan - pengertian sarapan - akibat melewatkan sarapan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Pengertian sarapan - simpulan - akibat melewatkan sarapan - manfaat sarapan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Pengertian sarapan - manfaat sarapan bagi konsentrasi - akibat melewatkan sarapan - simpulan dan ajakan",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Kerangka karangan argumentasi bergerak dari pengenalan topik, pemaparan argumen pendukung dan akibatnya, lalu ditutup simpulan dan ajakan. Urutan tersebut membuat gagasan berkembang secara runtut."
+ },
+ {
+  "id": "DU-PBM39",
+  "subtes": "PBM",
+  "topik": "makna kalimat",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Wacana: \"Jangan membuang waktu, karena waktu yang hilang tidak dapat kembali,\" kata guru kepada siswa kelas akhir.\n\nMakna kalimat yang disampaikan guru tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Siswa tidak boleh melihat jam dinding",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Siswa harus memanfaatkan waktu sebaik-baiknya",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Waktu dapat dibeli kembali jika hilang",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Siswa kelas akhir tidak memerlukan waktu belajar",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Guru melarang siswa beristirahat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Ungkapan \"membuang waktu\" berarti menyia-nyiakan waktu, dan waktu yang hilang tidak dapat kembali. Makna keseluruhan kalimat adalah nasihat agar siswa memanfaatkan waktu sebaik-baiknya."
+ },
+ {
+  "id": "DU-PBM40",
+  "subtes": "PBM",
+  "topik": "menulis",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Kalimat yang paling tepat digunakan sebagai kalimat penutup paragraf argumentasi tentang penghematan air adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Air adalah zat yang sangat penting bagi kehidupan manusia.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Banyak orang masih membiarkan keran mengalir tanpa digunakan.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Penghematan air dapat dilakukan dengan memperbaiki keran yang bocor.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Dengan demikian, menghemat air adalah tanggung jawab bersama demi keberlanjutan hidup.",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Di beberapa daerah, persediaan air bersih semakin berkurang.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Kalimat penutup paragraf argumentasi merangkum gagasan dan menegaskan sikap penulis. Kalimat yang diawali \"dengan demikian\" dan menyebut tanggung jawab bersama berfungsi sebagai simpulan, sedangkan pilihan lain adalah pembuka atau rincian argumen."
+ }
+]
