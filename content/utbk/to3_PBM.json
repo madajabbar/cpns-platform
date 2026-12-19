@@ -1,0 +1,742 @@
+[
+ {
+  "id": "T3-PBM01",
+  "subtes": "PBM",
+  "topik": "EYD",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Penulisan kata baku yang tepat terdapat pada kalimat ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Ia membeli obat di apotik dekat rumah.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Surat ijin itu sudah ditandatangani kepala sekolah.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Setiap keputusan mengandung resiko.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Jadwal praktik dokter ditempel di papan pengumuman.",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Aktifitas siswa dimulai pukul tujuh pagi.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Kata jadwal dan praktik adalah bentuk baku. Apotek, izin, risiko, dan aktivitas adalah bentuk baku dari kata pada opsi lain."
+ },
+ {
+  "id": "T3-PBM02",
+  "subtes": "PBM",
+  "topik": "EYD",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Penulisan huruf kapital yang tepat terdapat pada kalimat ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "saya pergi ke jakarta kemarin.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Kami merayakan Hari Kemerdekaan pada 17 Agustus.",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Bulan januari adalah awal tahun.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Ia membaca novel laskar pelangi.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Gunung semeru terletak di Jawa Timur.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Awal kalimat, nama hari besar, dan nama bulan ditulis dengan huruf kapital. Opsi lain salah pada awal kalimat atau nama diri."
+ },
+ {
+  "id": "T3-PBM03",
+  "subtes": "PBM",
+  "topik": "EYD",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kalimat yang menggunakan kata baku adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Nasehat guru itu sangat bermanfaat.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Pada jaman dahulu, orang menulis di daun lontar.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Praktek laboratorium dilakukan setiap Jumat.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Analisa data selesai dalam dua hari.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Sistem pendaftaran baru mulai berlaku bulan ini.",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Bentuk baku kata pada opsi lain adalah nasihat, zaman, praktik, dan analisis. Kata sistem sudah baku."
+ },
+ {
+  "id": "T3-PBM04",
+  "subtes": "PBM",
+  "topik": "EYD",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Penulisan yang tepat terdapat pada kalimat ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rapat dimulai pukul 07.30.",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Harga buku itu Rp. 50.000,00.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Suhu udara mencapai 30 derajat celcius.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Luas tanah itu 100 m2.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Ia mendapat peringkat ke 1 di kelasnya.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Penulisan waktu pukul 07.30 sudah tepat. Lambang rupiah tidak diikuti titik, Celsius berhuruf kapital, satuan luas memakai pangkat dua, dan peringkat ditulis ke-1."
+ },
+ {
+  "id": "T3-PBM05",
+  "subtes": "PBM",
+  "topik": "kalimat efektif",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Kalimat yang efektif adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Para siswa-siswa berkumpul di aula.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Ia sangat gembira sekali menerima hadiah itu.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Siswa itu membaca buku di perpustakaan.",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Demi untuk mencapai tujuan, ia bekerja keras.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Buku itu sudah saya baca oleh saya kemarin.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Opsi C hemat dan jelas. Opsi lain mengandung pengulangan jamak, pleonasme, atau struktur yang tidak baku."
+ },
+ {
+  "id": "T3-PBM06",
+  "subtes": "PBM",
+  "topik": "kalimat efektif",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kalimat berikut yang paling efektif adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Agar lulus ujian, ia belajar dengan tekun.",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Supaya agar lulus ujian, ia belajar dengan tekun.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Ia belajar dengan sangat tekun sekali agar lulus.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Karena sebab ingin lulus, ia belajar tekun.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Demi untuk lulus ujian, ia belajar tekun.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Kalimat A menggunakan satu penanda tujuan secara tepat tanpa pengulangan makna."
+ },
+ {
+  "id": "T3-PBM07",
+  "subtes": "PBM",
+  "topik": "kalimat efektif",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kalimat yang subjeknya jelas adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Di dalam rapat membahas anggaran tahunan.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Bagi siswa yang terlambat dilarang masuk kelas.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Panitia membahas anggaran dalam rapat.",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengenai masalah itu akan dibahas besok.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Dengan adanya peraturan baru membuat siswa tertib.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Kalimat C memiliki subjek panitia dan predikat membahas yang jelas. Kalimat lain subjeknya hilang atau kabur."
+ },
+ {
+  "id": "T3-PBM08",
+  "subtes": "PBM",
+  "topik": "kalimat efektif",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Kalimat yang paling efektif dan tidak ambigu adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Ia mengembalikan buku itu kemarin sore hari.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Siswa yang memakai seragam merah itu kakak saya.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Rumah besar di ujung jalan itu milik pamannya yang baru.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Buku sejarah baru itu dibeli kemarin.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Keputusan itu diambil setelah mempertimbangkan berbagai masukan.",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Kalimat E jelas dan hemat. Opsi lain mengandung redundansi atau keambiguan frasa."
+ },
+ {
+  "id": "T3-PBM09",
+  "subtes": "PBM",
+  "topik": "makna kata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Makna kata \"gigih\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "mudah menyerah",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "ulet dan tekun berusaha",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "cepat marah",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "suka menunda",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "ragu-ragu",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Gigih berarti teguh dan ulet dalam berusaha mencapai tujuan."
+ },
+ {
+  "id": "T3-PBM10",
+  "subtes": "PBM",
+  "topik": "makna kata",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kata \"ambigu\" bermakna ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "sangat jelas",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "bersifat resmi",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "tidak penting",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "bermakna ganda",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "berlawanan arti",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Ambigu berarti memiliki lebih dari satu makna sehingga menimbulkan keraguan penafsiran."
+ },
+ {
+  "id": "T3-PBM11",
+  "subtes": "PBM",
+  "topik": "makna kalimat",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Makna kalimat \"Buku adalah jendela dunia\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Buku berbentuk seperti jendela",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Membaca buku membuka wawasan tentang dunia",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Dunia dapat dilihat dari jendela",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Buku hanya berguna untuk melihat pemandangan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Jendela harus dibuat dari buku",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Kalimat tersebut bermakna kias: melalui buku, seseorang memperoleh pengetahuan dan wawasan yang luas."
+ },
+ {
+  "id": "T3-PBM12",
+  "subtes": "PBM",
+  "topik": "makna kalimat",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Makna kalimat \"Sejak ayahnya meninggal, Raka menjadi tulang punggung keluarga\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Raka mengalami cedera tulang punggung",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Raka adalah anak tertua",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Raka bekerja sebagai dokter tulang",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Raka tinggal bersama keluarganya",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Raka menjadi penopang utama kehidupan keluarganya",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Tulang punggung keluarga adalah ungkapan untuk orang yang menjadi penopang utama, terutama secara ekonomi."
+ },
+ {
+  "id": "T3-PBM13",
+  "subtes": "PBM",
+  "topik": "ide pokok",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Menanam pohon di halaman sekolah membuat udara terasa lebih sejuk. Pohon juga menjadi tempat berteduh saat istirahat. Selain itu, siswa belajar merawat lingkungan sejak dini. Ide pokok paragraf tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Siswa hanya belajar di dalam kelas",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Pohon membuat halaman sekolah kotor",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Istirahat sebaiknya dilakukan di dalam ruangan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Menanam pohon di sekolah memberikan berbagai manfaat",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Udara sejuk hanya ada pada pagi hari",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Ketiga kalimat menjelaskan manfaat menanam pohon di sekolah."
+ },
+ {
+  "id": "T3-PBM14",
+  "subtes": "PBM",
+  "topik": "ide pokok",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sampah organik dapat diolah menjadi kompos. Kompos menyuburkan tanah tanpa bahan kimia berbahaya. Pengolahan ini juga mengurangi jumlah sampah yang dibuang ke tempat pembuangan akhir. Ide pokok paragraf tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Pengolahan sampah organik menjadi kompos bermanfaat bagi tanah dan lingkungan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Tempat pembuangan akhir harus diperluas",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Bahan kimia selalu berbahaya",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Tanah tidak memerlukan pupuk",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Sampah organik tidak dapat dimanfaatkan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Paragraf membahas manfaat mengolah sampah organik menjadi kompos."
+ },
+ {
+  "id": "T3-PBM15",
+  "subtes": "PBM",
+  "topik": "simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah perpustakaan memperpanjang jam buka hingga malam hari. Jumlah pengunjung pada malam hari ternyata cukup banyak, terutama pelajar yang belajar kelompok. Simpulan yang tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Perpustakaan sebaiknya tutup lebih awal",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Pelajar tidak suka belajar kelompok",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Perpanjangan jam buka perpustakaan dimanfaatkan dengan baik oleh pengunjung",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Semua pengunjung datang pada malam hari",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Jam buka tidak memengaruhi jumlah pengunjung",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Banyaknya pengunjung malam menunjukkan perpanjangan jam buka dimanfaatkan pengunjung."
+ },
+ {
+  "id": "T3-PBM16",
+  "subtes": "PBM",
+  "topik": "simpulan",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Sebuah artikel menyatakan bahwa membaca 15 menit setiap hari meningkatkan kosakata. Artikel itu mengutip penelitian pada 2.000 siswa selama satu tahun yang menunjukkan kelompok pembaca rutin memperoleh skor kosakata lebih tinggi. Simpulan yang paling tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Membaca 15 menit pasti membuat semua siswa menjadi penulis",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Kosakata hanya dapat ditingkatkan dengan membaca",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Siswa yang tidak membaca tidak memiliki kosakata",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Penelitian tersebut tidak dapat dipercaya sama sekali",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Ada bukti penelitian bahwa membaca rutin berkaitan dengan kosakata yang lebih baik",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Simpulan harus sesuai bukti: penelitian menunjukkan kaitan membaca rutin dengan skor kosakata lebih tinggi, bukan jaminan mutlak bagi semua orang."
+ },
+ {
+  "id": "T3-PBM17",
+  "subtes": "PBM",
+  "topik": "kepaduan & keruntutan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Perhatikan kalimat-kalimat berikut. (1) Ia kemudian menyiram bibit itu setiap pagi. (2) Bimo menanam bibit cabai di pot. (3) Beberapa minggu kemudian, tanaman cabai mulai berbuah. (4) Ia meletakkan pot di tempat yang terkena sinar matahari. Urutan yang runtut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "(1)-(2)-(3)-(4)",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "(2)-(4)-(1)-(3)",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "(4)-(2)-(1)-(3)",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "(2)-(1)-(4)-(3)",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "(3)-(2)-(4)-(1)",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Urutan logisnya: menanam bibit, meletakkan pot di tempat bercahaya, menyiram setiap pagi, lalu tanaman berbuah."
+ },
+ {
+  "id": "T3-PBM18",
+  "subtes": "PBM",
+  "topik": "menulis",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Dalam menulis paragraf argumentasi, kalimat yang paling tepat untuk mendukung pendapat \"transportasi umum perlu diperbaiki\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Data menunjukkan 60% penumpang mengeluhkan keterlambatan bus setiap hari.",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Transportasi umum adalah alat transportasi.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Semua orang menyukai bus yang bersih.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Perbaikan transportasi umum adalah hal yang baik.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Bus berwarna biru terlihat menarik.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Dukungan argumentasi yang kuat berupa data konkret tentang keluhan penumpang, bukan pernyataan umum atau selera."
+ },
+ {
+  "id": "T3-PBM19",
+  "subtes": "PBM",
+  "topik": "kerangka karangan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kerangka karangan tentang \"Manfaat Olahraga bagi Pelajar\" yang paling runtut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Kesimpulan - manfaat fisik - pengertian olahraga - manfaat mental",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Manfaat mental - kesimpulan - pengertian olahraga - manfaat fisik",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Pengertian olahraga - kesimpulan - manfaat fisik - manfaat mental",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Pengertian olahraga - manfaat fisik - manfaat mental - kesimpulan",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Manfaat fisik - pengertian olahraga - kesimpulan - manfaat mental",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Kerangka yang runtut dimulai dari pengertian, dilanjutkan manfaat-manfaat, dan diakhiri kesimpulan."
+ },
+ {
+  "id": "T3-PBM20",
+  "subtes": "PBM",
+  "topik": "konjungsi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Kalimat yang menggunakan konjungsi korelatif yang tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Ia tidak hanya rajin, melainkan juga jujur.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Ia tidak hanya rajin, tetapi jujur juga.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Ia tidak hanya rajin, tetapi juga jujur.",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Ia tidak hanya rajin, dan juga jujur.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Ia tidak hanya rajin, sedangkan juga jujur.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Pasangan konjungsi korelatif yang baku adalah tidak hanya ... tetapi juga ...."
+ }
+]

@@ -104,15 +104,23 @@ export default function UtbkWorldPage() {
       <section className="uw-boss">
         <div className="uw-boss-body">
           <span className="uw-boss-badge">BOS SIMULASI</span>
-          <h2>Try Out UTBK #1</h2>
+          <h2>Try Out UTBK #1, #2 &amp; #3</h2>
           <p>
             Simulasi penuh mengikuti jumlah soal & durasi resmi per subtes — {cfg.subtes.reduce((n, s) => n + s.count, 0)} soal.
             Skor akhir ditampilkan sebagai skor latihan (estimasi) 200–800 per subtes.
           </p>
         </div>
-        <Link href="/battle?mode=boss&tryout=1&track=utbk" className="uw-boss-cta">
-          Hadapi Bos Simulasi
-        </Link>
+        <div className="uw-boss-links">
+          <Link href="/battle?mode=boss&tryout=1&track=utbk" className="uw-boss-cta">
+            Hadapi Bos Simulasi #1
+          </Link>
+          <Link href="/battle?mode=boss&tryout=2&track=utbk" className="uw-boss-cta">
+            Hadapi Bos Simulasi #2
+          </Link>
+          <Link href="/battle?mode=boss&tryout=3&track=utbk" className="uw-boss-cta">
+            Hadapi Bos Simulasi #3
+          </Link>
+        </div>
       </section>
 
       <section className="uw-remedial">
@@ -160,6 +168,7 @@ export default function UtbkWorldPage() {
         .uw-boss { max-width: 860px; margin: 28px auto 0; background: linear-gradient(160deg, rgba(30,38,70,.9), rgba(12,16,34,.95)); border: 1.5px solid #d9b45b; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
         .uw-boss-badge { color: #d9b45b; font-size: 11px; font-weight: 800; letter-spacing: 1.5px; }
         .uw-boss h2 { font-size: 20px; }
+        .uw-boss-links { display: flex; flex-wrap: wrap; gap: 10px; }
         .uw-boss-cta { background: #d9b45b; color: #14182b; font-weight: 800; font-size: 14px; border-radius: 10px; padding: 11px 16px; text-decoration: none; }
         .uw-btn-ghost { border: 1.5px solid #cbb478; color: #cbb478; border-radius: 10px; padding: 10px 16px; font-weight: 700; font-size: 13px; text-decoration: none; display: inline-block; }
       `}</style>

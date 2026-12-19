@@ -1,0 +1,1112 @@
+[
+ {
+  "id": "T3-PU01",
+  "subtes": "PU",
+  "topik": "penalaran induktif - analogi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Pasangan kata \"sendok : makan\" setara dengan pasangan kata ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "buku : rak",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "sepatu : kaki",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "sapu : menyapu",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "dokter : pasien",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "awan : langit",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Sendok adalah alat untuk makan; hubungan alat-fungsi yang sama terdapat pada sapu untuk menyapu. Pasangan lain menunjukkan tempat, bagian tubuh, profesi-objek, atau lokasi."
+ },
+ {
+  "id": "T3-PU02",
+  "subtes": "PU",
+  "topik": "penalaran induktif - analogi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Hubungan pada pasangan kata \"penyair : puisi\" setara dengan hubungan pada pasangan kata ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "pelukis : lukisan",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "pembaca : buku",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "toko : barang dagangan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "kertas : pena",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "perpustakaan : rak buku",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Penyair menghasilkan puisi, sebagaimana pelukis menghasilkan lukisan. Keduanya merupakan hubungan pencipta dengan hasil karyanya."
+ },
+ {
+  "id": "T3-PU03",
+  "subtes": "PU",
+  "topik": "penalaran induktif - analogi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Pasangan kata \"daun : pohon\" setara dengan pasangan kata ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "buku : halaman",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "guru : kelas",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "jari : tangan",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "kata : kamus",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "ikan : laut",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Daun adalah bagian dari pohon; hubungan bagian-keseluruhan yang searah terdapat pada jari sebagai bagian dari tangan. Buku : halaman justru berkebalikan arah."
+ },
+ {
+  "id": "T3-PU04",
+  "subtes": "PU",
+  "topik": "penalaran induktif - silogisme",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Semua kucing adalah mamalia. Momo adalah seekor kucing. Kesimpulan yang tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Momo mungkin mamalia",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Momo adalah mamalia",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Semua mamalia adalah kucing",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Momo bukan mamalia",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Sebagian kucing bukan mamalia",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Karena semua kucing termasuk mamalia dan Momo adalah kucing, Momo pasti termasuk mamalia."
+ },
+ {
+  "id": "T3-PU05",
+  "subtes": "PU",
+  "topik": "penalaran induktif - silogisme",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Semua peserta lomba wajib membawa kartu peserta. Rani adalah peserta lomba. Kesimpulan yang pasti benar adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rani mungkin membawa kartu peserta",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Hanya Rani yang membawa kartu peserta",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Semua yang membawa kartu peserta adalah peserta lomba",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Rani wajib membawa kartu peserta",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Rani tidak perlu membawa kartu peserta",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Kewajiban membawa kartu berlaku bagi semua peserta lomba, dan Rani adalah peserta, sehingga Rani wajib membawa kartu peserta."
+ },
+ {
+  "id": "T3-PU06",
+  "subtes": "PU",
+  "topik": "penalaran induktif - silogisme",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Semua A adalah B. Sebagian B adalah C. Kesimpulan yang dapat dipastikan adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Semua A adalah C",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Hubungan antara A dan C tidak dapat dipastikan dari premis tersebut",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Sebagian A pasti adalah C",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Tidak ada A yang merupakan C",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Semua C adalah A",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Sebagian B yang merupakan C bisa saja bukan anggota A, sehingga hubungan A dan C tidak dapat dipastikan hanya dari kedua premis itu."
+ },
+ {
+  "id": "T3-PU07",
+  "subtes": "PU",
+  "topik": "penalaran induktif - generalisasi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Survei terhadap 400 siswa dari tiga sekolah menunjukkan 72% siswa lebih suka belajar kelompok daripada belajar sendiri. Kesimpulan yang paling tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Semua siswa di Indonesia lebih suka belajar kelompok",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Belajar kelompok selalu lebih efektif daripada belajar sendiri",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Tidak ada siswa yang suka belajar sendiri",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Sekolah harus menghapus tugas individu",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Mayoritas siswa yang disurvei lebih suka belajar kelompok",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Kesimpulan harus dibatasi pada kelompok yang disurvei: mayoritas responden lebih suka belajar kelompok. Generalisasi ke seluruh siswa atau klaim efektivitas tidak didukung data."
+ },
+ {
+  "id": "T3-PU08",
+  "subtes": "PU",
+  "topik": "penalaran induktif - generalisasi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Lima warung kopi di satu jalan terlihat ramai setiap kali hujan turun. Seseorang menyimpulkan bahwa semua warung kopi selalu ramai saat hujan. Kelemahan utama kesimpulan tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Sampelnya terlalu kecil dan terbatas untuk generalisasi seluas itu",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Hujan tidak pernah memengaruhi jumlah pembeli",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Warung kopi tidak boleh buka saat hujan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Kesimpulan itu pasti benar karena diamati berulang kali",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Ramainya warung hanya dapat dijelaskan oleh harga",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Pengamatan pada lima warung di satu jalan tidak cukup mewakili semua warung kopi, sehingga generalisasi tersebut terlalu luas."
+ },
+ {
+  "id": "T3-PU09",
+  "subtes": "PU",
+  "topik": "penalaran induktif - generalisasi",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Di satu kota pesisir, penjualan payung meningkat setiap musim hujan selama tiga tahun terakhir. Kesimpulan yang paling dapat dipertahankan adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Musim hujan pasti menyebabkan penjualan payung meningkat di semua kota",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Semua warga kota tersebut membeli payung baru setiap tahun",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Penjualan payung di kota lain pasti ikut meningkat",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Di kota tersebut, penjualan payung cenderung meningkat pada musim hujan",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Harga payung pasti naik setiap musim hujan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Data hanya mendukung pola di kota tersebut selama periode pengamatan. Klaim sebab-akibat mutlak dan generalisasi ke kota lain melampaui bukti."
+ },
+ {
+  "id": "T3-PU10",
+  "subtes": "PU",
+  "topik": "penalaran induktif - hubungan kausal",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Setelah jalan utama ditutup untuk perbaikan, kemacetan di jalan alternatif meningkat tajam. Penjelasan yang paling masuk akal adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Pengendara berhenti menggunakan kendaraan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Jalan alternatif menjadi lebih lebar",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Arus kendaraan beralih ke jalan alternatif sehingga bebannya bertambah",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Perbaikan jalan selalu menyebabkan hujan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Kemacetan tidak berhubungan dengan penutupan jalan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Penutupan jalan utama mengalihkan arus kendaraan ke jalan alternatif; tambahan beban itulah yang paling masuk akal menjelaskan kemacetan."
+ },
+ {
+  "id": "T3-PU11",
+  "subtes": "PU",
+  "topik": "penalaran induktif - hubungan kausal",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Tanaman di dekat jendela tumbuh miring ke arah cahaya matahari. Sebab yang paling tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Tanaman menghindari cahaya",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Akar tanaman tumbuh ke atas",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Jendela menarik tanaman secara magnetis",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Tanaman tumbuh mengikuti arah datangnya cahaya untuk fotosintesis",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Tanaman miring karena tidak disiram sama sekali",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Batang tanaman cenderung tumbuh ke arah cahaya agar daun memperoleh cahaya untuk fotosintesis, sehingga tanaman tampak miring ke jendela."
+ },
+ {
+  "id": "T3-PU12",
+  "subtes": "PU",
+  "topik": "penalaran induktif - hubungan kausal",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Penjualan minuman dingin sebuah toko naik pada minggu yang sama ketika toko memasang iklan baru dan cuaca menjadi sangat panas. Kesimpulan yang paling tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Iklan baru pasti satu-satunya penyebab kenaikan penjualan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Cuaca panas tidak mungkin berpengaruh",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Kenaikan penjualan pasti disebabkan cuaca panas saja",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Iklan baru terbukti tidak efektif",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Belum dapat dipastikan iklan penyebabnya karena cuaca panas juga dapat menjelaskan kenaikan itu",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Ada dua faktor yang berubah bersamaan, sehingga pengaruh iklan belum dapat dipisahkan dari pengaruh cuaca panas."
+ },
+ {
+  "id": "T3-PU13",
+  "subtes": "PU",
+  "topik": "penalaran deduktif - validitas argumen",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Perhatikan argumen berikut: \"Jika hujan, lapangan basah. Lapangan basah. Jadi, pasti hujan.\" Argumen tersebut ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Valid karena kesimpulannya selalu benar",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Tidak valid karena lapangan dapat basah oleh sebab lain selain hujan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Valid karena kedua premisnya benar",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Tidak valid karena lapangan tidak pernah basah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Valid karena hujan adalah satu-satunya penyebab lapangan basah",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Lapangan basah dapat disebabkan penyiraman atau sebab lain. Menyimpulkan hujan dari akibatnya adalah kesalahan penalaran, sehingga argumen tidak valid."
+ },
+ {
+  "id": "T3-PU14",
+  "subtes": "PU",
+  "topik": "penalaran deduktif - validitas argumen",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Perhatikan argumen berikut: \"Semua bilangan genap habis dibagi dua. Empat belas adalah bilangan genap. Jadi, empat belas habis dibagi dua.\" Argumen tersebut ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Valid karena kesimpulan mengikuti premis secara pasti",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Tidak valid karena 14 bukan bilangan genap",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Tidak valid karena semua bilangan habis dibagi dua",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Valid hanya jika 14 lebih besar dari 10",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Tidak dapat dinilai",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Premis umum dan premis khusus memastikan kesimpulan: 14 genap, maka 14 habis dibagi dua. Argumennya valid."
+ },
+ {
+  "id": "T3-PU15",
+  "subtes": "PU",
+  "topik": "penalaran deduktif - validitas argumen",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Tidak ada peserta yang datang terlambat boleh masuk ruangan. Dina diperbolehkan masuk ruangan. Kesimpulan yang pasti benar adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Dina datang paling awal",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Dina adalah panitia",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Dina membawa kartu peserta",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Dina datang tepat waktu",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Dina tidak datang terlambat",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Jika Dina terlambat, ia tidak boleh masuk. Karena Dina boleh masuk, Dina pasti tidak datang terlambat."
+ },
+ {
+  "id": "T3-PU16",
+  "subtes": "PU",
+  "topik": "perbandingan logis",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Ani lebih tinggi daripada Budi. Budi lebih tinggi daripada Citra. Pernyataan yang benar adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Citra paling tinggi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Budi lebih tinggi daripada Ani",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Ani dan Citra sama tinggi",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Citra lebih tinggi daripada Budi",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Ani paling tinggi di antara ketiganya",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Urutan tinggi mereka adalah Ani, lalu Budi, lalu Citra, sehingga Ani yang paling tinggi."
+ },
+ {
+  "id": "T3-PU17",
+  "subtes": "PU",
+  "topik": "perbandingan logis",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Umur Sari lebih tua daripada umur Tono. Umur Tono lebih tua daripada umur Wati. Umur Wati lebih tua daripada umur Yoga. Yang paling muda adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Sari",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Tono",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Wati",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Yoga",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Tidak dapat ditentukan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Rantai perbandingan menunjukkan Sari tertua dan Yoga termuda: Sari > Tono > Wati > Yoga."
+ },
+ {
+  "id": "T3-PU18",
+  "subtes": "PU",
+  "topik": "perbandingan logis",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kotak P lebih berat daripada kotak Q. Kotak R lebih ringan daripada kotak Q. Kotak S lebih berat daripada kotak P. Urutan dari yang paling berat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "P, S, Q, R",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Q, P, S, R",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "S, P, Q, R",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "R, Q, P, S",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "S, Q, P, R",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "S lebih berat dari P, P lebih berat dari Q, dan Q lebih berat dari R, sehingga urutannya S, P, Q, R."
+ },
+ {
+  "id": "T3-PU19",
+  "subtes": "PU",
+  "topik": "perbandingan logis",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Dalam lomba lari, Eka finis sebelum Fajar. Gita finis sesudah Fajar tetapi sebelum Hadi. Hadi finis sebelum Intan. Urutan finis dari yang pertama adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Fajar, Eka, Gita, Hadi, Intan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Eka, Fajar, Gita, Hadi, Intan",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Eka, Gita, Fajar, Intan, Hadi",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Gita, Eka, Fajar, Hadi, Intan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Eka, Fajar, Hadi, Gita, Intan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Eka mendahului Fajar, Fajar mendahului Gita, Gita mendahului Hadi, dan Hadi mendahului Intan."
+ },
+ {
+  "id": "T3-PU20",
+  "subtes": "PU",
+  "topik": "pengambilan keputusan",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Rudi harus tiba di stasiun secepat mungkin. Rute A memerlukan 35 menit, rute B 28 menit, rute C 40 menit, rute D 31 menit, dan rute E 45 menit. Rute yang sebaiknya dipilih adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rute B",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Rute A",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Rute C",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Rute D",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Rute E",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Rute B memerlukan waktu paling singkat, yaitu 28 menit."
+ },
+ {
+  "id": "T3-PU21",
+  "subtes": "PU",
+  "topik": "pengambilan keputusan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Beasiswa diberikan kepada siswa dengan nilai rata-rata sekurang-kurangnya 85 dan aktif dalam organisasi sekolah. Siswa yang memenuhi syarat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Lala: nilai 88 dan aktif organisasi",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Maman: nilai 90 dan tidak aktif organisasi",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Nina: nilai 84 dan aktif organisasi",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Omar: nilai 80 dan tidak aktif organisasi",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Putri: nilai 85 dan tidak aktif organisasi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Syaratnya harus terpenuhi keduanya. Hanya Lala yang nilainya sekurang-kurangnya 85 dan aktif berorganisasi."
+ },
+ {
+  "id": "T3-PU22",
+  "subtes": "PU",
+  "topik": "pengambilan keputusan",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Sebuah tim harus memilih satu kegiatan pada Sabtu pagi. Kriteria utama adalah kegiatan selesai sebelum pukul 11.00 dan biayanya tidak lebih dari Rp500.000. Pilihan yang memenuhi kedua kriteria adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Seminar: selesai 12.00, biaya Rp300.000",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Pelatihan: selesai 10.30, biaya Rp450.000",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Kunjungan: selesai 10.00, biaya Rp650.000",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Lomba: selesai 11.30, biaya Rp400.000",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Pameran: selesai 10.45, biaya Rp550.000",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Hanya pelatihan yang selesai sebelum 11.00 sekaligus berbiaya tidak lebih dari Rp500.000."
+ },
+ {
+  "id": "T3-PU23",
+  "subtes": "PU",
+  "topik": "logika matematika - implikasi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Jika peserta lulus seleksi, maka peserta mengikuti pelatihan. Budi lulus seleksi. Kesimpulan yang tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Budi tidak mengikuti pelatihan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Budi mungkin lulus seleksi",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Semua peserta mengikuti pelatihan",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Budi mengikuti pelatihan",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Budi gagal seleksi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Premis implikasi dan fakta Budi lulus seleksi memastikan Budi mengikuti pelatihan."
+ },
+ {
+  "id": "T3-PU24",
+  "subtes": "PU",
+  "topik": "logika matematika - implikasi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Jika baterai penuh, maka lampu indikator berwarna hijau. Lampu indikator tidak berwarna hijau. Kesimpulan yang tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Baterai pasti rusak",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Baterai penuh",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Lampu indikator rusak",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Tidak ada kesimpulan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Baterai tidak penuh",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Kontraposisi implikasi tersebut adalah: jika lampu tidak hijau, maka baterai tidak penuh."
+ },
+ {
+  "id": "T3-PU25",
+  "subtes": "PU",
+  "topik": "logika matematika - implikasi dan kontraposisi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kontraposisi dari pernyataan \"Jika siswa rajin berlatih, maka staminanya meningkat\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Jika siswa tidak rajin berlatih, maka staminanya tidak meningkat",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Jika stamina siswa meningkat, maka siswa rajin berlatih",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Jika stamina siswa tidak meningkat, maka siswa tidak rajin berlatih",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Siswa rajin berlatih dan staminanya meningkat",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Siswa tidak rajin berlatih atau staminanya meningkat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Kontraposisi menukar dan menegasikan kedua bagian: jika stamina tidak meningkat, maka siswa tidak rajin berlatih."
+ },
+ {
+  "id": "T3-PU26",
+  "subtes": "PU",
+  "topik": "logika matematika - implikasi dan kontraposisi",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Diketahui: jika p maka q; jika q maka r. Jika r tidak terjadi, kesimpulan yang pasti adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "p terjadi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "q terjadi",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "p tidak terjadi",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "p dan q terjadi",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Tidak ada kesimpulan tentang p",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Dari kedua implikasi diperoleh jika p maka r. Kontraposisinya: jika r tidak terjadi, maka p tidak terjadi."
+ },
+ {
+  "id": "T3-PU27",
+  "subtes": "PU",
+  "topik": "logika matematika - kontraposisi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kontraposisi dari \"Jika hujan turun, maka jalanan licin\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Jika hujan tidak turun, maka jalanan tidak licin",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Jika jalanan licin, maka hujan turun",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Hujan turun dan jalanan licin",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Jika hujan turun, maka jalanan tidak licin",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Jika jalanan tidak licin, maka hujan tidak turun",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Kontraposisi dibentuk dengan menukar urutan serta menegasikan hipotesis dan konklusi."
+ },
+ {
+  "id": "T3-PU28",
+  "subtes": "PU",
+  "topik": "logika matematika - negasi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Negasi dari pernyataan \"Semua siswa hadir hari ini\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Ada siswa yang tidak hadir hari ini",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Semua siswa tidak hadir hari ini",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Tidak ada siswa yang hadir hari ini",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Sebagian siswa hadir hari ini",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Ada siswa yang hadir hari ini",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Negasi pernyataan universal \"semua\" adalah pernyataan eksistensial \"ada yang tidak\"."
+ },
+ {
+  "id": "T3-PU29",
+  "subtes": "PU",
+  "topik": "logika matematika - negasi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Negasi dari pernyataan \"Tidak ada peserta yang membawa kalkulator\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Semua peserta membawa kalkulator",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Ada peserta yang membawa kalkulator",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Tidak ada peserta yang tidak membawa kalkulator",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Sebagian peserta tidak membawa kalkulator",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Semua peserta tidak membawa kalkulator",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Lawan dari \"tidak ada yang membawa\" adalah \"ada yang membawa\", bukan \"semua membawa\"."
+ },
+ {
+  "id": "T3-PU30",
+  "subtes": "PU",
+  "topik": "logika matematika - negasi implikasi",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Negasi dari pernyataan \"Jika Andi belajar, maka Andi lulus\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Jika Andi tidak belajar, maka Andi tidak lulus",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Andi tidak belajar dan Andi lulus",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Andi belajar atau Andi lulus",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Andi belajar dan Andi tidak lulus",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Jika Andi lulus, maka Andi belajar",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Implikasi p maka q hanya salah ketika p benar dan q salah, sehingga negasinya adalah Andi belajar dan Andi tidak lulus."
+ }
+]

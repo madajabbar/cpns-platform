@@ -1,0 +1,742 @@
+[
+ {
+  "id": "T3-PM01",
+  "subtes": "PM",
+  "topik": "pola bilangan",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Pola bilangan: 3, 7, 11, 15, ... Suku ke-20 dari pola tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "71",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "75",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "79",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "83",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "87",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Pola bertambah 4 setiap suku: Un = 3 + (n-1) × 4. Suku ke-20 = 3 + 19 × 4 = 3 + 76 = 79."
+ },
+ {
+  "id": "T3-PM02",
+  "subtes": "PM",
+  "topik": "pola bilangan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Pola bilangan: 2, 6, 12, 20, 30, ... Bilangan berikutnya adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "36",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "38",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "40",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "42",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "44",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Selisih antarsuku adalah 4, 6, 8, 10, sehingga selisih berikutnya 12. Bilangan berikutnya = 30 + 12 = 42."
+ },
+ {
+  "id": "T3-PM03",
+  "subtes": "PM",
+  "topik": "pola bilangan",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Pola bilangan: 80, 72, 65, 59, 54, ... Bilangan berikutnya adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "50",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "51",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "52",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "53",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "54",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Pengurangannya berurutan 8, 7, 6, 5, sehingga pengurangan berikutnya 4. Bilangan berikutnya = 54 - 4 = 50."
+ },
+ {
+  "id": "T3-PM04",
+  "subtes": "PM",
+  "topik": "aljabar",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Jika 2x + 6 = 20, maka nilai x adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "5",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "7",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "9",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "11",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "13",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "2x = 20 - 6 = 14, sehingga x = 7."
+ },
+ {
+  "id": "T3-PM05",
+  "subtes": "PM",
+  "topik": "aljabar",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Umur ibu tiga kali umur anaknya. Jika jumlah umur mereka 48 tahun, umur anak adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "8 tahun",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "9 tahun",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "10 tahun",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "11 tahun",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "12 tahun",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Misalkan umur anak x, maka umur ibu 3x. x + 3x = 48, sehingga 4x = 48 dan x = 12 tahun."
+ },
+ {
+  "id": "T3-PM06",
+  "subtes": "PM",
+  "topik": "aljabar",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Diketahui x + y = 17 dan x - y = 5. Nilai x adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "9",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "11",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "12",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "13",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "15",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Jumlahkan kedua persamaan: 2x = 22, sehingga x = 11."
+ },
+ {
+  "id": "T3-PM07",
+  "subtes": "PM",
+  "topik": "geometri",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Luas persegi panjang dengan panjang 13 cm dan lebar 6 cm adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "38 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "52 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "65 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "72 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "78 cm²",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Luas persegi panjang = panjang × lebar = 13 × 6 = 78 cm²."
+ },
+ {
+  "id": "T3-PM08",
+  "subtes": "PM",
+  "topik": "geometri",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Luas segitiga dengan alas 10 cm dan tinggi 8 cm adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "20 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "30 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "40 cm²",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "60 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "80 cm²",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Luas segitiga = 1/2 × alas × tinggi = 1/2 × 10 × 8 = 40 cm²."
+ },
+ {
+  "id": "T3-PM09",
+  "subtes": "PM",
+  "topik": "geometri",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Luas lingkaran berjari-jari 14 cm (π = 22/7) adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "154 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "308 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "462 cm²",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "616 cm²",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "770 cm²",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Luas lingkaran = πr² = 22/7 × 14 × 14 = 22 × 28 = 616 cm²."
+ },
+ {
+  "id": "T3-PM10",
+  "subtes": "PM",
+  "topik": "peluang & statistika",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Rata-rata dari nilai 70, 80, dan 90 adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "80",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "82",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "85",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "88",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "90",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Rata-rata = (70 + 80 + 90) : 3 = 240 : 3 = 80."
+ },
+ {
+  "id": "T3-PM11",
+  "subtes": "PM",
+  "topik": "peluang & statistika",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah kantong berisi 4 kelereng merah dan 6 kelereng biru. Peluang terambil kelereng merah adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "1/5",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "1/4",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "1/3",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "3/5",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "2/5",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Peluang merah = 4/(4+6) = 4/10 = 2/5."
+ },
+ {
+  "id": "T3-PM12",
+  "subtes": "PM",
+  "topik": "logika matematika",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Jika hujan turun, maka jalanan basah. Hujan turun. Kesimpulan yang tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Jalanan basah",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Jalanan kering",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Hujan berhenti",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Tidak ada kesimpulan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Jalanan licin",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Dari implikasi dan fakta hujan turun, disimpulkan jalanan basah."
+ },
+ {
+  "id": "T3-PM13",
+  "subtes": "PM",
+  "topik": "logika matematika",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Semua siswa kelas X memakai seragam pada hari Senin. Dina adalah siswa kelas X. Kesimpulan yang tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Dina mungkin memakai seragam",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Dina memakai seragam pada hari Senin",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Semua yang memakai seragam adalah siswa kelas X",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Dina tidak memakai seragam",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Hanya Dina yang memakai seragam",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Kewajiban memakai seragam berlaku untuk semua siswa kelas X, termasuk Dina."
+ },
+ {
+  "id": "T3-PM14",
+  "subtes": "PM",
+  "topik": "representasi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Tabel penjualan sebuah toko: Senin 20 barang, Selasa 35 barang, Rabu 30 barang. Total penjualan selama tiga hari adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "75 barang",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "80 barang",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "85 barang",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "90 barang",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "95 barang",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Total penjualan = 20 + 35 + 30 = 85 barang."
+ },
+ {
+  "id": "T3-PM15",
+  "subtes": "PM",
+  "topik": "representasi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Fungsi f dinyatakan dengan f(x) = 2x + 3. Nilai f(5) adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "9",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "10",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "11",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "13",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "15",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "f(5) = 2 × 5 + 3 = 13."
+ },
+ {
+  "id": "T3-PM16",
+  "subtes": "PM",
+  "topik": "pemecahan masalah kontekstual",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Harga satu buku Rp15.000. Harga 4 buku yang sama adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rp60.000",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Rp65.000",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Rp70.000",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Rp75.000",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Rp80.000",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Harga 4 buku = 4 × Rp15.000 = Rp60.000."
+ },
+ {
+  "id": "T3-PM17",
+  "subtes": "PM",
+  "topik": "pemecahan masalah kontekstual",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah mobil melaju dengan kecepatan tetap 60 km/jam selama 2,5 jam. Jarak yang ditempuh mobil adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "120 km",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "150 km",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "180 km",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "200 km",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "240 km",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Jarak = kecepatan × waktu = 60 × 2,5 = 150 km."
+ },
+ {
+  "id": "T3-PM18",
+  "subtes": "PM",
+  "topik": "pemecahan masalah kontekstual",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah jaket berharga Rp250.000 mendapat diskon 20%. Harga yang harus dibayar adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rp180.000",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Rp190.000",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Rp195.000",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Rp200.000",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Rp220.000",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Diskon = 20% × Rp250.000 = Rp50.000, sehingga harga bayar = Rp250.000 - Rp50.000 = Rp200.000."
+ },
+ {
+  "id": "T3-PM19",
+  "subtes": "PM",
+  "topik": "pemecahan masalah kontekstual",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Enam pekerja dapat menyelesaikan sebuah pekerjaan dalam 12 hari. Jika pekerjaan dikerjakan 8 pekerja dengan kecepatan sama, pekerjaan selesai dalam ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "5 hari",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "6 hari",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "7 hari",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "8 hari",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "9 hari",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Total beban kerja = 6 × 12 = 72 hari-pekerja. Dengan 8 pekerja, waktu = 72 : 8 = 9 hari."
+ },
+ {
+  "id": "T3-PM20",
+  "subtes": "PM",
+  "topik": "penalaran & pembuktian",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Pernyataan: jumlah dua bilangan ganjil selalu genap. Pembuktian yang benar adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Contoh 3 + 5 = 8 membuktikan pernyataan untuk semua bilangan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Bilangan ganjil selalu lebih besar dari bilangan genap",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Misalkan kedua bilangan 2a+1 dan 2b+1; jumlahnya 2(a+b+1) yang merupakan bilangan genap",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Jumlah dua bilangan apa pun selalu genap",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Bilangan ganjil tidak dapat dijumlahkan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Bentuk umum bilangan ganjil adalah 2a+1 dan 2b+1. Jumlahnya 2a+2b+2 = 2(a+b+1), yang habis dibagi dua sehingga genap."
+ }
+]
