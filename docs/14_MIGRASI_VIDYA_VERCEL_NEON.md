@@ -107,12 +107,31 @@ irisan 2.
 
 ## Irisan 3 — API Vercel Function (PR ini)
 
-- NestJS berjalan sebagai Vercel Function catch-all
-  `apps/api/api/[...path].js` -> handler ter-cache `src/serverless.ts`
+- NestJS berjalan sebagai Vercel Function entry tunggal
+  `apps/api/api/index.js` -> handler ter-cache `src/serverless.ts`
   (instance Nest+Express dibuat sekali per instance function, prefix
-  `/api`). Project Vercel API: Root Directory `apps/api`,
-  `vercel.json` di sana (build `tsc` + `copy-shared.mjs`, region
-  `sin1`, maxDuration 30, `includeFiles: shared/**`).
+  `/api`; IOFI-20261220-02 mengganti catch-all `[...path].js` tanpa
+  rewrite — `/api`, `/health`, `/auth/*` 404 di routing layer — dengan
+  rewrites eksplisit `/api` + `/api/:path*` + prefix bare
+  `(auth|battle|health|leaderboard|me|payments)(/:path*)?` ke
+  `/api/index.js`, handler menormalkan prefix bare ke `/api/...` dan
+  `/api` polos ke `/api/health`; root `/` statis `public/index.html`).
+  Catatan domain: `vidya-api.vercel.app` adalah domain production,
+  bukan preview PR — selama PR belum merge dan deployment production
+  dari `main` gagal, domain itu 404 walau preview READY; bukti luar
+  di domain production baru bisa sesudah merge gerbang Moona.
+  Project Vercel API: Root Directory `apps/api`,
+  `vercel.json` di sana (install `npm install --include=dev` agar
+  typescript devDependency tetap terpasang walau `NODE_ENV=production`,
+  build `tsc` + `copy-shared.mjs`, `outputDirectory: public`, pola
+  functions persis `api/index.js`, region `sin1`, maxDuration 30,
+  `includeFiles: shared/**`; Node dipin `engines 24.x`).
+  `apps/api/shared` adalah salinan ter-commit dari `shared/` root
+  sebagai fallback bila file di luar Root Directory tidak ikut build
+  Vercel — deployment production pertama vidya-api ERROR dan preview
+  baru READY sesudah fallback ini + `outputDirectory` (IOFI-20261220-01,
+  PR #73); sinkronisasi salinan dijaga test `vercel-config.spec.ts`,
+  jadi perubahan bank soal wajib menyalin ulang ke `apps/api/shared`.
 - Satu domain: web me-rewrite `/api/:path*` ke
   `<VIDYA_API_UPSTREAM>/api/:path*` hanya bila env server
   `VIDYA_API_UPSTREAM` diisi; `/api/formasi-match` filesystem tetap

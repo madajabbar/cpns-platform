@@ -1,0 +1,29 @@
+{
+  "default": "cpns",
+  "tracks": [
+    {
+      "slug": "cpns",
+      "nama": "CPNS",
+      "tagline": "CPNS — Perjalanan Menuju NIP",
+      "deskripsi": "Latihan soal SKD CPNS bergaya JRPG: TWK, TIU, TKP, try out 110 soal, dan pemetaan formasi CPNS 2024 dari data resmi.",
+      "status": "live",
+      "chips": ["Cek Formasi 8.401", "Try Out SKD ala JRPG", "Tracker Formasi"]
+    },
+    {
+      "slug": "utbk",
+      "nama": "UTBK-SNBT",
+      "tagline": "Perjalanan Menuju Kampus Impian",
+      "deskripsi": "Latihan soal UTBK-SNBT bergaya JRPG: 7 subtes resmi, simulasi UTBK penuh, dan drill per subtes.",
+      "status": "live",
+      "chips": ["7 Subtes Resmi", "Simulasi UTBK Penuh", "Drill per Subtes"]
+    },
+    {
+      "slug": "inggris",
+      "nama": "Bahasa Inggris",
+      "tagline": "Tes Bahasa Inggris — IELTS/PTE/TOEFL",
+      "deskripsi": "Persiapan tes bahasa Inggris internasional IELTS, PTE, dan TOEFL dalam satu dunia belajar.",
+      "status": "segera",
+      "chips": []
+    }
+  ]
+}

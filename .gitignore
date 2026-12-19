@@ -20,5 +20,6 @@ coverage/
 # tsc incremental build info
 *.tsbuildinfo
 
-# salinan shared untuk bundle Vercel Function (copy-shared.mjs)
-/apps/api/shared/
+# apps/api/shared adalah salinan ter-commit dari shared/ root (fallback
+# build Vercel bila file di luar Root Directory tidak ikut); sinkronisasi
+# dijaga test vercel-config.spec.ts, jangan edit manual.

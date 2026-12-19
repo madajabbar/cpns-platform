@@ -3,7 +3,7 @@ import request from "supertest";
 
 /**
  * Parity jalur Vercel Function: handler serverless yang sama dengan
- * yang diekspor apps/api/api/[...path].js, prefix /api, tanpa listen
+ * yang diekspor apps/api/api/index.js, prefix /api, tanpa listen
  * permanen dan tanpa migrasi startup. Database tidak disentuh
  * (health/CORS/404/dorman) — alur DB penuh dibuktikan smoke lokal.
  */
@@ -38,8 +38,13 @@ describe("handler serverless (irisan 3)", () => {
     expect(res.body).toEqual({ status: "ok" });
   });
 
-  it("rute tanpa prefix /api tidak dilayani function", async () => {
-    await request(server).get("/health").expect(404);
+  it("prefix bare dinormalkan: /health dan /api polos = health (IOFI-20261220-02)", async () => {
+    const bare = await request(server).get("/health").expect(200);
+    expect(bare.body).toEqual({ status: "ok" });
+    const polos = await request(server).get("/api").expect(200);
+    expect(polos.body).toEqual({ status: "ok" });
+    const metaBare = await request(server).get("/battle/meta");
+    expect(metaBare.status).not.toBe(404);
   });
 
   it("CORS hanya origin dari env CORS_ORIGINS", async () => {
