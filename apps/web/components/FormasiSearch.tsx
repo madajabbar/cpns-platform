@@ -28,21 +28,27 @@ import { currentNs } from "@/lib/namespace";
 import AuthBar from "@/components/AuthBar";
 import AuthPrompt from "@/components/AuthPrompt";
 import { isAuthenticated } from "@/lib/auth";
-import { useEntitlement } from "@/lib/entitlement";
-import { ADS_CONFIG, shouldShowInterstitial } from "@/lib/ads";
-import InterstitialAdModal from "@/components/InterstitialAdModal";
 
 const C = {
-  bg: "#f5f7fa",
-  card: "#ffffff",
-  text: "#1c2333",
-  sub: "#6b7280",
-  accent: "#4a6cf7",
-  green: "#22a06b",
-  amber: "#d97706",
-  red: "#e0454f",
-  border: "#eef1f6",
+  bg: "var(--bg)",
+  card: "var(--panel)",
+  text: "var(--ink)",
+  sub: "var(--muted)",
+  accent: "var(--a)",
+  green: "var(--b)",
+  amber: "var(--c-deep)",
+  red: "var(--a)",
+  border: "var(--line)",
 };
+
+const CHIP_JURUSAN = [
+  "Semua Jurusan",
+  "Hukum",
+  "Akuntansi",
+  "Teknik Informatika",
+  "Kesehatan Masyarakat",
+  "Pendidikan Guru",
+];
 
 const GRUP_LABEL: Record<MatchGroup, string> = {
   Exact: "Exact",
@@ -66,11 +72,13 @@ const FILTERS: readonly JenjangFilter[] = ["Semua", "SMA", "D3", "S1", "S2"];
 const taxonomy: Prodi[] = rawTaxonomy as unknown as Prodi[];
 
 const card: React.CSSProperties = {
-  background: C.card,
-  borderRadius: "20px",
+  background: "var(--panel)",
+  backgroundImage: "var(--card-dots)",
+  backgroundSize: "9px 9px",
+  borderRadius: "var(--radius)",
   padding: "24px",
-  boxShadow: "0 1px 3px rgba(16,24,40,.06)",
-  border: `1px solid ${C.border}`,
+  boxShadow: "var(--shadow-card)",
+  border: "var(--bw) dashed var(--line)",
   width: "100%",
   boxSizing: "border-box",
 };
@@ -80,7 +88,8 @@ function Badge({ label, color }: { label: string; color: string }) {
     <span
       style={{
         display: "inline-block",
-        background: `${color}18`,
+        background: "var(--panel2)",
+        border: `1px dashed ${color}`,
         color,
         borderRadius: "999px",
         padding: "2px 10px",
@@ -106,9 +115,7 @@ export default function FormasiSearch() {
   const [err, setErr] = useState("");
   const [focus, setFocus] = useState(false);
   const [authPrompt, setAuthPrompt] = useState(false);
-  const [adOpen, setAdOpen] = useState(false);
-  const [adPending, setAdPending] = useState<{ q: string; f: JenjangFilter } | null>(null);
-  const ent = useEntitlement();
+  const [chip, setChip] = useState<string>("Semua Jurusan");
 
   const [tracker, setTracker] = useState<TrackerEntry[]>([]);
   const [trackMsg, setTrackMsg] = useState("");
@@ -148,25 +155,21 @@ export default function FormasiSearch() {
     }
   }
 
-  // Interstitial iklan pra-pencarian: gratis (tamu / non-premium) + iklan
-  // aktif => tampil modal, pencarian dijalankan setelah modal ditutup.
-  // Premium bebas iklan => langsung cari. Mencegah tembak ganda saat modal terbuka.
+  // Gratis semuanya: pencarian langsung jalan, tanpa gerbang apa pun.
   function requestSearch(q: string, f: JenjangFilter) {
-    const premium = ent.level === "premium";
-    if (!shouldShowInterstitial({ enabled: ADS_CONFIG.enabled, premium })) {
-      doSearch(q, f);
-      return;
-    }
-    if (adOpen) return;
-    setAdPending({ q, f });
-    setAdOpen(true);
+    doSearch(q, f);
   }
 
-  function handleAdClose() {
-    setAdOpen(false);
-    const p = adPending;
-    setAdPending(null);
-    if (p) doSearch(p.q, p.f);
+  function pilihChip(nama: string) {
+    setChip(nama);
+    if (nama === "Semua Jurusan") {
+      setQuery("");
+      setRes(null);
+      setErr("");
+      return;
+    }
+    setQuery(nama);
+    requestSearch(nama, filter);
   }
 
   async function loadMore(g: MatchGroup) {
@@ -231,57 +234,53 @@ export default function FormasiSearch() {
       style={{
         background: C.bg,
         minHeight: "100vh",
-        fontFamily: "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+        fontFamily: "var(--font-body)",
         color: C.text,
       }}
     >
-      <div style={{ maxWidth: "min(1080px, 100%)", margin: "0 auto", padding: "24px 20px 64px" }}>
+      <div style={{ maxWidth: "min(1120px, 100%)", margin: "0 auto", padding: "24px 20px 64px" }}>
         <BackButton fallback="/" style={{ marginBottom: 16 }} />
-        {/* === Header jujur === */}
-        <div style={{ ...card, marginBottom: 20 }}>
-          <div
-            style={{
-              display: "flex",
-              justifyContent: "space-between",
-              alignItems: "flex-start",
-              gap: 12,
-            }}
-          >
-            <div style={{ fontSize: "22px", fontWeight: 800, lineHeight: 1.25 }}>
-              Data formasi CPNS 2026
-            </div>
+        {/* === Kepala Berburu Formasi 2026 (spec Peta Nusantara) === */}
+        <div style={{ marginBottom: 20 }}>
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 12, flexWrap: "wrap" }}>
+            <span className="badge">Fitur Unggulan · Publik, Tanpa Login</span>
             <AuthBar />
           </div>
-          <div style={{ fontSize: "14px", color: C.sub, marginTop: 6 }}>
-            Data dari API resmi SSCASN, diambil pada{" "}
-            {res?.meta?.fetched_at ?? "18 Des 2026"}.{" "}
-            <b style={{ color: C.red }}>Kompilasi</b>, bukan situs resmi.
+          <h1 className="display" style={{ fontSize: "clamp(1.9rem, 4.5vw, 3rem)", margin: "14px 0 10px" }}>
+            Berburu Formasi 2026
+          </h1>
+          <p style={{ maxWidth: "56ch", fontSize: "0.95rem", lineHeight: 1.6, color: C.sub, margin: 0 }}>
+            Ada 28.683 formasi CPNS 2026 resmi SSCASN. Ketik atau pilih jurusanmu — matcher
+            akan menunjukkan formasi yang cocok, kuota, dan instansinya.
+          </p>
+          <div style={{ marginTop: 12, fontSize: "12px", color: C.sub }}>
+            Data dari API resmi SSCASN, diambil pada {res?.meta?.fetched_at ?? "18 Des 2026"}.{" "}
+            <b style={{ color: C.red }}>Kompilasi</b>, bukan situs resmi. Cakupan data:{" "}
+            {res?.meta?.instansiCount ?? "23"} instansi · {res?.meta?.totalRows ?? "28.683"} formasi.
           </div>
           <div
             style={{
               marginTop: 12,
               fontSize: "12px",
-              color: C.sub,
-              background: "#fff7ed",
-              border: "1px solid #fed7aa",
-              borderRadius: "10px",
+              color: C.text,
+              background: "var(--panel2)",
+              border: "var(--bw) dashed var(--c)",
+              borderRadius: "var(--plate)",
               padding: "10px 12px",
             }}
           >
             Bukan situs resmi BKN. Pendaftaran sah hanya di sscasn.bkn.go.id.
           </div>
-          <div style={{ marginTop: 12, fontSize: "12px", color: C.sub }}>
-            Cakupan data: {res?.meta?.instansiCount ?? "23"} instansi ·{" "}
-            {res?.meta?.totalRows ?? "28.683"} formasi.
-          </div>
+          <div className="motif-band" style={{ marginTop: 18 }} aria-hidden="true" />
         </div>
 
         {/* === Pencarian === */}
         <div style={{ ...card, marginBottom: 20 }}>
-          <div style={{ fontSize: "15px", fontWeight: 700, marginBottom: 10 }}>
-            Matcher Jurusan
+          <div className="hand" style={{ marginBottom: 10 }}>
+            Kak Nara: ketik jurusanmu, biar matcher yang berburu!
           </div>
-          <div style={{ position: "relative" }}>
+          <div style={{ display: "flex", gap: 10, flexWrap: "wrap", alignItems: "stretch" }}>
+          <div style={{ position: "relative", flex: "1 1 260px" }}>
             <input
               value={query}
               onChange={(e) => setQuery(e.target.value)}
@@ -294,9 +293,13 @@ export default function FormasiSearch() {
               style={{
                 width: "100%",
                 boxSizing: "border-box",
-                padding: "12px 14px",
-                borderRadius: "12px",
-                border: `1px solid ${C.border}`,
+                minHeight: 52,
+                padding: "12px 20px",
+                borderRadius: "var(--pill)",
+                border: "var(--bw) solid var(--line)",
+                background: "var(--panel2)",
+                color: C.text,
+                fontFamily: "var(--font-body)",
                 fontSize: "14px",
                 outline: "none",
               }}
@@ -315,7 +318,7 @@ export default function FormasiSearch() {
                   maxHeight: 220,
                   overflowY: "auto",
                   zIndex: 20,
-                  boxShadow: "0 8px 24px rgba(16,24,40,.12)",
+                  boxShadow: "var(--shadow-card)",
                 }}
               >
                 {sugg.map((p) => (
@@ -344,8 +347,32 @@ export default function FormasiSearch() {
               </div>
             )}
           </div>
+          <button
+            className="btn btn-primary fs-cari"
+            onClick={() => requestSearch(query, filter)}
+            disabled={busy}
+            style={{ minHeight: 52, cursor: busy ? "wait" : "pointer" }}
+          >
+            {busy ? "Mencari…" : "Cari Formasi"}
+          </button>
+          </div>
+          {err && <div style={{ marginTop: 10, color: C.red, fontSize: "13px" }}>{err}</div>}
 
-          <div style={{ display: "flex", gap: 8, marginTop: 12, flexWrap: "wrap" }}>
+          <div style={{ display: "flex", gap: 8, marginTop: 14, flexWrap: "wrap" }} aria-label="Chip jurusan">
+            {CHIP_JURUSAN.map((nama) => (
+              <button
+                key={nama}
+                className={`chip fs-chip${chip === nama ? " chip-active" : ""}`}
+                aria-pressed={chip === nama}
+                onClick={() => pilihChip(nama)}
+              >
+                {nama}
+              </button>
+            ))}
+          </div>
+
+          <div style={{ display: "flex", gap: 8, marginTop: 12, flexWrap: "wrap", alignItems: "center" }}>
+            <span style={{ fontSize: "12px", fontWeight: 700, color: C.sub }}>Jenjang:</span>
             {FILTERS.map((f) => (
               <button
                 key={f}
@@ -358,8 +385,8 @@ export default function FormasiSearch() {
                   padding: "8px 14px",
                   borderRadius: "999px",
                   border: `1px solid ${filter === f ? C.accent : C.border}`,
-                  background: filter === f ? `${C.accent}14` : C.card,
-                  color: filter === f ? C.accent : C.sub,
+                  background: filter === f ? "var(--a)" : "var(--panel2)",
+                  color: filter === f ? "var(--on-a)" : C.sub,
                   fontWeight: 700,
                   fontSize: "13px",
                   cursor: "pointer",
@@ -370,25 +397,6 @@ export default function FormasiSearch() {
             ))}
           </div>
 
-          <div style={{ marginTop: 14 }}>
-            <button
-              onClick={() => requestSearch(query, filter)}
-              disabled={busy}
-              style={{
-                padding: "12px 18px",
-                borderRadius: "12px",
-                border: "none",
-                background: C.accent,
-                color: "#fff",
-                fontWeight: 700,
-                fontSize: "14px",
-                cursor: busy ? "wait" : "pointer",
-              }}
-            >
-              {busy ? "Mencari…" : "Cari formasi"}
-            </button>
-            {err && <span style={{ marginLeft: 12, color: C.red, fontSize: "13px" }}>{err}</span>}
-          </div>
         </div>
 
         {/* === Hasil === */}
@@ -442,7 +450,8 @@ export default function FormasiSearch() {
 
         {res && res.notFound && (
           <div style={{ ...card, marginBottom: 16, color: C.sub }}>
-            Jurusan "{query}" tidak dikenali di taksonomi. Coba pilih dari saran.
+            Belum ada formasi untuk &ldquo;{query}&rdquo; di data 28.683 formasi resmi SSCASN 2026.
+            Coba pilih salah satu jurusan di atas, atau ketik nama jurusan lain.
           </div>
         )}
 
@@ -491,9 +500,9 @@ export default function FormasiSearch() {
 
         {/* === Tracker === */}
         <div style={{ marginTop: 28 }}>
-          <div style={{ fontSize: "17px", fontWeight: 800, marginBottom: 4 }}>Tracker Saya</div>
+          <h2 className="display" style={{ fontSize: "1.4rem", margin: "0 0 4px" }}>Tracker Saya</h2>
           <div style={{ fontSize: "12px", color: C.sub, marginBottom: 12 }}>
-            Maksimal {TRACKER_MAX} formasi (aturan tier gratis).
+            Maksimal {TRACKER_MAX} formasi tersimpan di tracker-mu.
           </div>
           {trackMsg && (
             <div style={{ fontSize: "13px", color: C.accent, marginBottom: 8 }}>{trackMsg}</div>
@@ -567,7 +576,8 @@ export default function FormasiSearch() {
         @media (min-width: 640px) { .formasi-grid { grid-template-columns: repeat(2, 1fr); } }
         @media (min-width: 1024px) { .formasi-grid { grid-template-columns: repeat(3, 1fr); } }
         @media (max-width: 430px) {
-          .fs-chip, .fs-simpan { min-height: 40px; display: inline-flex; align-items: center; justify-content: center; }
+          .fs-chip, .fs-simpan, .fs-cari { min-height: 40px; display: inline-flex; align-items: center; justify-content: center; }
+          .fs-kuota { text-align: left !important; display: flex; align-items: baseline; gap: 8px; }
         }
       `}</style>
     </main>
@@ -578,7 +588,6 @@ export default function FormasiSearch() {
         onClose={() => setAuthPrompt(false)}
       />
     )}
-    <InterstitialAdModal open={adOpen} onClose={handleAdClose} />
     </>
   );
 }
@@ -589,17 +598,32 @@ function Kartu({ item, onSimpan }: { item: MatchItem; onSimpan: () => void }) {
     <div style={{ ...card, marginBottom: 12 }}>
       <div style={{ display: "flex", justifyContent: "space-between", gap: 12, flexWrap: "wrap" }}>
         <div style={{ flex: 1, minWidth: 200 }}>
-          <div style={{ fontWeight: 700, fontSize: "14px" }}>{row.jabatan}</div>
+          <div style={{ fontWeight: 700, fontSize: "1.02rem", overflowWrap: "anywhere" }}>{row.jabatan}</div>
           <div style={{ fontSize: "12px", color: C.sub, marginTop: 2 }}>
-            {row.instansi} · {row.unit_penempatan}
+            {row.instansi} · Penempatan {row.lokasi || row.unit_penempatan}
           </div>
           <div style={{ fontSize: "12px", color: C.sub, marginTop: 2 }}>
-            Lokasi: {row.lokasi || "-"} · Jenjang: {labelJenjang(row)}
+            {row.unit_penempatan} · Jenjang: {labelJenjang(row)}
           </div>
+          <span
+            style={{
+              display: "inline-block",
+              marginTop: 8,
+              background: "var(--panel2)",
+              border: "1px dashed var(--c)",
+              color: C.text,
+              borderRadius: "var(--pill)",
+              padding: "2px 10px",
+              fontSize: "12px",
+              fontWeight: 700,
+            }}
+          >
+            Kuota: {row.kuota} formasi
+          </span>
         </div>
-        <div style={{ textAlign: "right" }}>
-          <div style={{ fontSize: "20px", fontWeight: 800 }}>{row.kuota}</div>
-          <div style={{ fontSize: "11px", color: C.sub }}>kuota</div>
+        <div className="fs-kuota" style={{ textAlign: "right" }}>
+          <div className="display" style={{ fontSize: "1.5rem", color: "var(--b)" }}>{row.kuota}</div>
+          <div style={{ fontSize: "0.72rem", color: C.sub, textTransform: "uppercase", letterSpacing: ".04em" }}>Kuota</div>
         </div>
       </div>
 
@@ -631,11 +655,13 @@ function Kartu({ item, onSimpan }: { item: MatchItem; onSimpan: () => void }) {
           className="fs-simpan"
           onClick={onSimpan}
           style={{
-            padding: "8px 14px",
-            borderRadius: "10px",
-            border: "none",
+            padding: "8px 16px",
+            borderRadius: "var(--pill)",
+            border: "var(--bw) dashed rgba(255, 248, 233, 0.7)",
+            outline: "2px solid var(--a)",
+            outlineOffset: 1,
             background: C.accent,
-            color: "#fff",
+            color: "var(--on-a)",
             fontWeight: 700,
             fontSize: "13px",
             cursor: "pointer",
