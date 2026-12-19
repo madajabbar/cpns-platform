@@ -1,5 +1,7 @@
 import { Injectable } from "@nestjs/common";
-import { Pool } from "pg";
+import type { Pool } from "pg";
+import { createPool } from "./db/pool";
+import { runMigrations } from "./db/migrate";
 
 export interface UserRow {
   id: string;
@@ -106,127 +108,19 @@ export class DbService {
   private pool: Pool;
 
   constructor() {
-    const url = process.env.DATABASE_URL;
-    if (!url) throw new Error("DATABASE_URL tidak diatur");
-    this.pool = new Pool({ connectionString: url });
+    // Pool pooled + SSL Neon; connection string hanya dari env
+    // DATABASE_URL (lihat src/db/pool.ts).
+    this.pool = createPool();
   }
 
-  /** Jalankan SQL migrasi idempoten. */
+  /**
+   * Jalankan migrasi skema yang belum tercatat (sekali jalan per
+   * migrasi, di bawah advisory lock — lihat src/db/migrate.ts).
+   * Tetap dipanggil saat startup seperti sebelumnya; di database yang
+   * sudah termigrasi ini hanya membaca schema_migrations.
+   */
   async runMigrations(): Promise<void> {
-    const sql = `
-      CREATE TABLE IF NOT EXISTS users (
-        id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-        email TEXT NOT NULL UNIQUE,
-        password_hash TEXT NOT NULL,
-        nama TEXT,
-        jenjang TEXT,
-        prodi_id TEXT,
-        created_at TIMESTAMPTZ NOT NULL DEFAULT now()
-      );
-      CREATE TABLE IF NOT EXISTS user_progress (
-        user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-        track TEXT NOT NULL DEFAULT 'cpns',
-        data JSONB NOT NULL,
-        updated_at TIMESTAMPTZ NOT NULL DEFAULT now(),
-        PRIMARY KEY (user_id, track)
-      );
-      CREATE TABLE IF NOT EXISTS tracker_entries (
-        id TEXT NOT NULL,
-        user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-        formasi_id TEXT NOT NULL,
-        status TEXT NOT NULL,
-        snapshot JSONB NOT NULL,
-        saved_at TIMESTAMPTZ NOT NULL DEFAULT now(),
-        PRIMARY KEY (user_id, id)
-      );
-      CREATE INDEX IF NOT EXISTS idx_tracker_user_saved
-        ON tracker_entries(user_id, saved_at);
-      CREATE TABLE IF NOT EXISTS leaderboard (
-        user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-        track TEXT NOT NULL DEFAULT 'cpns',
-        nama TEXT,
-        xp INTEGER NOT NULL DEFAULT 0,
-        level INTEGER NOT NULL DEFAULT 1,
-        boss_score INTEGER NOT NULL DEFAULT 0,
-        visible BOOLEAN NOT NULL DEFAULT true,
-        updated_at TIMESTAMPTZ NOT NULL DEFAULT now(),
-        PRIMARY KEY (user_id, track)
-      );
-      CREATE INDEX IF NOT EXISTS idx_leaderboard_xp
-        ON leaderboard(xp DESC);
-
-      CREATE TABLE IF NOT EXISTS payment_orders (
-        id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-        user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-        merchant_order_id TEXT NOT NULL UNIQUE,
-        jumlah INTEGER NOT NULL,
-        status TEXT NOT NULL DEFAULT 'pending',
-        channel TEXT,
-        created_at TIMESTAMPTZ NOT NULL DEFAULT now()
-      );
-      CREATE INDEX IF NOT EXISTS idx_payment_orders_user
-        ON payment_orders(user_id);
-
-      CREATE TABLE IF NOT EXISTS user_entitlements (
-        id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-        user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-        jenis TEXT NOT NULL,
-        sumber TEXT NOT NULL,
-        aktif_dari TIMESTAMPTZ NOT NULL,
-        aktif_sampai TIMESTAMPTZ NOT NULL,
-        referensi TEXT,
-        created_at TIMESTAMPTZ NOT NULL DEFAULT now()
-      );
-      CREATE INDEX IF NOT EXISTS idx_entitlements_user
-        ON user_entitlements(user_id);
-
-      -- Kuota harian battle — dicatat SERVER-side tiap kali sesi battle
-      -- dilayani (free: 3 sesi/hari/track; premium: tanpa batas). Sengaja
-      -- TERPISAH dari blob progres (yang ditulis klien) agar tidak bisa
-      -- direset lewat PUT /me/progress. Kunci (user, track, day).
-      -- drill_used = penghitung lama (per-soal) — TIDAK lagi dipakai; kolom
-      -- baru sessions_used/sessions_bonus (per-sesi) menggantikannya.
-      CREATE TABLE IF NOT EXISTS user_quota (
-        user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-        track TEXT NOT NULL DEFAULT 'cpns',
-        day TEXT NOT NULL,
-        drill_used INTEGER NOT NULL DEFAULT 0,
-        PRIMARY KEY (user_id, track, day)
-      );
-
-      CREATE TABLE IF NOT EXISTS payment_callback_log (
-    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-        merchant_order_id TEXT,
-        verified BOOLEAN NOT NULL,
-        payload JSONB NOT NULL,
-        received_at TIMESTAMPTZ NOT NULL DEFAULT now()
-      );
-
-      -- Google SSO: akun Google-only tanpa password + tautan google_sub unik.
-      ALTER TABLE users ADD COLUMN IF NOT EXISTS google_sub TEXT;
-      ALTER TABLE users ALTER COLUMN password_hash DROP NOT NULL;
-      CREATE UNIQUE INDEX IF NOT EXISTS idx_users_google_sub
-        ON users(google_sub);
-
-      -- G1 Dunia/Track: progres & leaderboard menjadi per (user, track).
-      -- Baris lama otomatis menjadi track 'cpns' (DEFAULT 'cpns').
-      -- DROP+ADD PRIMARY KEY idempoten untuk tabel lama yang masih PK user_id.
-      ALTER TABLE user_progress ADD COLUMN IF NOT EXISTS track TEXT NOT NULL DEFAULT 'cpns';
-      ALTER TABLE user_progress DROP CONSTRAINT IF EXISTS user_progress_pkey;
-      ALTER TABLE user_progress ADD PRIMARY KEY (user_id, track);
-      ALTER TABLE leaderboard ADD COLUMN IF NOT EXISTS track TEXT NOT NULL DEFAULT 'cpns';
-      ALTER TABLE leaderboard DROP CONSTRAINT IF EXISTS leaderboard_pkey;
-      ALTER TABLE leaderboard ADD PRIMARY KEY (user_id, track);
-      CREATE INDEX IF NOT EXISTS idx_leaderboard_track_xp
-        ON leaderboard(track, xp DESC);
-
-      -- Kuota sesi battle (free: 3/hari/track) — kolom baru, TIDAK saling
-      -- memengaruhi drill_used lama. sessions_used = sesi yang telah dilayani;
-      -- sessions_bonus = kredit +1 sesi dari iklan (server-side).
-      ALTER TABLE user_quota ADD COLUMN IF NOT EXISTS sessions_used INTEGER NOT NULL DEFAULT 0;
-      ALTER TABLE user_quota ADD COLUMN IF NOT EXISTS sessions_bonus INTEGER NOT NULL DEFAULT 0;
-    `;
-    await this.pool.query(sql);
+    await runMigrations(this.pool);
   }
 
   async userByEmail(email: string): Promise<UserRow | undefined> {
