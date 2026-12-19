@@ -3266,12 +3266,12 @@
    {
     "kunci": "A",
     "teks": "Mengirim lewat media sosial karena lebih praktis",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "B",
     "teks": "Menyimpan data di flashdisk pribadi yang mudah dibawa",
-    "skor": 3
+    "skor": 4
    },
    {
     "kunci": "C",
@@ -3281,7 +3281,7 @@
    {
     "kunci": "D",
     "teks": "Mengirim tanpa enkripsi karena mempercayai penerima",
-    "skor": 2
+    "skor": 3
    },
    {
     "kunci": "E",
@@ -3488,7 +3488,7 @@
    {
     "kunci": "A",
     "teks": "Membiarkan karena tidak ada yang menyadari",
-    "skor": 4
+    "skor": 3
    },
    {
     "kunci": "B",
@@ -3503,12 +3503,12 @@
    {
     "kunci": "D",
     "teks": "Menyalahkan rekan yang menyusun sebelumnya",
-    "skor": 2
+    "skor": 1
    },
    {
     "kunci": "E",
     "teks": "Memperbaiki tanpa memberi tahu siapa pun",
-    "skor": 1
+    "skor": 4
    }
   ],
   "kunci_jawaban": "B",
@@ -3651,12 +3651,12 @@
    {
     "kunci": "D",
     "teks": "Menyerahkan laporan yang belum lengkap dengan permintaan maaf",
-    "skor": 2
+    "skor": 3
    },
    {
     "kunci": "E",
     "teks": "Meminta wawancara pimpinan agar laporan cepat selesai",
-    "skor": 1
+    "skor": 2
    }
   ],
   "kunci_jawaban": "A",
@@ -3688,12 +3688,12 @@
    {
     "kunci": "D",
     "teks": "Meminta rekan menunggu sampai tidak ada yang mengawasi",
-    "skor": 2
+    "skor": 1
    },
    {
     "kunci": "E",
     "teks": "Menyampaikan ke pimpinan tanpa sepengetahuan rekan",
-    "skor": 1
+    "skor": 4
    }
   ],
   "kunci_jawaban": "C",
@@ -3715,12 +3715,12 @@
    {
     "kunci": "B",
     "teks": "Menunggu warga mengeluh dulu baru memperbaiki",
-    "skor": 3
+    "skor": 4
    },
    {
     "kunci": "C",
     "teks": "Membiarkan karena kesalahan kecil",
-    "skor": 2
+    "skor": 3
    },
    {
     "kunci": "D",
@@ -3730,7 +3730,7 @@
    {
     "kunci": "E",
     "teks": "Menyalahkan sistem yang membingungkan",
-    "skor": 1
+    "skor": 2
    }
   ],
   "kunci_jawaban": "D",
@@ -3789,12 +3789,12 @@
    {
     "kunci": "B",
     "teks": "Membiarkan karena bukan urusan Anda",
-    "skor": 3
+    "skor": 4
    },
    {
     "kunci": "C",
     "teks": "Melaporkannya ke polisi tanpa klarifikasi",
-    "skor": 2
+    "skor": 3
    },
    {
     "kunci": "D",
@@ -3804,7 +3804,7 @@
    {
     "kunci": "E",
     "teks": "Membalas dengan berita sebaliknya agar seimbang",
-    "skor": 1
+    "skor": 2
    }
   ],
   "kunci_jawaban": "D",
@@ -3821,7 +3821,7 @@
    {
     "kunci": "A",
     "teks": "Mengikuti agar tidak dianggap menolak",
-    "skor": 2
+    "skor": 1
    },
    {
     "kunci": "B",
@@ -3836,12 +3836,12 @@
    {
     "kunci": "D",
     "teks": "Menghindari kelompok tersebut sepenuhnya",
-    "skor": 2
+    "skor": 4
    },
    {
     "kunci": "E",
     "teks": "Menyetujui bila sejalan dengan kepercayaan Anda",
-    "skor": 1
+    "skor": 3
    }
   ],
   "kunci_jawaban": "B",
@@ -3863,7 +3863,7 @@
    {
     "kunci": "B",
     "teks": "Mengabaikan karena orang dewasa bisa menilai sendiri",
-    "skor": 3
+    "skor": 4
    },
    {
     "kunci": "C",
@@ -3873,12 +3873,12 @@
    {
     "kunci": "D",
     "teks": "Menegur pembuat hoaks secara kasar di grup",
-    "skor": 2
+    "skor": 3
    },
    {
     "kunci": "E",
     "teks": "Menghapus anggota grup yang menyebarkannya",
-    "skor": 1
+    "skor": 2
    }
   ],
   "kunci_jawaban": "C",
@@ -3895,7 +3895,7 @@
    {
     "kunci": "A",
     "teks": "Ikut menyerang balik agar tidak kalah",
-    "skor": 2
+    "skor": 1
    },
    {
     "kunci": "B",
@@ -3905,17 +3905,17 @@
    {
     "kunci": "C",
     "teks": "Keluar dari diskusi tanpa menjelaskan apa pun",
-    "skor": 3
+    "skor": 4
    },
    {
     "kunci": "D",
     "teks": "Melaporkan semua peserta ke pihak berwenang",
-    "skor": 2
+    "skor": 3
    },
    {
     "kunci": "E",
     "teks": "Menyalahkan moderator sebagai biang kerok",
-    "skor": 1
+    "skor": 2
    }
   ],
   "kunci_jawaban": "B",
@@ -3942,17 +3942,17 @@
    {
     "kunci": "C",
     "teks": "Ikut bergabung agar dianggap peduli",
-    "skor": 2
+    "skor": 1
    },
    {
     "kunci": "D",
     "teks": "Menyembunyikan ajakan tersebut dari siapa pun",
-    "skor": 2
+    "skor": 4
    },
    {
     "kunci": "E",
     "teks": "Menerima karena disampaikan tokoh yang Anda hormati",
-    "skor": 1
+    "skor": 3
    }
   ],
   "kunci_jawaban": "B",
@@ -3974,17 +3974,17 @@
    {
     "kunci": "B",
     "teks": "Membantah dengan semangat yang tinggi",
-    "skor": 3
+    "skor": 4
    },
    {
     "kunci": "C",
     "teks": "Menghindari rekan tersebut selamanya",
-    "skor": 2
+    "skor": 3
    },
    {
     "kunci": "D",
     "teks": "Melaporkan rekan ke pimpinan",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "E",
@@ -4016,17 +4016,17 @@
    {
     "kunci": "C",
     "teks": "Memaksakan warga mengikuti aturan tanpa diskusi",
-    "skor": 3
+    "skor": 4
    },
    {
     "kunci": "D",
     "teks": "Mengabaikan karena di luar kewenangan Anda",
-    "skor": 2
+    "skor": 3
    },
    {
     "kunci": "E",
     "teks": "Melaporkan warga ke aparat secara langsung",
-    "skor": 1
+    "skor": 2
    }
   ],
   "kunci_jawaban": "B",
@@ -4053,7 +4053,7 @@
    {
     "kunci": "C",
     "teks": "Menghadiri kegiatannya untuk memantau",
-    "skor": 3
+    "skor": 4
    },
    {
     "kunci": "D",
@@ -4063,7 +4063,7 @@
    {
     "kunci": "E",
     "teks": "Diam saja agar tidak terlibat masalah",
-    "skor": 1
+    "skor": 3
    }
   ],
   "kunci_jawaban": "B",
