@@ -40,12 +40,22 @@ export interface TowerDef {
   floors: FloorDef[];
 }
 
-/** Cari direktori shared/ dengan menaiki direktori dari __dirname. */
+/**
+ * Cari direktori shared/ (bank soal server-only): env SHARED_DIR
+ * menang, lalu naik dari __dirname. Di bundle Vercel Function,
+ * shared/ hasil copy-shared.mjs berada di apps/api/shared dan
+ * dinyatakan lewat includeFiles; di repo/Docker, shared/ root.
+ * Kandidat wajib memuat subdir questions/ agar tidak salah ambil.
+ */
 function findSharedDir(): string {
+  const fromEnv = process.env.SHARED_DIR;
+  if (fromEnv && fs.existsSync(path.join(fromEnv, "questions"))) {
+    return fromEnv;
+  }
   let dir = __dirname;
   for (;;) {
     const candidate = path.join(dir, "shared");
-    if (fs.existsSync(candidate)) return candidate;
+    if (fs.existsSync(path.join(candidate, "questions"))) return candidate;
     const parent = path.dirname(dir);
     if (parent === dir) break;
     dir = parent;

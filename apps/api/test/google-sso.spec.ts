@@ -11,7 +11,7 @@ import { DbService } from "../src/db";
 import { FakeRateStore } from "./helpers";
 import { AuthRateLimiter, RATE_STORE } from "../src/auth/auth-rate-limiter";
 import { TurnstileClient } from "../src/auth/turnstile.client";
-import { ValkeyTokenStore } from "../src/store/token-store";
+import { TOKEN_STORE } from "../src/store/ephemeral-store";
 
 class FakeStore {
   m = new Map<string, string>();
@@ -89,6 +89,7 @@ describe("Google SSO", () => {
     process.env.GOOGLE_CLIENT_ID = "test-client-id";
     process.env.GOOGLE_CLIENT_SECRET = "test-client-secret";
     process.env.GOOGLE_REDIRECT_URI = "https://api.akusedang.online/auth/google/callback";
+    process.env.WEB_BASE_URL = "https://akusedang.online";
 
     fakeDb = new FakeDb();
     fakeStore = new FakeStore();
@@ -108,7 +109,7 @@ describe("Google SSO", () => {
         AuthService,
         JwtAuthGuard,
         GoogleAuthService,
-        { provide: ValkeyTokenStore, useValue: fakeStore },
+        { provide: TOKEN_STORE, useValue: fakeStore },
         { provide: DbService, useValue: fakeDb },
         AuthRateLimiter,
         TurnstileClient,
@@ -127,6 +128,7 @@ describe("Google SSO", () => {
     delete process.env.GOOGLE_CLIENT_ID;
     delete process.env.GOOGLE_CLIENT_SECRET;
     delete process.env.GOOGLE_REDIRECT_URI;
+    delete process.env.WEB_BASE_URL;
   });
 
   it("GET /auth/google → 302 ke consent Google, state tersimpan", async () => {
@@ -248,7 +250,7 @@ describe("Google SSO nonaktif", () => {
       controllers: [GoogleSsoController],
       providers: [
         GoogleAuthService,
-        { provide: ValkeyTokenStore, useValue: new FakeStore() },
+        { provide: TOKEN_STORE, useValue: new FakeStore() },
         { provide: DbService, useValue: new FakeDb() },
         { provide: GoogleGateway, useValue: { exchangeCode: async () => "", userInfo: async () => ({}) } },
       ],

@@ -141,4 +141,20 @@ export const MIGRATIONS: readonly Migration[] = [
       ALTER TABLE user_quota ADD COLUMN IF NOT EXISTS sessions_bonus INTEGER NOT NULL DEFAULT 0;
     `,
   },
+  {
+    id: "0002_ephemeral_kv",
+    // Irisan 3: pengganti Valkey di jalur serverless. State OAuth,
+    // kode login sekali pakai, rate-limit, dan lockout hidup sebagai
+    // baris ber-TTL di Postgres (Neon) yang sama; kedaluwarsa dinilai
+    // dari expires_at. Tabel baru, tanpa menyentuh data lama.
+    sql: `
+      CREATE TABLE IF NOT EXISTS ephemeral_kv (
+        key TEXT PRIMARY KEY,
+        value TEXT NOT NULL,
+        expires_at TIMESTAMPTZ NOT NULL
+      );
+      CREATE INDEX IF NOT EXISTS idx_ephemeral_kv_expires
+        ON ephemeral_kv(expires_at);
+    `,
+  },
 ];

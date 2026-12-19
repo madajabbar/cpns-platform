@@ -105,12 +105,92 @@ irisan 2.
 4. Jendela cutover + persetujuan DNS/domain setelah E2E preview hijau
    dan audit Moona. API lama tetap hidup sebagai fallback.
 
+## Irisan 3 — API Vercel Function (PR ini)
+
+- NestJS berjalan sebagai Vercel Function catch-all
+  `apps/api/api/[...path].js` -> handler ter-cache `src/serverless.ts`
+  (instance Nest+Express dibuat sekali per instance function, prefix
+  `/api`). Project Vercel API: Root Directory `apps/api`,
+  `vercel.json` di sana (build `tsc` + `copy-shared.mjs`, region
+  `sin1`, maxDuration 30, `includeFiles: shared/**`).
+- Satu domain: web me-rewrite `/api/:path*` ke
+  `<VIDYA_API_UPSTREAM>/api/:path*` hanya bila env server
+  `VIDYA_API_UPSTREAM` diisi; `/api/formasi-match` filesystem tetap
+  menang. Frontend `NEXT_PUBLIC_API_URL=/api` sesudah cutover;
+  tanpa env fallback web sekarang relatif `/api`, bukan hardcode
+  domain API lama — selama transisi isi env eksplisit di Vercel web
+  (API lama) agar perilaku tidak berubah sebelum cutover.
+- Migrasi TIDAK jalan saat startup/cold start serverless. Skema
+  disiapkan sekali jalan: `npm run migrate -w @cpns/api` dengan
+  `DATABASE_URL_UNPOOLED` (direct Neon) sebelum deploy/cutover.
+  API lama tetap migrasi startup seperti semula
+  (`RUN_MIGRATIONS_ON_STARTUP=false` untuk mematikan).
+- Pool Neon pooled, default serverless max 2 per instance
+  (`PGPOOL_MAX` menimpa, 1..10), SSL verifikasi penuh (irisan 2).
+- Valkey TCP diganti backend ephemeral dari env `EPHEMERAL_STORE`
+  (auto|postgres|upstash|valkey): auto = Upstash REST bila
+  `UPSTASH_REDIS_REST_URL/TOKEN` ada; serverless tanpa Upstash =
+  tabel TTL `ephemeral_kv` di Neon (migrasi `0002_ephemeral_kv`,
+  pool yang sama, take atomik untuk state OAuth/kode sekali pakai,
+  incr atomik untuk rate-limit/lockout); di luar serverless =
+  Valkey lama, jadi API fallback tidak berubah. Penghapusan hanya
+  per kunci; tidak ada bulk DELETE. Baris kedaluwarsa tertimpa saat
+  kunci dipakai lagi (semantik dinilai dari `expires_at`).
+- Bank soal `shared/questions` server-only: build menyalin `shared/`
+  ke `apps/api/shared` (gitignore) agar ter-trace ke bundle function;
+  web tidak mengimpornya. Payload battle tetap tanpa
+  kunci/pembahasan/skor.
+- `CORS_ORIGINS` dan `WEB_BASE_URL` dari env. `WEB_BASE_URL` kosong
+  diturunkan dari origin `GOOGLE_REDIRECT_URI` (bentuk satu domain
+  `https://journeyofvidya.akusedang.online/api/auth/google/callback`);
+  API lama wajib mengisi `WEB_BASE_URL=https://akusedang.online`.
+- Payments tetap dorman (`PAYMENTS_ENABLED` tidak dihidupkan,
+  checkout 503), login email + Google tidak berubah alurnya.
+
+### Bukti lokal irisan 3 (Postgres 16 sekali pakai, localhost)
+
+1. Migrasi dari kosong menerapkan `0001_skema_awal` +
+   `0002_ephemeral_kv`; jalan kedua keduanya dilewati.
+2. Smoke handler function (`apps/api/scripts/smoke-serverless.mjs`,
+   menolak host non-localhost) 13/13: health, register+login email,
+   `/auth/me`, leaderboard, battle meta, battle questions tanpa
+   kunci/pembahasan/skor, checkout dorman 503, Google dorman 404,
+   ephemeral set/get/take-sekali/incr/TTL/kedaluwarsa.
+3. Cold start lokal (require + bootstrap Nest + health pertama)
+   ±363 ms, warm ±3 ms di server boss — angka Vercel sebenarnya
+   baru terbukti di preview.
+4. Bundle terisolasi (hanya `dist/` + `api/` + `shared/` salinan +
+   node_modules) menjalankan smoke yang sama 13/13, membuktikan
+   bank soal ikut bundle function tanpa repo root.
+5. Test API 136/136 (121 lama + parity serverless + ephemeral/config).
+
+### Kebutuhan dari Boss (satu daftar, blokir preview/cutover)
+
+1. Project Neon Free (region terdekat, mis. ap-southeast-1) +
+   connection string pooled (`DATABASE_URL`) dan direct
+   (`DATABASE_URL_UNPOOLED`) diisi langsung ke env Vercel project
+   API (Production + Preview), jangan ditempel di chat/repo.
+2. Project Vercel API baru dari repo ini, Root Directory `apps/api`,
+   env: `DATABASE_URL`, `JWT_SECRET` (sama dengan API lama agar sesi
+   tidak putus, atau terima login ulang), `GOOGLE_SSO_ENABLED`,
+   `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`,
+   `GOOGLE_REDIRECT_URI=https://journeyofvidya.akusedang.online/api/auth/google/callback`,
+   `CORS_ORIGINS=https://journeyofvidya.akusedang.online`.
+   `EPHEMERAL_STORE` boleh kosong (auto = tabel PG TTL) atau isi
+   Upstash bila ingin Redis REST.
+3. Google Cloud Console: tambah redirect URI baru di atas tanpa
+   menghapus yang lama.
+4. Project web: `VIDYA_API_UPSTREAM=https://<project-api>.vercel.app`
+   dan `NEXT_PUBLIC_API_URL=/api` HANYA saat cutover; sebelum itu
+   pastikan `NEXT_PUBLIC_API_URL` eksplisit menunjuk API lama.
+5. Salin data produksi ke Neon + verifikasi hitungan (irisan
+   berikutnya, sebelum E2E preview bermakna), lalu jendela cutover.
+   API lama tetap fallback sampai Moona menyatakan aman.
+
 ## Irisan berikutnya (belum dikerjakan)
 
-3. API jadi Vercel Function di domain yang sama; salin data produksi
-   ke Neon (pg_dump/restore terverifikasi hitungan per tabel sebelum
-   dan sesudah; tanpa data pribadi di repo/laporan); frontend diarahkan
-   lewat `NEXT_PUBLIC_API_URL`.
-4. E2E preview: daftar/masuk email + Google, drill, try out, battle,
+4. Salin data produksi ke Neon (pg_dump/restore terverifikasi
+   hitungan per tabel; tanpa data pribadi di repo/laporan), E2E
+   preview: daftar/masuk email + Google, drill, try out, battle,
    formasi, leaderboard, profil/stempel.
 5. Cutover + pantau; API lama dimatikan hanya atas perintah Mada.
