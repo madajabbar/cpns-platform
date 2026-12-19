@@ -17,6 +17,7 @@ export default function LandingClient() {
           <nav className="land-links" aria-label="Navigasi utama">
             <Link href="/dunia">Dunia</Link>
             <Link href="/formasi">Formasi</Link>
+            <Link href="/peta-perjalanan">Peta</Link>
           </nav>
           <div className="land-navcta">
             <Link href="/masuk" className="land-login">Masuk</Link>
@@ -40,7 +41,7 @@ export default function LandingClient() {
           </p>
           <div className="land-ctarow">
             <Link href="/dunia" className="btn btn-primary">Mulai Petualangan →</Link>
-            <Link href="/dunia" className="btn btn-secondary">Lihat Peta Perjalanan</Link>
+            <Link href="/peta-perjalanan" className="btn btn-secondary">Lihat Peta Perjalanan</Link>
             <Link href="/formasi" className="btn btn-secondary">Cari Formasi 2026</Link>
           </div>
           <p className="land-note">— semuanya terbuka. Tinggal main & belajar!</p>
