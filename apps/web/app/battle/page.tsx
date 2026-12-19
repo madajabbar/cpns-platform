@@ -21,7 +21,7 @@ export default async function Page({
   const tryout = (
     Array.isArray(sp.tryout) ? sp.tryout[0] : sp.tryout ?? "1"
   );
-  const tryoutId: TryoutId = tryout === "2" ? 2 : 1;
+  const tryoutId: TryoutId = tryout === "2" ? 2 : tryout === "4" ? 4 : 1;
   const track =
     (Array.isArray(sp.track) ? sp.track[0] : sp.track) ?? DEFAULT_TRACK;
 

@@ -65,6 +65,10 @@ interface Pool {
   drill: Question[];
   tryout1: Question[];
   tryout2: Question[];
+  // Try Out #4 CPNS (batch 2b). Nomor 3 sengaja kosong: tryout_03.json
+  // belum terlayani karena tangga skor TKP-nya masih seri (lihat PR66),
+  // jadi bos berikutnya yang terdaftar adalah #4, bukan #3.
+  tryout4?: Question[];
 }
 
 const poolCache = new Map<string, Pool>();
@@ -82,6 +86,7 @@ export function poolFor(track: string): Pool {
           drill: loadJson<Question[]>(path.join(Q_DIR, "drill_pool.json")),
           tryout1: loadJson<Question[]>(path.join(Q_DIR, "tryout_01.json")),
           tryout2: loadJson<Question[]>(path.join(Q_DIR, "tryout_02.json")),
+          tryout4: loadJson<Question[]>(path.join(Q_DIR, "tryout_04.json")),
         };
   poolCache.set(track, pool);
   return pool;
@@ -135,7 +140,7 @@ export function shuffle<T>(arr: T[]): T[] {
 
 export function allQuestions(track: string): Question[] {
   const p = poolFor(track);
-  return [...p.drill, ...p.tryout1, ...p.tryout2];
+  return [...p.drill, ...p.tryout1, ...p.tryout2, ...(p.tryout4 ?? [])];
 }
 
 /** Cari soal berdasarkan id di seluruh pool (cpns & utbk). */
@@ -164,9 +169,9 @@ function ordered(qs: Question[], track: string): Question[] {
 /** Bos: urut subtes resmi track (cpns TWK->TIU->TKP; utbk 7 subtes resmi). */
 export function bossQuestions(track: string, tryoutId = 1): Question[] {
   const p = poolFor(track);
-  if (track === "utbk") {
-    return ordered(tryoutId === 2 ? p.tryout2 : p.tryout1, track);
-  }
+  // tryout=3 tidak terdaftar (TO3 belum layak layani) -> jatuh ke #1,
+  // sama seperti id tak dikenal lainnya. UTBK hanya punya #1 dan #2.
+  if (tryoutId === 4 && p.tryout4) return ordered(p.tryout4, track);
   return ordered(tryoutId === 2 ? p.tryout2 : p.tryout1, track);
 }
 
@@ -175,8 +180,9 @@ export function questionsByIds(ids: string[], track: string): Question[] {
   return ids.map((id) => map.get(id)).filter((q): q is Question => Boolean(q));
 }
 
-/** HashSet id soal gated (Try Out #2 cpns) — integritas jalur remedial. */
+/** HashSet id soal gated (Try Out #2 dan #4 cpns) — integritas jalur remedial. */
 export function gatedQuestionIds(track: string): Set<string> {
-  const ids = poolFor(track).tryout2.map((q) => q.id);
+  const p = poolFor(track);
+  const ids = [...p.tryout2, ...(p.tryout4 ?? [])].map((q) => q.id);
   return new Set(ids);
 }

@@ -10,7 +10,8 @@ import type { Question } from "./types";
  * menerima soal yang sudah disaring server.
  */
 
-export type TryoutId = 1 | 2;
+// #3 sengaja kosong: Try Out #3 CPNS belum terlayani API (tangga TKP seri).
+export type TryoutId = 1 | 2 | 4;
 
 export function shuffle<T>(arr: T[]): T[] {
   const a = arr.slice();

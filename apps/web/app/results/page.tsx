@@ -315,7 +315,7 @@ export default function Results() {
               <Link href={`/battle?mode=remedial&track=${track}`} className="jr-btn jr-btn-ghost">
                 Masuk Kamp Perbaikan
               </Link>
-              <Link href={result.tryoutId ? `/battle?mode=boss&tryout=2&track=${track}` : `/battle?mode=boss&track=${track}`} className="jr-btn jr-btn-ghost">Coba Lagi Try Out</Link>
+              <Link href={result.tryoutId ? `/battle?mode=boss&tryout=${result.tryoutId}&track=${track}` : `/battle?mode=boss&track=${track}`} className="jr-btn jr-btn-ghost">Coba Lagi Try Out</Link>
             </>
           )}
         </div>

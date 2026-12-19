@@ -228,6 +228,46 @@ describe("API battle gerbang server-side (kuota & entitlement)", () => {
     }
   });
 
+  it("try out #4 CPNS terlayani 110 soal TO4 tanpa bocor kunci/pembahasan/skor", async () => {
+    const res = await request(app.getHttpServer())
+      .get("/battle/questions")
+      .query({ mode: "boss", tryout: "4" })
+      .set("Authorization", `Bearer ${token}`)
+      .expect(200);
+    const qs = res.body as Array<Record<string, unknown>>;
+    expect(qs.length).toBe(110);
+    expect(qs.every((q) => String(q.id).startsWith("TO4-"))).toBe(true);
+    const perSubtes: Record<string, number> = {};
+    for (const q of qs) perSubtes[String(q.subtes)] = (perSubtes[String(q.subtes)] ?? 0) + 1;
+    expect(perSubtes).toEqual({ TWK: 30, TIU: 35, TKP: 45 });
+    expectNoSkorLeak(qs);
+  });
+
+  it("try out #3 tidak terlayani (TO3 belum layak) — jatuh ke Try Out #1", async () => {
+    const res = await request(app.getHttpServer())
+      .get("/battle/questions")
+      .query({ mode: "boss", tryout: "3" })
+      .set("Authorization", `Bearer ${token}`)
+      .expect(200);
+    const qs = res.body as Array<Record<string, unknown>>;
+    expect(qs.length).toBe(110);
+    expect(qs.some((q) => String(q.id).startsWith("TO3-"))).toBe(false);
+    expect(qs.every((q) => String(q.id).startsWith("TO1-"))).toBe(true);
+    expectNoSkorLeak(qs);
+  });
+
+  it("check jawaban soal Try Out #4 dinilai dari kunci server", async () => {
+    const q = allQuestions("cpns").find((x) => x.id === "TO4-TWK01")!;
+    const res = await request(app.getHttpServer())
+      .post("/battle/check")
+      .send({ questionId: q.id, kunci: q.kunci_jawaban })
+      .set("Authorization", `Bearer ${token}`)
+      .expect(200);
+    expect(res.body.benar).toBe(true);
+    expect(res.body.skor).toBe(5);
+    expect(res.body.kunci_jawaban).toBe(q.kunci_jawaban);
+  });
+
   it("tanpa auth -> 401", async () => {
     await request(app.getHttpServer()).get("/battle/questions").query({ mode: "drill" }).expect(401);
   });

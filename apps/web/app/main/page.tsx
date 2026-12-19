@@ -287,6 +287,10 @@ export default function Home() {
     go("/battle?mode=boss&tryout=2");
   }
 
+  async function startTryout4() {
+    go("/battle?mode=boss&tryout=4");
+  }
+
   // BGM peta/landing
   useEffect(() => {
     sound.requestMusic("map");
@@ -449,7 +453,7 @@ export default function Home() {
             })}
           </Node>
 
-          <Node title="Bos Besar" subtitle="Try Out #1 & #2 · 110 soal · 100 menit">
+          <Node title="Bos Besar" subtitle="Try Out #1, #2 & #4 · 110 soal · 100 menit">
             <button
               onClick={() => setDialog("boss")}
               style={{
@@ -488,6 +492,26 @@ export default function Home() {
               }}
             >
               Mulai Try Out #2
+            </button>
+            <button
+              onClick={startTryout4}
+              style={{
+                display: "block",
+                width: "100%",
+                padding: "14px 18px",
+                borderRadius: "14px",
+                background: "transparent",
+                color: C.accent,
+                fontWeight: 700,
+                fontSize: "14px",
+                textAlign: "center",
+                cursor: "pointer",
+                marginTop: 8,
+                border: `1px solid ${C.accent}`,
+                fontFamily: "inherit",
+              }}
+            >
+              Mulai Try Out #4
             </button>
           </Node>
 
