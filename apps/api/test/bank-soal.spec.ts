@@ -1,7 +1,7 @@
 /**
  * Invarian bank soal yang TERLAYANI battle (shared/questions/, dibaca
- * apps/api/src/battle/questions.data.ts): CPNS drill + Try Out 1 + Try Out 2,
- * UTBK drill + Try Out 1 + Try Out 2.
+ * apps/api/src/battle/questions.data.ts): CPNS drill + Try Out 1 + Try Out 2 + Try Out 4,
+ * UTBK drill (280) + Try Out 1 + Try Out 2 + Try Out 3.
  *
  * Di luar cakupan (belum terlayani, jangan dianggap lolos oleh test ini):
  * shared/questions/tryout_03.json dan soal/seed_questions_v1.json — tangga
@@ -22,9 +22,11 @@ const SETS: Record<string, string> = {
   "cpns/drill": "drill_pool.json",
   "cpns/tryout1": "tryout_01.json",
   "cpns/tryout2": "tryout_02.json",
+  "cpns/tryout4": "tryout_04.json",
   "utbk/drill": "utbk_drill_pool.json",
   "utbk/tryout1": "utbk_tryout_01.json",
   "utbk/tryout2": "utbk_tryout_02.json",
+  "utbk/tryout3": "utbk_tryout_03.json",
 };
 
 const bank: Array<{ set: string; q: Soal }> = [];
@@ -39,8 +41,8 @@ const norm = (s: string) => s.trim().toLowerCase().replace(/\s+/g, " ");
 
 describe("bank soal terlayani — invarian", () => {
   it("memuat seluruh set terlayani", () => {
-    expect(bank.length).toBe(351 + 110 + 110 + 280 + 155 + 155);
-    expect(cpns.filter((x) => x.q.subtes === "TKP").length).toBe(80 + 45 + 45);
+    expect(bank.length).toBe(351 + 110 + 110 + 110 + 280 + 155 + 155 + 155);
+    expect(cpns.filter((x) => x.q.subtes === "TKP").length).toBe(80 + 45 + 45 + 45);
   });
 
   it("skema: field wajib, tipe, opsi A-E lengkap, teks tidak kosong", () => {

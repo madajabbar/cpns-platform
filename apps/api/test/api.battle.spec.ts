@@ -299,6 +299,38 @@ describe("API battle gerbang server-side (kuota & entitlement)", () => {
     expectNoSkorLeak(qs);
   });
 
+  it("utbk: bos tryout=3 menyajikan 155 soal T3-* urut subtes tanpa kunci/pembahasan/skor", async () => {
+    const res = await request(app.getHttpServer())
+      .get("/battle/questions")
+      .query({ mode: "boss", tryout: "3", track: "utbk" })
+      .set("Authorization", `Bearer ${token}`)
+      .expect(200);
+    const qs = res.body as Array<Record<string, unknown>>;
+    expect(qs.length).toBe(155);
+    expectNoSkorLeak(qs);
+    for (const q of qs) {
+      expect(String(q.id)).toMatch(/^T3-/);
+      expect(q).not.toHaveProperty("kunci_jawaban");
+      expect(q).not.toHaveProperty("pembahasan");
+    }
+    const counts: Record<string, number> = {};
+    for (const q of qs) counts[String(q.subtes)] = (counts[String(q.subtes)] ?? 0) + 1;
+    expect(counts).toEqual({ PU: 30, PPU: 20, PBM: 20, PK: 15, LBI: 30, LBIng: 20, PM: 20 });
+    const order = [...new Set(qs.map((q) => String(q.subtes)))];
+    expect(order).toEqual(["PU", "PPU", "PBM", "PK", "LBI", "LBIng", "PM"]);
+  });
+
+  it("cpns: bos tryout=3 tidak menyajikan set kosong (jatuh ke Try Out #1)", async () => {
+    const res = await request(app.getHttpServer())
+      .get("/battle/questions")
+      .query({ mode: "boss", tryout: "3", track: "cpns" })
+      .set("Authorization", `Bearer ${token}`)
+      .expect(200);
+    const qs = res.body as Array<Record<string, unknown>>;
+    expect(qs.length).toBe(110);
+    expectNoSkorLeak(qs);
+  });
+
   // ── POST /battle/check (sumber kebenaran per-jawaban) ───────
   it("check tanpa auth -> 401", async () => {
     await request(app.getHttpServer())

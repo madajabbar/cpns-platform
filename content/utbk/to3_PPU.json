@@ -1,0 +1,742 @@
+[
+ {
+  "id": "T3-PPU01",
+  "subtes": "PPU",
+  "topik": "kosakata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Sinonim yang paling tepat untuk kata \"cermat\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "lamban",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "teliti",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "kasar",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "ragu-ragu",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "tergesa-gesa",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Cermat berarti saksama dan teliti dalam memperhatikan sesuatu, sehingga sinonimnya adalah teliti."
+ },
+ {
+  "id": "T3-PPU02",
+  "subtes": "PPU",
+  "topik": "kosakata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Antonim kata \"longgar\" pada frasa \"pakaian longgar\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "luas",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "renggang",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "bebas",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "sempit",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "lapang",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Pakaian longgar berarti tidak ketat; lawan katanya adalah sempit."
+ },
+ {
+  "id": "T3-PPU03",
+  "subtes": "PPU",
+  "topik": "kosakata",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Sinonim kata \"abadi\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "kekal",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "sementara",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "rapuh",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "berubah",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "singkat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Abadi berarti kekal atau tidak berakhir, berlawanan dengan sementara dan singkat."
+ },
+ {
+  "id": "T3-PPU04",
+  "subtes": "PPU",
+  "topik": "makna kata dalam konteks",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kalimat: \"Harga saham perusahaan itu anjlok setelah laporan keuangannya dirilis.\" Makna kata \"anjlok\" dalam kalimat tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "naik perlahan",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "tetap stabil",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "berpindah tempat",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "diumumkan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "turun drastis",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Dalam konteks harga saham, anjlok bermakna turun secara drastis."
+ },
+ {
+  "id": "T3-PPU05",
+  "subtes": "PPU",
+  "topik": "makna kata dalam konteks",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kalimat: \"Dalam rapat, ketua mengangkat persoalan keterlambatan distribusi.\" Makna kata \"mengangkat\" dalam kalimat tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "memindahkan ke atas",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "membawa dengan tangan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "mengemukakan untuk dibahas",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "menghapus dari agenda",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "menunda pembahasan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Mengangkat persoalan berarti mengemukakannya agar dibahas, bukan memindahkannya secara fisik."
+ },
+ {
+  "id": "T3-PPU06",
+  "subtes": "PPU",
+  "topik": "makna kata dalam konteks",
+  "kesulitan": "sulit",
+  "hp": 10,
+  "pertanyaan": "Kalimat: \"Argumen pembicara itu rapuh karena hanya bertumpu pada satu contoh.\" Makna kata \"rapuh\" dalam kalimat tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "mudah pecah secara fisik",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "sangat meyakinkan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "penuh data",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "sulit dipahami",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "lemah dan mudah disanggah",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Rapuh di sini bermakna kias: argumennya lemah karena bukti pendukungnya tidak memadai sehingga mudah disanggah."
+ },
+ {
+  "id": "T3-PPU07",
+  "subtes": "PPU",
+  "topik": "ide pokok",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Perpustakaan keliling mengunjungi desa-desa yang jauh dari perpustakaan umum. Anak-anak dapat meminjam buku cerita dan buku pelajaran tanpa harus pergi ke kota. Kehadiran layanan ini membuat akses membaca menjadi lebih merata. Ide pokok paragraf tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Perpustakaan keliling memperluas akses membaca ke desa-desa",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "Anak-anak hanya menyukai buku cerita",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Perpustakaan umum hanya ada di kota",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Buku pelajaran lebih penting daripada buku cerita",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Desa tidak membutuhkan perpustakaan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Seluruh kalimat menjelaskan layanan perpustakaan keliling yang membuat akses membaca lebih merata."
+ },
+ {
+  "id": "T3-PPU08",
+  "subtes": "PPU",
+  "topik": "gagasan utama paragraf",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Hutan mangrove menahan gelombang dan mengurangi abrasi di pesisir. Akarnya menjadi tempat berlindung bagi ikan dan kepiting muda. Selain itu, mangrove menyimpan karbon dalam jumlah besar. Gagasan utama paragraf tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mangrove hanya bermanfaat bagi kepiting",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Abrasi tidak dapat dicegah",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Mangrove memberikan beragam manfaat bagi pesisir dan lingkungan",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Karbon hanya disimpan oleh mangrove",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Ikan muda selalu tinggal di akar mangrove",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Ketiga kalimat menyebutkan manfaat mangrove yang berbeda-beda, sehingga gagasan utamanya adalah beragam manfaat mangrove."
+ },
+ {
+  "id": "T3-PPU09",
+  "subtes": "PPU",
+  "topik": "gagasan utama paragraf",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Tidur yang cukup membantu tubuh memulihkan energi. Saat tidur, otak juga mengolah ingatan yang diperoleh pada siang hari. Kekurangan tidur membuat seseorang sulit berkonsentrasi keesokan harinya. Gagasan utama paragraf tersebut adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Otak berhenti bekerja saat tidur",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Tidur yang cukup penting bagi tubuh dan konsentrasi",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Ingatan hanya terbentuk pada malam hari",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Konsentrasi tidak dipengaruhi tidur",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Energi tubuh tidak pernah berkurang",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Paragraf menekankan peran tidur cukup bagi pemulihan energi, ingatan, dan konsentrasi."
+ },
+ {
+  "id": "T3-PPU10",
+  "subtes": "PPU",
+  "topik": "simpulan",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Setiap pagi, petugas menyiram tanaman di taman kota. Tanaman yang disiram teratur tumbuh subur, sedangkan tanaman di sudut yang jarang disiram tampak layu. Simpulan yang tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Semua tanaman taman pasti layu",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Penyiraman tidak berpengaruh pada tanaman",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Tanaman hanya tumbuh pada pagi hari",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Penyiraman teratur membantu tanaman tumbuh subur",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Petugas taman tidak diperlukan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Perbandingan tanaman yang disiram teratur dan yang jarang disiram menunjukkan manfaat penyiraman teratur."
+ },
+ {
+  "id": "T3-PPU11",
+  "subtes": "PPU",
+  "topik": "simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Sebuah sekolah menyediakan tempat parkir sepeda yang aman dan teduh. Dalam dua bulan, jumlah siswa yang bersepeda ke sekolah naik dari 40 menjadi 95 orang. Simpulan yang paling tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Semua siswa kini bersepeda ke sekolah",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Tempat parkir sepeda tidak digunakan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Fasilitas parkir yang baik mendorong lebih banyak siswa bersepeda",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "Siswa bersepeda karena dilarang membawa kendaraan lain",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Jumlah siswa sekolah itu bertambah dua kali lipat",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Kenaikan jumlah pesepeda setelah fasilitas disediakan menunjukkan fasilitas yang baik mendorong siswa bersepeda."
+ },
+ {
+  "id": "T3-PPU12",
+  "subtes": "PPU",
+  "topik": "simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Data menunjukkan penjualan buku elektronik naik, tetapi penjualan buku cetak di toko yang sama tetap stabil. Simpulan yang tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Buku cetak tidak lagi diminati",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Kenaikan buku elektronik tidak selalu menurunkan penjualan buku cetak",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Semua pembaca beralih ke buku elektronik",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Toko buku akan tutup",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Buku elektronik lebih murah daripada buku cetak",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Data memperlihatkan kedua format dapat tumbuh atau bertahan bersamaan; tidak ada bukti pembaca seluruhnya beralih."
+ },
+ {
+  "id": "T3-PPU13",
+  "subtes": "PPU",
+  "topik": "simpulan",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Dalam percobaan, kelompok A yang berlatih soal setiap hari memperoleh nilai rata-rata 82. Kelompok B yang hanya berlatih seminggu sekali memperoleh 74. Namun, kelompok A sejak awal memang memiliki nilai dasar lebih tinggi daripada kelompok B. Simpulan yang paling hati-hati adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Latihan harian pasti satu-satunya penyebab nilai kelompok A lebih tinggi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Latihan tidak berpengaruh sama sekali",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Kelompok B tidak perlu berlatih",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Nilai dasar tidak penting dalam percobaan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Perbedaan nilai belum dapat sepenuhnya diatribusikan pada frekuensi latihan karena nilai dasar kedua kelompok berbeda",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Perbedaan nilai dasar adalah faktor pengganggu, sehingga pengaruh frekuensi latihan belum dapat dipastikan sepenuhnya."
+ },
+ {
+  "id": "T3-PPU14",
+  "subtes": "PPU",
+  "topik": "struktur teks",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Dalam teks argumentasi, bagian yang memuat pendapat penulis yang akan dibuktikan disebut ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "tesis",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "orientasi",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "resolusi",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "koda",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "abstraksi",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Tesis adalah pernyataan pendapat penulis yang kemudian didukung argumen dan bukti."
+ },
+ {
+  "id": "T3-PPU15",
+  "subtes": "PPU",
+  "topik": "struktur teks",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kalimat berikut yang paling tepat menjadi kalimat pembuka paragraf tentang manfaat membaca adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Oleh karena itu, membaca sebaiknya dibiasakan sejak dini.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Selain itu, membaca juga menambah kosakata.",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "Namun, tidak semua orang memiliki waktu luang.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Membaca memberikan banyak manfaat bagi perkembangan seseorang.",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "Dengan demikian, manfaat membaca tidak perlu diragukan.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Kalimat pembuka harus memperkenalkan topik secara umum; kalimat lain berfungsi sebagai pengembangan atau penutup."
+ },
+ {
+  "id": "T3-PPU16",
+  "subtes": "PPU",
+  "topik": "struktur teks",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Paragraf yang ide pokoknya terletak pada kalimat pertama disebut paragraf ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "deduktif",
+    "skor": 5
+   },
+   {
+    "kunci": "B",
+    "teks": "induktif",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "campuran",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "naratif",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "deskriptif",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "A",
+  "pembahasan": "Paragraf deduktif menempatkan gagasan utama di awal, lalu diikuti kalimat penjelas."
+ },
+ {
+  "id": "T3-PPU17",
+  "subtes": "PPU",
+  "topik": "kohesi/koherensi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Kalimat: \"Para nelayan memeriksa jaring mereka sebelum berangkat melaut.\" Kata \"mereka\" pada kalimat tersebut merujuk pada ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "jaring",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "perahu",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "laut",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "ikan",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "para nelayan",
+    "skor": 5
+   }
+  ],
+  "kunci_jawaban": "E",
+  "pembahasan": "Kata ganti mereka menggantikan nomina yang telah disebut sebelumnya, yaitu para nelayan."
+ },
+ {
+  "id": "T3-PPU18",
+  "subtes": "PPU",
+  "topik": "kohesi/koherensi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Konjungsi yang tepat untuk melengkapi kalimat \"Ia tetap berangkat ... hujan turun deras\" adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "karena",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "sehingga",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "agar",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "meskipun",
+    "skor": 5
+   },
+   {
+    "kunci": "E",
+    "teks": "supaya",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "D",
+  "pembahasan": "Hubungan kedua klausa adalah pertentangan: tetap berangkat walaupun hujan deras, sehingga konjungsinya meskipun."
+ },
+ {
+  "id": "T3-PPU19",
+  "subtes": "PPU",
+  "topik": "kohesi/koherensi",
+  "kesulitan": "mudah",
+  "hp": 10,
+  "pertanyaan": "Kalimat: \"Jalanan licin ... hujan turun sejak sore.\" Kata penghubung yang tepat adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "tetapi",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "melainkan",
+    "skor": 0
+   },
+   {
+    "kunci": "C",
+    "teks": "karena",
+    "skor": 5
+   },
+   {
+    "kunci": "D",
+    "teks": "padahal",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "sedangkan",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "C",
+  "pembahasan": "Hujan adalah sebab jalanan licin, sehingga kata penghubung sebab yang tepat adalah karena."
+ },
+ {
+  "id": "T3-PPU20",
+  "subtes": "PPU",
+  "topik": "kohesi/koherensi",
+  "kesulitan": "sedang",
+  "hp": 10,
+  "pertanyaan": "Pasangan kalimat yang paling padu adalah ....",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Sungai itu jernih. Harga beras naik minggu ini.",
+    "skor": 0
+   },
+   {
+    "kunci": "B",
+    "teks": "Sampah plastik mencemari sungai. Oleh karena itu, warga mengadakan kerja bakti membersihkannya.",
+    "skor": 5
+   },
+   {
+    "kunci": "C",
+    "teks": "Ia membaca buku. Kemarin hujan turun.",
+    "skor": 0
+   },
+   {
+    "kunci": "D",
+    "teks": "Pasar sangat ramai. Burung terbang ke selatan.",
+    "skor": 0
+   },
+   {
+    "kunci": "E",
+    "teks": "Petani menanam padi. Komputer itu baru.",
+    "skor": 0
+   }
+  ],
+  "kunci_jawaban": "B",
+  "pembahasan": "Kalimat kedua berhubungan sebab-akibat dengan kalimat pertama dan menggunakan penanda kohesi oleh karena itu serta kata ganti -nya."
+ }
+]

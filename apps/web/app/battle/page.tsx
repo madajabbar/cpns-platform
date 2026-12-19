@@ -21,9 +21,17 @@ export default async function Page({
   const tryout = (
     Array.isArray(sp.tryout) ? sp.tryout[0] : sp.tryout ?? "1"
   );
-  const tryoutId: TryoutId = tryout === "2" ? 2 : tryout === "4" ? 4 : 1;
   const track =
     (Array.isArray(sp.track) ? sp.track[0] : sp.track) ?? DEFAULT_TRACK;
+  // Bos Try Out #3 hanya terdaftar untuk track utbk; #4 untuk cpns.
+  const tryoutId: TryoutId =
+    tryout === "3" && track === "utbk"
+      ? 3
+      : tryout === "2"
+        ? 2
+        : tryout === "4"
+          ? 4
+          : 1;
 
   return (
     <BattleStart

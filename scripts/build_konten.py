@@ -7,6 +7,7 @@ Sumber (source of truth) konten di-namespace per track (Dunia/Materi):
   content/cpns/to2_*.json    -> Try Out #2 cpns (TWK+TIU+TKP)
   content/utbk/drill_*.json  -> pool drill utbk (7 subtes resmi)
   content/utbk/to_*.json     -> Try Out UTBK #1 (7 subtes, jumlah resmi)
+  content/utbk/to3_*.json    -> Try Out UTBK #3 (7 subtes, jumlah resmi)
   content/utbk/spec.json     -> spesifikasi subtes utbk (jumlah & durasi)
 
 Daftar track tunggal dibaca dari shared/tracks.json. Untuk tiap track live,
@@ -181,7 +182,25 @@ def build_utbk():
         sys.exit(f"tumpang tindih TO utbk #1/#2: {sorted(overlap2)}")
     dump(os.path.join(SHARED_Q, "utbk_tryout_02.json"), to2)
 
-    return len(drill), drill_counts, counts, counts2
+    # Try Out UTBK #3 (id T3-*) — sumber to3_{sl}.json, jumlah sama dgn #1/#2.
+    to3_files = [os.path.join(tdir, f"to3_{sl}.json") for sl in sub_slugs]
+    for p in to3_files:
+        if not os.path.exists(p):
+            sys.exit(f"kurang file TO3 utbk: {p}")
+    to3 = []
+    for p in to3_files:
+        to3.extend(load_list(p))
+    counts3 = count_by(to3, "subtes")
+    if counts3 != expected:
+        sys.exit(f"TO utbk #3 tidak cocok spec: dapat {counts3}, harus {expected}")
+    ensure_unique(to3, "TO utbk #3")
+    overlap3 = (set(q.get("id") for q in drill) | set(q.get("id") for q in to)
+                | set(q.get("id") for q in to2)) & set(q.get("id") for q in to3)
+    if overlap3:
+        sys.exit(f"tumpang tindih TO utbk #3 dgn drill/#1/#2: {sorted(overlap3)}")
+    dump(os.path.join(SHARED_Q, "utbk_tryout_03.json"), to3)
+
+    return len(drill), drill_counts, counts, counts2, counts3
 
 
 def main():
@@ -193,10 +212,11 @@ def main():
         print(f"[cpns] drill_pool.json : {n_drill} soal {tot_drill}")
         print(f"[cpns] tryout_02.json  : {sum(counts.values())} soal {counts}")
     if "utbk" in tracks:
-        n_drill, tot_drill, counts, counts2 = build_utbk()
+        n_drill, tot_drill, counts, counts2, counts3 = build_utbk()
         print(f"[utbk] utbk_drill_pool.json : {n_drill} soal {tot_drill}")
         print(f"[utbk] utbk_tryout_01.json  : {sum(counts.values())} soal {counts}")
         print(f"[utbk] utbk_tryout_02.json  : {sum(counts2.values())} soal {counts2}")
+        print(f"[utbk] utbk_tryout_03.json  : {sum(counts3.values())} soal {counts3}")
     print(f"build_konten OK (default track={default})")
 
 
