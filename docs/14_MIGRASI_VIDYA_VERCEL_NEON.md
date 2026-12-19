@@ -187,10 +187,66 @@ irisan 2.
    berikutnya, sebelum E2E preview bermakna), lalu jendela cutover.
    API lama tetap fallback sampai Moona menyatakan aman.
 
-## Irisan berikutnya (belum dikerjakan)
+## Irisan 4 — salin data + E2E preview + runbook cutover
 
-4. Salin data produksi ke Neon (pg_dump/restore terverifikasi
-   hitungan per tabel; tanpa data pribadi di repo/laporan), E2E
-   preview: daftar/masuk email + Google, drill, try out, battle,
-   formasi, leaderboard, profil/stempel.
-5. Cutover + pantau; API lama dimatikan hanya atas perintah Mada.
+- `apps/api/src/db/copy-data.ts` + CLI `npm run copy-data -w @cpns/api`:
+  dry-run adalah default (hanya membaca sumber dalam transaksi
+  READ ONLY, mencetak hitungan + checksum SHA-256 per tabel).
+  Penulisan hanya dengan `--apply`: upsert idempoten 8 tabel dalam
+  satu transaksi target, tanpa DELETE/TRUNCATE/DROP; baris target
+  ekstra tidak disentuh dan dilaporkan. Sesudah salin, checksum
+  baris tersalin diverifikasi sama dengan sumber; gagal = rollback.
+  Sumber = target ditolak. Env: `SOURCE_DATABASE_URL`,
+  `TARGET_DATABASE_URL` (atau `DATABASE_URL_UNPOOLED`/`DATABASE_URL`).
+  Isi baris dan connection string tidak pernah dicetak.
+- `apps/api/scripts/e2e-preview.mjs` (`npm run e2e:preview -w @cpns/api`):
+  harness E2E preview — health, daftar/masuk email, profil, drill,
+  try out, battle benar+salah (kunci hanya dari respons check),
+  progres xp/streak, leaderboard, formasi Hukum + landing bila
+  `E2E_WEB_BASE` diisi. Membuat satu akun uji, jadi wajib
+  `E2E_ALLOW_WRITE=1` dan menolak host produksi tanpa
+  `E2E_ALLOW_PRODUCTION=1`.
+- Bukti rehearsal lokal (2 Postgres sekali pakai): migrasi kedua
+  sisi, seed dummy 3/3/2/3/1/1/3/1, dry-run, apply checksum cocok
+  8/8 tabel, apply kedua idempoten hitungan tetap, sumber=target
+  ditolak. E2E lokal handler serverless + web build produksi:
+  14/14 lulus. Test API 141/141, web 19 file, lint+build hijau.
+
+### Env yang dibutuhkan (nama saja, nilai hanya di env platform)
+
+Project Vercel API (Root Directory `apps/api`): `DATABASE_URL`
+(pooled Neon), `DATABASE_URL_UNPOOLED` (direct, untuk migrasi +
+salin data), `JWT_SECRET` (BARU acak kuat per brief 15; sesi lama
+logout sekali, diterima), `GOOGLE_SSO_ENABLED`, `GOOGLE_CLIENT_ID`,
+`GOOGLE_CLIENT_SECRET`,
+`GOOGLE_REDIRECT_URI=https://journeyofvidya.akusedang.online/api/auth/google/callback`,
+`CORS_ORIGINS=https://journeyofvidya.akusedang.online`,
+`WEB_BASE_URL=https://journeyofvidya.akusedang.online`,
+`EPHEMERAL_STORE` (kosong = tabel TTL Neon), `PAYMENTS_ENABLED=false`.
+Project web: `VIDYA_API_UPSTREAM=https://<project-api>.vercel.app`,
+`NEXT_PUBLIC_API_URL=/api` hanya saat cutover (sebelum itu eksplisit
+ke API lama). Turnstile bila diaktifkan: `TURNSTILE_ENABLED`,
+`TURNSTILE_SECRET_KEY` + hostname preview/produksi.
+
+### Langkah cutover (sesudah audit Mama + E2E preview hijau)
+
+1. Mama/Zeta siapkan project Neon Free + project Vercel API + env di
+   atas; tambah redirect URI Google baru tanpa menghapus lama.
+2. Jalankan migrasi skema ke Neon (`npm run migrate -w @cpns/api`
+   dengan `DATABASE_URL_UNPOOLED` Neon).
+3. Dry-run salin data dari API lama, cocokkan hitungan baseline
+   inventaris; lalu freeze tulis singkat, `--apply`, verifikasi
+   checksum 8/8 dan hitungan sebelum/sesudah.
+4. Deploy preview API+web, jalankan E2E harness ke preview
+   (`E2E_ALLOW_WRITE=1`), uji Google manual di preview.
+5. Cutover: set env web ke API baru, redeploy web, smoke produksi
+   (health, masuk, battle, formasi, leaderboard, profil).
+6. API lama tetap hidup sebagai fallback sampai Mama menyatakan
+   cutover aman; rollback = kembalikan env web ke API lama +
+   redeploy. API lama dimatikan hanya atas perintah Mada.
+
+## Irisan berikutnya
+
+5. Eksekusi cutover di atas oleh Mama/Zeta/Boss (akses platform
+   tidak ada di shell server: Vercel logged out, neonctl absen),
+   lalu pantau; API lama dimatikan hanya atas perintah Mada.
