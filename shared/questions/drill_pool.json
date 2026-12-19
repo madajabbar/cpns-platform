@@ -755,7 +755,7 @@
    {
     "kunci": "B",
     "teks": "Melayani seperlunya agar tetap bisa istirahat",
-    "skor": 3
+    "skor": 4
    },
    {
     "kunci": "C",
@@ -765,7 +765,7 @@
    {
     "kunci": "D",
     "teks": "Menyerahkan ke petugas lain",
-    "skor": 2
+    "skor": 3
    },
    {
     "kunci": "E",
@@ -787,7 +787,7 @@
    {
     "kunci": "A",
     "teks": "Menerima karena warga ikhlas",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "B",
@@ -797,7 +797,7 @@
    {
     "kunci": "C",
     "teks": "Menerima separuh hadiah",
-    "skor": 1
+    "skor": 3
    },
    {
     "kunci": "D",
@@ -807,7 +807,7 @@
    {
     "kunci": "E",
     "teks": "Menerima diam-diam agar tidak menyinggung",
-    "skor": 2
+    "skor": 4
    }
   ],
   "kunci_jawaban": "B",
@@ -829,7 +829,7 @@
    {
     "kunci": "B",
     "teks": "Menolak tanpa penjelasan",
-    "skor": 1
+    "skor": 3
    },
    {
     "kunci": "C",
@@ -844,7 +844,7 @@
    {
     "kunci": "E",
     "teks": "Menyerahkan ke atasan tanpa menjelaskan",
-    "skor": 3
+    "skor": 4
    }
   ],
   "kunci_jawaban": "C",
@@ -861,7 +861,7 @@
    {
     "kunci": "A",
     "teks": "Mengabaikan karena bukan tugas Anda",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "B",
@@ -876,7 +876,7 @@
    {
     "kunci": "D",
     "teks": "Menunggu petugas pengarah datang",
-    "skor": 2
+    "skor": 3
    },
    {
     "kunci": "E",
@@ -898,7 +898,7 @@
    {
     "kunci": "A",
     "teks": "Menolak karena bukan unit Anda",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "B",
@@ -913,12 +913,12 @@
    {
     "kunci": "D",
     "teks": "Menunda hingga lupa",
-    "skor": 2
+    "skor": 3
    },
    {
     "kunci": "E",
     "teks": "Memberi masukan lalu menganggap itu beban",
-    "skor": 3
+    "skor": 4
    }
   ],
   "kunci_jawaban": "B",
@@ -935,12 +935,12 @@
    {
     "kunci": "A",
     "teks": "Memaksakan ide Anda",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "B",
     "teks": "Mengikuti mayoritas tanpa menyampaikan pertimbangan",
-    "skor": 3
+    "skor": 4
    },
    {
     "kunci": "C",
@@ -950,7 +950,7 @@
    {
     "kunci": "D",
     "teks": "Diam agar tidak dianggap pembangkang",
-    "skor": 2
+    "skor": 3
    },
    {
     "kunci": "E",
@@ -972,7 +972,7 @@
    {
     "kunci": "A",
     "teks": "Menerima pujian sendiri",
-    "skor": 2
+    "skor": 3
    },
    {
     "kunci": "B",
@@ -982,7 +982,7 @@
    {
     "kunci": "C",
     "teks": "Mengabaikan jasa rekan",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "D",
@@ -992,7 +992,7 @@
    {
     "kunci": "E",
     "teks": "Membagikan pujian hanya ke sebagian rekan",
-    "skor": 3
+    "skor": 4
    }
   ],
   "kunci_jawaban": "B",
@@ -1009,7 +1009,7 @@
    {
     "kunci": "A",
     "teks": "Menertawakan logatnya",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "B",
@@ -1024,12 +1024,12 @@
    {
     "kunci": "D",
     "teks": "Mengabaikannya",
-    "skor": 2
+    "skor": 4
    },
    {
     "kunci": "E",
     "teks": "Meniru untuk bercanda",
-    "skor": 1
+    "skor": 3
    }
   ],
   "kunci_jawaban": "B",
@@ -1046,7 +1046,7 @@
    {
     "kunci": "A",
     "teks": "Ikut memihak salah satu",
-    "skor": 1
+    "skor": 3
    },
    {
     "kunci": "B",
@@ -1061,12 +1061,12 @@
    {
     "kunci": "D",
     "teks": "Menertawakan perbedaan",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "E",
     "teks": "Diam dan membiarkan memanas",
-    "skor": 2
+    "skor": 4
    }
   ],
   "kunci_jawaban": "B",
@@ -1083,7 +1083,7 @@
    {
     "kunci": "A",
     "teks": "Menolak karena sibuk",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "B",
@@ -1093,7 +1093,7 @@
    {
     "kunci": "C",
     "teks": "Hadir lalu meninggalkan tugas",
-    "skor": 2
+    "skor": 3
    },
    {
     "kunci": "D",
@@ -1120,7 +1120,7 @@
    {
     "kunci": "A",
     "teks": "Langsung mentransfer",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "B",
@@ -1135,12 +1135,12 @@
    {
     "kunci": "D",
     "teks": "Menolak mentah-mentah",
-    "skor": 3
+    "skor": 4
    },
    {
     "kunci": "E",
     "teks": "Mengabaikan",
-    "skor": 2
+    "skor": 3
    }
   ],
   "kunci_jawaban": "B",
@@ -1157,7 +1157,7 @@
    {
     "kunci": "A",
     "teks": "Mengisi data pribadi segera",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "B",
@@ -1172,12 +1172,12 @@
    {
     "kunci": "D",
     "teks": "Membalas dengan data",
-    "skor": 1
+    "skor": 3
    },
    {
     "kunci": "E",
     "teks": "Mengabaikan semua surel",
-    "skor": 2
+    "skor": 4
    }
   ],
   "kunci_jawaban": "B",
@@ -1194,7 +1194,7 @@
    {
     "kunci": "A",
     "teks": "Menutup-nutupi agar tidak ditegur",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "B",
@@ -1209,12 +1209,12 @@
    {
     "kunci": "D",
     "teks": "Menghapus file secara sembarangan",
-    "skor": 2
+    "skor": 4
    },
    {
     "kunci": "E",
     "teks": "Memindahkan data ke komputer lain",
-    "skor": 2
+    "skor": 3
    }
   ],
   "kunci_jawaban": "B",
@@ -1231,7 +1231,7 @@
    {
     "kunci": "A",
     "teks": "Menolak revisi",
-    "skor": 1
+    "skor": 4
    },
    {
     "kunci": "B",
@@ -1241,7 +1241,7 @@
    {
     "kunci": "C",
     "teks": "Mengerjakan asal-asalan",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "D",
@@ -1251,7 +1251,7 @@
    {
     "kunci": "E",
     "teks": "Menunda mengerjakan",
-    "skor": 1
+    "skor": 3
    }
   ],
   "kunci_jawaban": "B",
@@ -1268,7 +1268,7 @@
    {
     "kunci": "A",
     "teks": "Mengerjakan keduanya setengah-setengah",
-    "skor": 2
+    "skor": 3
    },
    {
     "kunci": "B",
@@ -1283,7 +1283,7 @@
    {
     "kunci": "D",
     "teks": "Mengerjakan sendiri tanpa berkoordinasi",
-    "skor": 3
+    "skor": 4
    },
    {
     "kunci": "E",
@@ -1305,7 +1305,7 @@
    {
     "kunci": "A",
     "teks": "Meminta dispensasi terus-menerus",
-    "skor": 2
+    "skor": 4
    },
    {
     "kunci": "B",
@@ -1320,12 +1320,12 @@
    {
     "kunci": "D",
     "teks": "Menyalahkan kemacetan",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "E",
     "teks": "Pindah kerja",
-    "skor": 1
+    "skor": 3
    }
   ],
   "kunci_jawaban": "B",
@@ -1342,7 +1342,7 @@
    {
     "kunci": "A",
     "teks": "Membagikan untuk memberi tahu orang lain",
-    "skor": 1
+    "skor": 3
    },
    {
     "kunci": "B",
@@ -1352,7 +1352,7 @@
    {
     "kunci": "C",
     "teks": "Mendukung isi unggahan",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "D",
@@ -1362,7 +1362,7 @@
    {
     "kunci": "E",
     "teks": "Mengabaikan sepenuhnya",
-    "skor": 2
+    "skor": 4
    }
   ],
   "kunci_jawaban": "B",
@@ -1379,7 +1379,7 @@
    {
     "kunci": "A",
     "teks": "Ikut serta karena penasaran",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "B",
@@ -1389,12 +1389,12 @@
    {
     "kunci": "C",
     "teks": "Diam karena takut",
-    "skor": 2
+    "skor": 4
    },
    {
     "kunci": "D",
     "teks": "Membiarkan karena bukan urusan Anda",
-    "skor": 1
+    "skor": 3
    },
    {
     "kunci": "E",
@@ -1426,17 +1426,17 @@
    {
     "kunci": "C",
     "teks": "Menghindari rekan tersebut",
-    "skor": 2
+    "skor": 3
    },
    {
     "kunci": "D",
     "teks": "Membiarkan",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "E",
     "teks": "Melaporkan langsung tanpa menegur",
-    "skor": 3
+    "skor": 4
    }
   ],
   "kunci_jawaban": "B",
@@ -1463,17 +1463,17 @@
    {
     "kunci": "C",
     "teks": "Menerima sebagian",
-    "skor": 1
+    "skor": 2
    },
    {
     "kunci": "D",
     "teks": "Diam dan mempertimbangkan",
-    "skor": 2
+    "skor": 4
    },
    {
     "kunci": "E",
     "teks": "Menerima lalu tidak memenuhi syarat",
-    "skor": 1
+    "skor": 3
    }
   ],
   "kunci_jawaban": "B",
