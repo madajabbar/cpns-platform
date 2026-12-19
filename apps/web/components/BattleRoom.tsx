@@ -16,8 +16,7 @@ import {
   counterAttackDamage,
 } from "../lib/battle";
 import { loadProgress, levelOf } from "../lib/progress";
-import { PlayerPejuang, EnemySprite, BossTryOut } from "./Sprites";
-import Nameplate from "./Nameplate";
+import Battle3D, { type ArenaId, type BattleFx } from "./Battle3D";
 import { sound } from "../lib/sound";
 import { DEFAULT_TRACK } from "../lib/tracks";
 import { bossMinutes, subtesNama } from "../lib/trackconfig";
@@ -42,7 +41,7 @@ interface CheckAnswer {
   skor_maksimal: number;
 }
 
-const ADVANCE_MS = 650;
+const ADVANCE_MS = 1450; // durasi animasi turn 3D (spec 1.25–1.5s)
 const RESULT_KEY = "misinip_result_pending";
 
 const SKILL_LABEL: Record<keyof SkillCounts, string> = {
@@ -64,16 +63,6 @@ const RIBBON_ACCENT = [
   "#a88fe0", // violet
 ];
 
-// Latar arena per subtes — gradien lama tetap jadi fallback bila gambar gagal dimuat.
-const ARENA_ART: Record<string, string> = {
-  TWK: "/art/battle-twk-arsip.jpg",
-  TIU: "/art/battle-tiu-golem.jpg",
-  TKP: "/art/battle-tkp-cermin.jpg",
-};
-// Subtes utbk (belum ada art sendiri) memakai golem generik.
-const ARENA_FALLBACK = "/art/battle-tiu-golem.jpg";
-
-const PARTICLE_COUNT = 10;
 
 export default function BattleRoom({
   questions,
@@ -125,6 +114,8 @@ export default function BattleRoom({
   const [proj, setProj] = useState(false); // proyektil pena bercahaya
   const [critSlash, setCritSlash] = useState(false); // tebasan kritikal
   const [screenShake, setScreenShake] = useState(false); // getar layar kritikal
+  const [arena, setArena] = useState<ArenaId>("candi");
+  const [battleFx, setBattleFx] = useState<BattleFx>(null);
 
   const finishedRef = useRef(false);
   const questionsRef = useRef(questions);
@@ -457,6 +448,12 @@ export default function BattleRoom({
       const dmg =
         current.subtes === "TKP" ? tkpDamage(score) : damageToEnemy(current.hp, newCombo);
       const crit = newCombo >= 3;
+      setBattleFx({
+        id: Date.now(),
+        kind: enemyHp - dmg <= 0 ? "win" : "correct",
+        damage: dmg,
+        combo: newCombo,
+      });
       setAttackAnim("player");
       setProj(true);
       // proyektil/tumbukan muncul segera setelah maju.
@@ -472,6 +469,7 @@ export default function BattleRoom({
     } else {
       setCombo(0);
       const incoming = counterAttackDamage(current.hp, current.subtes, false, score);
+      setBattleFx({ id: Date.now(), kind: "wrong", damage: shield ? 0 : incoming, combo: 0 });
       setAttackAnim("enemy");
       sound.sfx("counter");
       // serangan balik: bos menyerang → karakter terhuyung mundur.
@@ -540,32 +538,55 @@ export default function BattleRoom({
         className={`arena-scene ${screenShake ? "scene-shake" : ""}`}
         onClick={maybeSkip}
       >
-        {/* lapisan latar */}
-        <div className={`bg bg-${enemySubtes.toLowerCase()}`}>
-          <div className="bg-art" style={{ backgroundImage: `url(${ARENA_ART[enemySubtes] ?? ARENA_FALLBACK})` }} />
+        {/* kepala spec Peta Nusantara */}
+        <div className="b3d-head">
+          <span className="b3d-badge">Battle 3D Turn-Based · 1 Soal = 1 Giliran</span>
+          <h1 className="b3d-title">Pintu Battle: Penjaga Gerbang SKD</h1>
+          <p className="b3d-lead">
+            Arena 3D sungguhan — jawab soal untuk menyerang. Jawaban benar membuat
+            petualangmu menebas bos dan menaikkan kombo; jawaban salah membuat bos
+            menyerang balik. Try out nanti adalah bos multi-fase yang jauh lebih
+            besar. Di arah Peta Nusantara, arenanya bisa kamu ganti-ganti di bawah ini.
+          </p>
         </div>
-        {phaseBanner && <div className="bg-shift" key={phaseBanner} />}
-        <div className="vignette" />
 
-        {/* lapisan efek: partikel melayang */}
-        <div className="particles" aria-hidden="true">
-          {Array.from({ length: PARTICLE_COUNT }).map((_, i) => (
-            <span
-              key={i}
-              className="pt"
-              style={{
-                left: `${(i * 9 + 4) % 92}%`,
-                animationDelay: `${(i % 5) * 0.8}s`,
-                animationDuration: `${5 + (i % 4) * 1.6}s`,
-                background:
-                  i % 3 === 0
-                    ? "rgba(255,209,102,.55)"
-                    : i % 3 === 1
-                      ? "rgba(64,205,200,.4)"
-                      : "rgba(232,75,90,.4)",
-              }}
-            />
+        <div className="b3d-arenas" role="group" aria-label="Variasi arena">
+          <span className="b3d-arenas-label">VARIASI ARENA · PETA NUSANTARA</span>
+          {(
+            [
+              ["candi", "Gerbang Candi", "#c2502e"],
+              ["pelabuhan", "Pelabuhan Rempah", "#17776a"],
+              ["pegunungan", "Pegunungan Teal", "#2c6e5f"],
+            ] as [ArenaId, string, string][]
+          ).map(([id, label, sw]) => (
+            <button
+              key={id}
+              type="button"
+              className={`b3d-arena-pill ${arena === id ? "active" : ""}`}
+              aria-pressed={arena === id}
+              onClick={(e) => { e.stopPropagation(); setArena(id); }}
+            >
+              <i style={{ background: sw }} /> {label}
+            </button>
           ))}
+        </div>
+
+        <div className="b3d-nara">
+          <img src="/art/kak-nara.jpg" alt="Potret Kak Nara" width="38" height="38" loading="lazy" />
+          <p>
+            Kak Nara:{" "}
+            {battleFx?.kind === "win"
+              ? "BOS TUMBANG! Gerbang SKD terbuka — +120 XP untukmu. Stempelmu tercap di profil!"
+              : battleFx?.kind === "correct"
+                ? `Tebasanmu kena! Kombo ×${battleFx.combo} — jaga ritmenya, seranganmu makin dahsyat!`
+                : battleFx?.kind === "wrong"
+                  ? "Aduh, serangan balik! Kombo terputus, tapi petualangan belum selesai — tetap semangat!"
+                  : arena === "pelabuhan"
+                    ? "Arena Pelabuhan Rempah, angin laut menemanimu. Jawab benar untuk menyerang Penjaga Gerbang!"
+                    : arena === "pegunungan"
+                      ? "Arena Pegunungan Teal, udara sejuk di ketinggian. Jawab benar untuk menyerang Penjaga Gerbang!"
+                      : "Arena Gerbang Candi, di kaki Pegunungan Logika. Jawab benar untuk menyerang Penjaga Gerbang — jaga kombomu, seranganmu makin dahsyat!"}
+          </p>
         </div>
 
         {/* header: pita misi + chip timer */}
@@ -582,74 +603,20 @@ export default function BattleRoom({
           </div>
         </div>
 
-        {/* lapisan adegan: bos + karakter */}
+        {/* panggung 3D */}
         <div className="stage">
-          {/* BOS / musuh */}
-          <div className="fighter enemy">
-            <div className="boss-core" aria-hidden="true" />
-            <div className={`enemy-move ${attackAnim === "enemy" ? "elunge" : ""} ${enemyKO ? "defeat" : ""}`}>
-              <div className={`sprite breathe ${flash === "enemy" ? "crit" : ""} ${enemyKO ? "defeat" : ""}`}>
-                {isBoss ? <BossTryOut phase={enemySubtes} /> : <EnemySprite subtes={enemySubtes} />}
-              </div>
-            </div>
-            {critSlash && <div className="slash" aria-hidden="true" />}
-            <div className="nameplate-wrap">
-              <Nameplate
-                name={enemyName}
-                meta={enemyMeta}
-                hp={enemyHp}
-                maxHp={enemyMaxHp}
-                fill="red"
-                compact={isBoss}
-                segments={phaseList.length > 1 ? phaseList.length : 1}
-                segBreak={!!phaseBanner}
-              />
-            </div>
-          </div>
-
-          {/* KARAKTER (hero menonjol, lapisan depan kiri) */}
-          <div
-            className={`hero-standee ${entered ? "in" : ""} ${attackAnim === "player" ? "lunge" : ""} ${attackAnim === "enemy" ? "stagger" : ""}`}
-          >
-            <div className={`hero-flash ${flash === "player" ? "hit" : ""} ${playerKO ? "ko" : ""}`}>
-              <div className="sprite">
-                <PlayerPejuang size={300} />
-              </div>
-            </div>
-          </div>
-
-          {/* HUD party */}
-          <div className="party-hud">
-            <div className="party-medal">
-              <PlayerPejuang size={40} />
-            </div>
-            <div className="party-info">
-              <div className="party-line">
-                Pejuang · <span className="party-lv">Lv {playerLevel}</span>
-              </div>
-              <div className="mini-bar party-hpbar">
-                <div className="mini-fill" style={{ width: `${hpPct}%`, background: "#7fdc8f" }} />
-              </div>
-              <div className="mini-bar party-focusbar">
-                <div className="mini-fill" style={{ width: `${focusPct}%`, background: "#ffd166" }} />
-              </div>
-              <div className="mini-caption">HP · Fokus</div>
-            </div>
-            {combo > 0 && (
-              <div className="hud-combo" key={combo}>
-                ×{combo}{comboLabel && ` ${comboLabel}`}
-              </div>
-            )}
-          </div>
-
-          {/* proyektil pena */}
-          {proj && <div className="projectile" aria-hidden="true" />}
-
-          {dmgFx && (
-            <div key={dmgFx.id} className={`dmgfx dmg-${dmgFx.target}`}>
-              {dmgFx.value}
-            </div>
-          )}
+          <Battle3D
+            arena={arena}
+            fx={battleFx}
+            combo={combo}
+            playerHp={playerHp}
+            playerMax={PLAYER_HP}
+            enemyHp={enemyHp}
+            enemyMax={enemyMaxHp}
+            playerLevel={playerLevel}
+            bossName={isBoss ? enemyName : "Penjaga Gerbang SKD"}
+          />
+          {phaseBanner && <div className="bg-shift" key={phaseBanner} />}
         </div>
 
         {playerKO && <div className="dim-overlay" />}
@@ -686,7 +653,7 @@ export default function BattleRoom({
             <div className="q-panel" key={idx}>
               <div className="q-meta">
                 <span className="q-label">SOAL {idx + 1} DARI {questions.length}</span>
-                <span className="q-subtes">{enemySubtes} · {current.kesulitan}</span>
+                <span className="q-subtes">{enemySubtes} · {current.kesulitan} · seranganmu: jawaban yang benar</span>
               </div>
               <div className="q-text">{current.pertanyaan}</div>
               <div className="opsi-diagonal">
@@ -740,9 +707,39 @@ export default function BattleRoom({
         }
         .arena {
           min-height: 100dvh;
-          font-family: system-ui, sans-serif;
+          font-family: var(--font-body);
           color: var(--ink);
+          background-color: var(--bg);
+          background-image: var(--paper-dots), var(--paper-fiber-0), var(--paper-fiber-90);
+          background-size: 22px 22px, auto, auto;
         }
+        .b3d-head { max-width: var(--container); margin: 6px auto 10px; width: 100%; }
+        .b3d-badge { display: inline-block; background: var(--c); color: var(--on-c);
+          font-weight: 900; font-size: .72rem; letter-spacing: .4px; text-transform: uppercase;
+          padding: 5px 14px; border-radius: var(--pill); transform: rotate(-1deg); }
+        .b3d-title { font-family: var(--font-display); font-weight: 700; line-height: 1.05;
+          font-size: clamp(1.7rem, 5vw, 2.6rem); margin: 10px 0 6px; color: #33241a; }
+        .b3d-lead { margin: 0; color: #7a5f49; font-size: .98rem; max-width: 720px; }
+        .b3d-arenas { max-width: var(--container); margin: 0 auto 10px; width: 100%;
+          display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+        .b3d-arenas-label { font-size: .68rem; font-weight: 900; letter-spacing: 1px; color: var(--muted); }
+        .b3d-arena-pill { font: inherit; font-weight: 800; font-size: .85rem; cursor: pointer;
+          display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px;
+          border-radius: var(--pill); border: 1.5px solid var(--line);
+          background: #fff8e9; color: #33241a; }
+        .b3d-arena-pill i { width: 14px; height: 14px; border-radius: 50%; display: inline-block;
+          border: 1.5px solid rgba(51,36,26,.25); }
+        .b3d-arena-pill.active { background: var(--b); color: #fff8e9; border-color: var(--b); }
+        .b3d-nara { max-width: var(--container); margin: 0 auto 12px; width: 100%;
+          display: flex; gap: 10px; align-items: center; background: #fff8e9;
+          border: 1.5px dashed var(--line); border-radius: var(--radius); padding: 10px 14px;
+          box-sizing: border-box; }
+        .b3d-nara img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; flex: none;
+          border: 2px solid var(--c); }
+        .b3d-nara p { margin: 0; font-size: .92rem; color: #33241a; }
+        .topbar, .stage, .cmd-window { max-width: var(--container); margin-left: auto; margin-right: auto; width: 100%; }
+        .cmd-window { margin-top: -58px; position: relative; z-index: 7; }
+        @media (max-width: 640px) { .cmd-window { margin-top: -46px; } }
         .arena-empty {
           display: flex; align-items: center; justify-content: center;
           background: linear-gradient(#F5E6C8, #EAE0C8); color: #6b5a3a;
@@ -803,8 +800,7 @@ export default function BattleRoom({
         }
 
         .stage {
-          position: relative; flex: 1; z-index: 4;
-          min-height: 300px; margin: 0 -4px;
+          position: relative; z-index: 4;
         }
 
         /* — BOS / musuh — */
