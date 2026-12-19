@@ -1,32 +1,20 @@
-import { NestFactory } from "@nestjs/core";
-import * as express from "express";
-import { AppModule } from "./app.module";
+import { createApp } from "./app.factory";
 import { DbService } from "./db";
 
-const CORS_ORIGINS = [
-  "https://akusedang.online",
-  "https://www.akusedang.online",
-  "http://localhost:3000",
-  "https://journeyofvidya.akusedang.online",
-];
-
+/**
+ * API lama di server boss — tetap hidup sebagai fallback sampai
+ * cutover serverless dinyatakan aman (irisan 5). Perilaku tidak
+ * berubah: migrasi idempoten saat startup, listen API_PORT.
+ * RUN_MIGRATIONS_ON_STARTUP=false mematikan migrasi startup bila
+ * skema sudah dikelola CLI migrasi (mis. menunjuk Neon).
+ */
 async function bootstrap() {
-  const app = await NestFactory.create(AppModule);
+  const { app } = await createApp();
 
-  // Callback Duitku dikirim sebagai application/x-www-form-urlencoded.
-  // Pastikan parser urlencoded aktif eksplisit (bukan hanya bergantung default Nest).
-  app.use(express.urlencoded({ extended: true }));
-
-  app.enableCors({
-    origin: CORS_ORIGINS,
-    methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
-    allowedHeaders: ["Content-Type", "Authorization"],
-    credentials: false,
-  });
-
-  // Migrasi idempoten jalan saat startup (pola: jalan saat deploy/startup).
-  const db = app.get(DbService);
-  await db.runMigrations();
+  if (process.env.RUN_MIGRATIONS_ON_STARTUP !== "false") {
+    const db = app.get(DbService);
+    await db.runMigrations();
+  }
 
   const port = Number(process.env.API_PORT ?? 3001);
   await app.listen(port);

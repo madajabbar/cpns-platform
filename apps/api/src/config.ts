@@ -130,3 +130,96 @@ export function turnstileConfig(): TurnstileConfig {
   }
   return { enabled, secretKey };
 }
+
+/**
+ * Irisan 3 migrasi Vercel+Neon (IOFI-20261219-14/12): semua alamat
+ * publik berasal dari env, bukan hardcode domain baru di kode.
+ * Default di bawah hanya fallback API lama (api.akusedang.online)
+ * agar jalur fallback tidak berubah sebelum cutover dinyatakan aman.
+ */
+const LEGACY_CORS_ORIGINS = [
+  "https://akusedang.online",
+  "https://www.akusedang.online",
+  "http://localhost:3000",
+  "https://journeyofvidya.akusedang.online",
+];
+
+/** Origin CORS dari env CORS_ORIGINS (pisah koma); kosong = fallback lama. */
+export function corsOrigins(env: NodeJS.ProcessEnv = process.env): string[] {
+  const raw = env.CORS_ORIGINS?.trim();
+  if (!raw) return [...LEGACY_CORS_ORIGINS];
+  return raw
+    .split(",")
+    .map((s) => s.trim().replace(/\/$/, ""))
+    .filter(Boolean);
+}
+
+/**
+ * Base URL web untuk redirect sesudah login Google.
+ * Urutan: env WEB_BASE_URL -> origin GOOGLE_REDIRECT_URI (bentuk
+ * serverless satu domain: https://journeyofvidya.../api/auth/google/
+ * callback, origin-nya adalah web itu sendiri). API lama WAJIB
+ * mengisi WEB_BASE_URL karena redirect URI-nya di domain API.
+ */
+export function webBaseUrl(
+  redirectUri?: string,
+  env: NodeJS.ProcessEnv = process.env,
+): string {
+  const fromEnv = env.WEB_BASE_URL?.trim().replace(/\/$/, "");
+  if (fromEnv) return fromEnv;
+  if (redirectUri) {
+    try {
+      return new URL(redirectUri).origin;
+    } catch {
+      /* jatuh ke error di bawah */
+    }
+  }
+  throw new Error(
+    "WEB_BASE_URL belum diatur dan origin GOOGLE_REDIRECT_URI tidak terbaca",
+  );
+}
+
+/** True bila berjalan sebagai Vercel Function (atau ditandai eksplisit). */
+export function isServerlessRuntime(
+  env: NodeJS.ProcessEnv = process.env,
+): boolean {
+  return env.VERCEL === "1" || env.VIDYA_SERVERLESS === "1";
+}
+
+export type EphemeralStoreKind = "postgres" | "upstash" | "valkey";
+
+/** Kredensial Upstash REST dari env (nama Upstash maupun Vercel KV). */
+export function upstashRestEnv(
+  env: NodeJS.ProcessEnv = process.env,
+): { url: string; token: string } | null {
+  const url = env.UPSTASH_REDIS_REST_URL ?? env.KV_REST_API_URL;
+  const token = env.UPSTASH_REDIS_REST_TOKEN ?? env.KV_REST_API_TOKEN;
+  if (!url || !token) return null;
+  return { url: url.replace(/\/$/, ""), token };
+}
+
+/**
+ * Pilihan backend ephemeral (state OAuth, kode sekali pakai,
+ * rate-limit, lockout):
+ * - EPHEMERAL_STORE eksplisit menang (postgres|upstash|valkey).
+ * - auto: Upstash REST bila env-nya ada (tanpa koneksi TCP persisten,
+ *   cocok serverless); serverless tanpa Upstash -> tabel Postgres TTL
+ *   di Neon yang sama; di luar serverless -> Valkey lama (fallback
+ *   API lama tidak berubah perilakunya).
+ */
+export function ephemeralStoreKind(
+  env: NodeJS.ProcessEnv = process.env,
+): EphemeralStoreKind {
+  const explicit = env.EPHEMERAL_STORE?.trim().toLowerCase();
+  if (explicit === "postgres" || explicit === "upstash" || explicit === "valkey") {
+    return explicit;
+  }
+  if (explicit && explicit !== "auto") {
+    throw new Error(
+      `EPHEMERAL_STORE tidak dikenal: ${explicit} (pakai auto|postgres|upstash|valkey)`,
+    );
+  }
+  if (upstashRestEnv(env)) return "upstash";
+  if (isServerlessRuntime(env)) return "postgres";
+  return "valkey";
+}

@@ -22,9 +22,18 @@ import { Pool, type PoolConfig } from "pg";
 const DEFAULT_POOL_MAX = 5;
 const POOL_MAX_LIMIT = 10;
 
-export function poolMaxFromEnv(raw: string | undefined): number {
+export function poolMaxFromEnv(
+  raw: string | undefined,
+  env: NodeJS.ProcessEnv = process.env,
+): number {
   const n = Number(raw);
-  if (!raw || !Number.isFinite(n) || n < 1) return DEFAULT_POOL_MAX;
+  if (!raw || !Number.isFinite(n) || n < 1) {
+    // Serverless: tiap instance Vercel Function membuka pool sendiri ke
+    // pooler Neon, jadi default lebih kecil (2) daripada server lama (5).
+    return env.VERCEL === "1" || env.VIDYA_SERVERLESS === "1"
+      ? 2
+      : DEFAULT_POOL_MAX;
+  }
   return Math.min(POOL_MAX_LIMIT, Math.floor(n));
 }
 
@@ -66,7 +75,7 @@ export function buildPoolConfig(
   return {
     connectionString,
     ssl,
-    max: poolMaxFromEnv(env.PGPOOL_MAX),
+    max: poolMaxFromEnv(env.PGPOOL_MAX, env),
     idleTimeoutMillis: 30_000,
     connectionTimeoutMillis: 10_000,
     // Izinkan proses keluar saat pool idle (CLI migrasi & serverless);

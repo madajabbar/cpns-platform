@@ -1,54 +1,14 @@
 import { HttpException, Inject, Injectable } from "@nestjs/common";
-import Redis from "ioredis";
+import {
+  ValkeyEphemeralStore,
+  type RateStore,
+} from "../store/ephemeral-store";
 
 export const RATE_STORE = Symbol("RATE_STORE");
+export type { RateStore };
 
-export interface RateStore {
-  incr(key: string, ttlSeconds: number): Promise<number>;
-  set(key: string, value: string, ttlSeconds: number): Promise<void>;
-  get(key: string): Promise<string | null>;
-  ttl(key: string): Promise<number>;
-  del(key: string): Promise<void>;
-}
-
-/** Implementasi Valkey (Redis) - koneksi malas (lazy). */
-@Injectable()
-export class ValkeyRateStore implements RateStore {
-  private client: Redis | null = null;
-
-  private conn(): Redis {
-    if (!this.client) {
-      this.client = new Redis(process.env.REDIS_URL ?? "redis://valkey:6379", {
-        lazyConnect: true,
-        maxRetriesPerRequest: 2,
-      });
-    }
-    return this.client;
-  }
-
-  async incr(key: string, ttlSeconds: number): Promise<number> {
-    const redis = this.conn();
-    const n = await redis.incr(key);
-    if (n === 1) await redis.expire(key, ttlSeconds);
-    return n;
-  }
-
-  async set(key: string, value: string, ttlSeconds: number): Promise<void> {
-    await this.conn().set(key, value, "EX", ttlSeconds);
-  }
-
-  async get(key: string): Promise<string | null> {
-    return this.conn().get(key);
-  }
-
-  async ttl(key: string): Promise<number> {
-    return this.conn().ttl(key);
-  }
-
-  async del(key: string): Promise<void> {
-    await this.conn().del(key);
-  }
-}
+/** Alias nama lama (backend Valkey TCP untuk API fallback). */
+export class ValkeyRateStore extends ValkeyEphemeralStore {}
 
 interface Limits {
   registerLimit: number;

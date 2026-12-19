@@ -8,7 +8,11 @@
     "start:dev": "ts-node src/main.ts",
     "test": "jest",
     "lint": "tsc --noEmit",
-    "migrate": "node dist/migrate-cli.js"
+    "migrate": "node dist/migrate-cli.js",
+    "copy-shared": "node scripts/copy-shared.mjs",
+    "smoke:serverless": "node scripts/smoke-serverless.mjs",
+    "copy-data": "node dist/copy-data-cli.js",
+    "e2e:preview": "node scripts/e2e-preview.mjs"
   },
   "dependencies": {
     "@nestjs/common": "^10.4.0",
