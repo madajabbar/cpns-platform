@@ -1,5 +1,15 @@
-export const API_BASE =
-  process.env.NEXT_PUBLIC_API_URL ?? "https://api.akusedang.online";
+/**
+ * Base API dari env NEXT_PUBLIC_API_URL (inlined saat build).
+ * Tanpa env, fallback-nya relatif "/api" (satu domain: rewrite web
+ * ke Vercel Function API, lihat next.config.mjs) — bukan hardcode
+ * domain API lama, agar preview tidak diam-diam menembak produksi.
+ * Selama transisi, isi NEXT_PUBLIC_API_URL eksplisit di Vercel:
+ * API lama (fallback) atau "/api" sesudah cutover serverless.
+ * Dev lokal: NEXT_PUBLIC_API_URL=http://localhost:3001.
+ */
+export const API_BASE = (
+  process.env.NEXT_PUBLIC_API_URL ?? "/api"
+).replace(/\/$/, "");
 
 export class ApiError extends Error {
   constructor(public status: number, message: string) {

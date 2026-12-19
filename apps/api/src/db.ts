@@ -123,6 +123,11 @@ export class DbService {
     await runMigrations(this.pool);
   }
 
+  /** Pool bersama untuk store ephemeral Postgres (irisan 3). */
+  getPool(): Pool {
+    return this.pool;
+  }
+
   async userByEmail(email: string): Promise<UserRow | undefined> {
     const r = await this.pool.query<UserRow>(
       "SELECT * FROM users WHERE email = $1",

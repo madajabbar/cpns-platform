@@ -1,22 +1,23 @@
 import {
   BadRequestException,
+  Inject,
   ConflictException,
   Injectable,
   NotFoundException,
   UnauthorizedException,
 } from "@nestjs/common";
 import * as crypto from "crypto";
-import { googleSsoConfig, GoogleSsoConfig } from "../config";
+import { googleSsoConfig, webBaseUrl, GoogleSsoConfig } from "../config";
 import { DbService, UserRow } from "../db";
 import { GoogleGateway, GoogleUserInfo } from "./google-gateway";
 import { sign, toPublic, AuthResult } from "./auth.service";
-import { ValkeyTokenStore } from "../store/token-store";
+import { TOKEN_STORE, type TokenStore } from "../store/ephemeral-store";
 
 // TTL sesuai misi: state OAuth 10 menit, kode sekali pakai 60 detik.
 const STATE_TTL = 10 * 60;
 const CODE_TTL = 60;
-// Base web — cermin CORS_ORIGINS di main.ts.
-const WEB_BASE = "https://akusedang.online";
+// Base web berasal dari env WEB_BASE_URL (atau origin redirect URI
+// pada bentuk satu domain) — lihat webBaseUrl di config.ts.
 
 const CONSENT_URL = "https://accounts.google.com/o/oauth2/v2/auth";
 
@@ -26,7 +27,7 @@ export class GoogleAuthService {
 
   constructor(
     private db: DbService,
-    private store: ValkeyTokenStore,
+    @Inject(TOKEN_STORE) private store: TokenStore,
     private gateway: GoogleGateway,
   ) {
     this.cfg = googleSsoConfig();
@@ -56,11 +57,15 @@ export class GoogleAuthService {
       throw new BadRequestException("Parameter tidak lengkap");
     }
     const stateKey = `google_oauth_state:${state}`;
-    const stateOk = await this.store.get(stateKey);
+    const stateOk = this.store.take
+      ? await this.store.take(stateKey)
+      : await this.store.get(stateKey).then(async (v) => {
+          if (v) await this.store.del(stateKey);
+          return v;
+        });
     if (!stateOk) {
       throw new UnauthorizedException("State tidak valid atau kedaluwarsa");
     }
-    await this.store.del(stateKey);
 
     const accessToken = await this.gateway.exchangeCode(code);
     const info = await this.gateway.userInfo(accessToken);
@@ -68,7 +73,7 @@ export class GoogleAuthService {
     const user = await this.resolveUser(info);
     const oneTime = crypto.randomBytes(24).toString("hex");
     await this.store.set(`google_login_code:${oneTime}`, user.id, CODE_TTL);
-    return `${WEB_BASE}/masuk/google?code=${encodeURIComponent(oneTime)}`;
+    return `${webBaseUrl(this.cfg?.redirectUri)}/masuk/google?code=${encodeURIComponent(oneTime)}`;
   }
 
   /** Tukar kode sekali pakai → JWT (persis login biasa). Kode hangus. */
@@ -78,11 +83,15 @@ export class GoogleAuthService {
       throw new BadRequestException("Kode wajib ada");
     }
     const key = `google_login_code:${code}`;
-    const userId = await this.store.get(key);
+    const userId = this.store.take
+      ? await this.store.take(key)
+      : await this.store.get(key).then(async (v) => {
+          if (v) await this.store.del(key);
+          return v;
+        });
     if (!userId) {
       throw new UnauthorizedException("Kode tidak valid atau telah digunakan");
     }
-    await this.store.del(key);
     const user = await this.db.userById(userId);
     if (!user) {
       throw new UnauthorizedException("Akun tidak ditemukan");
