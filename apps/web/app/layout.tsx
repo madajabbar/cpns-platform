@@ -1,8 +1,32 @@
 import type { Metadata } from "next";
+import { Fraunces, Plus_Jakarta_Sans, Caveat } from "next/font/google";
 import { PRODUCT_NAME, PRODUCT_TAGLINE } from "@/lib/brand";
 import { SITE_URL } from "@/lib/seo";
 import SoundControls from "@/components/SoundControls";
 import { Analytics } from "@vercel/analytics/react";
+import "./tokens.css";
+
+const fraunces = Fraunces({
+  subsets: ["latin"],
+  weight: ["600", "900"],
+  style: ["normal", "italic"],
+  variable: "--font-fraunces",
+  display: "swap",
+});
+
+const plusJakarta = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  weight: ["400", "600", "700", "800"],
+  variable: "--font-plus-jakarta",
+  display: "swap",
+});
+
+const caveat = Caveat({
+  subsets: ["latin"],
+  weight: "700",
+  variable: "--font-caveat",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -45,14 +69,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="id">
-      <head>
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3076536281094521"
-          crossOrigin="anonymous"
-        />
-      </head>
-      <body style={{ margin: 0 }}>
+      <body
+        className={`${fraunces.variable} ${plusJakarta.variable} ${caveat.variable}`}
+        style={{ margin: 0 }}
+      >
         {children}
         <SoundControls />
         <Analytics />
