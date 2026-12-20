@@ -1,4 +1,5 @@
 import Link from "next/link";
+import FeedbackButton from "./FeedbackButton";
 
 // Tautan legal bersama — dipakai di footer landing & footer halaman formasi SEO.
 export default function LegalFooter() {
@@ -23,6 +24,7 @@ export default function LegalFooter() {
       <Link href="/ketentuan-layanan" style={{ color: C.sub, textDecoration: "none", fontWeight: 600 }}>
         Ketentuan Layanan
       </Link>
+      <FeedbackButton variant="footer" />
       <Link href="/tentang" style={{ color: C.sub, textDecoration: "none", fontWeight: 600 }}>
         Tentang
       </Link>
