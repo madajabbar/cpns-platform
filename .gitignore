@@ -23,3 +23,6 @@ coverage/
 # apps/api/shared adalah salinan ter-commit dari shared/ root (fallback
 # build Vercel bila file di luar Root Directory tidak ikut); sinkronisasi
 # dijaga test vercel-config.spec.ts, jangan edit manual.
+
+.env.*
+!.env.example
