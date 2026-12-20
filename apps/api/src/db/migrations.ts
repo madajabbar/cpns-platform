@@ -157,4 +157,23 @@ export const MIGRATIONS: readonly Migration[] = [
         ON ephemeral_kv(expires_at);
     `,
   },
+  {
+    id: "0003_feedback",
+    // IOFI-20261220-05: masukan pengguna (saran/bug/soal/lainnya).
+    // Tabel BARU saja, CREATE TABLE IF NOT EXISTS — tidak mengubah
+    // atau menghapus data produksi yang ada. user_id nullable:
+    // masukan tanpa login tetap diterima.
+    sql: `
+      CREATE TABLE IF NOT EXISTS feedback (
+        id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+        user_id UUID REFERENCES users(id) ON DELETE SET NULL,
+        kategori TEXT NOT NULL CHECK (kategori IN ('saran','bug','soal','lainnya')),
+        pesan TEXT NOT NULL,
+        kontak TEXT,
+        created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+      );
+      CREATE INDEX IF NOT EXISTS idx_feedback_created
+        ON feedback(created_at DESC);
+    `,
+  },
 ];

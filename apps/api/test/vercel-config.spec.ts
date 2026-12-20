@@ -55,11 +55,11 @@ describe("konfigurasi vercel vidya-api", () => {
       { source: "/api", destination: "/api/index.js" },
       { source: "/api/:path*", destination: "/api/index.js" },
       {
-        source: "/:prefix(auth|battle|health|leaderboard|me|payments)",
+        source: "/:prefix(auth|battle|feedback|health|leaderboard|me|payments)",
         destination: "/api/index.js",
       },
       {
-        source: "/:prefix(auth|battle|health|leaderboard|me|payments)/:path*",
+        source: "/:prefix(auth|battle|feedback|health|leaderboard|me|payments)/:path*",
         destination: "/api/index.js",
       },
     ]);

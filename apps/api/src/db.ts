@@ -79,6 +79,15 @@ export interface EntitlementRow {
   created_at: Date;
 }
 
+export interface FeedbackRow {
+  id: string;
+  user_id: string | null;
+  kategori: string;
+  pesan: string;
+  kontak: string | null;
+  created_at: Date;
+}
+
 export interface NewEntitlement {
   userId: string;
   jenis: string;
@@ -499,6 +508,20 @@ export class DbService {
       [userId, track, day, n],
     );
     return Number(r.rows[0].n);
+  }
+
+  async insertFeedback(f: {
+    userId: string | null;
+    kategori: string;
+    pesan: string;
+    kontak: string | null;
+  }): Promise<FeedbackRow> {
+    const r = await this.pool.query<FeedbackRow>(
+      `INSERT INTO feedback (user_id, kategori, pesan, kontak)
+       VALUES ($1, $2, $3, $4) RETURNING *`,
+      [f.userId, f.kategori, f.pesan, f.kontak],
+    );
+    return r.rows[0];
   }
 
   async logPaymentCallback(

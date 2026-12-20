@@ -12,6 +12,7 @@ import { DEFAULT_TRACK, TRACK_META } from "../../lib/tracks";
 import { loadProgress, saveProgress } from "../../lib/progress";
 import { fetchProfile, saveProfileNama, type ProfileView } from "../../lib/profile";
 import BackButton from "../../components/BackButton";
+import FeedbackButton from "../../components/FeedbackButton";
 import { sound } from "../../lib/sound";
 
 const C = {
@@ -459,8 +460,13 @@ export default function ProfilPage() {
           <SettingRow label="Efek suara" sub="SFX & jingle" on={sound.sfxEnabled()} onChange={(v) => sound.setSfx(v)} />
         </div>
 
-        {/* Logout */}
+        {/* Masukan pengguna */}
         <div style={{ marginTop: 24, textAlign: "center" }}>
+          <FeedbackButton variant="profil" />
+        </div>
+
+        {/* Logout */}
+        <div style={{ marginTop: 16, textAlign: "center" }}>
           <button
             className="pf-logout"
             onClick={onLogout}
