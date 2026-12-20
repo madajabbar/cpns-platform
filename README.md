@@ -1,6 +1,8 @@
-# MisiNIP
+# Journey of Vidya
 
-Sistem CPNS gamifikasi. Monorepo foundation.
+Latihan SKD CPNS bergaya RPG + pencarian formasi per jurusan. **Gratis semua** — situs live: https://journeyofvidya.akusedang.online
+
+Monorepo: web Next.js + API NestJS, ter-deploy di Vercel + Neon Postgres.
 
 ## Struktur
 
@@ -79,3 +81,11 @@ npm run lint    # type-check semua workspace
   akan dipakai pada iterasi berikutnya.
 - Port default: web `3000`, api `3001`, postgres `5432`, valkey `6379`,
   pgbouncer `6432`.
+
+## Donasi
+
+Journey of Vidya gratis untuk semua, tanpa kunci fitur. Donasi sukarela buat biaya server diterima lewat tombol donasi di situs bila terpasang (env `NEXT_PUBLIC_DONATION_URL`); tanpa donasi pun semua tetap terbuka.
+
+## Lisensi
+
+Perangkat lunak bebas berlisensi [GNU AGPL-3.0](LICENSE).
