@@ -4,7 +4,10 @@ import { PRODUCT_NAME, PRODUCT_TAGLINE } from "@/lib/brand";
 import { SITE_URL } from "@/lib/seo";
 import SoundControls from "@/components/SoundControls";
 import { Analytics } from "@vercel/analytics/react";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import "./tokens.css";
+
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-E2RKY6863Z";
 
 const fraunces = Fraunces({
   subsets: ["latin"],
@@ -77,6 +80,7 @@ export default function RootLayout({
         <SoundControls />
         <Analytics />
       </body>
+      <GoogleAnalytics gaId={GA_ID} />
     </html>
   );
 }

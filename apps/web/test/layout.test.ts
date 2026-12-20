@@ -17,6 +17,8 @@ const tokens = read("app/tokens.css");
 const fsSearch = read("components/FormasiSearch.tsx");
 const instansi = read("app/formasi/instansi/[slug]/page.tsx");
 const jurusan = read("app/formasi/jurusan/[slug]/page.tsx");
+const rootLayout = read("app/layout.tsx");
+const webPkg = read("package.json");
 
 // D-RES-1: baris nama /main flex → biarkan Simpan Nama wrap di 320px.
 assert.ok(leaderboard.includes('flexWrap: "wrap"'), "D-RES-1: baris nama harus flexWrap wrap");
@@ -62,5 +64,24 @@ assert.ok(battle.includes(".btn.ghost { min-height: 40px"), "D-RES-11: ghost min
 
 // D-RES-12: arena kecil ≤360px×≤760px dirapatkan agar HUD tak beririsan area soal.
 assert.ok(battle.includes("(max-width: 360px) and (max-height: 760px)"), "D-RES-12: media arena pendek harus ada");
+
+// GA4 (IOFI-20261220-04): tag resmi Next.js terpasang di root layout,
+// ID dari env NEXT_PUBLIC_GA_ID dengan default properti Journey of Vidya.
+assert.ok(
+  rootLayout.includes('import { GoogleAnalytics } from "@next/third-parties/google"'),
+  "GA4: import GoogleAnalytics dari @next/third-parties/google harus ada",
+);
+assert.ok(
+  rootLayout.includes('process.env.NEXT_PUBLIC_GA_ID || "G-E2RKY6863Z"'),
+  "GA4: ID harus dari NEXT_PUBLIC_GA_ID dengan default G-E2RKY6863Z",
+);
+assert.ok(
+  rootLayout.includes("<GoogleAnalytics gaId={GA_ID} />"),
+  "GA4: komponen GoogleAnalytics harus dirender dengan gaId GA_ID",
+);
+assert.ok(
+  webPkg.includes('"@next/third-parties"'),
+  "GA4: dependensi @next/third-parties harus tercatat di package.json web",
+);
 
 console.log("layout.test: ALL PASS");
